@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbe-vocabulary-in-context-001",
+    "subtest": "lbe",
+    "topic": "vocabulary-in-context",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-mangrove",
+    "prompt": "The word \"tangled\" in paragraph 1 is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "straightened"
+      },
+      {
+        "key": "B",
+        "text": "broken"
+      },
+      {
+        "key": "C",
+        "text": "twisted together"
+      },
+      {
+        "key": "D",
+        "text": "shallow"
+      },
+      {
+        "key": "E",
+        "text": "hidden"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Akar yang \"tangled\" adalah akar yang **saling membelit** sehingga mampu meredam ombak dan menahan endapan.",
+    "whyWrong": {
+      "A": "Berlawanan makna.",
+      "B": "Akar yang patah tidak bisa meredam ombak.",
+      "D": "Tidak berkaitan dengan bentuk akar.",
+      "E": "Tidak sesuai konteks."
+    }
+  },
+  {
+    "id": "lbe-vocabulary-in-context-002",
+    "subtest": "lbe",
+    "topic": "vocabulary-in-context",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-teen-sleep",
+    "prompt": "The phrase \"collides with\" in paragraph 2 is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "improves"
+      },
+      {
+        "key": "B",
+        "text": "depends on"
+      },
+      {
+        "key": "C",
+        "text": "agrees with"
+      },
+      {
+        "key": "D",
+        "text": "conflicts with"
+      },
+      {
+        "key": "E",
+        "text": "replaces"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pergeseran jam tidur \"bertabrakan\" dengan jadwal sekolah pagi, yaitu **bertentangan**: siswa harus bangun saat tubuhnya masih butuh tidur.",
+    "whyWrong": {
+      "A": "Situasinya justru merugikan.",
+      "B": "Tidak sesuai konteks.",
+      "C": "Berlawanan makna.",
+      "E": "Tidak ada yang digantikan."
+    }
+  },
+  {
+    "id": "lbe-vocabulary-in-context-003",
+    "subtest": "lbe",
+    "topic": "vocabulary-in-context",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-urban-heat",
+    "prompt": "The word \"noticeably\" in paragraph 4 is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "temporarily"
+      },
+      {
+        "key": "B",
+        "text": "slightly"
+      },
+      {
+        "key": "C",
+        "text": "rarely"
+      },
+      {
+        "key": "D",
+        "text": "secretly"
+      },
+      {
+        "key": "E",
+        "text": "clearly"
+      }
+    ],
+    "answer": "E",
+    "explanation": "\"Noticeably more comfortable\" berarti lebih nyaman dengan perbedaan yang **jelas terasa**.",
+    "whyWrong": {
+      "A": "Tidak berkaitan dengan waktu.",
+      "B": "Kebalikan dari jelas terasa.",
+      "C": "Tidak sesuai makna.",
+      "D": "Tidak sesuai makna."
+    }
+  },
+  {
+    "id": "lbe-vocabulary-in-context-004",
+    "subtest": "lbe",
+    "topic": "vocabulary-in-context",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-batik",
+    "prompt": "The word \"coexist\" in paragraph 4 is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "exist together"
+      },
+      {
+        "key": "B",
+        "text": "disappear"
+      },
+      {
+        "key": "C",
+        "text": "combine into one"
+      },
+      {
+        "key": "D",
+        "text": "copy each other"
+      },
+      {
+        "key": "E",
+        "text": "compete fiercely"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kelompok ini berpendapat kedua produk dapat **hidup berdampingan** selama konsumen tahu apa yang mereka beli.",
+    "whyWrong": {
+      "B": "Berlawanan makna.",
+      "C": "Keduanya tetap berbeda produk.",
+      "D": "Tidak sesuai makna.",
+      "E": "Bertentangan dengan pandangan yang \"more relaxed\"."
+    }
+  },
+  {
+    "id": "lbe-vocabulary-in-context-005",
+    "subtest": "lbe",
+    "topic": "vocabulary-in-context",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-study-methods",
+    "prompt": "The word \"crammed\" in paragraph 1 is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "forgotten completely"
+      },
+      {
+        "key": "B",
+        "text": "studied intensively in a short time"
+      },
+      {
+        "key": "C",
+        "text": "explained clearly"
+      },
+      {
+        "key": "D",
+        "text": "shared with others"
+      },
+      {
+        "key": "E",
+        "text": "written neatly"
+      }
+    ],
+    "answer": "B",
+    "explanation": "\"Crammed\" merujuk pada belajar mati-matian dalam waktu singkat, seperti membaca catatan berulang-ulang pada malam sebelum ujian.",
+    "whyWrong": {
+      "A": "Lupa adalah akibatnya, bukan arti kata.",
+      "C": "Tidak sesuai konteks.",
+      "D": "Tidak sesuai konteks.",
+      "E": "Tidak sesuai konteks."
+    }
+  },
+  {
+    "id": "lbe-vocabulary-in-context-006",
+    "subtest": "lbe",
+    "topic": "vocabulary-in-context",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-food-waste",
+    "prompt": "The word \"untouched\" in paragraph 3 is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "damaged"
+      },
+      {
+        "key": "B",
+        "text": "cooked badly"
+      },
+      {
+        "key": "C",
+        "text": "not yet eaten or served"
+      },
+      {
+        "key": "D",
+        "text": "very expensive"
+      },
+      {
+        "key": "E",
+        "text": "imported"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Relawan mengambil makanan \"untouched\", yaitu makanan yang **belum disentuh atau disajikan**, sehingga layak dibagikan.",
+    "whyWrong": {
+      "A": "Makanan rusak tidak akan dibagikan.",
+      "B": "Tidak sesuai konteks.",
+      "D": "Tidak berkaitan dengan harga.",
+      "E": "Tidak berkaitan dengan asal makanan."
+    }
+  },
+  {
+    "id": "lbe-vocabulary-in-context-007",
+    "subtest": "lbe",
+    "topic": "vocabulary-in-context",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-coral",
+    "prompt": "The word \"expel\" in paragraph 2 is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "protect"
+      },
+      {
+        "key": "B",
+        "text": "attract"
+      },
+      {
+        "key": "C",
+        "text": "feed"
+      },
+      {
+        "key": "D",
+        "text": "push out"
+      },
+      {
+        "key": "E",
+        "text": "copy"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Karang yang stres \"expel their algae\" lalu menjadi pucat karena alganya hilang. Artinya **mengeluarkan**.",
+    "whyWrong": {
+      "A": "Berlawanan dengan akibatnya.",
+      "B": "Berlawanan makna.",
+      "C": "Tidak sesuai konteks.",
+      "E": "Tidak sesuai konteks."
+    }
+  },
+  {
+    "id": "lbe-vocabulary-in-context-008",
+    "subtest": "lbe",
+    "topic": "vocabulary-in-context",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-bilingual",
+    "prompt": "The word \"calmed\" in paragraph 2 is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "proved"
+      },
+      {
+        "key": "B",
+        "text": "increased"
+      },
+      {
+        "key": "C",
+        "text": "ignored"
+      },
+      {
+        "key": "D",
+        "text": "created"
+      },
+      {
+        "key": "E",
+        "text": "reduced"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Riset \"has largely calmed that fear\", artinya **mengurangi** kekhawatiran orang tua.",
+    "whyWrong": {
+      "A": "Riset tidak membuktikan kekhawatiran itu.",
+      "B": "Berlawanan makna.",
+      "C": "Tidak sesuai konteks.",
+      "D": "Kekhawatiran sudah ada sebelumnya."
+    }
+  },
+  {
+    "id": "lbe-vocabulary-in-context-009",
+    "subtest": "lbe",
+    "topic": "vocabulary-in-context",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-subak",
+    "prompt": "The word \"sophisticated\" in paragraph 4 is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "complex and well developed"
+      },
+      {
+        "key": "B",
+        "text": "temporary"
+      },
+      {
+        "key": "C",
+        "text": "expensive"
+      },
+      {
+        "key": "D",
+        "text": "simple and outdated"
+      },
+      {
+        "key": "E",
+        "text": "dangerous"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pengetahuan lokal subak terbukti melakukan kerja ekologis penting. \"Sophisticated\" berarti **rumit dan matang**.",
+    "whyWrong": {
+      "B": "Subak sudah berumur lebih dari seribu tahun.",
+      "C": "Tidak berkaitan dengan biaya.",
+      "D": "Berlawanan dengan maksud penulis.",
+      "E": "Tidak sesuai konteks."
+    }
+  },
+  {
+    "id": "lbe-vocabulary-in-context-010",
+    "subtest": "lbe",
+    "topic": "vocabulary-in-context",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-news-feed",
+    "prompt": "The word \"provokes\" in paragraph 2 is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "hides"
+      },
+      {
+        "key": "B",
+        "text": "causes"
+      },
+      {
+        "key": "C",
+        "text": "prevents"
+      },
+      {
+        "key": "D",
+        "text": "reduces"
+      },
+      {
+        "key": "E",
+        "text": "measures"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Konten yang \"provokes strong emotions\" adalah konten yang **memicu atau menimbulkan** emosi kuat.",
+    "whyWrong": {
+      "A": "Tidak sesuai konteks.",
+      "C": "Berlawanan makna.",
+      "D": "Berlawanan makna.",
+      "E": "Tidak sesuai konteks."
+    }
+  }
+]

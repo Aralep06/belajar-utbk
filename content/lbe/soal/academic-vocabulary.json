@@ -1,0 +1,379 @@
+[
+  {
+    "id": "lbe-academic-vocabulary-001",
+    "subtest": "lbe",
+    "topic": "academic-vocabulary",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The new bus route has made a **significant** difference to students who live far from school.\n\nThe word \"significant\" is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "important"
+      },
+      {
+        "key": "B",
+        "text": "small"
+      },
+      {
+        "key": "C",
+        "text": "strange"
+      },
+      {
+        "key": "D",
+        "text": "temporary"
+      },
+      {
+        "key": "E",
+        "text": "expensive"
+      }
+    ],
+    "answer": "A",
+    "explanation": "\"Significant\" berarti cukup besar atau penting untuk diperhatikan. Rute bus baru membuat perbedaan yang **penting** bagi siswa yang rumahnya jauh.",
+    "whyWrong": {
+      "B": "Berlawanan makna.",
+      "C": "Tidak sesuai makna kata.",
+      "D": "Tidak berkaitan dengan waktu.",
+      "E": "Tidak berkaitan dengan biaya."
+    }
+  },
+  {
+    "id": "lbe-academic-vocabulary-002",
+    "subtest": "lbe",
+    "topic": "academic-vocabulary",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "The researchers collected **evidence** from twenty villages before drawing a conclusion.\n\nThe word \"evidence\" is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "rumors"
+      },
+      {
+        "key": "B",
+        "text": "proof or data"
+      },
+      {
+        "key": "C",
+        "text": "questions"
+      },
+      {
+        "key": "D",
+        "text": "money"
+      },
+      {
+        "key": "E",
+        "text": "permission"
+      }
+    ],
+    "answer": "B",
+    "explanation": "\"Evidence\" adalah **bukti atau data** yang mendukung suatu simpulan. Peneliti mengumpulkannya sebelum menyimpulkan.",
+    "whyWrong": {
+      "A": "Kabar burung bukan bukti.",
+      "C": "Pertanyaan bukan bukti.",
+      "D": "Tidak sesuai konteks.",
+      "E": "Tidak sesuai konteks."
+    }
+  },
+  {
+    "id": "lbe-academic-vocabulary-003",
+    "subtest": "lbe",
+    "topic": "academic-vocabulary",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nHeavy rain can ____ the time it takes to travel from Bogor to Jakarta.",
+    "options": [
+      {
+        "key": "A",
+        "text": "effects"
+      },
+      {
+        "key": "B",
+        "text": "effectively"
+      },
+      {
+        "key": "C",
+        "text": "affect"
+      },
+      {
+        "key": "D",
+        "text": "effective"
+      },
+      {
+        "key": "E",
+        "text": "affection"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kalimat butuh **kata kerja** setelah \"can\". \"Affect\" (verb) berarti memengaruhi. \"Effect\" umumnya kata benda (akibat).",
+    "whyWrong": {
+      "A": "Setelah \"can\" harus kata kerja bentuk dasar; \"effects\" ber-s dan umumnya kata benda (akibat).",
+      "B": "\"Effectively\" adalah kata keterangan.",
+      "D": "\"Effective\" adalah kata sifat.",
+      "E": "\"Affection\" berarti kasih sayang (kata benda)."
+    }
+  },
+  {
+    "id": "lbe-academic-vocabulary-004",
+    "subtest": "lbe",
+    "topic": "academic-vocabulary",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Before writing her report, Sari had to **analyze** the survey results carefully.\n\nThe word \"analyze\" is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "announce"
+      },
+      {
+        "key": "B",
+        "text": "throw away"
+      },
+      {
+        "key": "C",
+        "text": "copy quickly"
+      },
+      {
+        "key": "D",
+        "text": "examine in detail"
+      },
+      {
+        "key": "E",
+        "text": "print"
+      }
+    ],
+    "answer": "D",
+    "explanation": "\"Analyze\" berarti **memeriksa secara rinci** untuk memahami bagian-bagian dan polanya.",
+    "whyWrong": {
+      "A": "Mengumumkan bukan menganalisis.",
+      "B": "Berlawanan dengan konteks menyusun laporan.",
+      "C": "Tidak sesuai makna kata.",
+      "E": "Mencetak bukan menganalisis."
+    }
+  },
+  {
+    "id": "lbe-academic-vocabulary-005",
+    "subtest": "lbe",
+    "topic": "academic-vocabulary",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The price of chili rose **substantially** after the long rainy season damaged many crops.\n\nThe word \"substantially\" is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "secretly"
+      },
+      {
+        "key": "B",
+        "text": "slightly"
+      },
+      {
+        "key": "C",
+        "text": "rarely"
+      },
+      {
+        "key": "D",
+        "text": "fairly"
+      },
+      {
+        "key": "E",
+        "text": "considerably"
+      }
+    ],
+    "answer": "E",
+    "explanation": "\"Substantially\" berarti **dalam jumlah besar**. Panen yang rusak membuat harga cabai naik cukup tajam.",
+    "whyWrong": {
+      "A": "Tidak sesuai konteks.",
+      "B": "Berlawanan makna.",
+      "C": "Berkaitan dengan frekuensi, bukan besaran.",
+      "D": "\"Fairly\" berarti cukup/agak, lebih lemah dari \"substantially\"."
+    }
+  },
+  {
+    "id": "lbe-academic-vocabulary-006",
+    "subtest": "lbe",
+    "topic": "academic-vocabulary",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nVolunteers from the neighborhood ____ to the success of the cleanup by bringing tools and food.",
+    "options": [
+      {
+        "key": "A",
+        "text": "contributed"
+      },
+      {
+        "key": "B",
+        "text": "complained"
+      },
+      {
+        "key": "C",
+        "text": "concealed"
+      },
+      {
+        "key": "D",
+        "text": "contradicted"
+      },
+      {
+        "key": "E",
+        "text": "consumed"
+      }
+    ],
+    "answer": "A",
+    "explanation": "\"Contribute to\" berarti **berkontribusi atau ikut menyumbang** pada sesuatu. Relawan membawa alat dan makanan sehingga ikut menyukseskan kegiatan.",
+    "whyWrong": {
+      "B": "\"Complain\" berarti mengeluh dan tidak cocok dengan \"to the success\".",
+      "C": "\"Conceal\" berarti menyembunyikan.",
+      "D": "\"Contradict\" berarti membantah.",
+      "E": "\"Consume\" berarti menghabiskan."
+    }
+  },
+  {
+    "id": "lbe-academic-vocabulary-007",
+    "subtest": "lbe",
+    "topic": "academic-vocabulary",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "The opposite of **sufficient** in the sentence \"The school has sufficient computers for every class\" is ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "available"
+      },
+      {
+        "key": "B",
+        "text": "inadequate"
+      },
+      {
+        "key": "C",
+        "text": "adequate"
+      },
+      {
+        "key": "D",
+        "text": "enough"
+      },
+      {
+        "key": "E",
+        "text": "plenty"
+      }
+    ],
+    "answer": "B",
+    "explanation": "\"Sufficient\" berarti cukup. Lawan katanya **inadequate** (tidak memadai).",
+    "whyWrong": {
+      "A": "Tidak berlawanan makna.",
+      "C": "Sinonim, bukan antonim.",
+      "D": "Sinonim, bukan antonim.",
+      "E": "\"Plenty\" berarti banyak, searah maknanya."
+    }
+  },
+  {
+    "id": "lbe-academic-vocabulary-008",
+    "subtest": "lbe",
+    "topic": "academic-vocabulary",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Which of the following words can replace **obtain** in the sentence \"Students can obtain the form from the school office\"? Choose all that apply.",
+    "options": [
+      {
+        "key": "A",
+        "text": "acquire"
+      },
+      {
+        "key": "B",
+        "text": "refuse"
+      },
+      {
+        "key": "C",
+        "text": "deliver"
+      },
+      {
+        "key": "D",
+        "text": "get"
+      }
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explanation": "\"Obtain\" berarti memperoleh. Padanannya **get** dan **acquire**.",
+    "whyWrong": {
+      "B": "\"Refuse\" berarti menolak.",
+      "C": "\"Deliver\" berarti mengantarkan, arahnya berlawanan."
+    }
+  },
+  {
+    "id": "lbe-academic-vocabulary-009",
+    "subtest": "lbe",
+    "topic": "academic-vocabulary",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "The team shared only **preliminary** findings, so the numbers may still change after more data is collected.\n\nThe word \"preliminary\" is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "final"
+      },
+      {
+        "key": "B",
+        "text": "incorrect"
+      },
+      {
+        "key": "C",
+        "text": "early and not yet complete"
+      },
+      {
+        "key": "D",
+        "text": "official"
+      },
+      {
+        "key": "E",
+        "text": "secret"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Petunjuk konteks: angkanya \"may still change after more data is collected\". Jadi \"preliminary\" berarti **awal dan belum final**.",
+    "whyWrong": {
+      "A": "Berlawanan dengan petunjuk konteks.",
+      "B": "Belum tentu salah, hanya belum lengkap.",
+      "D": "Tidak sesuai konteks.",
+      "E": "Temuan itu justru dibagikan."
+    }
+  },
+  {
+    "id": "lbe-academic-vocabulary-010",
+    "subtest": "lbe",
+    "topic": "academic-vocabulary",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Frequent changes to the exam schedule **undermined** students' confidence in the new system.\n\nThe word \"undermined\" is closest in meaning to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "celebrated"
+      },
+      {
+        "key": "B",
+        "text": "strengthened"
+      },
+      {
+        "key": "C",
+        "text": "explained"
+      },
+      {
+        "key": "D",
+        "text": "weakened gradually"
+      },
+      {
+        "key": "E",
+        "text": "measured"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Perubahan jadwal yang sering membuat siswa ragu. \"Undermine\" berarti **melemahkan sedikit demi sedikit**.",
+    "whyWrong": {
+      "A": "Tidak sesuai konteks.",
+      "B": "Berlawanan makna.",
+      "C": "Tidak sesuai konteks.",
+      "E": "Tidak sesuai konteks."
+    }
+  }
+]

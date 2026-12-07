@@ -1,0 +1,384 @@
+[
+  {
+    "id": "lbe-transition-words-001",
+    "subtest": "lbe",
+    "topic": "transition-words",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nThe road was flooded. ____, the students arrived late.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Whereas"
+      },
+      {
+        "key": "B",
+        "text": "Despite"
+      },
+      {
+        "key": "C",
+        "text": "However"
+      },
+      {
+        "key": "D",
+        "text": "Therefore"
+      },
+      {
+        "key": "E",
+        "text": "Although"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kalimat kedua adalah **akibat** dari kalimat pertama → **Therefore** (oleh karena itu).",
+    "whyWrong": {
+      "A": "\"Whereas\" membandingkan dua hal yang berlawanan.",
+      "B": "\"Despite\" butuh frasa benda.",
+      "C": "\"However\" menyatakan pertentangan.",
+      "E": "\"Although\" butuh klausa dan menyatakan pertentangan."
+    }
+  },
+  {
+    "id": "lbe-transition-words-002",
+    "subtest": "lbe",
+    "topic": "transition-words",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nThe test was difficult. ____, most students passed it.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Similarly"
+      },
+      {
+        "key": "B",
+        "text": "Therefore"
+      },
+      {
+        "key": "C",
+        "text": "Moreover"
+      },
+      {
+        "key": "D",
+        "text": "For example"
+      },
+      {
+        "key": "E",
+        "text": "However"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Ujian sulit, tetapi kebanyakan siswa lulus. Hubungannya **pertentangan** → **However**.",
+    "whyWrong": {
+      "A": "Bukan persamaan.",
+      "B": "Bukan sebab-akibat.",
+      "C": "\"Moreover\" menambah informasi searah.",
+      "D": "Bukan contoh."
+    }
+  },
+  {
+    "id": "lbe-transition-words-003",
+    "subtest": "lbe",
+    "topic": "transition-words",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\n____ the heavy traffic, Dimas arrived on time.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Despite"
+      },
+      {
+        "key": "B",
+        "text": "Therefore"
+      },
+      {
+        "key": "C",
+        "text": "Although"
+      },
+      {
+        "key": "D",
+        "text": "However"
+      },
+      {
+        "key": "E",
+        "text": "Because"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Yang mengikuti adalah frasa benda (the heavy traffic) dan hubungannya pertentangan → **Despite**.",
+    "whyWrong": {
+      "B": "Bukan akibat.",
+      "C": "\"Although\" harus diikuti klausa (subjek + kata kerja).",
+      "D": "\"However\" tidak dipakai di posisi ini sebelum frasa benda.",
+      "E": "Bukan sebab."
+    }
+  },
+  {
+    "id": "lbe-transition-words-004",
+    "subtest": "lbe",
+    "topic": "transition-words",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nSome students prefer studying in the morning, ____ others focus better at night.",
+    "options": [
+      {
+        "key": "A",
+        "text": "because"
+      },
+      {
+        "key": "B",
+        "text": "whereas"
+      },
+      {
+        "key": "C",
+        "text": "therefore"
+      },
+      {
+        "key": "D",
+        "text": "for instance"
+      },
+      {
+        "key": "E",
+        "text": "so"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Dua kelompok dibandingkan secara **berlawanan** dalam satu kalimat → **whereas**.",
+    "whyWrong": {
+      "A": "Bukan sebab.",
+      "C": "Bukan akibat, dan tidak dipakai seperti konjungsi di sini.",
+      "D": "Bukan contoh.",
+      "E": "Bukan akibat."
+    }
+  },
+  {
+    "id": "lbe-transition-words-005",
+    "subtest": "lbe",
+    "topic": "transition-words",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nCycling to school saves money. ____, it helps students stay healthy.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Instead"
+      },
+      {
+        "key": "B",
+        "text": "Otherwise"
+      },
+      {
+        "key": "C",
+        "text": "Moreover"
+      },
+      {
+        "key": "D",
+        "text": "Nevertheless"
+      },
+      {
+        "key": "E",
+        "text": "In contrast"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kalimat kedua **menambah** manfaat lain yang searah → **Moreover**.",
+    "whyWrong": {
+      "A": "Menyatakan pengganti.",
+      "B": "Menyatakan akibat jika tidak.",
+      "D": "Menyatakan pertentangan.",
+      "E": "Menyatakan kontras."
+    }
+  },
+  {
+    "id": "lbe-transition-words-006",
+    "subtest": "lbe",
+    "topic": "transition-words",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nThe factory dumped waste into the river for years; ____, the fish population declined sharply.",
+    "options": [
+      {
+        "key": "A",
+        "text": "in contrast"
+      },
+      {
+        "key": "B",
+        "text": "for example"
+      },
+      {
+        "key": "C",
+        "text": "meanwhile"
+      },
+      {
+        "key": "D",
+        "text": "consequently"
+      },
+      {
+        "key": "E",
+        "text": "nevertheless"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Penurunan populasi ikan adalah **akibat** pembuangan limbah → **consequently**.",
+    "whyWrong": {
+      "A": "Kontras.",
+      "B": "Contoh.",
+      "C": "Peristiwa bersamaan, bukan akibat.",
+      "E": "Pertentangan."
+    }
+  },
+  {
+    "id": "lbe-transition-words-007",
+    "subtest": "lbe",
+    "topic": "transition-words",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\n____ the village is small, it attracts thousands of visitors every year.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Therefore"
+      },
+      {
+        "key": "B",
+        "text": "In addition"
+      },
+      {
+        "key": "C",
+        "text": "Because of"
+      },
+      {
+        "key": "D",
+        "text": "Despite"
+      },
+      {
+        "key": "E",
+        "text": "Although"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Yang mengikuti adalah klausa (the village is small) dan hubungannya pertentangan → **Although**.",
+    "whyWrong": {
+      "A": "Akibat, bukan pertentangan.",
+      "B": "Penambahan.",
+      "C": "\"Because of\" menyatakan sebab dan diikuti frasa benda.",
+      "D": "\"Despite\" diikuti frasa benda, bukan klausa."
+    }
+  },
+  {
+    "id": "lbe-transition-words-008",
+    "subtest": "lbe",
+    "topic": "transition-words",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Which of the following transitions show **contrast**? Choose all that apply.",
+    "options": [
+      {
+        "key": "A",
+        "text": "nevertheless"
+      },
+      {
+        "key": "B",
+        "text": "furthermore"
+      },
+      {
+        "key": "C",
+        "text": "as a result"
+      },
+      {
+        "key": "D",
+        "text": "on the other hand"
+      },
+      {
+        "key": "E",
+        "text": "however"
+      }
+    ],
+    "answer": [
+      "A",
+      "D",
+      "E"
+    ],
+    "explanation": "**However**, **on the other hand**, dan **nevertheless** menyatakan pertentangan atau kontras.",
+    "whyWrong": {
+      "B": "\"Furthermore\" menambah informasi.",
+      "C": "\"As a result\" menyatakan akibat."
+    }
+  },
+  {
+    "id": "lbe-transition-words-009",
+    "subtest": "lbe",
+    "topic": "transition-words",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nMany people believe that online shopping is always cheaper. ____, a recent survey found that prices for some goods were higher online once delivery costs were included.",
+    "options": [
+      {
+        "key": "A",
+        "text": "In fact"
+      },
+      {
+        "key": "B",
+        "text": "Thus"
+      },
+      {
+        "key": "C",
+        "text": "Similarly"
+      },
+      {
+        "key": "D",
+        "text": "Likewise"
+      },
+      {
+        "key": "E",
+        "text": "For this reason"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat kedua **mengoreksi** anggapan pada kalimat pertama dengan data → **In fact** (padahal / kenyataannya).",
+    "whyWrong": {
+      "B": "Menyatakan akibat.",
+      "C": "Menyatakan persamaan.",
+      "D": "Menyatakan persamaan.",
+      "E": "Menyatakan akibat."
+    }
+  },
+  {
+    "id": "lbe-transition-words-010",
+    "subtest": "lbe",
+    "topic": "transition-words",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nOnline classes allow students to learn from anywhere. ____, they require a stable internet connection, which not every student has.",
+    "options": [
+      {
+        "key": "A",
+        "text": "For example"
+      },
+      {
+        "key": "B",
+        "text": "On the other hand"
+      },
+      {
+        "key": "C",
+        "text": "Therefore"
+      },
+      {
+        "key": "D",
+        "text": "In the same way"
+      },
+      {
+        "key": "E",
+        "text": "As a result"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat pertama menyebut kelebihan, kalimat kedua menyebut kekurangan → **On the other hand**.",
+    "whyWrong": {
+      "A": "Bukan contoh.",
+      "C": "Bukan akibat.",
+      "D": "Bukan persamaan.",
+      "E": "Bukan akibat."
+    }
+  }
+]

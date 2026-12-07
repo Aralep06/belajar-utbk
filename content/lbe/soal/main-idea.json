@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbe-main-idea-001",
+    "subtest": "lbe",
+    "topic": "main-idea",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-mangrove",
+    "prompt": "Which of the following best states the main idea of the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Local fishers are responsible for most mangrove damage."
+      },
+      {
+        "key": "B",
+        "text": "Shrimp farming is the most profitable use of Indonesia's coastline."
+      },
+      {
+        "key": "C",
+        "text": "Carbon in mangrove soil decomposes faster than in other forests."
+      },
+      {
+        "key": "D",
+        "text": "Planting mangrove seedlings is the quickest way to restore a coast."
+      },
+      {
+        "key": "E",
+        "text": "Mangroves protect coasts and store carbon, and restoring them requires careful, patient methods."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 1–2 menjelaskan manfaat mangrove (pelindung pantai dan penyimpan karbon), paragraf 3 ancamannya, dan paragraf 4 cara restorasi yang berhasil. Opsi E merangkum seluruh bagian itu.",
+    "whyWrong": {
+      "A": "Teks menyebut nelayan ikut memantau, bukan merusak.",
+      "B": "Teks justru menyebut banyak tambak ditinggalkan; ini bukan gagasan utama.",
+      "C": "Bertentangan dengan paragraf 2: pembusukan berlangsung lambat.",
+      "D": "Paragraf 4 menyatakan restorasi tidak sesederhana menanam bibit."
+    }
+  },
+  {
+    "id": "lbe-main-idea-002",
+    "subtest": "lbe",
+    "topic": "main-idea",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-teen-sleep",
+    "prompt": "Which of the following best states the main idea of the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Teenagers' late sleep is largely biological, clashes with early school schedules, and has real consequences."
+      },
+      {
+        "key": "B",
+        "text": "All schools should start at noon."
+      },
+      {
+        "key": "C",
+        "text": "Parents are responsible for teenagers' lack of sleep."
+      },
+      {
+        "key": "D",
+        "text": "Teenagers use their phones too much at night."
+      },
+      {
+        "key": "E",
+        "text": "Melatonin is a hormone found only in children."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Teks menjelaskan penyebab biologis (paragraf 1), benturan dengan jadwal sekolah (2), dampaknya (3), dan ajakan mencari penyesuaian (4).",
+    "whyWrong": {
+      "B": "Tidak ada usulan jam masuk siang.",
+      "C": "Teks tidak menyalahkan orang tua.",
+      "D": "Penulis justru menyatakan ponsel bukan satu-satunya penyebab.",
+      "E": "Melatonin juga dilepaskan pada remaja, hanya lebih malam."
+    }
+  },
+  {
+    "id": "lbe-main-idea-003",
+    "subtest": "lbe",
+    "topic": "main-idea",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-urban-heat",
+    "prompt": "Which of the following best states the main idea of the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trees should replace all buildings in cities."
+      },
+      {
+        "key": "B",
+        "text": "Cities are hotter than their surroundings for several reasons, and a combination of cooling measures works best."
+      },
+      {
+        "key": "C",
+        "text": "Air conditioners are the main cause of urban heat islands."
+      },
+      {
+        "key": "D",
+        "text": "Green roofs are too expensive for any city."
+      },
+      {
+        "key": "E",
+        "text": "Farmland is warmer than city centers."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 1 menjelaskan penyebab, paragraf 2–3 beberapa cara pendinginan, dan paragraf 4 menyimpulkan bahwa gabungan cara paling efektif.",
+    "whyWrong": {
+      "A": "Tidak ada usulan seperti itu.",
+      "C": "AC hanya disebut menambah masalah, bukan penyebab utama.",
+      "D": "Teks menyebut kritik biaya, tetapi tidak menolak green roof sepenuhnya.",
+      "E": "Berlawanan dengan paragraf 1."
+    }
+  },
+  {
+    "id": "lbe-main-idea-004",
+    "subtest": "lbe",
+    "topic": "main-idea",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-batik",
+    "prompt": "Which of the following best states the main idea of the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Young people are no longer interested in fashion."
+      },
+      {
+        "key": "B",
+        "text": "Cooperatives sell only printed fabric."
+      },
+      {
+        "key": "C",
+        "text": "There is a debate about printed batik-style fabric and how it affects hand-made batik."
+      },
+      {
+        "key": "D",
+        "text": "Batik can only be made in Pekalongan and Solo."
+      },
+      {
+        "key": "E",
+        "text": "Printed fabric has completely replaced hand-drawn batik."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 2–4 berisi perdebatan tentang kain bermotif batik cetak dan dampaknya pada batik tulis, termasuk dua sudut pandang yang berbeda.",
+    "whyWrong": {
+      "A": "Tidak dibahas.",
+      "B": "Koperasi justru memberi label pada karya tangan.",
+      "D": "Kedua kota hanya contoh.",
+      "E": "Teks menyebut keduanya masih ada."
+    }
+  },
+  {
+    "id": "lbe-main-idea-005",
+    "subtest": "lbe",
+    "topic": "main-idea",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-study-methods",
+    "prompt": "Which of the following best states the main idea of the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Students should study only the night before an exam."
+      },
+      {
+        "key": "B",
+        "text": "Wrong answers always harm learning."
+      },
+      {
+        "key": "C",
+        "text": "Rereading notes is the best way to prepare for exams."
+      },
+      {
+        "key": "D",
+        "text": "Spaced and retrieval practice are more effective than rereading, even though they feel harder."
+      },
+      {
+        "key": "E",
+        "text": "Memory cannot be improved."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Teks membandingkan kebiasaan membaca ulang (paragraf 1) dengan dua teknik yang lebih efektif (paragraf 2–3), lalu menjelaskan kenapa terasa lebih berat (paragraf 4).",
+    "whyWrong": {
+      "A": "Teks justru mengkritik belajar semalam.",
+      "B": "Paragraf 3 menyebut jawaban salah pun tetap membantu.",
+      "C": "Bertentangan dengan teks.",
+      "E": "Teks menyebut cara memperkuat ingatan."
+    }
+  },
+  {
+    "id": "lbe-main-idea-006",
+    "subtest": "lbe",
+    "topic": "main-idea",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-food-waste",
+    "prompt": "Which of the following best states the main idea of the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Volunteer groups have completely solved food waste in Indonesia."
+      },
+      {
+        "key": "B",
+        "text": "Hotels should stop serving food to guests."
+      },
+      {
+        "key": "C",
+        "text": "Indonesian weddings serve too little food."
+      },
+      {
+        "key": "D",
+        "text": "Methane is less harmful than carbon dioxide."
+      },
+      {
+        "key": "E",
+        "text": "Food waste has hidden costs, but it can be reduced through household habits and organized efforts."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 1 memperkenalkan kebiasaan menyisakan makanan, paragraf 2 menjelaskan biaya tersembunyinya, paragraf 3 menawarkan solusi, dan paragraf 4 menegaskan kebiasaan itu bisa diubah.",
+    "whyWrong": {
+      "A": "Paragraf 4: tidak ada langkah yang mengakhiri masalah sendirian.",
+      "B": "Tidak ada usulan seperti itu.",
+      "C": "Teks justru menyebut makanan disiapkan berlebihan.",
+      "D": "Paragraf 2 menyebut metana memerangkap panas jauh lebih banyak dalam jangka pendek."
+    }
+  },
+  {
+    "id": "lbe-main-idea-007",
+    "subtest": "lbe",
+    "topic": "main-idea",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-coral",
+    "prompt": "Which of the following best states the main idea of the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Warm water causes coral bleaching, and local protection can help reefs recover even though it cannot stop warming."
+      },
+      {
+        "key": "B",
+        "text": "Corals are rocks that change color in warm water."
+      },
+      {
+        "key": "C",
+        "text": "Fishing should be banned in every ocean."
+      },
+      {
+        "key": "D",
+        "text": "Coral bleaching only happens in eastern Indonesia."
+      },
+      {
+        "key": "E",
+        "text": "Seaweed is the main food of young corals."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 1–2 menjelaskan hubungan karang-alga dan pemutihan akibat panas, paragraf 3 peran perlindungan lokal, dan paragraf 4 menegaskan batas serta manfaatnya.",
+    "whyWrong": {
+      "B": "Paragraf 1: karang adalah koloni hewan, bukan batu.",
+      "C": "Teks hanya membahas zona larangan tangkap di beberapa tempat.",
+      "D": "Indonesia timur hanya contoh perlindungan lokal.",
+      "E": "Rumput laut justru menutupi karang mati."
+    }
+  },
+  {
+    "id": "lbe-main-idea-008",
+    "subtest": "lbe",
+    "topic": "main-idea",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-bilingual",
+    "prompt": "Which of the following best states the main idea of the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Regional languages are easy to translate."
+      },
+      {
+        "key": "B",
+        "text": "Fears about bilingual children are largely unfounded, and regional languages have cultural value worth keeping."
+      },
+      {
+        "key": "C",
+        "text": "Bilingualism always improves attention control."
+      },
+      {
+        "key": "D",
+        "text": "Learning two languages seriously harms children's development."
+      },
+      {
+        "key": "E",
+        "text": "Children should speak only Indonesian at school and at home."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 1 menyebut kekhawatiran orang tua, paragraf 2–3 menunjukkan bahwa riset sebagian besar menepisnya, dan paragraf 4 menegaskan nilai budaya bahasa daerah.",
+    "whyWrong": {
+      "A": "Paragraf 4 menyebut bahasa daerah sulit diterjemahkan.",
+      "C": "Paragraf 3 menyebut manfaat ini masih diperdebatkan.",
+      "D": "Bertentangan dengan paragraf 2.",
+      "E": "Tidak ada usulan seperti itu."
+    }
+  },
+  {
+    "id": "lbe-main-idea-009",
+    "subtest": "lbe",
+    "topic": "main-idea",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-subak",
+    "prompt": "Which of the following best states the main idea of the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Young people in Bali prefer farming to other jobs."
+      },
+      {
+        "key": "B",
+        "text": "Researchers designed subak in the 1970s."
+      },
+      {
+        "key": "C",
+        "text": "Bali's subak is an old, effective system of shared water management whose future is uncertain."
+      },
+      {
+        "key": "D",
+        "text": "Balinese temples are mainly tourist attractions."
+      },
+      {
+        "key": "E",
+        "text": "Planting new rice varieties always increases harvests."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Teks menjelaskan cara kerja subak (paragraf 1–2), bukti keefektifannya (3), dan tantangannya sekarang (4).",
+    "whyWrong": {
+      "A": "Paragraf 4 menyebut sebaliknya.",
+      "B": "Subak sudah ada lebih dari seribu tahun.",
+      "D": "Pura air digambarkan sebagai tempat musyawarah, bukan objek wisata.",
+      "E": "Paragraf 3: panen naik di awal, lalu muncul hama dan kekurangan air."
+    }
+  },
+  {
+    "id": "lbe-main-idea-010",
+    "subtest": "lbe",
+    "topic": "main-idea",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-news-feed",
+    "prompt": "Which of the following best states the main idea of the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Social media should be banned as a news source."
+      },
+      {
+        "key": "B",
+        "text": "Anonymous accounts always share false information."
+      },
+      {
+        "key": "C",
+        "text": "Television is the most reliable source of news."
+      },
+      {
+        "key": "D",
+        "text": "Social media makes news fast but harder to judge, so readers need careful checking habits."
+      },
+      {
+        "key": "E",
+        "text": "Journalists no longer use social media."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 1–2 menjelaskan perubahan cara menerima dan menilai berita, paragraf 3 kebiasaan memeriksa, dan paragraf 4 menegaskan media sosial tetap berguna asal dibaca dengan cermat.",
+    "whyWrong": {
+      "A": "Paragraf 4 menolak gagasan meninggalkan media sosial.",
+      "B": "Teks tidak menyatakan \"always\".",
+      "C": "Tidak ada perbandingan keandalan seperti itu.",
+      "E": "Paragraf 4 menyebut banyak jurnalis memakainya."
+    }
+  }
+]

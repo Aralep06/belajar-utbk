@@ -1,0 +1,398 @@
+[
+  {
+    "id": "lbe-specific-detail-001",
+    "subtest": "lbe",
+    "topic": "specific-detail",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-mangrove",
+    "prompt": "According to paragraph 3, what happens to many shrimp ponds?",
+    "options": [
+      {
+        "key": "A",
+        "text": "They are used to store carbon."
+      },
+      {
+        "key": "B",
+        "text": "They protect the coast from erosion."
+      },
+      {
+        "key": "C",
+        "text": "They are turned back into mangrove forests by law."
+      },
+      {
+        "key": "D",
+        "text": "They become more profitable every year."
+      },
+      {
+        "key": "E",
+        "text": "They are abandoned after a few years because of disease or acidic soil."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 3: \"many are abandoned after a few years when disease spreads or the soil becomes too acidic.\"",
+    "whyWrong": {
+      "A": "Penyimpan karbon adalah mangrove, bukan tambak.",
+      "B": "Justru pantai menjadi lebih rentan erosi.",
+      "C": "Tidak disebutkan ada aturan seperti itu.",
+      "D": "Teks hanya menyebut keuntungan cepat, bukan terus naik."
+    }
+  },
+  {
+    "id": "lbe-specific-detail-002",
+    "subtest": "lbe",
+    "topic": "specific-detail",
+    "difficulty": 1,
+    "type": "multi",
+    "stimulusId": "lbe-teen-sleep",
+    "prompt": "According to paragraph 3, chronic sleep loss in teenagers has been linked to which of the following? Choose all that apply.",
+    "options": [
+      {
+        "key": "A",
+        "text": "faster physical growth"
+      },
+      {
+        "key": "B",
+        "text": "lower mood"
+      },
+      {
+        "key": "C",
+        "text": "a higher risk of road accidents"
+      },
+      {
+        "key": "D",
+        "text": "weaker concentration"
+      },
+      {
+        "key": "E",
+        "text": "better exam results"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "Paragraf 3 menyebut tiga dampak: \"weaker concentration, lower mood, and a higher risk of road accidents.\"",
+    "whyWrong": {
+      "A": "Tidak disebutkan dalam teks.",
+      "E": "Tidak disebutkan; kurang tidur justru melemahkan konsentrasi."
+    }
+  },
+  {
+    "id": "lbe-specific-detail-003",
+    "subtest": "lbe",
+    "topic": "specific-detail",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-urban-heat",
+    "prompt": "According to paragraph 2, light-colored roofs help because they ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "reflect more sunlight"
+      },
+      {
+        "key": "B",
+        "text": "support heavy plants"
+      },
+      {
+        "key": "C",
+        "text": "release water vapor"
+      },
+      {
+        "key": "D",
+        "text": "absorb more sunlight"
+      },
+      {
+        "key": "E",
+        "text": "are cheaper than trees"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 2: roofs painted in light colors \"reflect more sunlight instead of absorbing it.\"",
+    "whyWrong": {
+      "B": "Beban tanaman dibahas untuk green roof.",
+      "C": "Penguapan air disebut untuk daun pohon.",
+      "D": "Berlawanan dengan teks.",
+      "E": "Perbandingan harga tidak disebut."
+    }
+  },
+  {
+    "id": "lbe-specific-detail-004",
+    "subtest": "lbe",
+    "topic": "specific-detail",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-batik",
+    "prompt": "According to paragraph 3, how have some cooperatives responded?",
+    "options": [
+      {
+        "key": "A",
+        "text": "By building printing factories"
+      },
+      {
+        "key": "B",
+        "text": "By attaching labels that explain how each piece was made"
+      },
+      {
+        "key": "C",
+        "text": "By lowering the price of hand-made batik"
+      },
+      {
+        "key": "D",
+        "text": "By stopping production"
+      },
+      {
+        "key": "E",
+        "text": "By teaching factory workers to use wax"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 3: \"Some cooperatives have responded by attaching labels that explain how each piece was made.\"",
+    "whyWrong": {
+      "A": "Tidak disebutkan.",
+      "C": "Tidak disebutkan.",
+      "D": "Tidak disebutkan.",
+      "E": "Tidak disebutkan."
+    }
+  },
+  {
+    "id": "lbe-specific-detail-005",
+    "subtest": "lbe",
+    "topic": "specific-detail",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-study-methods",
+    "prompt": "According to paragraph 3, retrieval practice means ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "reading notes many times"
+      },
+      {
+        "key": "B",
+        "text": "studying with a friend"
+      },
+      {
+        "key": "C",
+        "text": "testing yourself instead of simply rereading"
+      },
+      {
+        "key": "D",
+        "text": "sleeping before an exam"
+      },
+      {
+        "key": "E",
+        "text": "highlighting important sentences"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 3: \"retrieval practice, which means testing yourself rather than simply rereading.\"",
+    "whyWrong": {
+      "A": "Itu kebiasaan yang dikritik.",
+      "B": "Tidak disebutkan.",
+      "D": "Tidak disebutkan.",
+      "E": "Tidak disebutkan."
+    }
+  },
+  {
+    "id": "lbe-specific-detail-006",
+    "subtest": "lbe",
+    "topic": "specific-detail",
+    "difficulty": 2,
+    "type": "multi",
+    "stimulusId": "lbe-food-waste",
+    "prompt": "According to paragraph 2, which resources are wasted when food is thrown away? Choose all that apply.",
+    "options": [
+      {
+        "key": "A",
+        "text": "tax revenue"
+      },
+      {
+        "key": "B",
+        "text": "land certificates"
+      },
+      {
+        "key": "C",
+        "text": "fertilizer"
+      },
+      {
+        "key": "D",
+        "text": "fuel"
+      },
+      {
+        "key": "E",
+        "text": "water"
+      }
+    ],
+    "answer": [
+      "C",
+      "D",
+      "E"
+    ],
+    "explanation": "Paragraf 2: makanan yang dibuang membawa serta \"water, fertilizer, fuel, and labor\". Tiga di antaranya ada di opsi E, B, dan C.",
+    "whyWrong": {
+      "A": "Pendapatan pajak tidak disebutkan.",
+      "B": "Sertifikat tanah tidak disebutkan."
+    }
+  },
+  {
+    "id": "lbe-specific-detail-007",
+    "subtest": "lbe",
+    "topic": "specific-detail",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-coral",
+    "prompt": "According to paragraph 1, what do the algae provide for the coral?",
+    "options": [
+      {
+        "key": "A",
+        "text": "sand for building reefs"
+      },
+      {
+        "key": "B",
+        "text": "protection from fishers"
+      },
+      {
+        "key": "C",
+        "text": "cooler water"
+      },
+      {
+        "key": "D",
+        "text": "food produced through photosynthesis"
+      },
+      {
+        "key": "E",
+        "text": "shelter"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 1: alga \"produce food through photosynthesis\". Karang memberi tempat berlindung sebagai imbalannya.",
+    "whyWrong": {
+      "A": "Tidak disebutkan.",
+      "B": "Tidak disebutkan.",
+      "C": "Tidak disebutkan.",
+      "E": "Tempat berlindung diberikan karang kepada alga."
+    }
+  },
+  {
+    "id": "lbe-specific-detail-008",
+    "subtest": "lbe",
+    "topic": "specific-detail",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-bilingual",
+    "prompt": "According to paragraph 2, how does the total vocabulary of bilingual children usually compare with that of monolingual children?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is smaller until adulthood."
+      },
+      {
+        "key": "B",
+        "text": "It is always much smaller."
+      },
+      {
+        "key": "C",
+        "text": "It is larger only in Indonesian."
+      },
+      {
+        "key": "D",
+        "text": "It cannot be measured."
+      },
+      {
+        "key": "E",
+        "text": "It is similar or larger."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 2: kalau kosakata kedua bahasa dihitung bersama, jumlahnya \"usually similar or larger\".",
+    "whyWrong": {
+      "A": "Tidak disebutkan.",
+      "B": "Bertentangan dengan teks.",
+      "C": "Tidak disebutkan.",
+      "D": "Teks justru melaporkan hasil pengukuran."
+    }
+  },
+  {
+    "id": "lbe-specific-detail-009",
+    "subtest": "lbe",
+    "topic": "specific-detail",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-subak",
+    "prompt": "According to paragraph 2, why do neighboring fields plant at roughly the same time?",
+    "options": [
+      {
+        "key": "A",
+        "text": "So that they can be left dry together and pests are interrupted"
+      },
+      {
+        "key": "B",
+        "text": "So that tourists can watch the harvest"
+      },
+      {
+        "key": "C",
+        "text": "So that each farmer can use a different rice variety"
+      },
+      {
+        "key": "D",
+        "text": "So that more water flows to hotels"
+      },
+      {
+        "key": "E",
+        "text": "So that the government can collect taxes"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 2: dengan menanam serentak, sawah bisa dikeringkan bersama sesudah panen sehingga siklus hidup hama terputus.",
+    "whyWrong": {
+      "B": "Tidak disebutkan.",
+      "C": "Tidak disebutkan.",
+      "D": "Tidak disebutkan.",
+      "E": "Tidak disebutkan."
+    }
+  },
+  {
+    "id": "lbe-specific-detail-010",
+    "subtest": "lbe",
+    "topic": "specific-detail",
+    "difficulty": 1,
+    "type": "multi",
+    "stimulusId": "lbe-news-feed",
+    "prompt": "According to paragraph 3, which habits do media literacy educators suggest? Choose all that apply.",
+    "options": [
+      {
+        "key": "A",
+        "text": "reading beyond the headline"
+      },
+      {
+        "key": "B",
+        "text": "checking who published the information"
+      },
+      {
+        "key": "C",
+        "text": "looking for the same report from other reliable sources"
+      },
+      {
+        "key": "D",
+        "text": "following only accounts with many followers"
+      },
+      {
+        "key": "E",
+        "text": "sharing quickly before others do"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Paragraf 3 menyebut tiga kebiasaan: memeriksa penerbit, mencari laporan yang sama dari sumber tepercaya lain, dan membaca lebih dari judul.",
+    "whyWrong": {
+      "D": "Tidak disebutkan.",
+      "E": "Teks justru menganjurkan berhenti sejenak sebelum membagikan."
+    }
+  }
+]
