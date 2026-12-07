@@ -1,0 +1,373 @@
+[
+  {
+    "id": "pu-ekuivalensi-kontraposisi-001",
+    "subtest": "pu",
+    "topic": "ekuivalensi-kontraposisi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kontraposisi dari \"Jika Andi lapar, Andi makan\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika Andi makan, Andi lapar."
+      },
+      {
+        "key": "B",
+        "text": "Jika Andi tidak lapar, Andi tidak makan."
+      },
+      {
+        "key": "C",
+        "text": "Jika Andi tidak makan, Andi tidak lapar."
+      },
+      {
+        "key": "D",
+        "text": "Andi lapar dan tidak makan."
+      },
+      {
+        "key": "E",
+        "text": "Andi tidak lapar atau tidak makan."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Kontraposisi dari $p \\Rightarrow q$ adalah $\\sim q \\Rightarrow \\sim p$: tukar posisi lalu negasikan keduanya.\n2. $p$: Andi lapar, $q$: Andi makan. Jadi, \"Jika Andi **tidak makan**, Andi **tidak lapar**\".",
+    "whyWrong": {
+      "A": "Ini konvers ($q \\Rightarrow p$).",
+      "B": "Ini invers ($\\sim p \\Rightarrow \\sim q$).",
+      "D": "Ini negasi implikasi.",
+      "E": "$\\sim p \\vee \\sim q$ tidak ekuivalen dengan implikasi awal."
+    }
+  },
+  {
+    "id": "pu-ekuivalensi-kontraposisi-002",
+    "subtest": "pu",
+    "topic": "ekuivalensi-kontraposisi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Pernyataan yang ekuivalen dengan $p \\Rightarrow q$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sim p \\vee q$"
+      },
+      {
+        "key": "B",
+        "text": "$p \\vee \\sim q$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sim p \\Rightarrow \\sim q$"
+      },
+      {
+        "key": "D",
+        "text": "$q \\Rightarrow p$"
+      },
+      {
+        "key": "E",
+        "text": "$p \\wedge \\sim q$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. $p \\Rightarrow q$ hanya salah saat $p$ = B, $q$ = S.\n2. $\\sim p \\vee q$ juga hanya salah saat $\\sim p$ = S dan $q$ = S, yaitu $p$ = B, $q$ = S.\n3. Tabel kebenarannya sama, jadi keduanya ekuivalen.",
+    "whyWrong": {
+      "B": "$p \\vee \\sim q$ ekuivalen dengan $q \\Rightarrow p$ (konvers).",
+      "C": "Ini invers, tidak ekuivalen.",
+      "D": "Ini konvers, tidak ekuivalen.",
+      "E": "Ini negasi dari $p \\Rightarrow q$."
+    }
+  },
+  {
+    "id": "pu-ekuivalensi-kontraposisi-003",
+    "subtest": "pu",
+    "topic": "ekuivalensi-kontraposisi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Konvers dari \"Jika hari Minggu, sekolah libur\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika sekolah libur, hari itu hari Minggu."
+      },
+      {
+        "key": "B",
+        "text": "Jika bukan hari Minggu, sekolah tidak libur."
+      },
+      {
+        "key": "C",
+        "text": "Jika sekolah tidak libur, hari itu bukan hari Minggu."
+      },
+      {
+        "key": "D",
+        "text": "Hari Minggu dan sekolah tidak libur."
+      },
+      {
+        "key": "E",
+        "text": "Bukan hari Minggu atau sekolah libur."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Konvers dari $p \\Rightarrow q$ adalah $q \\Rightarrow p$: cukup tukar posisi tanpa negasi.",
+    "whyWrong": {
+      "B": "Ini invers.",
+      "C": "Ini kontraposisi.",
+      "D": "Ini negasi.",
+      "E": "Ini bentuk $\\sim p \\vee q$, ekuivalen dengan pernyataan awal, bukan konversnya."
+    }
+  },
+  {
+    "id": "pu-ekuivalensi-kontraposisi-004",
+    "subtest": "pu",
+    "topic": "ekuivalensi-kontraposisi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Pernyataan yang ekuivalen dengan \"Jika turun hujan, Rudi membawa payung\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hujan turun atau Rudi tidak membawa payung."
+      },
+      {
+        "key": "B",
+        "text": "Hujan tidak turun atau Rudi membawa payung."
+      },
+      {
+        "key": "C",
+        "text": "Jika Rudi membawa payung, hujan turun."
+      },
+      {
+        "key": "D",
+        "text": "Jika hujan tidak turun, Rudi tidak membawa payung."
+      },
+      {
+        "key": "E",
+        "text": "Hujan turun dan Rudi membawa payung."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Gunakan $p \\Rightarrow q \\equiv \\sim p \\vee q$.\n2. $\\sim p$: hujan tidak turun; $q$: Rudi membawa payung.\n3. Jadi, \"Hujan **tidak** turun **atau** Rudi membawa payung\".",
+    "whyWrong": {
+      "A": "$p \\vee \\sim q$ ekuivalen dengan konvers.",
+      "C": "Ini konvers.",
+      "D": "Ini invers.",
+      "E": "Konjungsi ini tidak ekuivalen; implikasi tetap benar saat hujan tidak turun."
+    }
+  },
+  {
+    "id": "pu-ekuivalensi-kontraposisi-005",
+    "subtest": "pu",
+    "topic": "ekuivalensi-kontraposisi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Pernyataan \"Andi tidak datang atau Budi pergi\" ekuivalen dengan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika Andi tidak datang, Budi pergi."
+      },
+      {
+        "key": "B",
+        "text": "Jika Budi pergi, Andi datang."
+      },
+      {
+        "key": "C",
+        "text": "Jika Andi datang, Budi pergi."
+      },
+      {
+        "key": "D",
+        "text": "Jika Andi datang, Budi tidak pergi."
+      },
+      {
+        "key": "E",
+        "text": "Andi datang dan Budi tidak pergi."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Bentuknya $\\sim p \\vee q$ dengan $p$: Andi datang, $q$: Budi pergi.\n2. $\\sim p \\vee q \\equiv p \\Rightarrow q$.\n3. Jadi, \"Jika Andi datang, Budi pergi\".",
+    "whyWrong": {
+      "A": "$\\sim p \\Rightarrow q \\equiv p \\vee q$, berbeda.",
+      "B": "$q \\Rightarrow p$ adalah konvers dari bentuk yang benar.",
+      "D": "$p \\Rightarrow \\sim q$ berbeda nilainya ketika $p$ dan $q$ sama-sama benar.",
+      "E": "Ini negasi dari pernyataan awal."
+    }
+  },
+  {
+    "id": "pu-ekuivalensi-kontraposisi-006",
+    "subtest": "pu",
+    "topic": "ekuivalensi-kontraposisi",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Manakah pernyataan yang ekuivalen dengan \"Jika Sinta juara kelas, ia mendapat beasiswa\"? Pilih semua yang tepat.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika Sinta tidak mendapat beasiswa, ia tidak juara kelas."
+      },
+      {
+        "key": "B",
+        "text": "Sinta tidak juara kelas atau ia mendapat beasiswa."
+      },
+      {
+        "key": "C",
+        "text": "Jika Sinta mendapat beasiswa, ia juara kelas."
+      },
+      {
+        "key": "D",
+        "text": "Jika Sinta tidak juara kelas, ia tidak mendapat beasiswa."
+      },
+      {
+        "key": "E",
+        "text": "Tidak benar bahwa Sinta juara kelas dan tidak mendapat beasiswa."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "E"
+    ],
+    "explanation": "1. A adalah kontraposisi: $\\sim q \\Rightarrow \\sim p$. Ekuivalen.\n2. B berbentuk $\\sim p \\vee q$. Ekuivalen.\n3. E berbentuk $\\sim(p \\wedge \\sim q)$. Menurut De Morgan, ini $\\sim p \\vee q$. Ekuivalen.",
+    "whyWrong": {
+      "C": "Ini konvers; tidak ekuivalen.",
+      "D": "Ini invers; tidak ekuivalen."
+    }
+  },
+  {
+    "id": "pu-ekuivalensi-kontraposisi-007",
+    "subtest": "pu",
+    "topic": "ekuivalensi-kontraposisi",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Diketahui pernyataan yang selalu benar: \"Jika $x = 3$, maka $x^2 = 9$.\" Tentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "Konversnya, \"Jika $x^2 = 9$, maka $x = 3$\", selalu benar.",
+        "correct": false
+      },
+      {
+        "text": "Kontraposisinya, \"Jika $x^2 \\ne 9$, maka $x \\ne 3$\", selalu benar.",
+        "correct": true
+      },
+      {
+        "text": "Inversnya, \"Jika $x \\ne 3$, maka $x^2 \\ne 9$\", selalu benar.",
+        "correct": false
+      },
+      {
+        "text": "Konvers dan invers suatu implikasi selalu bernilai sama.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Konvers salah untuk $x = -3$: $x^2 = 9$ tetapi $x \\ne 3$.\n2. Kontraposisi ekuivalen dengan implikasi awal, jadi selalu benar.\n3. Invers juga salah untuk $x = -3$: $x \\ne 3$ tetapi $x^2 = 9$.\n4. Invers $\\sim p \\Rightarrow \\sim q$ adalah kontraposisi dari konvers $q \\Rightarrow p$, jadi keduanya selalu ekuivalen."
+  },
+  {
+    "id": "pu-ekuivalensi-kontraposisi-008",
+    "subtest": "pu",
+    "topic": "ekuivalensi-kontraposisi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Pernyataan $\\sim(p \\wedge \\sim q)$ ekuivalen dengan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$p \\Rightarrow q$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sim p \\wedge q$"
+      },
+      {
+        "key": "C",
+        "text": "$p \\vee q$"
+      },
+      {
+        "key": "D",
+        "text": "$q \\Rightarrow p$"
+      },
+      {
+        "key": "E",
+        "text": "$\\sim p \\Rightarrow \\sim q$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. De Morgan: $\\sim(p \\wedge \\sim q) \\equiv \\sim p \\vee q$.\n2. $\\sim p \\vee q \\equiv p \\Rightarrow q$.",
+    "whyWrong": {
+      "B": "Hasil De Morgan memakai \"atau\", bukan \"dan\".",
+      "C": "$\\sim p$ hilang; bentuknya berbeda.",
+      "D": "Ini konvers dari jawaban yang benar.",
+      "E": "Ini invers, ekuivalen dengan $q \\Rightarrow p$."
+    }
+  },
+  {
+    "id": "pu-ekuivalensi-kontraposisi-009",
+    "subtest": "pu",
+    "topic": "ekuivalensi-kontraposisi",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kontraposisi dari \"Jika semua siswa hadir, rapat dimulai\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika rapat tidak dimulai, semua siswa tidak hadir."
+      },
+      {
+        "key": "B",
+        "text": "Jika rapat dimulai, semua siswa hadir."
+      },
+      {
+        "key": "C",
+        "text": "Jika ada siswa yang tidak hadir, rapat tidak dimulai."
+      },
+      {
+        "key": "D",
+        "text": "Jika rapat tidak dimulai, ada siswa yang tidak hadir."
+      },
+      {
+        "key": "E",
+        "text": "Jika rapat tidak dimulai, tidak ada siswa yang hadir."
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Kontraposisi: $\\sim q \\Rightarrow \\sim p$.\n2. $\\sim q$: rapat tidak dimulai.\n3. $\\sim p$: negasi \"semua siswa hadir\" adalah \"**ada** (beberapa) siswa yang tidak hadir\".\n4. Jadi, \"Jika rapat tidak dimulai, ada siswa yang tidak hadir\".",
+    "whyWrong": {
+      "A": "\"Semua siswa tidak hadir\" bukan negasi dari \"semua siswa hadir\".",
+      "B": "Ini konvers.",
+      "C": "Ini invers.",
+      "E": "\"Tidak ada siswa yang hadir\" sama dengan \"semua tidak hadir\", bukan negasi yang tepat."
+    }
+  },
+  {
+    "id": "pu-ekuivalensi-kontraposisi-010",
+    "subtest": "pu",
+    "topic": "ekuivalensi-kontraposisi",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kontraposisi dari \"Jika Budi rajin dan disiplin, ia naik kelas\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika Budi tidak naik kelas, ia tidak rajin dan tidak disiplin."
+      },
+      {
+        "key": "B",
+        "text": "Jika Budi tidak naik kelas, ia tidak rajin atau tidak disiplin."
+      },
+      {
+        "key": "C",
+        "text": "Jika Budi tidak rajin atau tidak disiplin, ia tidak naik kelas."
+      },
+      {
+        "key": "D",
+        "text": "Jika Budi naik kelas, ia rajin dan disiplin."
+      },
+      {
+        "key": "E",
+        "text": "Budi rajin dan disiplin, tetapi tidak naik kelas."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Kontraposisi: $\\sim q \\Rightarrow \\sim(p \\wedge r)$.\n2. De Morgan: $\\sim(p \\wedge r) \\equiv \\sim p \\vee \\sim r$.\n3. Jadi, \"Jika Budi tidak naik kelas, ia tidak rajin **atau** tidak disiplin\".",
+    "whyWrong": {
+      "A": "Negasi \"rajin dan disiplin\" memakai \"atau\", bukan \"dan\".",
+      "C": "Ini invers.",
+      "D": "Ini konvers.",
+      "E": "Ini negasi implikasi."
+    }
+  }
+]

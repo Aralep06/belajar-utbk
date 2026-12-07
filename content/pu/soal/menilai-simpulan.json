@@ -1,0 +1,332 @@
+[
+  {
+    "id": "pu-menilai-simpulan-001",
+    "subtest": "pu",
+    "topic": "menilai-simpulan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Semua peserta tryout di aula wajib menonaktifkan ponsel. Lala adalah peserta tryout di aula.\n\nSimpulan: **Lala wajib menonaktifkan ponsel.**\n\nBagaimana kualitas simpulan tersebut berdasarkan informasi di atas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasti benar"
+      },
+      {
+        "key": "B",
+        "text": "Mungkin benar"
+      },
+      {
+        "key": "C",
+        "text": "Pasti salah"
+      },
+      {
+        "key": "D",
+        "text": "Tidak dapat ditentukan karena informasi tidak tersedia"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Lala termasuk kelompok yang semua anggotanya wajib menonaktifkan ponsel. Simpulan **pasti benar**.",
+    "whyWrong": {
+      "B": "Simpulan dipaksa oleh premis, jadi bukan sekadar mungkin.",
+      "C": "Tidak bertentangan dengan premis.",
+      "D": "Informasinya tersedia lengkap."
+    }
+  },
+  {
+    "id": "pu-menilai-simpulan-002",
+    "subtest": "pu",
+    "topic": "menilai-simpulan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Toko Makmur hanya buka pada hari Senin sampai Jumat.\n\nSimpulan: **Toko Makmur buka pada hari Minggu.**\n\nBagaimana kualitas simpulan tersebut berdasarkan informasi di atas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasti benar"
+      },
+      {
+        "key": "B",
+        "text": "Mungkin benar"
+      },
+      {
+        "key": "C",
+        "text": "Pasti salah"
+      },
+      {
+        "key": "D",
+        "text": "Tidak dapat ditentukan karena informasi tidak tersedia"
+      }
+    ],
+    "answer": "C",
+    "explanation": "\"Hanya\" berarti di luar Senin–Jumat toko tidak buka. Simpulan bertentangan dengan informasi, jadi **pasti salah**.",
+    "whyWrong": {
+      "A": "Bertentangan dengan kata \"hanya\".",
+      "B": "Tidak mungkin karena hari Minggu di luar Senin–Jumat.",
+      "D": "Teks menyebut jadwal buka secara lengkap."
+    }
+  },
+  {
+    "id": "pu-menilai-simpulan-003",
+    "subtest": "pu",
+    "topic": "menilai-simpulan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Beberapa siswa kelas XII-2 mengikuti les bahasa Inggris.\n\nSimpulan: **Fajar, siswa kelas XII-2, mengikuti les bahasa Inggris.**\n\nBagaimana kualitas simpulan tersebut berdasarkan informasi di atas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasti benar"
+      },
+      {
+        "key": "B",
+        "text": "Mungkin benar"
+      },
+      {
+        "key": "C",
+        "text": "Pasti salah"
+      },
+      {
+        "key": "D",
+        "text": "Tidak dapat ditentukan karena informasi tidak tersedia"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. \"Beberapa\" berarti ada minimal satu siswa XII-2 yang ikut les, tetapi tidak semua dipastikan.\n2. Fajar bisa termasuk yang ikut, bisa juga tidak. Simpulan **mungkin benar**.",
+    "whyWrong": {
+      "A": "Tidak semua siswa XII-2 dipastikan ikut les.",
+      "C": "Tidak ada informasi yang menyatakan Fajar tidak ikut.",
+      "D": "Teks membahas siswa XII-2 dan les bahasa Inggris, jadi relevan; hanya belum pasti."
+    }
+  },
+  {
+    "id": "pu-menilai-simpulan-004",
+    "subtest": "pu",
+    "topic": "menilai-simpulan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Semua bus Trans Kota yang menuju terminal berhenti di Halte Kenanga. Bus yang ditumpangi Rani berhenti di Halte Kenanga.\n\nSimpulan: **Bus yang ditumpangi Rani menuju terminal.**\n\nBagaimana kualitas simpulan tersebut berdasarkan informasi di atas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasti benar"
+      },
+      {
+        "key": "B",
+        "text": "Mungkin benar"
+      },
+      {
+        "key": "C",
+        "text": "Pasti salah"
+      },
+      {
+        "key": "D",
+        "text": "Tidak dapat ditentukan karena informasi tidak tersedia"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Premis berbentuk \"jika menuju terminal, berhenti di Kenanga\".\n2. Bus Rani berhenti di Kenanga (akibat terjadi). Ini tidak memastikan sebabnya; bus jurusan lain juga bisa berhenti di sana.\n3. Simpulan **mungkin benar**.",
+    "whyWrong": {
+      "A": "Kesalahan mengiyakan akibat.",
+      "C": "Tidak bertentangan dengan premis.",
+      "D": "Teks memuat informasi yang relevan, hanya belum memastikan."
+    }
+  },
+  {
+    "id": "pu-menilai-simpulan-005",
+    "subtest": "pu",
+    "topic": "menilai-simpulan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jika kadar air tanah di bawah 20%, petani di Desa Sukamaju menyalakan pompa irigasi. Hari ini pompa irigasi di Desa Sukamaju tidak dinyalakan.\n\nSimpulan: **Kadar air tanah di Desa Sukamaju hari ini di bawah 20%.**\n\nBagaimana kualitas simpulan tersebut berdasarkan informasi di atas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasti benar"
+      },
+      {
+        "key": "B",
+        "text": "Mungkin benar"
+      },
+      {
+        "key": "C",
+        "text": "Pasti salah"
+      },
+      {
+        "key": "D",
+        "text": "Tidak dapat ditentukan karena informasi tidak tersedia"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Modus tollens: pompa tidak dinyalakan, jadi kadar air tanah **tidak** di bawah 20%.\n2. Simpulan menyatakan sebaliknya, jadi **pasti salah**.",
+    "whyWrong": {
+      "A": "Bertentangan dengan modus tollens.",
+      "B": "Modus tollens memberi kepastian, jadi tidak mungkin benar.",
+      "D": "Informasi cukup untuk menilai."
+    }
+  },
+  {
+    "id": "pu-menilai-simpulan-006",
+    "subtest": "pu",
+    "topic": "menilai-simpulan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Perpustakaan daerah buka pukul 08.00–16.00. Setiap pengunjung wajib mengisi buku tamu dan menitipkan tas di loker.\n\nSimpulan: **Jumlah pengunjung perpustakaan daerah meningkat setiap tahun.**\n\nBagaimana kualitas simpulan tersebut berdasarkan informasi di atas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasti benar"
+      },
+      {
+        "key": "B",
+        "text": "Mungkin benar"
+      },
+      {
+        "key": "C",
+        "text": "Pasti salah"
+      },
+      {
+        "key": "D",
+        "text": "Tidak dapat ditentukan karena informasi tidak tersedia"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Teks hanya membahas jam buka dan aturan pengunjung. Tidak ada informasi tentang jumlah pengunjung dari tahun ke tahun, jadi simpulan **tidak dapat ditentukan**.",
+    "whyWrong": {
+      "A": "Tidak ada data jumlah pengunjung.",
+      "B": "\"Mungkin benar\" dipakai jika teks memberi petunjuk sebagian; di sini tidak ada petunjuk sama sekali.",
+      "C": "Tidak ada informasi yang bertentangan."
+    }
+  },
+  {
+    "id": "pu-menilai-simpulan-007",
+    "subtest": "pu",
+    "topic": "menilai-simpulan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Semua anggota tim basket SMA Nusa memiliki tinggi badan di atas 170 cm. Tinggi badan Beni 168 cm.\n\nSimpulan: **Beni adalah anggota tim basket SMA Nusa.**\n\nBagaimana kualitas simpulan tersebut berdasarkan informasi di atas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasti benar"
+      },
+      {
+        "key": "B",
+        "text": "Mungkin benar"
+      },
+      {
+        "key": "C",
+        "text": "Pasti salah"
+      },
+      {
+        "key": "D",
+        "text": "Tidak dapat ditentukan karena informasi tidak tersedia"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Jika Beni anggota tim, tingginya pasti di atas 170 cm.\n2. Tinggi Beni 168 cm, jadi (modus tollens) Beni bukan anggota tim. Simpulan **pasti salah**.",
+    "whyWrong": {
+      "A": "Bertentangan dengan premis.",
+      "B": "Tidak mungkin karena syarat tinggi tidak terpenuhi.",
+      "D": "Informasi cukup untuk menilai."
+    }
+  },
+  {
+    "id": "pu-menilai-simpulan-008",
+    "subtest": "pu",
+    "topic": "menilai-simpulan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kelas XII-3 berisi 32 siswa. Sebanyak 20 siswa memilih kelompok saintek dan sisanya memilih soshum. Tidak ada siswa yang memilih keduanya.\n\nSimpulan: **Lebih dari setengah siswa kelas XII-3 memilih saintek.**\n\nBagaimana kualitas simpulan tersebut berdasarkan informasi di atas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasti benar"
+      },
+      {
+        "key": "B",
+        "text": "Mungkin benar"
+      },
+      {
+        "key": "C",
+        "text": "Pasti salah"
+      },
+      {
+        "key": "D",
+        "text": "Tidak dapat ditentukan karena informasi tidak tersedia"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Setengah dari 32 siswa adalah 16.\n2. Yang memilih saintek 20 siswa, dan $20 > 16$. Simpulan **pasti benar**.",
+    "whyWrong": {
+      "B": "Data memastikan, jadi bukan sekadar mungkin.",
+      "C": "Tidak bertentangan dengan data.",
+      "D": "Data lengkap tersedia."
+    }
+  },
+  {
+    "id": "pu-menilai-simpulan-009",
+    "subtest": "pu",
+    "topic": "menilai-simpulan",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Setiap peserta seleksi yang nilainya di atas 80 lolos ke tahap wawancara. Beberapa peserta yang lolos ke tahap wawancara berasal dari Medan. Sinta berasal dari Medan dan nilainya 85.\n\nSimpulan: **Sinta lolos ke tahap wawancara.**\n\nBagaimana kualitas simpulan tersebut berdasarkan informasi di atas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasti benar"
+      },
+      {
+        "key": "B",
+        "text": "Mungkin benar"
+      },
+      {
+        "key": "C",
+        "text": "Pasti salah"
+      },
+      {
+        "key": "D",
+        "text": "Tidak dapat ditentukan karena informasi tidak tersedia"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Nilai Sinta 85, di atas 80. Modus ponens: Sinta pasti lolos ke tahap wawancara.\n2. Informasi asal Medan tidak diperlukan; itu pengecoh. Simpulan **pasti benar**.",
+    "whyWrong": {
+      "B": "Terkecoh informasi \"beberapa ... dari Medan\"; nilai Sinta sudah memastikan.",
+      "C": "Tidak bertentangan dengan premis.",
+      "D": "Informasi nilai Sinta cukup untuk memastikan."
+    }
+  },
+  {
+    "id": "pu-menilai-simpulan-010",
+    "subtest": "pu",
+    "topic": "menilai-simpulan",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Semua siswa yang memilih ekskul robotik belajar pemrograman. Tidak ada siswa yang belajar pemrograman mengikuti ekskul tari. Kiki mengikuti ekskul tari.\n\nSimpulan: **Kiki memilih ekskul robotik.**\n\nBagaimana kualitas simpulan tersebut berdasarkan informasi di atas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasti benar"
+      },
+      {
+        "key": "B",
+        "text": "Mungkin benar"
+      },
+      {
+        "key": "C",
+        "text": "Pasti salah"
+      },
+      {
+        "key": "D",
+        "text": "Tidak dapat ditentukan karena informasi tidak tersedia"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Kiki ikut tari, jadi (premis 2) Kiki tidak belajar pemrograman.\n2. Kiki tidak belajar pemrograman, jadi (premis 1, modus tollens) Kiki tidak memilih robotik.\n3. Simpulan **pasti salah**.",
+    "whyWrong": {
+      "A": "Bertentangan dengan rantai premis.",
+      "B": "Rantai premis menutup kemungkinan ini.",
+      "D": "Informasinya cukup untuk menilai."
+    }
+  }
+]

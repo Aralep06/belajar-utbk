@@ -1,0 +1,325 @@
+[
+  {
+    "id": "pu-penalaran-analitik-001",
+    "subtest": "pu",
+    "topic": "penalaran-analitik",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pu-analitik-antrean",
+    "prompt": "Jika Dodi berada di posisi 1, siapa yang berada di posisi 5?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ayu"
+      },
+      {
+        "key": "B",
+        "text": "Bima"
+      },
+      {
+        "key": "C",
+        "text": "Citra"
+      },
+      {
+        "key": "D",
+        "text": "Eka"
+      },
+      {
+        "key": "E",
+        "text": "Fikri"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Fikri di posisi 3, Dodi di posisi 1. Sisa posisi: 2, 4, 5, 6.\n2. Pasangan Ayu–Citra harus berurutan: hanya bisa di 4–5 atau 5–6.\n3. Jika Ayu–Citra di 4–5, sisa posisi 2 dan 6 untuk Bima dan Eka. Eka tidak boleh di 6, jadi Eka di 2 dan Bima di 6. Ini melanggar \"Bima di depan Eka\".\n4. Jadi, Ayu–Citra di 5–6, lalu Bima di 2 dan Eka di 4.\n5. Posisi 5 ditempati **Ayu**.",
+    "whyWrong": {
+      "B": "Bima di posisi 2.",
+      "C": "Citra di posisi 6.",
+      "D": "Eka di posisi 4.",
+      "E": "Fikri selalu di posisi 3."
+    }
+  },
+  {
+    "id": "pu-penalaran-analitik-002",
+    "subtest": "pu",
+    "topic": "penalaran-analitik",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pu-analitik-antrean",
+    "prompt": "Berapa banyak susunan antrean yang memenuhi semua ketentuan?",
+    "answer": 3,
+    "explanation": "**Kasus Dodi di posisi 1:** dari soal sebelumnya, hanya ada 1 susunan (Dodi, Bima, Fikri, Eka, Ayu, Citra).\n\n**Kasus Dodi di posisi 6:** sisa posisi 1, 2, 4, 5.\n- Ayu–Citra di 1–2: Bima dan Eka di 4–5, Bima harus di depan, jadi Bima 4, Eka 5. **Sah.**\n- Ayu–Citra di 4–5: Bima dan Eka di 1–2, jadi Bima 1, Eka 2. **Sah.**\n\nTotal ada $1 + 2 = 3$ susunan."
+  },
+  {
+    "id": "pu-penalaran-analitik-003",
+    "subtest": "pu",
+    "topic": "penalaran-analitik",
+    "difficulty": 3,
+    "type": "true-false",
+    "stimulusId": "pu-analitik-antrean",
+    "prompt": "Tentukan benar atau salah setiap pernyataan berikut berdasarkan semua susunan yang mungkin.",
+    "statements": [
+      {
+        "text": "Citra tidak pernah berada di posisi 1.",
+        "correct": true
+      },
+      {
+        "text": "Eka selalu berada tepat di belakang Bima.",
+        "correct": false
+      },
+      {
+        "text": "Jika Ayu berada di posisi 1, Eka berada di posisi 5.",
+        "correct": true
+      },
+      {
+        "text": "Dodi mungkin berada di posisi 1.",
+        "correct": true
+      }
+    ],
+    "explanation": "Tiga susunan yang mungkin (posisi 1–6):\n\n1. Ayu, Citra, Fikri, Bima, Eka, Dodi\n2. Bima, Eka, Fikri, Ayu, Citra, Dodi\n3. Dodi, Bima, Fikri, Eka, Ayu, Citra\n\n- Citra selalu di belakang Ayu, jadi tidak pernah di posisi 1. **Benar.**\n- Pada susunan 3, Bima di 2 dan Eka di 4 (tidak berdekatan). **Salah.**\n- Ayu di posisi 1 hanya pada susunan 1, dan di sana Eka di posisi 5. **Benar.**\n- Susunan 3 menempatkan Dodi di posisi 1. **Benar.**"
+  },
+  {
+    "id": "pu-penalaran-analitik-004",
+    "subtest": "pu",
+    "topic": "penalaran-analitik",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pu-analitik-antrean",
+    "prompt": "Jika Bima berada di posisi 1, siapa yang berada di posisi 5?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ayu"
+      },
+      {
+        "key": "B",
+        "text": "Citra"
+      },
+      {
+        "key": "C",
+        "text": "Dodi"
+      },
+      {
+        "key": "D",
+        "text": "Eka"
+      },
+      {
+        "key": "E",
+        "text": "Fikri"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Bima di posisi 1, jadi Dodi harus di posisi 6.\n2. Sisa posisi 2, 4, 5 untuk Ayu, Citra, Eka. Ayu–Citra harus berurutan, jadi di 4–5.\n3. Eka di posisi 2. Posisi 5 ditempati **Citra**.",
+    "whyWrong": {
+      "A": "Ayu di posisi 4.",
+      "C": "Dodi di posisi 6.",
+      "D": "Eka di posisi 2.",
+      "E": "Fikri di posisi 3."
+    }
+  },
+  {
+    "id": "pu-penalaran-analitik-005",
+    "subtest": "pu",
+    "topic": "penalaran-analitik",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pu-analitik-presentasi",
+    "prompt": "Kelompok yang presentasi pada hari Kamis adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "P"
+      },
+      {
+        "key": "B",
+        "text": "Q"
+      },
+      {
+        "key": "C",
+        "text": "R"
+      },
+      {
+        "key": "D",
+        "text": "S"
+      },
+      {
+        "key": "E",
+        "text": "T"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. R pada hari Rabu. P dan T harus berurutan (T tepat setelah P), jadi P–T di Senin–Selasa atau Kamis–Jumat.\n2. Jika P–T di Kamis–Jumat, Q harus setelah P, padahal tidak ada hari tersisa. Jadi, P Senin dan T Selasa.\n3. Sisa Kamis dan Jumat untuk Q dan S. S tidak boleh Jumat, jadi **S hari Kamis** dan Q hari Jumat.",
+    "whyWrong": {
+      "A": "P presentasi hari Senin.",
+      "B": "Q presentasi hari Jumat.",
+      "C": "R presentasi hari Rabu.",
+      "E": "T presentasi hari Selasa."
+    }
+  },
+  {
+    "id": "pu-penalaran-analitik-006",
+    "subtest": "pu",
+    "topic": "penalaran-analitik",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pu-analitik-presentasi",
+    "prompt": "Kelompok Q presentasi pada hari ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Senin"
+      },
+      {
+        "key": "B",
+        "text": "Selasa"
+      },
+      {
+        "key": "C",
+        "text": "Rabu"
+      },
+      {
+        "key": "D",
+        "text": "Kamis"
+      },
+      {
+        "key": "E",
+        "text": "Jumat"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Dari susunan tunggal yang memenuhi ketentuan: Senin P, Selasa T, Rabu R, Kamis S, Jumat **Q**.",
+    "whyWrong": {
+      "A": "Senin ditempati P.",
+      "B": "Selasa ditempati T.",
+      "C": "Rabu ditempati R.",
+      "D": "Kamis ditempati S."
+    }
+  },
+  {
+    "id": "pu-penalaran-analitik-007",
+    "subtest": "pu",
+    "topic": "penalaran-analitik",
+    "difficulty": 3,
+    "type": "short",
+    "stimulusId": "pu-analitik-presentasi",
+    "prompt": "Misalkan ketentuan 4 diganti menjadi \"Kelompok T presentasi setelah kelompok P (tidak harus berurutan)\". Ketentuan lain tetap. Berapa banyak jadwal yang mungkin?",
+    "answer": 4,
+    "explanation": "1. R tetap Rabu. P harus sebelum Q dan sebelum T, jadi P adalah kelompok paling awal di antara P, Q, T. Karena S tidak boleh Senin, Senin pasti P.\n2. Sisa Selasa, Kamis, Jumat untuk Q, S, T, dengan S tidak boleh Jumat.\n3. S di Selasa: Q dan T di Kamis–Jumat, 2 cara.\n4. S di Kamis: Q dan T di Selasa–Jumat, 2 cara.\n5. Total $2 + 2 = 4$ jadwal."
+  },
+  {
+    "id": "pu-penalaran-analitik-008",
+    "subtest": "pu",
+    "topic": "penalaran-analitik",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pu-analitik-rusun",
+    "prompt": "Siapa yang tinggal di lantai 5?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gita"
+      },
+      {
+        "key": "B",
+        "text": "Hana"
+      },
+      {
+        "key": "C",
+        "text": "Iwan"
+      },
+      {
+        "key": "D",
+        "text": "Joko"
+      },
+      {
+        "key": "E",
+        "text": "Kiki"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Gita dan Kiki tidak di lantai 1. Hana lebih tinggi dari Gita, jadi juga tidak di lantai 1. Joko tidak mungkin di lantai 1 karena Iwan harus tepat di bawahnya.\n2. Jadi, Iwan di lantai 1 dan Joko di lantai 2.\n3. Gita, Hana, Kiki di lantai 3–5. Kiki tidak di lantai 5, dan Hana lebih tinggi dari Gita, jadi **Hana di lantai 5**.",
+    "whyWrong": {
+      "A": "Gita harus di bawah Hana.",
+      "C": "Iwan di lantai 1.",
+      "D": "Joko di lantai 2.",
+      "E": "Kiki tidak boleh di lantai 5."
+    }
+  },
+  {
+    "id": "pu-penalaran-analitik-009",
+    "subtest": "pu",
+    "topic": "penalaran-analitik",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pu-analitik-rusun",
+    "prompt": "Siapa yang tinggal di lantai 2?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gita"
+      },
+      {
+        "key": "B",
+        "text": "Hana"
+      },
+      {
+        "key": "C",
+        "text": "Iwan"
+      },
+      {
+        "key": "D",
+        "text": "Joko"
+      },
+      {
+        "key": "E",
+        "text": "Kiki"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Iwan pasti di lantai 1 (lihat alasan soal sebelumnya), sehingga Joko yang tinggal tepat satu lantai di atasnya ada di **lantai 2**.",
+    "whyWrong": {
+      "A": "Gita di lantai 3 atau 4.",
+      "B": "Hana di lantai 5.",
+      "C": "Iwan di lantai 1.",
+      "E": "Kiki di lantai 3 atau 4."
+    }
+  },
+  {
+    "id": "pu-penalaran-analitik-010",
+    "subtest": "pu",
+    "topic": "penalaran-analitik",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pu-analitik-rusun",
+    "prompt": "Jika Kiki tinggal di lantai yang lebih rendah daripada Gita, Gita tinggal di lantai ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      },
+      {
+        "key": "E",
+        "text": "5"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Lantai 3 dan 4 diisi Gita dan Kiki.\n2. Kiki lebih rendah, jadi Kiki di lantai 3 dan Gita di **lantai 4**.",
+    "whyWrong": {
+      "A": "Lantai 1 ditempati Iwan.",
+      "B": "Lantai 2 ditempati Joko.",
+      "C": "Lantai 3 ditempati Kiki.",
+      "E": "Lantai 5 ditempati Hana."
+    }
+  }
+]

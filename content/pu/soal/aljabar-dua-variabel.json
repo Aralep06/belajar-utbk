@@ -1,0 +1,287 @@
+[
+  {
+    "id": "pu-aljabar-dua-variabel-001",
+    "subtest": "pu",
+    "topic": "aljabar-dua-variabel",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jika $x + y = 10$ dan $x - y = 4$, nilai $x$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      },
+      {
+        "key": "E",
+        "text": "14"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Jumlahkan kedua persamaan: $2x = 14$, sehingga $x = 7$ (dan $y = 3$).",
+    "whyWrong": {
+      "A": "Ini nilai $y$.",
+      "B": "Tidak sesuai.",
+      "C": "Tidak sesuai.",
+      "E": "Ini $2x$, belum dibagi 2."
+    }
+  },
+  {
+    "id": "pu-aljabar-dua-variabel-002",
+    "subtest": "pu",
+    "topic": "aljabar-dua-variabel",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Harga 2 buku dan 1 pensil Rp17.000. Harga 1 buku dan 1 pensil Rp11.000. Harga 1 pensil adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp4.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp5.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp6.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp7.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp8.000"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Kurangkan kedua persamaan: harga 1 buku = $17.000 - 11.000 = 6.000$.\n2. Harga pensil = $11.000 - 6.000 = 5.000$.",
+    "whyWrong": {
+      "A": "Tidak sesuai.",
+      "C": "Ini harga buku.",
+      "D": "Tidak sesuai.",
+      "E": "Tidak sesuai."
+    }
+  },
+  {
+    "id": "pu-aljabar-dua-variabel-003",
+    "subtest": "pu",
+    "topic": "aljabar-dua-variabel",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Jika $3x + 2 = 17$, berapakah nilai $2x - 1$?",
+    "answer": 9,
+    "explanation": "1. $3x = 15$, jadi $x = 5$.\n2. $2x - 1 = 10 - 1 = 9$."
+  },
+  {
+    "id": "pu-aljabar-dua-variabel-004",
+    "subtest": "pu",
+    "topic": "aljabar-dua-variabel",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jumlah dua bilangan adalah 30 dan selisihnya 8. Hasil kali kedua bilangan itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "176"
+      },
+      {
+        "key": "B",
+        "text": "200"
+      },
+      {
+        "key": "C",
+        "text": "209"
+      },
+      {
+        "key": "D",
+        "text": "221"
+      },
+      {
+        "key": "E",
+        "text": "240"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Bilangan besar $= (30 + 8)/2 = 19$, bilangan kecil $= (30 - 8)/2 = 11$.\n2. Hasil kali $19 \\times 11 = 209$.",
+    "whyWrong": {
+      "A": "Tidak sesuai.",
+      "B": "Tidak sesuai.",
+      "D": "Ini $13 \\times 17$ (selisih 4).",
+      "E": "Ini $30 \\times 8$."
+    }
+  },
+  {
+    "id": "pu-aljabar-dua-variabel-005",
+    "subtest": "pu",
+    "topic": "aljabar-dua-variabel",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Di sebuah tempat parkir terdapat 40 kendaraan yang terdiri atas sepeda motor (2 roda) dan mobil (4 roda). Jumlah seluruh roda 110. Banyak sepeda motor adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "15"
+      },
+      {
+        "key": "B",
+        "text": "20"
+      },
+      {
+        "key": "C",
+        "text": "25"
+      },
+      {
+        "key": "D",
+        "text": "30"
+      },
+      {
+        "key": "E",
+        "text": "35"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Misalkan motor $m$ dan mobil $c$: $m + c = 40$ dan $2m + 4c = 110$.\n2. Dari persamaan pertama, $2m + 2c = 80$. Kurangkan: $2c = 30$, jadi $c = 15$.\n3. $m = 40 - 15 = 25$.",
+    "whyWrong": {
+      "A": "Ini banyak mobil.",
+      "B": "Membagi rata.",
+      "D": "Tidak sesuai.",
+      "E": "Tidak sesuai."
+    }
+  },
+  {
+    "id": "pu-aljabar-dua-variabel-006",
+    "subtest": "pu",
+    "topic": "aljabar-dua-variabel",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Harga 3 kg apel dan 2 kg jeruk Rp105.000. Harga 2 kg apel dan 3 kg jeruk Rp95.000. Berapa rupiah harga 1 kg apel dan 1 kg jeruk? (Tulis angkanya saja.)",
+    "answer": 40000,
+    "explanation": "1. Jumlahkan kedua persamaan: 5 kg apel + 5 kg jeruk = 200.000.\n2. Bagi 5: 1 kg apel + 1 kg jeruk = **40.000**.\n3. (Jika dicari terpisah: apel Rp25.000/kg dan jeruk Rp15.000/kg.)"
+  },
+  {
+    "id": "pu-aljabar-dua-variabel-007",
+    "subtest": "pu",
+    "topic": "aljabar-dua-variabel",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Diketahui sistem persamaan $x + 2y = 11$ dan $3x - y = 5$. Tentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "$x = 3$",
+        "correct": true
+      },
+      {
+        "text": "$y = 5$",
+        "correct": false
+      },
+      {
+        "text": "$x + y = 7$",
+        "correct": true
+      },
+      {
+        "text": "$xy = 12$",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Dari persamaan kedua: $y = 3x - 5$.\n2. Substitusi: $x + 2(3x - 5) = 11$, sehingga $7x = 21$ dan $x = 3$.\n3. $y = 9 - 5 = 4$.\n4. Jadi, $x + y = 7$ dan $xy = 12$; pernyataan $y = 5$ salah."
+  },
+  {
+    "id": "pu-aljabar-dua-variabel-008",
+    "subtest": "pu",
+    "topic": "aljabar-dua-variabel",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jika $2x + 3y = 12$ dan $x - y = 1$, nilai $x + y$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "5"
+      },
+      {
+        "key": "D",
+        "text": "6"
+      },
+      {
+        "key": "E",
+        "text": "7"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Dari $x = y + 1$: $2(y + 1) + 3y = 12$, sehingga $5y = 10$ dan $y = 2$.\n2. $x = 3$, jadi $x + y = 5$.",
+    "whyWrong": {
+      "A": "Ini nilai $x$.",
+      "B": "Tidak sesuai.",
+      "D": "Tidak sesuai.",
+      "E": "Tidak sesuai."
+    }
+  },
+  {
+    "id": "pu-aljabar-dua-variabel-009",
+    "subtest": "pu",
+    "topic": "aljabar-dua-variabel",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Empat tahun lalu, umur Rina tiga kali umur adiknya. Empat tahun lagi, umur Rina dua kali umur adiknya. Umur Rina sekarang adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "20 tahun"
+      },
+      {
+        "key": "B",
+        "text": "24 tahun"
+      },
+      {
+        "key": "C",
+        "text": "28 tahun"
+      },
+      {
+        "key": "D",
+        "text": "32 tahun"
+      },
+      {
+        "key": "E",
+        "text": "36 tahun"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Misalkan umur Rina $R$ dan adik $A$ sekarang.\n2. $R - 4 = 3(A - 4)$, jadi $R = 3A - 8$.\n3. $R + 4 = 2(A + 4)$, jadi $3A - 8 + 4 = 2A + 8$ dan $A = 12$.\n4. $R = 36 - 8 = 28$ tahun.",
+    "whyWrong": {
+      "A": "Tidak memenuhi kedua syarat.",
+      "B": "Tidak memenuhi kedua syarat.",
+      "D": "Ini umur Rina empat tahun lagi.",
+      "E": "Ini $3A$, belum dikurangi 8."
+    }
+  },
+  {
+    "id": "pu-aljabar-dua-variabel-010",
+    "subtest": "pu",
+    "topic": "aljabar-dua-variabel",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Tiket konser dijual dua jenis: VIP Rp250.000 dan reguler Rp150.000. Terjual 400 tiket dengan total pendapatan Rp74.000.000. Berapa tiket VIP yang terjual?",
+    "answer": 140,
+    "explanation": "1. Misalkan tiket VIP $v$, reguler $400 - v$.\n2. $250.000v + 150.000(400 - v) = 74.000.000$.\n3. $100.000v + 60.000.000 = 74.000.000$, jadi $v = 140$."
+  }
+]

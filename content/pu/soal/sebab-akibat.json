@@ -1,0 +1,373 @@
+[
+  {
+    "id": "pu-sebab-akibat-001",
+    "subtest": "pu",
+    "topic": "sebab-akibat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Hujan deras mengguyur Kota Medan sejak sore hingga tengah malam. Saluran air di beberapa kawasan tersumbat sampah.\n\nAkibat yang paling mungkin terjadi adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Suhu udara meningkat tajam."
+      },
+      {
+        "key": "B",
+        "text": "Beberapa ruas jalan tergenang air."
+      },
+      {
+        "key": "C",
+        "text": "Harga beras di pasar turun."
+      },
+      {
+        "key": "D",
+        "text": "Jumlah sampah di kota berkurang."
+      },
+      {
+        "key": "E",
+        "text": "Kemarau akan datang lebih cepat."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Dua sebab dalam teks (hujan deras lama dan saluran tersumbat) sama-sama mengarah pada air yang tidak mengalir lancar, sehingga jalan tergenang.",
+    "whyWrong": {
+      "A": "Hujan biasanya menurunkan suhu, bukan menaikkannya.",
+      "C": "Tidak ada hubungan langsung dengan teks.",
+      "D": "Teks justru menyebut sampah menyumbat saluran.",
+      "E": "Tidak didukung teks."
+    }
+  },
+  {
+    "id": "pu-sebab-akibat-002",
+    "subtest": "pu",
+    "topic": "sebab-akibat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Sepanjang musim tanam, hama wereng menyerang sawah di Desa Sukatani. Petani terlambat menyemprot karena pestisida langka di pasaran. Panen padi tahun ini turun drastis.\n\nPenyebab utama turunnya panen menurut teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Harga gabah sedang turun."
+      },
+      {
+        "key": "B",
+        "text": "Serangan hama wereng yang tidak segera ditangani."
+      },
+      {
+        "key": "C",
+        "text": "Petani menanam padi jenis baru."
+      },
+      {
+        "key": "D",
+        "text": "Curah hujan terlalu tinggi."
+      },
+      {
+        "key": "E",
+        "text": "Jumlah petani berkurang."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Teks menyebut wereng menyerang dan penyemprotan terlambat. Keduanya membentuk sebab utama turunnya panen.",
+    "whyWrong": {
+      "A": "Harga tidak memengaruhi jumlah panen dan tidak disebut.",
+      "C": "Tidak disebut dalam teks.",
+      "D": "Tidak disebut dalam teks.",
+      "E": "Tidak disebut dalam teks."
+    }
+  },
+  {
+    "id": "pu-sebab-akibat-003",
+    "subtest": "pu",
+    "topic": "sebab-akibat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "\"Banyak siswa terlambat pagi ini karena jalan utama menuju sekolah ditutup untuk perbaikan.\"\n\nBagian yang merupakan **sebab** dalam kalimat tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Banyak siswa terlambat."
+      },
+      {
+        "key": "B",
+        "text": "Pagi ini."
+      },
+      {
+        "key": "C",
+        "text": "Jalan utama menuju sekolah ditutup untuk perbaikan."
+      },
+      {
+        "key": "D",
+        "text": "Siswa menuju sekolah."
+      },
+      {
+        "key": "E",
+        "text": "Perbaikan selesai."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kata \"karena\" menandai sebab. Yang terjadi lebih dulu dan memicu keterlambatan adalah penutupan jalan.",
+    "whyWrong": {
+      "A": "Ini akibat.",
+      "B": "Keterangan waktu, bukan sebab.",
+      "D": "Bukan bagian yang menjelaskan alasan.",
+      "E": "Tidak disebut dalam kalimat."
+    }
+  },
+  {
+    "id": "pu-sebab-akibat-004",
+    "subtest": "pu",
+    "topic": "sebab-akibat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Data sebuah provinsi menunjukkan bahwa pada bulan-bulan ketika penjualan es krim tinggi, kasus kulit terbakar matahari juga tinggi.\n\nPenjelasan yang paling masuk akal adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Makan es krim menyebabkan kulit terbakar."
+      },
+      {
+        "key": "B",
+        "text": "Kulit terbakar membuat orang ingin makan es krim."
+      },
+      {
+        "key": "C",
+        "text": "Cuaca panas dan terik meningkatkan penjualan es krim sekaligus kasus kulit terbakar."
+      },
+      {
+        "key": "D",
+        "text": "Penjual es krim menyebabkan kulit terbakar."
+      },
+      {
+        "key": "E",
+        "text": "Kedua data itu pasti salah dicatat."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Dua hal yang naik bersamaan belum tentu saling menyebabkan. Di sini ada **faktor ketiga** yang memengaruhi keduanya: cuaca panas.",
+    "whyWrong": {
+      "A": "Tidak ada mekanisme yang masuk akal; ini kesalahan korelasi dianggap sebab.",
+      "B": "Membalik arah hubungan tanpa dasar.",
+      "D": "Tidak masuk akal dan tidak didukung data.",
+      "E": "Tidak ada alasan untuk meragukan data."
+    }
+  },
+  {
+    "id": "pu-sebab-akibat-005",
+    "subtest": "pu",
+    "topic": "sebab-akibat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kenaikan harga pakan ternak membuat banyak peternak ayam petelur mengurangi jumlah ayamnya. Akibatnya, pasokan telur ke pasar turun.\n\nJika permintaan telur tetap, yang paling mungkin terjadi pada harga telur adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Harga telur naik."
+      },
+      {
+        "key": "B",
+        "text": "Harga telur turun."
+      },
+      {
+        "key": "C",
+        "text": "Harga telur tidak berubah."
+      },
+      {
+        "key": "D",
+        "text": "Harga pakan ternak turun."
+      },
+      {
+        "key": "E",
+        "text": "Jumlah peternak bertambah."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Rantai sebab-akibat: harga pakan naik → jumlah ayam berkurang → pasokan telur turun. Pasokan turun sementara permintaan tetap mendorong harga **naik**.",
+    "whyWrong": {
+      "B": "Berlawanan dengan arah rantai.",
+      "C": "Pasokan berubah, jadi harga cenderung ikut berubah.",
+      "D": "Tidak ada alasan harga pakan turun.",
+      "E": "Teks justru menunjukkan peternak mengurangi usaha."
+    }
+  },
+  {
+    "id": "pu-sebab-akibat-006",
+    "subtest": "pu",
+    "topic": "sebab-akibat",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Sejak jalur sepeda dibangun di Jalan Merdeka, jumlah pesepeda di jalan itu naik dua kali lipat dan kecelakaan sepeda turun 30%. Pada periode yang sama, pemerintah kota juga menurunkan batas kecepatan mobil di jalan tersebut.\n\nTentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "Data cocok dengan dugaan bahwa jalur sepeda menarik lebih banyak pesepeda.",
+        "correct": true
+      },
+      {
+        "text": "Data memastikan bahwa turunnya kecelakaan hanya disebabkan oleh jalur sepeda.",
+        "correct": false
+      },
+      {
+        "text": "Penurunan batas kecepatan mobil adalah penjelasan lain yang mungkin bagi turunnya kecelakaan.",
+        "correct": true
+      },
+      {
+        "text": "Data menunjukkan jumlah pengendara mobil di jalan itu turun.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Pesepeda naik setelah jalur dibangun: cocok dengan dugaan. Benar.\n2. Ada perubahan lain pada periode yang sama (batas kecepatan), jadi penyebab tunggal tidak bisa dipastikan. Salah.\n3. Mobil yang lebih lambat masuk akal mengurangi kecelakaan. Benar.\n4. Teks tidak membahas jumlah mobil. Salah."
+  },
+  {
+    "id": "pu-sebab-akibat-007",
+    "subtest": "pu",
+    "topic": "sebab-akibat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kemarau panjang membuat debit Sungai Citarum turun. Debit yang turun menyebabkan PLTA mengurangi produksi listrik. Akibatnya, beberapa daerah mengalami pemadaman bergilir.\n\nAkibat **langsung** dari turunnya debit sungai adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kemarau panjang."
+      },
+      {
+        "key": "B",
+        "text": "PLTA mengurangi produksi listrik."
+      },
+      {
+        "key": "C",
+        "text": "Pemadaman bergilir."
+      },
+      {
+        "key": "D",
+        "text": "Warga membeli genset."
+      },
+      {
+        "key": "E",
+        "text": "Harga listrik naik."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Rantainya: kemarau → debit turun → **produksi PLTA berkurang** → pemadaman. Akibat yang langsung mengikuti debit turun adalah berkurangnya produksi listrik.",
+    "whyWrong": {
+      "A": "Ini sebab, bukan akibat.",
+      "C": "Akibat tidak langsung (dua langkah setelah debit turun).",
+      "D": "Tidak disebut dalam teks.",
+      "E": "Tidak disebut dalam teks."
+    }
+  },
+  {
+    "id": "pu-sebab-akibat-008",
+    "subtest": "pu",
+    "topic": "sebab-akibat",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Gunakan teks berikut.\n\n\"Kemarau panjang membuat debit Sungai Citarum turun. Debit yang turun menyebabkan PLTA mengurangi produksi listrik. Akibatnya, beberapa daerah mengalami pemadaman bergilir.\"\n\nPilih semua hal yang merupakan **sebab** (langsung maupun tidak langsung) dari pemadaman bergilir.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kemarau panjang."
+      },
+      {
+        "key": "B",
+        "text": "Debit sungai turun."
+      },
+      {
+        "key": "C",
+        "text": "PLTA mengurangi produksi listrik."
+      },
+      {
+        "key": "D",
+        "text": "Warga menghemat listrik."
+      },
+      {
+        "key": "E",
+        "text": "Harga listrik naik."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Ketiga peristiwa A, B, dan C berada dalam rantai yang berakhir pada pemadaman bergilir. A dan B adalah sebab tidak langsung, sedangkan C sebab langsung.",
+    "whyWrong": {
+      "D": "Tidak disebut dan tidak menyebabkan pemadaman.",
+      "E": "Tidak disebut dalam teks."
+    }
+  },
+  {
+    "id": "pu-sebab-akibat-009",
+    "subtest": "pu",
+    "topic": "sebab-akibat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Dimas ingin membuktikan bahwa mendengarkan musik instrumental **menyebabkan** konsentrasi belajar meningkat.\n\nRancangan penelitian yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bertanya kepada teman yang suka musik apakah mereka merasa lebih fokus."
+      },
+      {
+        "key": "B",
+        "text": "Mengukur konsentrasinya sendiri saat mendengar musik pada hari libur."
+      },
+      {
+        "key": "C",
+        "text": "Membagi 60 siswa secara acak ke dua kelompok yang mengerjakan tes sama di ruangan sama; satu kelompok mendengar musik instrumental, yang lain tidak, lalu membandingkan skornya."
+      },
+      {
+        "key": "D",
+        "text": "Membandingkan nilai rapor siswa yang punya pemutar musik dengan yang tidak."
+      },
+      {
+        "key": "E",
+        "text": "Membaca ulasan aplikasi musik tentang manfaat musik."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Untuk menguji sebab, faktor lain harus dibuat sama dan hanya satu hal yang dibedakan (musik). Pembagian **acak** mencegah kelompok berbeda sejak awal.",
+    "whyWrong": {
+      "A": "Pendapat subjektif dan sampelnya bias (teman yang suka musik).",
+      "B": "Hanya satu orang dan tanpa pembanding.",
+      "D": "Banyak faktor lain yang berbeda antara kedua kelompok, misalnya kondisi ekonomi.",
+      "E": "Bukan data penelitian."
+    }
+  },
+  {
+    "id": "pu-sebab-akibat-010",
+    "subtest": "pu",
+    "topic": "sebab-akibat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Survei di sebuah sekolah menemukan bahwa siswa yang rutin sarapan memiliki nilai rata-rata lebih tinggi. Seorang guru menyimpulkan bahwa sarapan menaikkan nilai.\n\nPernyataan yang paling menunjukkan **kemungkinan penjelasan lain** adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sarapan mengandung karbohidrat yang menjadi sumber energi."
+      },
+      {
+        "key": "B",
+        "text": "Siswa yang orang tuanya memperhatikan pola belajar juga cenderung membiasakan anaknya sarapan."
+      },
+      {
+        "key": "C",
+        "text": "Banyak siswa sarapan nasi uduk."
+      },
+      {
+        "key": "D",
+        "text": "Kantin sekolah buka pukul 06.30."
+      },
+      {
+        "key": "E",
+        "text": "Nilai rata-rata sekolah itu naik tahun ini."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Opsi B menunjukkan **faktor ketiga** (perhatian orang tua) yang bisa membuat siswa rajin sarapan sekaligus bernilai tinggi. Jadi, hubungan sarapan–nilai belum tentu sebab-akibat.",
+    "whyWrong": {
+      "A": "Justru mendukung kesimpulan guru.",
+      "C": "Tidak berkaitan dengan hubungan sarapan–nilai.",
+      "D": "Tidak berkaitan dengan hubungan sarapan–nilai.",
+      "E": "Tidak menjelaskan perbedaan antara yang sarapan dan yang tidak."
+    }
+  }
+]

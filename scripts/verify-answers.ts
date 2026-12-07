@@ -1,0 +1,73 @@
+/**
+ * Hitung ulang kunci jawaban soal hitungan dan penalaran analitik.
+ * Setiap soal di topik yang ditandai WAJIB di bawah harus punya fungsi cek di scripts/checks/<subtes>.ts.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { SUBTESTS } from "../src/config/subtests";
+import { questionFileSchema, type Question } from "../src/lib/schema";
+import type { Checks, Expected } from "./checks/types";
+
+const root = path.resolve("content");
+
+/** Topik yang setiap soalnya wajib dihitung ulang. */
+function mustCheck(q: Question): boolean {
+  if (q.subtest === "pk" || q.subtest === "pm") return true;
+  if (q.subtest === "pu") {
+    const topic = SUBTESTS.find((s) => s.id === "pu")!.topics.find((t) => t.slug === q.topic);
+    return topic?.section === "kuantitatif" || q.topic === "penalaran-analitik";
+  }
+  return false;
+}
+
+function stored(q: Question): Expected | undefined {
+  if (q.type === "true-false") return q.statements!.map((s) => s.correct);
+  if (q.type === "multi") return [...(q.answer as string[])].sort();
+  return q.answer as Expected;
+}
+
+function same(a: Expected | undefined, b: Expected): boolean {
+  if (typeof a === "number" && typeof b === "number") return Math.abs(a - b) < 1e-9;
+  if (Array.isArray(b) && b.every((x) => typeof x === "string")) b = [...(b as string[])].sort();
+  return JSON.stringify(a) === JSON.stringify(b);
+}
+
+async function main() {
+  const errors: string[] = [];
+  let checked = 0;
+  for (const s of SUBTESTS) {
+    const dir = path.join(root, s.id, "soal");
+    if (!fs.existsSync(dir)) continue;
+    const questions = fs
+      .readdirSync(dir)
+      .filter((f) => f.endsWith(".json"))
+      .flatMap((f) => questionFileSchema.parse(JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))));
+    const checkFile = path.join(__dirname, "checks", `${s.id}.ts`);
+    const checks: Checks = fs.existsSync(checkFile) ? (await import(checkFile)).checks : {};
+    for (const id of Object.keys(checks))
+      if (!questions.some((q) => q.id === id)) errors.push(`cek untuk soal ${id} tidak punya soal`);
+    for (const q of questions) {
+      const fn = checks[q.id];
+      if (!fn) {
+        if (mustCheck(q)) errors.push(`${q.id}: wajib dihitung ulang tetapi belum ada fungsi cek`);
+        continue;
+      }
+      checked++;
+      try {
+        const expected = fn();
+        if (!same(stored(q), expected))
+          errors.push(`${q.id}: kunci ${JSON.stringify(stored(q))}, hasil hitung ${JSON.stringify(expected)}`);
+      } catch (e) {
+        errors.push(`${q.id}: ${(e as Error).message}`);
+      }
+    }
+  }
+  for (const e of errors) console.error(`✗  ${e}`);
+  if (errors.length) {
+    console.error(`Verifikasi GAGAL: ${errors.length} masalah.`);
+    process.exit(1);
+  }
+  console.log(`Verifikasi lolos: ${checked} soal dihitung ulang.`);
+}
+
+void main();

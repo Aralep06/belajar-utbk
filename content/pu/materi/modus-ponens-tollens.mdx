@@ -1,0 +1,98 @@
+---
+title: Modus ponens dan modus tollens
+topic: modus-ponens-tollens
+kind: materi
+summary: Dua pola penarikan simpulan dari implikasi, plus dua kesalahan yang paling sering dijadikan pengecoh.
+---
+
+## Konsep inti
+
+Hampir semua soal penalaran deduktif berangkat dari premis berbentuk **implikasi** $p \Rightarrow q$. Hanya ada dua cara sah untuk menarik simpulan dari satu implikasi.
+
+| Pola | Premis | Simpulan | Contoh |
+|---|---|---|---|
+| **Modus ponens** | $p \Rightarrow q$, $p$ | $q$ | Jika lolos, ia kuliah. Ia lolos. → Ia kuliah. |
+| **Modus tollens** | $p \Rightarrow q$, $\sim q$ | $\sim p$ | Jika lolos, ia kuliah. Ia tidak kuliah. → Ia tidak lolos. |
+
+Dua pola berikut **tidak sah**, tetapi sering muncul sebagai opsi jawaban:
+
+| Kesalahan | Premis | Simpulan keliru | Kenapa keliru |
+|---|---|---|---|
+| Mengiyakan akibat | $p \Rightarrow q$, $q$ | $p$ | $q$ bisa terjadi karena sebab lain |
+| Mengingkari sebab | $p \Rightarrow q$, $\sim p$ | $\sim q$ | $q$ tetap bisa terjadi tanpa $p$ |
+
+Jika premis memberi akibat ($q$) atau menolak sebab ($\sim p$), jawaban yang tepat biasanya "tidak dapat disimpulkan" atau "belum dapat dipastikan".
+
+**Rantai premis.** Soal UTBK sering memberi dua atau tiga implikasi berurutan. Kerjakan langkah demi langkah: terapkan modus ponens maju dari fakta yang diketahui, atau modus tollens mundur dari akibat yang ditolak.
+
+## Contoh soal
+
+<Contoh judul="Contoh 1">
+Jika Kota Arga menaikkan tarif parkir, warga lebih sering naik bus. Jika warga lebih sering naik bus, kemacetan berkurang. Tahun ini kemacetan di Kota Arga tidak berkurang.
+
+Simpulan yang tepat adalah ....
+
+A. Kota Arga menaikkan tarif parkir.
+
+B. Warga lebih sering naik bus.
+
+C. Kota Arga tidak menaikkan tarif parkir.
+
+D. Kota Arga menaikkan tarif parkir, tetapi warga tidak naik bus.
+
+E. Tidak dapat disimpulkan apa pun.
+
+<Pembahasan>
+1. Mulai dari fakta: kemacetan **tidak** berkurang ($\sim r$).
+2. Modus tollens dengan premis 2: warga tidak lebih sering naik bus ($\sim q$).
+3. Modus tollens dengan premis 1: Kota Arga tidak menaikkan tarif parkir ($\sim p$).
+
+Jawaban: **C**.
+</Pembahasan>
+</Contoh>
+
+<Contoh judul="Contoh 2">
+Jika sebuah ponsel terkena air, layarnya rusak. Layar ponsel Laras rusak.
+
+Simpulan yang tepat adalah ....
+
+A. Ponsel Laras terkena air.
+
+B. Ponsel Laras tidak terkena air.
+
+C. Belum dapat dipastikan apakah ponsel Laras terkena air.
+
+D. Ponsel Laras jatuh.
+
+E. Layar ponsel Laras tidak rusak.
+
+<Pembahasan>
+1. Premis memberi akibat ($q$: layar rusak).
+2. Menyimpulkan $p$ dari $q$ adalah kesalahan mengiyakan akibat. Layar bisa rusak karena jatuh atau sebab lain.
+3. Opsi D juga tidak dipastikan premis.
+
+Jawaban: **C**.
+</Pembahasan>
+</Contoh>
+
+## Trik dan jebakan
+
+<Trik>
+- Tandai premis dengan huruf ($p$, $q$, $r$) lalu tulis panahnya. Fakta yang diketahui diberi tanda ✓ atau ✗. Soal biasanya selesai dalam dua langkah.
+- Premis berbentuk "$\sim p$ atau $q$" bisa diubah menjadi "$p \Rightarrow q$" supaya rantai lebih mudah dibaca.
+</Trik>
+
+<Jebakan>
+- Opsi yang "terdengar logis" di dunia nyata, seperti "ponsel Laras jatuh", tetap salah jika tidak dipastikan premis.
+- Perhatikan kata yang menyatakan negasi secara halus: "tiba pukul 08.20" berarti **tidak** tiba sebelum 08.00.
+- Negasi dari "tidak sarapan" adalah "sarapan". Hati-hati dengan negasi ganda.
+</Jebakan>
+
+## Ringkasan
+
+<KartuRumus judul="Kartu rumus: menarik simpulan dari implikasi">
+- Sah: $p \Rightarrow q,\ p \ \vdash\ q$ (modus ponens).
+- Sah: $p \Rightarrow q,\ \sim q \ \vdash\ \sim p$ (modus tollens).
+- Tidak sah: dari $q$ menyimpulkan $p$; dari $\sim p$ menyimpulkan $\sim q$.
+- Rantai: maju dengan ponens, mundur dengan tollens.
+</KartuRumus>

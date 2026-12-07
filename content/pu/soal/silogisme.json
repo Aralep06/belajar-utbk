@@ -1,0 +1,373 @@
+[
+  {
+    "id": "pu-silogisme-001",
+    "subtest": "pu",
+    "topic": "silogisme",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jika Dina rajin belajar, ia memahami materi. Jika Dina memahami materi, ia lulus ujian.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika Dina lulus ujian, ia rajin belajar."
+      },
+      {
+        "key": "B",
+        "text": "Jika Dina rajin belajar, ia lulus ujian."
+      },
+      {
+        "key": "C",
+        "text": "Jika Dina tidak rajin belajar, ia tidak lulus ujian."
+      },
+      {
+        "key": "D",
+        "text": "Dina rajin belajar dan lulus ujian."
+      },
+      {
+        "key": "E",
+        "text": "Dina lulus ujian."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pola **silogisme**: $p \\Rightarrow q$ dan $q \\Rightarrow r$, maka $p \\Rightarrow r$.",
+    "whyWrong": {
+      "A": "Ini konvers dari simpulan yang benar.",
+      "C": "Ini invers dari simpulan yang benar.",
+      "D": "Premis tidak memastikan Dina rajin belajar.",
+      "E": "Premis tidak memastikan syaratnya terpenuhi."
+    }
+  },
+  {
+    "id": "pu-silogisme-002",
+    "subtest": "pu",
+    "topic": "silogisme",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Semua pegawai Bank Sejahtera memakai seragam batik setiap Jumat. Wulan adalah pegawai Bank Sejahtera.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Wulan memakai seragam batik setiap Jumat."
+      },
+      {
+        "key": "B",
+        "text": "Wulan tidak memakai seragam batik."
+      },
+      {
+        "key": "C",
+        "text": "Semua yang memakai batik adalah pegawai Bank Sejahtera."
+      },
+      {
+        "key": "D",
+        "text": "Wulan memakai batik setiap hari."
+      },
+      {
+        "key": "E",
+        "text": "Wulan mungkin memakai batik setiap Jumat."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Wulan termasuk kelompok \"pegawai Bank Sejahtera\", dan semua anggota kelompok itu memakai batik setiap Jumat.",
+    "whyWrong": {
+      "B": "Bertentangan dengan premis.",
+      "C": "Membalik arah premis pertama.",
+      "D": "Premis hanya menyebut hari Jumat.",
+      "E": "Simpulan ini pasti, bukan sekadar mungkin."
+    }
+  },
+  {
+    "id": "pu-silogisme-003",
+    "subtest": "pu",
+    "topic": "silogisme",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Hari ini Rudi berangkat ke sekolah naik bus atau naik ojek. Rudi tidak naik bus.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rudi naik bus."
+      },
+      {
+        "key": "B",
+        "text": "Rudi naik ojek."
+      },
+      {
+        "key": "C",
+        "text": "Rudi berjalan kaki."
+      },
+      {
+        "key": "D",
+        "text": "Rudi tidak berangkat ke sekolah."
+      },
+      {
+        "key": "E",
+        "text": "Rudi naik bus dan ojek."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pola **silogisme disjungtif**: $p \\vee q$ dan $\\sim p$, maka $q$.",
+    "whyWrong": {
+      "A": "Bertentangan dengan premis kedua.",
+      "C": "Premis pertama hanya memberi dua pilihan.",
+      "D": "Bertentangan dengan premis pertama.",
+      "E": "Bertentangan dengan premis kedua."
+    }
+  },
+  {
+    "id": "pu-silogisme-004",
+    "subtest": "pu",
+    "topic": "silogisme",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jika hujan turun, jalan menjadi licin. Jika jalan licin, banyak pengendara tergelincir.\n\nPernyataan yang **setara** dengan simpulan dari kedua premis adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika hujan tidak turun, tidak banyak pengendara tergelincir."
+      },
+      {
+        "key": "B",
+        "text": "Jika banyak pengendara tergelincir, hujan turun."
+      },
+      {
+        "key": "C",
+        "text": "Jika tidak banyak pengendara tergelincir, hujan tidak turun."
+      },
+      {
+        "key": "D",
+        "text": "Jika jalan tidak licin, tidak banyak pengendara tergelincir."
+      },
+      {
+        "key": "E",
+        "text": "Hujan turun dan banyak pengendara tergelincir."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Simpulan silogisme: \"Jika hujan turun, banyak pengendara tergelincir\" ($p \\Rightarrow r$).\n2. Bentuk setaranya adalah kontraposisi: $\\sim r \\Rightarrow \\sim p$.",
+    "whyWrong": {
+      "A": "Ini invers dari simpulan.",
+      "B": "Ini konvers dari simpulan.",
+      "D": "Ini invers dari premis kedua; tidak sah.",
+      "E": "Premis tidak memastikan hujan turun."
+    }
+  },
+  {
+    "id": "pu-silogisme-005",
+    "subtest": "pu",
+    "topic": "silogisme",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Semua karyawan pabrik Maju wajib memakai helm. Semua orang yang wajib memakai helm mengikuti pelatihan K3. Pak Joko tidak mengikuti pelatihan K3.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pak Joko karyawan pabrik Maju."
+      },
+      {
+        "key": "B",
+        "text": "Pak Joko bukan karyawan pabrik Maju."
+      },
+      {
+        "key": "C",
+        "text": "Pak Joko wajib memakai helm."
+      },
+      {
+        "key": "D",
+        "text": "Pak Joko karyawan pabrik Maju yang tidak memakai helm."
+      },
+      {
+        "key": "E",
+        "text": "Semua yang mengikuti pelatihan K3 adalah karyawan pabrik Maju."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Silogisme: semua karyawan pabrik Maju mengikuti pelatihan K3.\n2. Pak Joko tidak mengikuti pelatihan K3, jadi ia di luar kelompok itu (modus tollens).",
+    "whyWrong": {
+      "A": "Bertentangan dengan simpulan.",
+      "C": "Kalau wajib memakai helm, ia pasti ikut pelatihan K3.",
+      "D": "Bertentangan dengan simpulan.",
+      "E": "Membalik arah premis."
+    }
+  },
+  {
+    "id": "pu-silogisme-006",
+    "subtest": "pu",
+    "topic": "silogisme",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jika Nita pergi ke perpustakaan, ia meminjam buku. Nita tidak meminjam buku atau ia membaca di rumah.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika Nita membaca di rumah, ia pergi ke perpustakaan."
+      },
+      {
+        "key": "B",
+        "text": "Jika Nita pergi ke perpustakaan, ia membaca di rumah."
+      },
+      {
+        "key": "C",
+        "text": "Nita tidak pergi ke perpustakaan."
+      },
+      {
+        "key": "D",
+        "text": "Nita membaca di rumah."
+      },
+      {
+        "key": "E",
+        "text": "Jika Nita tidak pergi ke perpustakaan, ia tidak membaca di rumah."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Premis 2 berbentuk $\\sim q \\vee r$, setara dengan $q \\Rightarrow r$ (meminjam buku → membaca di rumah).\n2. Silogisme: $p \\Rightarrow q$ dan $q \\Rightarrow r$, maka $p \\Rightarrow r$.",
+    "whyWrong": {
+      "A": "Ini konvers dari simpulan.",
+      "C": "Premis tidak memastikan hal ini.",
+      "D": "Hanya benar jika Nita meminjam buku, yang tidak dipastikan.",
+      "E": "Ini invers dari simpulan."
+    }
+  },
+  {
+    "id": "pu-silogisme-007",
+    "subtest": "pu",
+    "topic": "silogisme",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Premis:\n\n1. Jika siswa mengikuti bimbingan, nilainya naik.\n2. Jika nilainya naik, ia mendapat beasiswa.\n\nTentukan apakah setiap pernyataan berikut **sah** disimpulkan (Benar) atau tidak (Salah).",
+    "statements": [
+      {
+        "text": "Jika siswa mengikuti bimbingan, ia mendapat beasiswa.",
+        "correct": true
+      },
+      {
+        "text": "Jika siswa mendapat beasiswa, ia mengikuti bimbingan.",
+        "correct": false
+      },
+      {
+        "text": "Jika siswa tidak mendapat beasiswa, ia tidak mengikuti bimbingan.",
+        "correct": true
+      },
+      {
+        "text": "Siswa tidak mengikuti bimbingan atau ia mendapat beasiswa.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Silogisme menghasilkan $p \\Rightarrow r$: pernyataan 1 sah.\n2. Pernyataan 2 adalah konvers: tidak sah.\n3. Pernyataan 3 adalah kontraposisi $\\sim r \\Rightarrow \\sim p$: sah.\n4. Pernyataan 4 berbentuk $\\sim p \\vee r$, setara dengan $p \\Rightarrow r$: sah."
+  },
+  {
+    "id": "pu-silogisme-008",
+    "subtest": "pu",
+    "topic": "silogisme",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Semua siswa yang lolos seleksi mengikuti pembinaan. Semua peserta pembinaan berangkat ke Jakarta. Beberapa siswa kelas XII lolos seleksi.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua siswa kelas XII berangkat ke Jakarta."
+      },
+      {
+        "key": "B",
+        "text": "Beberapa siswa kelas XII berangkat ke Jakarta."
+      },
+      {
+        "key": "C",
+        "text": "Semua yang berangkat ke Jakarta adalah siswa kelas XII."
+      },
+      {
+        "key": "D",
+        "text": "Beberapa siswa kelas XII tidak lolos seleksi."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada siswa kelas XII yang berangkat ke Jakarta."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Silogisme: semua yang lolos seleksi berangkat ke Jakarta.\n2. Beberapa siswa kelas XII lolos seleksi, jadi beberapa siswa kelas XII berangkat ke Jakarta.",
+    "whyWrong": {
+      "A": "Hanya sebagian siswa kelas XII yang dipastikan lolos.",
+      "C": "Membalik arah hubungan.",
+      "D": "Mungkin benar, tetapi tidak dipastikan.",
+      "E": "Bertentangan dengan simpulan."
+    }
+  },
+  {
+    "id": "pu-silogisme-009",
+    "subtest": "pu",
+    "topic": "silogisme",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jika kafe itu buka, lampu papan namanya menyala. Jika terjadi pemadaman listrik, lampu papan nama kafe itu tidak menyala. Malam ini terjadi pemadaman listrik.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kafe itu buka."
+      },
+      {
+        "key": "B",
+        "text": "Lampu papan nama kafe itu menyala."
+      },
+      {
+        "key": "C",
+        "text": "Kafe itu tidak buka."
+      },
+      {
+        "key": "D",
+        "text": "Kafe itu buka, tetapi lampunya mati."
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat disimpulkan apa pun tentang kafe itu."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Premis 2 dan 3 (modus ponens): lampu papan nama tidak menyala.\n2. Premis 1 dan langkah 1 (modus tollens): kafe itu tidak buka.",
+    "whyWrong": {
+      "A": "Bertentangan dengan langkah 2.",
+      "B": "Bertentangan dengan langkah 1.",
+      "D": "Bertentangan dengan premis 1.",
+      "E": "Rantai premis memberi simpulan yang pasti."
+    }
+  },
+  {
+    "id": "pu-silogisme-010",
+    "subtest": "pu",
+    "topic": "silogisme",
+    "difficulty": 3,
+    "type": "multi",
+    "prompt": "Perhatikan premis berikut.\n\n1. Jika Feri bangun pagi, ia ikut senam.\n2. Jika Feri ikut senam, ia sarapan di kantin.\n3. Jika Feri sarapan di kantin, ia bertemu Gilang.\n4. Hari ini Feri tidak bertemu Gilang.\n\nManakah simpulan yang **pasti benar**? Pilih semua yang tepat.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Feri tidak bangun pagi."
+      },
+      {
+        "key": "B",
+        "text": "Feri tidak ikut senam."
+      },
+      {
+        "key": "C",
+        "text": "Feri tidak sarapan di kantin."
+      },
+      {
+        "key": "D",
+        "text": "Feri bertemu Gilang di tempat lain."
+      },
+      {
+        "key": "E",
+        "text": "Jika Feri bangun pagi, ia bertemu Gilang."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "explanation": "1. Silogisme berantai: bangun pagi → bertemu Gilang (E).\n2. Modus tollens berantai dari premis 4: tidak sarapan di kantin (C), lalu tidak ikut senam (B), lalu tidak bangun pagi (A).",
+    "whyWrong": {
+      "D": "Bertentangan dengan premis 4: Feri tidak bertemu Gilang."
+    }
+  }
+]

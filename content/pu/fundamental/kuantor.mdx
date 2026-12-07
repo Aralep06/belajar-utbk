@@ -1,0 +1,87 @@
+---
+title: Kuantor dan negasinya
+topic: kuantor
+kind: fundamental
+summary: Arti "semua", "beberapa", dan "tidak ada", serta cara menegasikannya tanpa terjebak.
+---
+
+## Konsep inti
+
+**Kuantor** menyatakan berapa banyak anggota yang memenuhi suatu sifat.
+
+| Kuantor | Kata yang dipakai | Artinya |
+|---|---|---|
+| Universal ($\forall$) | semua, setiap, seluruh | tanpa kecuali |
+| Eksistensial ($\exists$) | beberapa, ada, sebagian | **minimal satu** |
+| Universal negatif | tidak ada, tak satu pun | semua tidak |
+
+Perhatikan: dalam logika, "beberapa" berarti **minimal satu**. "Beberapa siswa lulus" tetap benar walaupun ternyata semua siswa lulus.
+
+### Negasi kuantor
+
+| Pernyataan | Negasi |
+|---|---|
+| Semua $P$ adalah $Q$ | Beberapa $P$ bukan $Q$ |
+| Beberapa $P$ adalah $Q$ | Semua $P$ bukan $Q$ (= tidak ada $P$ yang $Q$) |
+| Tidak ada $P$ yang $Q$ | Beberapa $P$ adalah $Q$ |
+| Beberapa $P$ bukan $Q$ | Semua $P$ adalah $Q$ |
+
+Polanya: **kuantor berganti** (semua ↔ beberapa) dan **predikat dinegasikan**.
+
+Kalau predikatnya majemuk, negasikan dengan aturan kata hubung. Contoh: negasi "Semua peserta membawa KTP dan kartu ujian" adalah "Beberapa peserta tidak membawa KTP **atau** tidak membawa kartu ujian".
+
+## Contoh soal
+
+<Contoh judul="Contoh 1">
+Negasi dari "Semua toko di jalan itu buka pada hari Minggu" adalah ....
+
+A. Semua toko di jalan itu tutup pada hari Minggu.
+
+B. Tidak ada toko di jalan itu yang buka pada hari Minggu.
+
+C. Beberapa toko di jalan itu tidak buka pada hari Minggu.
+
+D. Beberapa toko di jalan itu buka pada hari Minggu.
+
+E. Toko yang buka pada hari Minggu ada di jalan itu.
+
+<Pembahasan>
+1. "Semua" berubah menjadi "beberapa".
+2. "Buka" berubah menjadi "tidak buka".
+
+Jawaban: **C**. Opsi A dan B terlalu kuat: cukup satu toko tutup untuk menyangkal pernyataan awal.
+</Pembahasan>
+</Contoh>
+
+<Contoh judul="Contoh 2">
+Negasi dari "Ada siswa yang tidak mengumpulkan tugas" adalah ....
+
+<Pembahasan>
+1. Bentuknya "beberapa $P$ bukan $Q$".
+2. Negasinya "semua $P$ adalah $Q$".
+
+Jadi, "**Semua** siswa mengumpulkan tugas".
+</Pembahasan>
+</Contoh>
+
+## Trik dan jebakan
+
+<Trik>
+- Tanyakan: "Apa yang cukup untuk membuktikan pernyataan ini salah?" Untuk "semua siswa hadir", cukup satu siswa tidak hadir. Itulah negasinya.
+- "Tidak semua $P$ adalah $Q$" sama dengan "beberapa $P$ bukan $Q$".
+</Trik>
+
+<Jebakan>
+- Negasi "semua $P$ adalah $Q$" **bukan** "semua $P$ bukan $Q$".
+- Negasi "beberapa $P$ adalah $Q$" **bukan** "beberapa $P$ bukan $Q$". Keduanya bisa benar bersamaan.
+- Dalam negasi implikasi berkuantor di bagian depan ("Jika semua anggota hadir, ..."), bagian depan **tidak** dinegasikan karena $\sim(p \Rightarrow q) \equiv p \wedge \sim q$.
+</Jebakan>
+
+## Ringkasan
+
+<KartuRumus judul="Kartu ringkasan: kuantor">
+- Semua ↔ beberapa ... tidak.
+- Beberapa ↔ semua ... tidak (= tidak ada).
+- "Beberapa" = minimal satu.
+- Predikat majemuk dinegasikan dengan De Morgan.
+</KartuRumus>

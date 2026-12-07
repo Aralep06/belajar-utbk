@@ -1,0 +1,86 @@
+---
+title: Ekuivalensi dan kontraposisi
+topic: ekuivalensi-kontraposisi
+kind: fundamental
+summary: Mengenali pernyataan yang artinya sama walau kalimatnya berbeda, terutama untuk implikasi.
+---
+
+## Konsep inti
+
+Dua pernyataan **ekuivalen** ($\equiv$) jika nilai kebenarannya selalu sama untuk setiap kemungkinan. Di soal, ekuivalen sering ditanyakan sebagai "pernyataan yang setara" atau "bermakna sama".
+
+Dari satu implikasi $p \Rightarrow q$, ada tiga "saudara":
+
+| Nama | Bentuk | Ekuivalen dengan $p \Rightarrow q$? |
+|---|---|---|
+| Konvers | $q \Rightarrow p$ | Tidak |
+| Invers | $\sim p \Rightarrow \sim q$ | Tidak |
+| Kontraposisi | $\sim q \Rightarrow \sim p$ | **Ya** |
+
+Selain kontraposisi, implikasi juga ekuivalen dengan disjungsi:
+
+$$p \Rightarrow q \;\equiv\; \sim q \Rightarrow \sim p \;\equiv\; \sim p \vee q$$
+
+Konvers dan invers saling ekuivalen (invers adalah kontraposisi dari konvers), tetapi keduanya **tidak** ekuivalen dengan implikasi awal.
+
+Ekuivalensi lain yang berguna:
+- $\sim(\sim p) \equiv p$
+- $\sim(p \wedge q) \equiv \sim p \vee \sim q$ dan $\sim(p \vee q) \equiv \sim p \wedge \sim q$ (De Morgan)
+- $p \Leftrightarrow q \equiv (p \Rightarrow q) \wedge (q \Rightarrow p)$
+
+## Contoh soal
+
+<Contoh judul="Contoh 1">
+Pernyataan yang setara dengan "Jika Dani rajin berlatih, ia masuk tim inti" adalah ....
+
+A. Jika Dani masuk tim inti, ia rajin berlatih.
+
+B. Jika Dani tidak rajin berlatih, ia tidak masuk tim inti.
+
+C. Dani tidak rajin berlatih atau ia masuk tim inti.
+
+D. Dani rajin berlatih dan tidak masuk tim inti.
+
+E. Dani rajin berlatih atau tidak masuk tim inti.
+
+<Pembahasan>
+1. $p$: Dani rajin berlatih, $q$: Dani masuk tim inti.
+2. Bentuk setara: kontraposisi $\sim q \Rightarrow \sim p$ atau disjungsi $\sim p \vee q$.
+3. Opsi C berbentuk $\sim p \vee q$.
+
+Jawaban: **C**. A konvers, B invers, D negasi, dan E setara dengan konvers.
+</Pembahasan>
+</Contoh>
+
+<Contoh judul="Contoh 2">
+Kontraposisi dari "Jika harga naik dan stok menipis, pembeli beralih ke toko lain" adalah ....
+
+<Pembahasan>
+1. Bentuknya $(p \wedge q) \Rightarrow r$.
+2. Kontraposisi: $\sim r \Rightarrow \sim(p \wedge q)$.
+3. De Morgan: $\sim(p \wedge q) \equiv \sim p \vee \sim q$.
+
+Jadi, "Jika pembeli tidak beralih ke toko lain, harga tidak naik **atau** stok tidak menipis".
+</Pembahasan>
+</Contoh>
+
+## Trik dan jebakan
+
+<Trik>
+- Kontraposisi = **tukar lalu negasikan keduanya**.
+- Untuk mengubah implikasi ke "atau": negasikan bagian depan, lalu sambung dengan "atau" ke bagian belakang ($\sim p \vee q$).
+</Trik>
+
+<Jebakan>
+- Invers ($\sim p \Rightarrow \sim q$) terdengar wajar sehari-hari, tetapi **tidak** setara. "Jika hujan, jalan basah" tidak berarti "jika tidak hujan, jalan kering"; jalan bisa basah karena disiram.
+- Saat bagian implikasi memuat "dan", "atau", atau kuantor, negasinya harus ikut aturan masing-masing. "Semua siswa hadir" dinegasikan menjadi "ada siswa yang tidak hadir".
+</Jebakan>
+
+## Ringkasan
+
+<KartuRumus judul="Kartu rumus: ekuivalensi">
+- $p \Rightarrow q \equiv \sim q \Rightarrow \sim p \equiv \sim p \vee q$
+- Konvers $q \Rightarrow p$ dan invers $\sim p \Rightarrow \sim q$: saling setara, tetapi **tidak** setara dengan $p \Rightarrow q$.
+- $\sim(p \wedge q) \equiv \sim p \vee \sim q$, $\sim(p \vee q) \equiv \sim p \wedge \sim q$
+- $p \Leftrightarrow q \equiv (p \Rightarrow q) \wedge (q \Rightarrow p)$
+</KartuRumus>

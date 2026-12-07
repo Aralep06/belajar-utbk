@@ -1,0 +1,384 @@
+[
+  {
+    "id": "pu-pola-analogi-001",
+    "subtest": "pu",
+    "topic": "pola-analogi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "DOKTER : STETOSKOP = FOTOGRAFER : ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "FOTO"
+      },
+      {
+        "key": "B",
+        "text": "STUDIO"
+      },
+      {
+        "key": "C",
+        "text": "KAMERA"
+      },
+      {
+        "key": "D",
+        "text": "MODEL"
+      },
+      {
+        "key": "E",
+        "text": "ALBUM"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Hubungannya **profesi : alat kerja utama**. Dokter memakai stetoskop, fotografer memakai kamera.",
+    "whyWrong": {
+      "A": "Foto adalah hasil kerja, bukan alat.",
+      "B": "Studio adalah tempat kerja.",
+      "D": "Model adalah objek yang difoto.",
+      "E": "Album adalah tempat menyimpan hasil."
+    }
+  },
+  {
+    "id": "pu-pola-analogi-002",
+    "subtest": "pu",
+    "topic": "pola-analogi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Huruf berikutnya dari pola A, C, E, G, ... adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "H"
+      },
+      {
+        "key": "B",
+        "text": "I"
+      },
+      {
+        "key": "C",
+        "text": "J"
+      },
+      {
+        "key": "D",
+        "text": "K"
+      },
+      {
+        "key": "E",
+        "text": "L"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Urutan huruf: A(1), C(3), E(5), G(7). Selalu loncat satu huruf (+2). Berikutnya urutan 9, yaitu **I**.",
+    "whyWrong": {
+      "A": "H urutan ke-8 (+1).",
+      "C": "J urutan ke-10 (+3).",
+      "D": "K urutan ke-11.",
+      "E": "L urutan ke-12."
+    }
+  },
+  {
+    "id": "pu-pola-analogi-003",
+    "subtest": "pu",
+    "topic": "pola-analogi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "AIR : HAUS = .... : ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Makanan : lapar"
+      },
+      {
+        "key": "B",
+        "text": "Obat : dokter"
+      },
+      {
+        "key": "C",
+        "text": "Tidur : kasur"
+      },
+      {
+        "key": "D",
+        "text": "Lampu : listrik"
+      },
+      {
+        "key": "E",
+        "text": "Baju : lemari"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Hubungannya **sesuatu : kebutuhan yang dipenuhinya**. Air menghilangkan haus; makanan menghilangkan lapar.",
+    "whyWrong": {
+      "B": "Hubungan benda : pemberinya.",
+      "C": "Hubungan kegiatan : tempat.",
+      "D": "Hubungan benda : sumber energinya.",
+      "E": "Hubungan benda : tempat penyimpanannya."
+    }
+  },
+  {
+    "id": "pu-pola-analogi-004",
+    "subtest": "pu",
+    "topic": "pola-analogi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Huruf berikutnya dari pola B, E, I, N, ... adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "R"
+      },
+      {
+        "key": "B",
+        "text": "S"
+      },
+      {
+        "key": "C",
+        "text": "T"
+      },
+      {
+        "key": "D",
+        "text": "U"
+      },
+      {
+        "key": "E",
+        "text": "V"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Ubah ke urutan abjad: B = 2, E = 5, I = 9, N = 14.\n2. Selisihnya +3, +4, +5. Berikutnya +6.\n3. $14 + 6 = 20$, yaitu **T**.",
+    "whyWrong": {
+      "A": "R = 18 (+4).",
+      "B": "S = 19 (+5); selisih berikutnya seharusnya +6.",
+      "D": "U = 21 (+7).",
+      "E": "V = 22 (+8)."
+    }
+  },
+  {
+    "id": "pu-pola-analogi-005",
+    "subtest": "pu",
+    "topic": "pola-analogi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Pasangan berikutnya dari pola AZ, BY, CX, DW, ... adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "EU"
+      },
+      {
+        "key": "B",
+        "text": "EV"
+      },
+      {
+        "key": "C",
+        "text": "FV"
+      },
+      {
+        "key": "D",
+        "text": "EW"
+      },
+      {
+        "key": "E",
+        "text": "FU"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Huruf pertama maju: A, B, C, D, **E**.\n2. Huruf kedua mundur dari Z: Z, Y, X, W, **V**.\n3. Jadi, **EV**. (Setiap pasangan juga selalu berjumlah 27 dalam urutan abjad: $5 + 22 = 27$.)",
+    "whyWrong": {
+      "A": "U terlalu jauh mundur.",
+      "C": "F terlalu jauh maju.",
+      "D": "W sudah dipakai pada DW.",
+      "E": "Keduanya terlalu jauh."
+    }
+  },
+  {
+    "id": "pu-pola-analogi-006",
+    "subtest": "pu",
+    "topic": "pola-analogi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "KAYU : MEJA = .... : ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Benang : kain"
+      },
+      {
+        "key": "B",
+        "text": "Pisau : roti"
+      },
+      {
+        "key": "C",
+        "text": "Sepatu : kaki"
+      },
+      {
+        "key": "D",
+        "text": "Guru : murid"
+      },
+      {
+        "key": "E",
+        "text": "Ban : mobil"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Hubungannya **bahan : barang jadi**. Meja dibuat dari kayu; kain dibuat dari benang.",
+    "whyWrong": {
+      "B": "Hubungan alat : benda yang dipotong.",
+      "C": "Hubungan benda : bagian tubuh yang memakainya.",
+      "D": "Hubungan antarperan orang.",
+      "E": "Hubungan bagian : keseluruhan."
+    }
+  },
+  {
+    "id": "pu-pola-analogi-007",
+    "subtest": "pu",
+    "topic": "pola-analogi",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Pilih semua pasangan yang hubungannya sama dengan TERMOMETER : SUHU.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Barometer : tekanan udara"
+      },
+      {
+        "key": "B",
+        "text": "Penggaris : panjang"
+      },
+      {
+        "key": "C",
+        "text": "Mikroskop : bakteri"
+      },
+      {
+        "key": "D",
+        "text": "Timbangan : massa"
+      },
+      {
+        "key": "E",
+        "text": "Kompas : peta"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Hubungannya **alat ukur : besaran yang diukur**. Barometer mengukur tekanan udara, penggaris mengukur panjang, timbangan mengukur massa.",
+    "whyWrong": {
+      "C": "Mikroskop alat untuk melihat, dan bakteri adalah objek, bukan besaran.",
+      "E": "Kompas menunjukkan arah; peta bukan besaran."
+    }
+  },
+  {
+    "id": "pu-pola-analogi-008",
+    "subtest": "pu",
+    "topic": "pola-analogi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Suku berikutnya dari pola 2A, 4C, 8E, 16G, ... adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "18I"
+      },
+      {
+        "key": "B",
+        "text": "32H"
+      },
+      {
+        "key": "C",
+        "text": "32I"
+      },
+      {
+        "key": "D",
+        "text": "24I"
+      },
+      {
+        "key": "E",
+        "text": "32J"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Angka dikali 2: 2, 4, 8, 16, **32**.\n2. Huruf loncat satu: A, C, E, G, **I**.\n3. Jadi, **32I**.",
+    "whyWrong": {
+      "A": "Angka seharusnya dikali 2, bukan ditambah 2.",
+      "B": "Huruf seharusnya loncat satu (G → I).",
+      "D": "Angka seharusnya dikali 2.",
+      "E": "J loncat dua huruf."
+    }
+  },
+  {
+    "id": "pu-pola-analogi-009",
+    "subtest": "pu",
+    "topic": "pola-analogi",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Huruf berikutnya dari pola C, F, E, H, G, J, ... adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "H"
+      },
+      {
+        "key": "B",
+        "text": "I"
+      },
+      {
+        "key": "C",
+        "text": "K"
+      },
+      {
+        "key": "D",
+        "text": "L"
+      },
+      {
+        "key": "E",
+        "text": "M"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Urutan abjad: 3, 6, 5, 8, 7, 10.\n2. Polanya bergantian: +3, −1, +3, −1, +3, lalu **−1**.\n3. $10 - 1 = 9$, yaitu **I**.",
+    "whyWrong": {
+      "A": "H = 8 (−2).",
+      "C": "K = 11 (+1).",
+      "D": "L = 12; pola +3 baru berlaku setelah −1.",
+      "E": "M = 13 (+3); urutan pola terbalik."
+    }
+  },
+  {
+    "id": "pu-pola-analogi-010",
+    "subtest": "pu",
+    "topic": "pola-analogi",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Dalam suatu kode, kata KUDA ditulis LTEZ. Dengan aturan yang sama, kata SAPI ditulis ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "TBQJ"
+      },
+      {
+        "key": "B",
+        "text": "TZQH"
+      },
+      {
+        "key": "C",
+        "text": "RBOJ"
+      },
+      {
+        "key": "D",
+        "text": "TZQJ"
+      },
+      {
+        "key": "E",
+        "text": "RZQH"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Bandingkan per huruf: K→L (+1), U→T (−1), D→E (+1), A→Z (−1, berputar ke akhir abjad).\n2. Aturan: huruf ke-1 dan ke-3 maju satu, huruf ke-2 dan ke-4 mundur satu.\n3. SAPI: S→T, A→Z, P→Q, I→H. Hasilnya **TZQH**.",
+    "whyWrong": {
+      "A": "Semua huruf dimajukan satu; pola bergantian diabaikan.",
+      "C": "Arah maju-mundur terbalik.",
+      "D": "Huruf keempat seharusnya mundur (I→H).",
+      "E": "Huruf pertama seharusnya maju (S→T)."
+    }
+  }
+]

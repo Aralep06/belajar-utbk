@@ -1,0 +1,94 @@
+---
+title: Diagram Venn untuk menguji silogisme
+topic: diagram-venn-silogisme
+kind: fundamental
+summary: Gambar premis sebagai lingkaran, lalu uji apakah simpulan selalu berlaku di setiap kemungkinan gambar.
+---
+
+## Konsep inti
+
+Pernyataan berkuantor bisa digambar sebagai lingkaran. Setiap lingkaran mewakili satu kelompok.
+
+| Pernyataan | Gambar |
+|---|---|
+| Semua $A$ adalah $B$ | Lingkaran $A$ berada **di dalam** lingkaran $B$ |
+| Tidak ada $A$ yang $B$ | Lingkaran $A$ dan $B$ **terpisah** |
+| Beberapa $A$ adalah $B$ | Lingkaran $A$ dan $B$ **beririsan**, dan irisannya pasti berisi |
+| Beberapa $A$ bukan $B$ | Ada bagian $A$ yang **di luar** $B$ |
+
+**Cara menguji simpulan:**
+
+1. Gambar semua premis.
+2. Cari gambar lain yang tetap memenuhi semua premis. Misalnya, lingkaran yang "boleh" beririsan bisa digeser.
+3. Simpulan **pasti benar** hanya jika berlaku di **semua** gambar yang mungkin. Kalau ada satu gambar yang membuatnya salah, simpulan itu tidak pasti.
+
+Contoh pola yang sah:
+- Semua $A$ adalah $B$, semua $B$ adalah $C$ → semua $A$ adalah $C$.
+- Semua $A$ adalah $B$, tidak ada $B$ yang $C$ → tidak ada $A$ yang $C$.
+- Beberapa $A$ adalah $B$, semua $B$ adalah $C$ → beberapa $A$ adalah $C$.
+
+Contoh pola yang **tidak** sah:
+- Semua $A$ adalah $B$, beberapa $B$ adalah $C$ → beberapa $A$ adalah $C$. (Bagian $B$ yang beririsan dengan $C$ bisa saja di luar $A$.)
+
+## Contoh soal
+
+<Contoh judul="Contoh 1">
+Semua anggota paduan suara adalah siswa kelas XI. Beberapa siswa kelas XI ikut lomba debat.
+
+Simpulan yang tepat adalah ....
+
+A. Beberapa anggota paduan suara ikut lomba debat.
+
+B. Semua peserta lomba debat adalah anggota paduan suara.
+
+C. Tidak ada anggota paduan suara yang ikut lomba debat.
+
+D. Belum dapat dipastikan apakah ada anggota paduan suara yang ikut lomba debat.
+
+E. Semua siswa kelas XI adalah anggota paduan suara.
+
+<Pembahasan>
+1. Lingkaran "paduan suara" ada di dalam "kelas XI".
+2. Lingkaran "lomba debat" beririsan dengan "kelas XI", tetapi irisan itu bisa jatuh di dalam atau di luar lingkaran paduan suara.
+3. Karena ada gambar yang membuat A benar dan ada gambar yang membuat C benar, keduanya tidak pasti.
+
+Jawaban: **D**.
+</Pembahasan>
+</Contoh>
+
+<Contoh judul="Contoh 2">
+Tidak ada kendaraan listrik yang memakai bensin. Semua bus kota baru di Kota Arga adalah kendaraan listrik.
+
+Simpulan yang tepat adalah ....
+
+<Pembahasan>
+1. Lingkaran "kendaraan listrik" terpisah dari "memakai bensin".
+2. Lingkaran "bus kota baru" ada di dalam "kendaraan listrik".
+3. Jadi, "bus kota baru" juga terpisah dari "memakai bensin".
+
+Simpulan: **Tidak ada bus kota baru di Kota Arga yang memakai bensin.**
+</Pembahasan>
+</Contoh>
+
+## Trik dan jebakan
+
+<Trik>
+- Pada pola "Semua $A$ adalah $B$ + sesuatu tentang $B$", simpulan tentang $A$ hanya sah jika pernyataan tentang $B$ berlaku untuk **semua** $B$ (atau tidak ada $B$).
+- "Beberapa" berlaku dua arah: "beberapa $A$ adalah $B$" sama dengan "beberapa $B$ adalah $A$". "Semua" tidak bisa dibalik.
+</Trik>
+
+<Jebakan>
+- Simpulan yang "masuk akal" di dunia nyata belum tentu pasti dari premis. Nilai simpulan hanya dari premis.
+- Jangan membalik "semua": "semua dokter lulusan PT" tidak berarti "semua lulusan PT dokter".
+- Simpulan "mungkin benar" bukan simpulan yang pasti.
+</Jebakan>
+
+## Ringkasan
+
+<KartuRumus judul="Kartu ringkasan: menguji silogisme">
+- Semua $A$ adalah $B$: $A$ di dalam $B$.
+- Tidak ada $A$ yang $B$: terpisah.
+- Beberapa $A$ adalah $B$: beririsan.
+- Pasti benar = benar di **setiap** gambar yang memenuhi premis.
+- Sah: semua–semua, semua–tidak ada, beberapa–semua (dengan urutan yang tepat).
+</KartuRumus>

@@ -1,0 +1,373 @@
+[
+  {
+    "id": "pu-kuantor-001",
+    "subtest": "pu",
+    "topic": "kuantor",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Semua siswa kelas 12 mengikuti UTBK\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua siswa kelas 12 tidak mengikuti UTBK."
+      },
+      {
+        "key": "B",
+        "text": "Tidak ada siswa kelas 12 yang mengikuti UTBK."
+      },
+      {
+        "key": "C",
+        "text": "Beberapa siswa kelas 12 tidak mengikuti UTBK."
+      },
+      {
+        "key": "D",
+        "text": "Beberapa siswa kelas 12 mengikuti UTBK."
+      },
+      {
+        "key": "E",
+        "text": "Semua siswa yang mengikuti UTBK adalah siswa kelas 12."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Negasi \"semua $P$ adalah $Q$\" adalah \"**beberapa** $P$ **tidak** $Q$\".\n2. Cukup satu siswa yang tidak ikut untuk membuat pernyataan awal salah.",
+    "whyWrong": {
+      "A": "Terlalu kuat: pernyataan awal bisa salah walau sebagian besar siswa ikut.",
+      "B": "Sama dengan opsi A, terlalu kuat.",
+      "D": "Bisa benar bersamaan dengan pernyataan awal.",
+      "E": "Membalik subjek dan predikat; bukan negasi."
+    }
+  },
+  {
+    "id": "pu-kuantor-002",
+    "subtest": "pu",
+    "topic": "kuantor",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Beberapa pedagang di pasar itu menerima pembayaran QRIS\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Beberapa pedagang di pasar itu tidak menerima QRIS."
+      },
+      {
+        "key": "B",
+        "text": "Semua pedagang di pasar itu menerima QRIS."
+      },
+      {
+        "key": "C",
+        "text": "Semua pedagang di pasar itu tidak menerima QRIS."
+      },
+      {
+        "key": "D",
+        "text": "Tidak semua pedagang di pasar itu menerima QRIS."
+      },
+      {
+        "key": "E",
+        "text": "Ada pedagang di pasar itu yang menerima QRIS."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Negasi \"beberapa $P$ adalah $Q$\" adalah \"**semua** $P$ **tidak** $Q$\" (sama dengan \"tidak ada $P$ yang $Q$\").",
+    "whyWrong": {
+      "A": "Bisa benar bersamaan dengan pernyataan awal.",
+      "B": "Justru memperkuat pernyataan awal.",
+      "D": "Bisa benar bersamaan dengan pernyataan awal.",
+      "E": "Sama artinya dengan pernyataan awal."
+    }
+  },
+  {
+    "id": "pu-kuantor-003",
+    "subtest": "pu",
+    "topic": "kuantor",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Tidak ada peserta yang terlambat\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua peserta terlambat."
+      },
+      {
+        "key": "B",
+        "text": "Beberapa peserta terlambat."
+      },
+      {
+        "key": "C",
+        "text": "Semua peserta tidak terlambat."
+      },
+      {
+        "key": "D",
+        "text": "Beberapa peserta tidak terlambat."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada peserta yang tepat waktu."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. \"Tidak ada peserta yang terlambat\" sama dengan \"semua peserta tidak terlambat\".\n2. Negasinya: \"**beberapa** (ada) peserta terlambat\".",
+    "whyWrong": {
+      "A": "Terlalu kuat; cukup satu peserta terlambat untuk menyangkal.",
+      "C": "Sama artinya dengan pernyataan awal.",
+      "D": "Bisa benar bersamaan dengan pernyataan awal.",
+      "E": "Sama dengan \"semua peserta terlambat\"; terlalu kuat."
+    }
+  },
+  {
+    "id": "pu-kuantor-004",
+    "subtest": "pu",
+    "topic": "kuantor",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Setiap bilangan genap habis dibagi 4\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Setiap bilangan genap tidak habis dibagi 4."
+      },
+      {
+        "key": "B",
+        "text": "Ada bilangan genap yang tidak habis dibagi 4."
+      },
+      {
+        "key": "C",
+        "text": "Ada bilangan ganjil yang habis dibagi 4."
+      },
+      {
+        "key": "D",
+        "text": "Setiap bilangan yang habis dibagi 4 adalah bilangan genap."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada bilangan genap yang habis dibagi 4."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. \"Setiap\" sama dengan \"semua\". Negasinya: \"**ada** bilangan genap yang **tidak** habis dibagi 4\".\n2. Contohnya 6. Jadi, pernyataan awal sebenarnya salah dan negasinya benar.",
+    "whyWrong": {
+      "A": "Terlalu kuat dan juga salah, karena 8 habis dibagi 4.",
+      "C": "Membicarakan bilangan ganjil; bukan negasi.",
+      "D": "Membalik subjek dan predikat.",
+      "E": "Sama dengan opsi A."
+    }
+  },
+  {
+    "id": "pu-kuantor-005",
+    "subtest": "pu",
+    "topic": "kuantor",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Diketahui pernyataan \"Semua kucing di rumah Nadia berwarna putih\" bernilai **salah**. Tentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "Pasti ada kucing di rumah Nadia yang tidak berwarna putih.",
+        "correct": true
+      },
+      {
+        "text": "Pasti tidak ada kucing putih di rumah Nadia.",
+        "correct": false
+      },
+      {
+        "text": "Pernyataan \"Beberapa kucing di rumah Nadia tidak berwarna putih\" bernilai benar.",
+        "correct": true
+      },
+      {
+        "text": "Pernyataan \"Semua kucing di rumah Nadia tidak berwarna putih\" pasti benar.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Pernyataan \"semua ... putih\" salah, maka negasinya benar: \"beberapa kucing tidak berwarna putih\". Pernyataan 1 dan 3 benar.\n2. Kita tidak tahu apakah ada kucing putih atau tidak; bisa saja sebagian putih dan sebagian lagi tidak. Pernyataan 2 dan 4 tidak pasti, jadi salah."
+  },
+  {
+    "id": "pu-kuantor-006",
+    "subtest": "pu",
+    "topic": "kuantor",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Semua peserta lomba membawa laptop dan proposal\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua peserta lomba tidak membawa laptop dan proposal."
+      },
+      {
+        "key": "B",
+        "text": "Beberapa peserta lomba tidak membawa laptop dan tidak membawa proposal."
+      },
+      {
+        "key": "C",
+        "text": "Beberapa peserta lomba tidak membawa laptop atau tidak membawa proposal."
+      },
+      {
+        "key": "D",
+        "text": "Semua peserta lomba tidak membawa laptop atau tidak membawa proposal."
+      },
+      {
+        "key": "E",
+        "text": "Beberapa peserta lomba membawa laptop atau proposal."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Negasi \"semua\" menjadi \"beberapa ... tidak\".\n2. Bagian \"membawa laptop dan proposal\" dinegasikan dengan De Morgan: \"tidak membawa laptop **atau** tidak membawa proposal\".",
+    "whyWrong": {
+      "A": "Kuantor \"semua\" tidak boleh dipertahankan.",
+      "B": "Negasi \"dan\" seharusnya \"atau\".",
+      "D": "Kuantor \"semua\" seharusnya berubah menjadi \"beberapa\".",
+      "E": "Tidak ada kata \"tidak\"; ini tidak menyangkal pernyataan awal."
+    }
+  },
+  {
+    "id": "pu-kuantor-007",
+    "subtest": "pu",
+    "topic": "kuantor",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Pernyataan yang ekuivalen dengan \"Tidak ada atlet yang merokok\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Beberapa atlet tidak merokok."
+      },
+      {
+        "key": "B",
+        "text": "Semua atlet tidak merokok."
+      },
+      {
+        "key": "C",
+        "text": "Semua orang yang tidak merokok adalah atlet."
+      },
+      {
+        "key": "D",
+        "text": "Beberapa atlet merokok."
+      },
+      {
+        "key": "E",
+        "text": "Tidak semua atlet merokok."
+      }
+    ],
+    "answer": "B",
+    "explanation": "\"Tidak ada $P$ yang $Q$\" berarti setiap $P$ bukan $Q$, yaitu \"semua atlet tidak merokok\".",
+    "whyWrong": {
+      "A": "Lebih lemah: masih memungkinkan ada atlet yang merokok.",
+      "C": "Membalik arah hubungan.",
+      "D": "Ini negasi pernyataan awal.",
+      "E": "Sama dengan opsi A; masih memungkinkan ada atlet yang merokok."
+    }
+  },
+  {
+    "id": "pu-kuantor-008",
+    "subtest": "pu",
+    "topic": "kuantor",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Manakah pernyataan yang merupakan negasi dari \"Beberapa siswa menyukai matematika\"? Pilih semua yang tepat.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak ada siswa yang menyukai matematika."
+      },
+      {
+        "key": "B",
+        "text": "Semua siswa tidak menyukai matematika."
+      },
+      {
+        "key": "C",
+        "text": "Beberapa siswa tidak menyukai matematika."
+      },
+      {
+        "key": "D",
+        "text": "Tidak semua siswa menyukai matematika."
+      },
+      {
+        "key": "E",
+        "text": "Setiap siswa tidak menyukai matematika."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "E"
+    ],
+    "explanation": "Negasi \"beberapa $P$ adalah $Q$\" adalah \"semua $P$ tidak $Q$\". Bentuk lain yang sama artinya: \"tidak ada $P$ yang $Q$\" dan \"setiap $P$ tidak $Q$\".",
+    "whyWrong": {
+      "C": "Bisa benar bersamaan dengan pernyataan awal (sebagian suka, sebagian tidak).",
+      "D": "Sama dengan opsi C; bisa benar bersamaan dengan pernyataan awal."
+    }
+  },
+  {
+    "id": "pu-kuantor-009",
+    "subtest": "pu",
+    "topic": "kuantor",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Setiap peserta yang lulus tes tulis mengikuti wawancara\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Setiap peserta yang tidak lulus tes tulis tidak mengikuti wawancara."
+      },
+      {
+        "key": "B",
+        "text": "Ada peserta yang tidak lulus tes tulis, tetapi mengikuti wawancara."
+      },
+      {
+        "key": "C",
+        "text": "Semua peserta yang lulus tes tulis tidak mengikuti wawancara."
+      },
+      {
+        "key": "D",
+        "text": "Ada peserta yang lulus tes tulis, tetapi tidak mengikuti wawancara."
+      },
+      {
+        "key": "E",
+        "text": "Ada peserta yang mengikuti wawancara, tetapi tidak lulus tes tulis."
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Pernyataan awal: untuk semua peserta, jika lulus tes tulis maka ikut wawancara.\n2. Negasinya: ada peserta yang membuat implikasi itu salah, yaitu **lulus** tes tulis **tetapi tidak** ikut wawancara.",
+    "whyWrong": {
+      "A": "Ini invers yang dikuantorkan, bukan negasi.",
+      "B": "Peserta seperti ini tidak melanggar pernyataan awal.",
+      "C": "Terlalu kuat; cukup satu peserta yang melanggar.",
+      "E": "Sama dengan opsi B; tidak melanggar pernyataan awal."
+    }
+  },
+  {
+    "id": "pu-kuantor-010",
+    "subtest": "pu",
+    "topic": "kuantor",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Jika semua anggota hadir, rapat dimulai tepat waktu\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Beberapa anggota tidak hadir dan rapat tidak dimulai tepat waktu."
+      },
+      {
+        "key": "B",
+        "text": "Semua anggota hadir dan rapat tidak dimulai tepat waktu."
+      },
+      {
+        "key": "C",
+        "text": "Jika beberapa anggota tidak hadir, rapat tidak dimulai tepat waktu."
+      },
+      {
+        "key": "D",
+        "text": "Semua anggota tidak hadir atau rapat dimulai tepat waktu."
+      },
+      {
+        "key": "E",
+        "text": "Beberapa anggota tidak hadir atau rapat dimulai tepat waktu."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Bentuknya $p \\Rightarrow q$ dengan $p$: semua anggota hadir.\n2. $\\sim(p \\Rightarrow q) \\equiv p \\wedge \\sim q$. Bagian $p$ **tidak** dinegasikan.\n3. Jadi, \"Semua anggota hadir **dan** rapat tidak dimulai tepat waktu\".",
+    "whyWrong": {
+      "A": "Bagian $p$ ikut dinegasikan, padahal pada negasi implikasi $p$ tetap.",
+      "C": "Ini invers.",
+      "D": "Bukan bentuk negasi implikasi.",
+      "E": "Ini $\\sim p \\vee q$, yang ekuivalen dengan pernyataan awal."
+    }
+  }
+]

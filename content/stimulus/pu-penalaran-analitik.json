@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pu-analitik-antrean",
+    "subtest": "pu",
+    "title": "Antrean di loket pendaftaran",
+    "body": "Enam siswa, yaitu Ayu, Bima, Citra, Dodi, Eka, dan Fikri, mengantre di loket pendaftaran. Posisi 1 adalah paling depan dan posisi 6 paling belakang. Ketentuannya sebagai berikut.\n\n1. Citra berada tepat di belakang Ayu.\n2. Dodi berada di posisi paling depan atau paling belakang.\n3. Bima berada di depan Eka (tidak harus berdekatan).\n4. Fikri berada di posisi 3.\n5. Eka tidak berada di posisi paling belakang."
+  },
+  {
+    "id": "pu-analitik-presentasi",
+    "subtest": "pu",
+    "title": "Jadwal presentasi kelompok",
+    "body": "Lima kelompok, yaitu P, Q, R, S, dan T, mendapat jadwal presentasi pada hari Senin sampai Jumat. Setiap hari hanya ada satu kelompok. Ketentuannya sebagai berikut.\n\n1. Kelompok R presentasi pada hari Rabu.\n2. Kelompok P presentasi sebelum kelompok Q.\n3. Kelompok S tidak presentasi pada hari Senin maupun Jumat.\n4. Kelompok T presentasi tepat sehari setelah kelompok P."
+  },
+  {
+    "id": "pu-analitik-rusun",
+    "subtest": "pu",
+    "title": "Penghuni rumah susun",
+    "body": "Gita, Hana, Iwan, Joko, dan Kiki tinggal di sebuah rumah susun lima lantai. Setiap orang tinggal di lantai yang berbeda, dan lantai 1 adalah lantai paling bawah. Ketentuannya sebagai berikut.\n\n1. Hana tinggal di lantai yang lebih tinggi daripada Gita.\n2. Iwan tinggal tepat satu lantai di bawah Joko.\n3. Kiki tidak tinggal di lantai 1 maupun lantai 5.\n4. Gita tidak tinggal di lantai 1."
+  }
+]

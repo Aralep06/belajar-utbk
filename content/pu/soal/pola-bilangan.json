@@ -1,0 +1,298 @@
+[
+  {
+    "id": "pu-pola-bilangan-001",
+    "subtest": "pu",
+    "topic": "pola-bilangan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Suku berikutnya dari barisan 3, 7, 11, 15, ... adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "17"
+      },
+      {
+        "key": "B",
+        "text": "18"
+      },
+      {
+        "key": "C",
+        "text": "19"
+      },
+      {
+        "key": "D",
+        "text": "20"
+      },
+      {
+        "key": "E",
+        "text": "21"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Selisih tetap +4: $15 + 4 = 19$.",
+    "whyWrong": {
+      "A": "+2, bukan +4.",
+      "B": "+3, bukan +4.",
+      "D": "+5, bukan +4.",
+      "E": "+6, bukan +4."
+    }
+  },
+  {
+    "id": "pu-pola-bilangan-002",
+    "subtest": "pu",
+    "topic": "pola-bilangan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Suku berikutnya dari barisan 2, 6, 18, 54, ... adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "72"
+      },
+      {
+        "key": "B",
+        "text": "108"
+      },
+      {
+        "key": "C",
+        "text": "148"
+      },
+      {
+        "key": "D",
+        "text": "162"
+      },
+      {
+        "key": "E",
+        "text": "216"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Setiap suku dikali 3: $54 \\times 3 = 162$.",
+    "whyWrong": {
+      "A": "Menambah 18; polanya perkalian.",
+      "B": "Dikali 2, bukan 3.",
+      "C": "Tidak sesuai pola.",
+      "E": "Dikali 4, bukan 3."
+    }
+  },
+  {
+    "id": "pu-pola-bilangan-003",
+    "subtest": "pu",
+    "topic": "pola-bilangan",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Perhatikan barisan 1, 4, 9, 16, 25, .... Berapakah suku ke-8?",
+    "answer": 64,
+    "explanation": "Barisan bilangan kuadrat: suku ke-$n$ adalah $n^2$. Suku ke-8 = $8^2 = 64$."
+  },
+  {
+    "id": "pu-pola-bilangan-004",
+    "subtest": "pu",
+    "topic": "pola-bilangan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Suku berikutnya dari barisan 2, 5, 10, 17, 26, ... adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "35"
+      },
+      {
+        "key": "B",
+        "text": "36"
+      },
+      {
+        "key": "C",
+        "text": "37"
+      },
+      {
+        "key": "D",
+        "text": "38"
+      },
+      {
+        "key": "E",
+        "text": "39"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Selisih: 3, 5, 7, 9, lalu 11.\n2. $26 + 11 = 37$. (Rumus suku ke-$n$: $n^2 + 1$, dan $6^2 + 1 = 37$.)",
+    "whyWrong": {
+      "A": "Selisih 9 diulang.",
+      "B": "Ini $6^2$; lupa +1.",
+      "D": "Selisih 12 tidak sesuai pola ganjil.",
+      "E": "Selisih 13 tidak sesuai pola."
+    }
+  },
+  {
+    "id": "pu-pola-bilangan-005",
+    "subtest": "pu",
+    "topic": "pola-bilangan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Suku berikutnya dari barisan 1, 1, 2, 3, 5, 8, ... adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "11"
+      },
+      {
+        "key": "B",
+        "text": "12"
+      },
+      {
+        "key": "C",
+        "text": "13"
+      },
+      {
+        "key": "D",
+        "text": "14"
+      },
+      {
+        "key": "E",
+        "text": "16"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Setiap suku adalah jumlah dua suku sebelumnya: $5 + 8 = 13$.",
+    "whyWrong": {
+      "A": "Menambah 3.",
+      "B": "Tidak sesuai pola.",
+      "D": "Tidak sesuai pola.",
+      "E": "Mengalikan 8 dengan 2."
+    }
+  },
+  {
+    "id": "pu-pola-bilangan-006",
+    "subtest": "pu",
+    "topic": "pola-bilangan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Suku berikutnya dari barisan 4, 9, 7, 12, 10, 15, ... adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "11"
+      },
+      {
+        "key": "B",
+        "text": "13"
+      },
+      {
+        "key": "C",
+        "text": "17"
+      },
+      {
+        "key": "D",
+        "text": "18"
+      },
+      {
+        "key": "E",
+        "text": "20"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Polanya bergantian +5, −2: 4 → 9 → 7 → 12 → 10 → 15 → **13**.",
+    "whyWrong": {
+      "A": "Dikurangi 4.",
+      "C": "Ditambah 2.",
+      "D": "Ditambah 3.",
+      "E": "Ditambah 5; seharusnya giliran −2."
+    }
+  },
+  {
+    "id": "pu-pola-bilangan-007",
+    "subtest": "pu",
+    "topic": "pola-bilangan",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Perhatikan barisan 5, 8, 14, 26, 50, .... Berapakah suku berikutnya?",
+    "answer": 98,
+    "explanation": "1. Selisih: 3, 6, 12, 24 (dikali 2), jadi selisih berikutnya 48.\n2. $50 + 48 = 98$. (Atau: setiap suku = suku sebelumnya × 2 − 2.)"
+  },
+  {
+    "id": "pu-pola-bilangan-008",
+    "subtest": "pu",
+    "topic": "pola-bilangan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Suku berikutnya dari barisan 3, 4, 8, 17, 33, ... adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "49"
+      },
+      {
+        "key": "B",
+        "text": "50"
+      },
+      {
+        "key": "C",
+        "text": "56"
+      },
+      {
+        "key": "D",
+        "text": "58"
+      },
+      {
+        "key": "E",
+        "text": "66"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Selisih: 1, 4, 9, 16, yaitu bilangan kuadrat $1^2, 2^2, 3^2, 4^2$.\n2. Selisih berikutnya $5^2 = 25$, jadi $33 + 25 = 58$.",
+    "whyWrong": {
+      "A": "Selisih 16 diulang.",
+      "B": "Selisih 17 tidak sesuai pola.",
+      "C": "Selisih 23 tidak sesuai pola.",
+      "E": "Dikali 2; pola bukan perkalian."
+    }
+  },
+  {
+    "id": "pu-pola-bilangan-009",
+    "subtest": "pu",
+    "topic": "pola-bilangan",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Suku berikutnya dari barisan 2, 3, 6, 18, 108, ... adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "216"
+      },
+      {
+        "key": "B",
+        "text": "324"
+      },
+      {
+        "key": "C",
+        "text": "648"
+      },
+      {
+        "key": "D",
+        "text": "1.296"
+      },
+      {
+        "key": "E",
+        "text": "1.944"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Setiap suku adalah hasil kali dua suku sebelumnya: $2 \\times 3 = 6$, $3 \\times 6 = 18$, $6 \\times 18 = 108$, sehingga berikutnya $18 \\times 108 = 1.944$.",
+    "whyWrong": {
+      "A": "Dikali 2.",
+      "B": "Dikali 3.",
+      "C": "Dikali 6.",
+      "D": "Dikali 12."
+    }
+  },
+  {
+    "id": "pu-pola-bilangan-010",
+    "subtest": "pu",
+    "topic": "pola-bilangan",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Barisan 1, 3, 7, 13, 21, ... memiliki pola tetap. Berapakah suku ke-10?",
+    "answer": 91,
+    "explanation": "1. Selisih: 2, 4, 6, 8, ... (bertambah 2).\n2. Suku ke-$n$ = $1 + (2 + 4 + \\dots + 2(n-1)) = 1 + n(n-1)$.\n3. Suku ke-10 = $1 + 10 \\times 9 = 91$."
+  }
+]

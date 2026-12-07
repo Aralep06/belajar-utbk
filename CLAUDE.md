@@ -18,7 +18,8 @@ KaTeX untuk rumus, Vitest untuk tes. Tanpa backend, tanpa login; progres di loca
 |---|---|
 | `npm run dev` | server pengembangan di http://localhost:3000 |
 | `npm run build` | build produksi |
-| `npm run validate` | cek semua konten di `content/` (skema, ID unik, topik, stimulus, kunci, komposisi tryout) |
+| `npm run validate` | cek semua konten di `content/` (skema, ID unik, topik, stimulus, kunci, komposisi tryout), lalu `npm run verify` |
+| `npm run verify` | hitung ulang kunci soal hitungan dan penalaran analitik (`scripts/checks/<subtes>.ts`) |
 | `npm test` | tes Vitest |
 | `npm run typecheck` / `npm run lint` | cek tipe / ESLint |
 
@@ -132,7 +133,7 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - **Fase 0 (selesai):** proyek, git, CLAUDE.md, konfigurasi subtes, skema Zod, skrip validasi, tes dasar.
 - **Fase 1 (selesai):** layout, navigasi, dashboard, halaman subtes dan topik, komponen keempat tipe soal,
   MDX + KaTeX, penyimpanan progres, pengaturan.
-- **Fase 2:** konten lengkap PU (standar kualitas; tunggu review).
+- **Fase 2 (selesai, menunggu review):** konten lengkap PU (standar kualitas).
 - **Fase 3:** konten subtes lain, satu per satu: LBE → PK → PM → LBI → PBM → PPU.
 - **Fase 4:** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
 - **Fase 5:** dark mode, aksesibilitas, performa, PWA opsional, panduan deploy Vercel di README.
@@ -154,7 +155,21 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - Tema: `system`/`light`/`dark` di pengaturan; kelas `dark` di `<html>` dipasang skrip sebelum render.
 - Halaman Fase 4 (`/tryout`, `/rencana`, `/bank-kesalahan`, `/bookmark`, `/latihan/[id]`,
   `/subtes/[id]/diagnostik`) sementara berisi penanda "dibangun di Fase 4".
-- Contoh konten: `pu/fundamental/pernyataan-negasi` (5 soal). Di Fase 2 ditambah sampai minimal 10 soal.
+
+## Catatan Fase 2 (standar konten)
+
+- PU lengkap: 17 topik (5 fundamental, 12 topik UTBK), 170 soal, masing-masing 10 soal dengan sebaran
+  3 mudah / 5 sedang / 2 sulit. Subtes lain mengikuti standar yang sama.
+- `npm run verify` wajib lolos. Setiap soal PK, PM, PU kuantitatif, dan PU penalaran analitik harus punya
+  fungsi cek di `scripts/checks/<subtes>.ts` yang **menghitung ulang** jawaban (bukan menyalin kunci).
+  Penalaran analitik dicek dengan brute force semua permutasi dan harus menghasilkan jawaban tunggal.
+- `npm run validate` memberi peringatan jika topik yang punya materi/soal kurang dari 10 soal atau sebaran
+  kesulitan subtes meleset lebih dari 10 poin dari 30/50/20.
+- Soal ditulis langsung sebagai JSON. Setiap mcq/multi wajib punya `whyWrong` untuk semua opsi salah.
+- Soal berbasis teks/data bersama memakai stimulus di `content/stimulus/<subtes>-<topik>.json`.
+- Soal "menilai simpulan" memakai 4 opsi tetap: Pasti benar, Mungkin benar, Pasti salah, Tidak dapat
+  ditentukan karena informasi tidak tersedia (definisi ada di materinya).
+- Belum ada grafik SVG; data PU disajikan sebagai tabel Markdown. Komponen grafik SVG bisa ditambah nanti.
 
 ## Halaman (target)
 
