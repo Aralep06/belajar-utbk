@@ -8,6 +8,7 @@ import {
   type SubtestDef,
   type SubtestId,
 } from "@/config/subtests";
+import { MIN_EXAMPLES_PER_TOPIC, TOPIC_SECTIONS } from "@/config/topic-page";
 import {
   questionFileSchema,
   stimulusFileSchema,
@@ -43,6 +44,24 @@ function readJson(file: string, errors: string[]): unknown {
     errors.push(`${file}: JSON tidak valid (${(e as Error).message})`);
     return undefined;
   }
+}
+
+/** Halaman topik wajib memuat judul bagian berurutan dan minimal dua contoh soal. */
+export function checkTopicBody(file: string, body: string): string[] {
+  const errors: string[] = [];
+  const headings = [...body.matchAll(/^##\s+(.+?)\s*$/gm)].map((m) => m[1]);
+  const required = TOPIC_SECTIONS.filter((s) => s.inMdx).map((s) => s.title);
+  let pos = -1;
+  for (const title of required) {
+    const at = headings.indexOf(title);
+    if (at < 0) errors.push(`${file}: tidak ada judul "## ${title}"`);
+    else if (at < pos) errors.push(`${file}: judul "## ${title}" tidak sesuai urutan bagian`);
+    else pos = at;
+  }
+  const examples = (body.match(/<Contoh[\s>]/g) ?? []).length;
+  if (examples < MIN_EXAMPLES_PER_TOPIC)
+    errors.push(`${file}: baru ${examples} <Contoh>, minimal ${MIN_EXAMPLES_PER_TOPIC}`);
+  return errors;
 }
 
 /**
@@ -84,7 +103,9 @@ export function validateContent(
     for (const kind of TOPIC_KINDS) {
       for (const file of listFiles(path.join(root, st.id, kind), ".mdx")) {
         topicPages++;
-        const fm = topicFrontmatterSchema.safeParse(matter.read(file).data);
+        const parsedFile = matter(fs.readFileSync(file, "utf8"));
+        errors.push(...checkTopicBody(rel(file), parsedFile.content));
+        const fm = topicFrontmatterSchema.safeParse(parsedFile.data);
         if (!fm.success) {
           errors.push(...formatZod(rel(file), fm.error));
           continue;

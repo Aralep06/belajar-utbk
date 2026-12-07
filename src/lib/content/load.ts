@@ -1,0 +1,76 @@
+import "server-only";
+import fs from "node:fs";
+import path from "node:path";
+import { cache } from "react";
+import matter from "gray-matter";
+import { getSubtest, type SubtestId } from "@/config/subtests";
+import {
+  questionFileSchema,
+  stimulusFileSchema,
+  topicFrontmatterSchema,
+  type Question,
+  type Stimulus,
+  type TopicFrontmatter,
+} from "@/lib/schema";
+import type { QuestionRef } from "@/lib/progress/stats";
+
+const CONTENT = path.join(process.cwd(), "content");
+
+function jsonFiles(dir: string): string[] {
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith(".json"))
+    .sort()
+    .map((f) => path.join(dir, f));
+}
+
+/** Soal latihan satu subtes. Konten sudah dicek `npm run validate`, di sini tetap diparse supaya tipenya aman. */
+export const getQuestions = cache((subtest: SubtestId): Question[] => {
+  return jsonFiles(path.join(CONTENT, subtest, "soal")).flatMap((f) =>
+    questionFileSchema.parse(JSON.parse(fs.readFileSync(f, "utf8"))),
+  );
+});
+
+export function getTopicQuestions(subtest: SubtestId, topic: string): Question[] {
+  return getQuestions(subtest).filter((q) => q.topic === topic);
+}
+
+export const getStimuli = cache((): Map<string, Stimulus> => {
+  const map = new Map<string, Stimulus>();
+  for (const f of jsonFiles(path.join(CONTENT, "stimulus")))
+    for (const s of stimulusFileSchema.parse(JSON.parse(fs.readFileSync(f, "utf8")))) map.set(s.id, s);
+  return map;
+});
+
+/** Stimulus yang dipakai sekumpulan soal, sebagai objek biasa supaya bisa dikirim ke komponen klien. */
+export function stimuliFor(questions: Question[]): Record<string, Stimulus> {
+  const all = getStimuli();
+  const out: Record<string, Stimulus> = {};
+  for (const q of questions) if (q.stimulusId && all.has(q.stimulusId)) out[q.stimulusId] = all.get(q.stimulusId)!;
+  return out;
+}
+
+/** Indeks ringan seluruh soal latihan untuk menghitung progres di klien. */
+export const getQuestionIndex = cache((subtests: readonly SubtestId[]): QuestionRef[] =>
+  subtests.flatMap((s) => getQuestions(s).map(({ id, subtest, topic }) => ({ id, subtest, topic }))),
+);
+
+export interface TopicDoc {
+  frontmatter: TopicFrontmatter;
+  body: string;
+}
+
+/** File MDX untuk satu topik, dicari di folder sesuai jenis topiknya. */
+export const getTopicDoc = cache((subtest: SubtestId, slug: string): TopicDoc | null => {
+  const topic = getSubtest(subtest).topics.find((t) => t.slug === slug);
+  if (!topic) return null;
+  const file = path.join(CONTENT, subtest, topic.kind, `${slug}.mdx`);
+  if (!fs.existsSync(file)) return null;
+  const { data, content } = matter(fs.readFileSync(file, "utf8"));
+  return { frontmatter: topicFrontmatterSchema.parse(data), body: content };
+});
+
+export function hasTopicDoc(subtest: SubtestId, slug: string): boolean {
+  return getTopicDoc(subtest, slug) !== null;
+}

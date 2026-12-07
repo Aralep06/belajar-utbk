@@ -130,12 +130,31 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 ## Rencana fase
 
 - **Fase 0 (selesai):** proyek, git, CLAUDE.md, konfigurasi subtes, skema Zod, skrip validasi, tes dasar.
-- **Fase 1:** layout, navigasi, dashboard, halaman subtes dan topik, komponen keempat tipe soal,
+- **Fase 1 (selesai):** layout, navigasi, dashboard, halaman subtes dan topik, komponen keempat tipe soal,
   MDX + KaTeX, penyimpanan progres, pengaturan.
 - **Fase 2:** konten lengkap PU (standar kualitas; tunggu review).
 - **Fase 3:** konten subtes lain, satu per satu: LBE → PK → PM → LBI → PBM → PPU.
 - **Fase 4:** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
 - **Fase 5:** dark mode, aksesibilitas, performa, PWA opsional, panduan deploy Vercel di README.
+
+## Catatan Fase 1
+
+- MDX materi dirender di server (`next-mdx-remote/rsc` + remark-math + rehype-katex). Komponen MDX yang
+  tersedia: `<Contoh judul>`, `<Pembahasan>` (dilipat), `<Trik>`, `<Jebakan>`, `<Catatan>`, `<KartuRumus>`.
+- Halaman topik wajib berisi judul `## Konsep inti`, `## Contoh soal`, `## Trik dan jebakan`, `## Ringkasan`
+  berurutan dan minimal dua `<Contoh>`; urutannya ada di `src/config/topic-page.ts` dan dicek `npm run validate`.
+- Di MDX, daftar opsi A–E dipisah baris kosong (baris berturutan akan digabung jadi satu paragraf).
+- Teks soal (Markdown + LaTeX) dirender di klien dengan `react-markdown`. Bundel halaman topik ±130 kB; bisa
+  dioptimalkan di Fase 5 dengan pre-render Markdown di server.
+- Progres: `src/lib/progress/model.ts` (fungsi murni + skema Zod, dites), `store.ts` (localStorage dengan
+  try/catch, `useSyncExternalStore`), kunci `belajar-utbk:v1` di `keys.ts`. Setiap jawaban dicatat per ID soal
+  beserta mode (`topik`, `subtes`, `tryout`, `diagnostik`, `ulang`), jadi bank kesalahan dan bookmark di Fase 4
+  tinggal membaca data yang sudah ada.
+- Progres topik = (materi ditandai dibaca + soal yang pernah benar) / (1 + jumlah soal).
+- Tema: `system`/`light`/`dark` di pengaturan; kelas `dark` di `<html>` dipasang skrip sebelum render.
+- Halaman Fase 4 (`/tryout`, `/rencana`, `/bank-kesalahan`, `/bookmark`, `/latihan/[id]`,
+  `/subtes/[id]/diagnostik`) sementara berisi penanda "dibangun di Fase 4".
+- Contoh konten: `pu/fundamental/pernyataan-negasi` (5 soal). Di Fase 2 ditambah sampai minimal 10 soal.
 
 ## Halaman (target)
 

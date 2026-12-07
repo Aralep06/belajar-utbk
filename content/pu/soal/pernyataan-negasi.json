@@ -1,0 +1,95 @@
+[
+  {
+    "id": "pu-pernyataan-negasi-001",
+    "subtest": "pu",
+    "topic": "pernyataan-negasi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Harga tiket kereta itu kurang dari Rp150.000\" adalah ....",
+    "options": [
+      { "key": "A", "text": "Harga tiket kereta itu lebih dari Rp150.000." },
+      { "key": "B", "text": "Harga tiket kereta itu lebih dari atau sama dengan Rp150.000." },
+      { "key": "C", "text": "Harga tiket kereta itu kurang dari atau sama dengan Rp150.000." },
+      { "key": "D", "text": "Harga tiket kereta itu sama dengan Rp150.000." },
+      { "key": "E", "text": "Harga tiket kereta itu tidak lebih dari Rp150.000." }
+    ],
+    "answer": "B",
+    "explanation": "1. Negasinya: \"Harga tiket kereta itu **tidak** kurang dari Rp150.000\".\n2. \"Tidak kurang dari\" berarti lebih dari **atau** sama dengan. Jadi, harga $\\ge$ Rp150.000.\n3. Pasangan negasi perbandingan: $< \\leftrightarrow \\ge$.",
+    "whyWrong": {
+      "A": "Melupakan kemungkinan harga tepat Rp150.000.",
+      "C": "Kurang dari atau sama dengan masih memuat pernyataan awal (kurang dari), jadi bisa benar bersamaan dengannya.",
+      "D": "Hanya satu kemungkinan; harga di atas Rp150.000 juga membuat pernyataan awal salah.",
+      "E": "\"Tidak lebih dari\" berarti $\\le$ Rp150.000, yang masih memuat pernyataan awal."
+    }
+  },
+  {
+    "id": "pu-pernyataan-negasi-002",
+    "subtest": "pu",
+    "topic": "pernyataan-negasi",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Manakah dari kalimat berikut yang merupakan **pernyataan**? Pilih semua yang tepat.",
+    "options": [
+      { "key": "A", "text": "Danau Toba terletak di Provinsi Sumatra Utara." },
+      { "key": "B", "text": "Bilangan 51 adalah bilangan prima." },
+      { "key": "C", "text": "Kerjakan soal nomor 5 sekarang!" },
+      { "key": "D", "text": "$x - 4 = 10$" },
+      { "key": "E", "text": "Lagu itu paling enak didengar." }
+    ],
+    "answer": ["A", "B"],
+    "explanation": "1. A bernilai **benar**, jadi pernyataan.\n2. B bernilai **salah** karena $51 = 3 \\times 17$, bukan bilangan prima. Kalimat yang salah tetap pernyataan.\n3. C kalimat perintah, D kalimat terbuka, dan E bergantung selera. Ketiganya tidak punya nilai kebenaran yang pasti.",
+    "whyWrong": {
+      "C": "Kalimat perintah tidak bernilai benar atau salah.",
+      "D": "Kalimat terbuka: nilainya bergantung pada $x$ (benar hanya untuk $x = 14$).",
+      "E": "\"Paling enak\" bergantung selera pendengar, jadi tidak bisa dipastikan benar atau salah."
+    }
+  },
+  {
+    "id": "pu-pernyataan-negasi-003",
+    "subtest": "pu",
+    "topic": "pernyataan-negasi",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Diketahui pernyataan $p$: \"Bilangan 12 habis dibagi 5.\"\n\nTentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      { "text": "Nilai kebenaran $p$ adalah salah.", "correct": true },
+      { "text": "Negasi $p$ adalah \"Bilangan 12 tidak habis dibagi 5.\"", "correct": true },
+      { "text": "Negasi $p$ bernilai salah.", "correct": false },
+      { "text": "\"Bilangan 12 habis dibagi 4\" adalah negasi dari $p$.", "correct": false }
+    ],
+    "explanation": "1. $12 \\div 5 = 2$ sisa $2$, jadi $p$ **salah**. Pernyataan 1 benar.\n2. Negasi dibuat dengan menambahkan \"tidak\": \"Bilangan 12 tidak habis dibagi 5\". Pernyataan 2 benar.\n3. Negasi selalu bernilai kebalikan. Karena $p$ salah, $\\sim p$ **benar**. Pernyataan 3 salah.\n4. \"12 habis dibagi 4\" membicarakan hal lain (pembagi 4), bukan kebalikan dari $p$. Pernyataan 4 salah."
+  },
+  {
+    "id": "pu-pernyataan-negasi-004",
+    "subtest": "pu",
+    "topic": "pernyataan-negasi",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Perhatikan kalimat-kalimat berikut.\n\n1. $7 + 8 = 15$\n2. Semoga hari ini tidak hujan.\n3. Matahari terbit di sebelah barat.\n4. $y + 2 > 6$\n5. Apakah kamu sudah sarapan?\n6. Satu minggu terdiri atas tujuh hari.\n\nBerapa banyak kalimat di atas yang merupakan pernyataan?",
+    "answer": 3,
+    "explanation": "1. Kalimat 1 bernilai benar: pernyataan.\n2. Kalimat 2 kalimat harapan: bukan pernyataan.\n3. Kalimat 3 bernilai salah, tetapi tetap pernyataan.\n4. Kalimat 4 kalimat terbuka (bergantung pada $y$): bukan pernyataan.\n5. Kalimat 5 kalimat tanya: bukan pernyataan.\n6. Kalimat 6 bernilai benar: pernyataan.\n\nJadi, ada **3** pernyataan (kalimat 1, 3, dan 6)."
+  },
+  {
+    "id": "pu-pernyataan-negasi-005",
+    "subtest": "pu",
+    "topic": "pernyataan-negasi",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Negasi yang tepat dari pernyataan \"Ani lebih tinggi daripada Budi\" adalah ....",
+    "options": [
+      { "key": "A", "text": "Ani lebih pendek daripada Budi." },
+      { "key": "B", "text": "Budi lebih tinggi daripada Ani." },
+      { "key": "C", "text": "Ani tidak lebih tinggi daripada Budi." },
+      { "key": "D", "text": "Ani sama tinggi dengan Budi." },
+      { "key": "E", "text": "Tinggi Ani dan Budi tidak sama." }
+    ],
+    "answer": "C",
+    "explanation": "1. Tambahkan \"tidak\": \"Ani **tidak** lebih tinggi daripada Budi\".\n2. Kalimat ini mencakup dua kemungkinan: Ani lebih pendek **atau** sama tinggi dengan Budi. Dalam simbol, $t_A \\le t_B$.\n3. Cek: pernyataan awal ($t_A > t_B$) dan negasinya ($t_A \\le t_B$) tidak mungkin benar bersamaan dan tidak mungkin salah bersamaan.",
+    "whyWrong": {
+      "A": "Ini lawan kata, bukan negasi. Kemungkinan sama tinggi terlewat.",
+      "B": "Sama artinya dengan A ($t_B > t_A$); kemungkinan sama tinggi terlewat.",
+      "D": "Hanya satu kemungkinan; Ani lebih pendek juga membuat pernyataan awal salah.",
+      "E": "\"Tidak sama\" juga benar ketika Ani lebih tinggi, jadi bisa benar bersamaan dengan pernyataan awal."
+    }
+  }
+]

@@ -2,7 +2,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-import { validateContent } from "@/lib/content/validate";
+import { checkTopicBody, validateContent } from "@/lib/content/validate";
 import type { SubtestDef } from "@/config/subtests";
 
 // Konfigurasi mini supaya paket tryout di tes cukup kecil.
@@ -24,6 +24,8 @@ const MINI: SubtestDef[] = [
     topics: [{ slug: "main-idea", title: "Main idea", kind: "materi" }],
   },
 ];
+
+const BODY = "## Konsep inti\n\nx\n\n## Contoh soal\n\n<Contoh>a</Contoh>\n<Contoh judul=\"2\">b</Contoh>\n\n## Trik dan jebakan\n\n## Ringkasan\n";
 
 const q = (id: string, subtest: string, topic: string, extra: object = {}) => ({
   id, subtest, topic, difficulty: 1, type: "short", prompt: "?", answer: 1, explanation: ".", ...extra,
@@ -54,7 +56,7 @@ describe("validateContent", () => {
   it("lolos untuk konten yang benar", () => {
     const root = setup({
       "pu/soal/silogisme.json": [q("pu-silogisme-001", "pu", "silogisme")],
-      "pu/fundamental/negasi.mdx": "---\ntitle: Negasi\ntopic: negasi\nkind: fundamental\n---\nIsi",
+      "pu/fundamental/negasi.mdx": `---\ntitle: Negasi\ntopic: negasi\nkind: fundamental\n---\n${BODY}`,
       "stimulus/lbe.json": [{ id: "lbe-teks-1", subtest: "lbe", body: "Text" }],
       "tryout/paket-01.json": validTryout,
     });
@@ -99,6 +101,15 @@ describe("validateContent", () => {
     const reordered = { ...validTryout, subtests: [...validTryout.subtests].reverse() };
     fs.writeFileSync(path.join(root, "tryout/paket-01.json"), JSON.stringify(reordered));
     expect(validateContent(root, MINI).errors.join("\n")).toMatch(/urutan subtes/);
+  });
+
+  it("mewajibkan urutan bagian halaman topik dan minimal dua contoh", () => {
+    expect(checkTopicBody("a.mdx", BODY)).toEqual([]);
+    const swapped = BODY.replace("## Konsep inti", "## Tmp").replace("## Ringkasan", "## Konsep inti");
+    const e = checkTopicBody("a.mdx", swapped.replace(/<Contoh judul="2">b<\/Contoh>/, "")).join("\n");
+    expect(e).toMatch(/tidak sesuai urutan/);
+    expect(e).toMatch(/tidak ada judul "## Ringkasan"/);
+    expect(e).toMatch(/baru 1 <Contoh>/);
   });
 
   it("melaporkan JSON rusak dan pelanggaran skema", () => {
