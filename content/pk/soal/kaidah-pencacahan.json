@@ -1,0 +1,287 @@
+[
+  {
+    "id": "pk-kaidah-pencacahan-001",
+    "subtest": "pk",
+    "topic": "kaidah-pencacahan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Raka mempunyai 3 kemeja dan 4 celana. Banyak pasangan kemeja dan celana berbeda yang dapat ia pakai adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "64"
+      },
+      {
+        "key": "B",
+        "text": "81"
+      },
+      {
+        "key": "C",
+        "text": "12"
+      },
+      {
+        "key": "D",
+        "text": "24"
+      },
+      {
+        "key": "E",
+        "text": "7"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Aturan perkalian: $3 \\times 4 = 12$ pasangan.",
+    "whyWrong": {
+      "A": "Dihitung $4^3$.",
+      "B": "Dihitung $3^4$.",
+      "D": "Dikali 2 tanpa alasan.",
+      "E": "Banyak pilihan dijumlah, padahal kemeja dan celana dipilih bersamaan."
+    }
+  },
+  {
+    "id": "pk-kaidah-pencacahan-002",
+    "subtest": "pk",
+    "topic": "kaidah-pencacahan",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Dari angka 1, 2, 3, 4, dan 5 akan dibentuk bilangan tiga angka tanpa angka berulang. Banyak bilangan yang dapat dibentuk adalah ....",
+    "answer": 60,
+    "explanation": "Ratusan 5 pilihan, puluhan 4, satuan 3: $5 \\times 4 \\times 3 = 60$."
+  },
+  {
+    "id": "pk-kaidah-pencacahan-003",
+    "subtest": "pk",
+    "topic": "kaidah-pencacahan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Dari 5 orang akan dipilih seorang ketua dan seorang sekretaris. Banyak susunan yang mungkin adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "120"
+      },
+      {
+        "key": "B",
+        "text": "25"
+      },
+      {
+        "key": "C",
+        "text": "60"
+      },
+      {
+        "key": "D",
+        "text": "20"
+      },
+      {
+        "key": "E",
+        "text": "10"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Urutan penting (ketua ≠ sekretaris): $P(5, 2) = 5 \\times 4 = 20$.",
+    "whyWrong": {
+      "A": "Dipakai $5!$.",
+      "B": "Orang yang sama boleh menjabat dua kali.",
+      "C": "Dipakai $P(5, 3)$.",
+      "E": "Dipakai kombinasi; padahal jabatan membedakan urutan."
+    }
+  },
+  {
+    "id": "pk-kaidah-pencacahan-004",
+    "subtest": "pk",
+    "topic": "kaidah-pencacahan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Dari 8 siswa akan dipilih 3 orang sebagai panitia (tanpa jabatan). Banyak cara memilih adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "512"
+      },
+      {
+        "key": "B",
+        "text": "28"
+      },
+      {
+        "key": "C",
+        "text": "336"
+      },
+      {
+        "key": "D",
+        "text": "24"
+      },
+      {
+        "key": "E",
+        "text": "56"
+      }
+    ],
+    "answer": "E",
+    "explanation": "$C(8, 3) = \\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = 56$.",
+    "whyWrong": {
+      "A": "Dihitung $8^3$.",
+      "B": "Dipakai $C(8, 2)$.",
+      "C": "Dipakai permutasi; padahal tanpa jabatan urutan tidak penting.",
+      "D": "Dihitung $8 \\times 3$."
+    }
+  },
+  {
+    "id": "pk-kaidah-pencacahan-005",
+    "subtest": "pk",
+    "topic": "kaidah-pencacahan",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Banyak susunan berbeda dari huruf-huruf pada kata KAKAK adalah ....",
+    "answer": 10,
+    "explanation": "Ada 5 huruf: K tiga kali dan A dua kali. Banyak susunan: $\\frac{5!}{3! \\, 2!} = \\frac{120}{12} = 10$."
+  },
+  {
+    "id": "pk-kaidah-pencacahan-006",
+    "subtest": "pk",
+    "topic": "kaidah-pencacahan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Dari angka 1, 2, 3, 4, 5, dan 6 akan dibentuk bilangan genap tiga angka tanpa angka berulang. Banyak bilangan yang dapat dibentuk adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "60"
+      },
+      {
+        "key": "B",
+        "text": "108"
+      },
+      {
+        "key": "C",
+        "text": "90"
+      },
+      {
+        "key": "D",
+        "text": "120"
+      },
+      {
+        "key": "E",
+        "text": "36"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Isi satuan dulu (syarat genap): 2, 4, atau 6, jadi 3 pilihan.\n2. Ratusan: 5 pilihan tersisa; puluhan: 4 pilihan.\n3. $3 \\times 5 \\times 4 = 60$.",
+    "whyWrong": {
+      "B": "Angka boleh berulang: $6 \\times 6 \\times 3$.",
+      "C": "Dihitung $3 \\times 6 \\times 5$; angka satuan boleh dipakai lagi.",
+      "D": "Syarat genap diabaikan.",
+      "E": "Dihitung $3 \\times 3 \\times 4$."
+    }
+  },
+  {
+    "id": "pk-kaidah-pencacahan-007",
+    "subtest": "pk",
+    "topic": "kaidah-pencacahan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Enam orang duduk mengelilingi meja bundar. Banyak susunan duduk yang berbeda adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "24"
+      },
+      {
+        "key": "B",
+        "text": "120"
+      },
+      {
+        "key": "C",
+        "text": "60"
+      },
+      {
+        "key": "D",
+        "text": "720"
+      },
+      {
+        "key": "E",
+        "text": "360"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Permutasi siklis: $(n - 1)! = 5! = 120$.",
+    "whyWrong": {
+      "A": "Dihitung $4!$.",
+      "C": "Dihitung $\\frac{5!}{2}$, seperti susunan kalung.",
+      "D": "Dipakai permutasi berjajar $6!$.",
+      "E": "Dihitung $\\frac{6!}{2}$."
+    }
+  },
+  {
+    "id": "pk-kaidah-pencacahan-008",
+    "subtest": "pk",
+    "topic": "kaidah-pencacahan",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "$C(10, 3) = C(10, 7)$",
+        "correct": true
+      },
+      {
+        "text": "$P(5, 2) = 10$",
+        "correct": false
+      },
+      {
+        "text": "$0! = 1$",
+        "correct": true
+      },
+      {
+        "text": "$C(6, 2) = 15$",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Memilih 3 dari 10 sama banyaknya dengan menyisihkan 7: keduanya 120. Benar.\n2. $P(5, 2) = 5 \\times 4 = 20$. Salah.\n3. Menurut definisi, $0! = 1$. Benar.\n4. $\\frac{6 \\times 5}{2} = 15$. Benar."
+  },
+  {
+    "id": "pk-kaidah-pencacahan-009",
+    "subtest": "pk",
+    "topic": "kaidah-pencacahan",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Dari 5 pria dan 4 wanita akan dipilih 4 orang sebagai tim, dengan syarat paling sedikit 2 wanita. Banyak cara memilih adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "86"
+      },
+      {
+        "key": "B",
+        "text": "121"
+      },
+      {
+        "key": "C",
+        "text": "81"
+      },
+      {
+        "key": "D",
+        "text": "126"
+      },
+      {
+        "key": "E",
+        "text": "60"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Jumlahkan kasusnya:\n- 2 wanita, 2 pria: $C(4,2) \\cdot C(5,2) = 6 \\times 10 = 60$.\n- 3 wanita, 1 pria: $4 \\times 5 = 20$.\n- 4 wanita: 1.\n\nTotal $60 + 20 + 1 = 81$.",
+    "whyWrong": {
+      "A": "Kasus 0 wanita tidak dikurangkan: $126 - 40$.",
+      "B": "Hanya kasus 0 wanita yang dikurangkan: $126 - 5$.",
+      "D": "Syarat diabaikan: $C(9, 4)$.",
+      "E": "Hanya kasus tepat 2 wanita yang dihitung."
+    }
+  },
+  {
+    "id": "pk-kaidah-pencacahan-010",
+    "subtest": "pk",
+    "topic": "kaidah-pencacahan",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Empat buku matematika yang berbeda dan tiga buku fisika yang berbeda disusun berjajar di rak sehingga buku-buku sejenis selalu berdampingan. Banyak susunan yang mungkin adalah ....",
+    "answer": 288,
+    "explanation": "1. Anggap tiap kelompok satu blok: 2 blok dapat disusun $2!$ cara.\n2. Di dalam blok matematika $4!$ cara, blok fisika $3!$ cara.\n3. $2! \\times 4! \\times 3! = 2 \\times 24 \\times 6 = 288$."
+  }
+]

@@ -1,0 +1,87 @@
+---
+title: "Fungsi, grafik, gradien, dan persamaan garis"
+topic: fungsi-garis
+kind: materi
+summary: "Nilai fungsi, komposisi dan invers sederhana, gradien, serta persamaan garis sejajar dan tegak lurus."
+---
+
+## Konsep inti
+
+**Fungsi:** $f(a)$ berarti ganti $x$ dengan $a$.
+
+**Komposisi:** $(g \circ f)(x) = g(f(x))$: kerjakan $f$ dulu, hasilnya masuk ke $g$.
+
+**Invers:** $f^{-1}(k)$ adalah nilai $x$ yang membuat $f(x) = k$. Tidak perlu mencari rumus invers lengkap jika hanya ditanya satu nilai.
+
+**Gradien:**
+- Melalui dua titik: $m = \frac{y_2 - y_1}{x_2 - x_1}$.
+- Dari $y = mx + c$: gradien $m$.
+- Dari $ax + by + c = 0$: $m = -\frac{a}{b}$.
+- Sejajar: $m_1 = m_2$. Tegak lurus: $m_1 \cdot m_2 = -1$.
+
+**Persamaan garis** melalui $(x_1, y_1)$ dengan gradien $m$: $y - y_1 = m(x - x_1)$.
+
+**Titik potong:** sumbu-$x$ saat $y = 0$; sumbu-$y$ saat $x = 0$; dua garis: selesaikan sebagai SPLDV.
+
+**Jarak dua titik:** $\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$.
+
+## Contoh soal
+
+<Contoh judul="Contoh 1">
+Diketahui $f(x) = x + 3$ dan $g(x) = 2x^2$. Nilai $(f \circ g)(-2)$ adalah ....
+
+A. 2
+
+B. 5
+
+C. 8
+
+D. 11
+
+E. 50
+
+<Pembahasan>
+$g(-2) = 2 \cdot 4 = 8$, lalu $f(8) = 11$. Jawaban: **D**. (Kalau urutannya tertukar, $g(f(-2)) = g(1) = 2$.)
+</Pembahasan>
+</Contoh>
+
+<Contoh judul="Contoh 2">
+Persamaan garis yang melalui $(1, 4)$ dan sejajar garis $2x - y + 5 = 0$ adalah ....
+
+A. $y = 2x + 2$
+
+B. $y = 2x + 4$
+
+C. $y = -2x + 6$
+
+D. $y = \frac{1}{2}x + 4$
+
+E. $y = 2x - 2$
+
+<Pembahasan>
+Gradien garis $2x - y + 5 = 0$ adalah 2. Garis sejajar: $y - 4 = 2(x - 1)$, jadi $y = 2x + 2$. Jawaban: **A**.
+</Pembahasan>
+</Contoh>
+
+## Trik dan jebakan
+
+<Trik>
+- Untuk $f^{-1}(k)$, cukup selesaikan $f(x) = k$.
+- Gradien dari $ax + by + c = 0$ langsung $-\frac{a}{b}$.
+- Gradien negatif berarti grafik turun dari kiri ke kanan.
+</Trik>
+
+<Jebakan>
+- Urutan komposisi: $(g \circ f)$ artinya $f$ dulu.
+- Tegak lurus bukan sekadar ganti tanda; gradiennya juga dibalik: $2 \to -\frac{1}{2}$.
+- Mengurangkan koordinat dengan urutan tidak konsisten saat menghitung gradien.
+</Jebakan>
+
+## Ringkasan
+
+<KartuRumus judul="Kartu: fungsi dan garis">
+- $m = \frac{\Delta y}{\Delta x}$; dari $ax + by + c = 0$: $m = -\frac{a}{b}$.
+- Sejajar $m_1 = m_2$; tegak lurus $m_1 m_2 = -1$.
+- $y - y_1 = m(x - x_1)$.
+- $(g \circ f)(x) = g(f(x))$.
+</KartuRumus>

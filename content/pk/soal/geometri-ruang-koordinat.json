@@ -1,0 +1,287 @@
+[
+  {
+    "id": "pk-geometri-ruang-koordinat-001",
+    "subtest": "pk",
+    "topic": "geometri-ruang-koordinat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Volume balok berukuran $8 \\text{ cm} \\times 5 \\text{ cm} \\times 3 \\text{ cm}$ adalah .... cm³.",
+    "options": [
+      {
+        "key": "A",
+        "text": "120"
+      },
+      {
+        "key": "B",
+        "text": "60"
+      },
+      {
+        "key": "C",
+        "text": "16"
+      },
+      {
+        "key": "D",
+        "text": "158"
+      },
+      {
+        "key": "E",
+        "text": "40"
+      }
+    ],
+    "answer": "A",
+    "explanation": "$V = p \\times l \\times t = 8 \\times 5 \\times 3 = 120$ cm³.",
+    "whyWrong": {
+      "B": "Hasil dibagi 2 seperti rumus prisma segitiga.",
+      "C": "Ukurannya dijumlah.",
+      "D": "Ini luas permukaannya.",
+      "E": "Tinggi tidak ikut dikalikan."
+    }
+  },
+  {
+    "id": "pk-geometri-ruang-koordinat-002",
+    "subtest": "pk",
+    "topic": "geometri-ruang-koordinat",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Jarak antara titik $(1, 2)$ dan $(7, 10)$ adalah ....",
+    "answer": 10,
+    "explanation": "$d = \\sqrt{(7 - 1)^2 + (10 - 2)^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$."
+  },
+  {
+    "id": "pk-geometri-ruang-koordinat-003",
+    "subtest": "pk",
+    "topic": "geometri-ruang-koordinat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Titik tengah ruas garis yang menghubungkan $(-2, 5)$ dan $(6, -1)$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$(8, -6)$"
+      },
+      {
+        "key": "B",
+        "text": "$(2, 2)$"
+      },
+      {
+        "key": "C",
+        "text": "$(4, 2)$"
+      },
+      {
+        "key": "D",
+        "text": "$(2, 3)$"
+      },
+      {
+        "key": "E",
+        "text": "$(4, 4)$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Titik tengah $= \\left(\\frac{-2 + 6}{2}, \\frac{5 + (-1)}{2}\\right) = (2, 2)$.",
+    "whyWrong": {
+      "A": "Koordinat dikurangkan, bukan dirata-rata.",
+      "C": "Koordinat $x$ tidak dibagi 2.",
+      "D": "Koordinat $y$ dihitung $\\frac{5 + 1}{2}$.",
+      "E": "Lupa membagi 2."
+    }
+  },
+  {
+    "id": "pk-geometri-ruang-koordinat-004",
+    "subtest": "pk",
+    "topic": "geometri-ruang-koordinat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Volume tabung berjari-jari 7 cm dan tinggi 10 cm adalah .... cm³. (Gunakan $\\pi = \\frac{22}{7}$.)",
+    "options": [
+      {
+        "key": "A",
+        "text": "220"
+      },
+      {
+        "key": "B",
+        "text": "6.160"
+      },
+      {
+        "key": "C",
+        "text": "1.540"
+      },
+      {
+        "key": "D",
+        "text": "770"
+      },
+      {
+        "key": "E",
+        "text": "440"
+      }
+    ],
+    "answer": "C",
+    "explanation": "$V = \\pi r^2 t = \\frac{22}{7} \\times 49 \\times 10 = 1.540$ cm³.",
+    "whyWrong": {
+      "A": "Dipakai $\\pi r t$ tanpa kuadrat.",
+      "B": "Diameter 14 dipakai sebagai jari-jari.",
+      "D": "Hasil dibagi 2; rumus volume tabung tidak memuat faktor $\\frac{1}{2}$.",
+      "E": "Ini luas selimutnya."
+    }
+  },
+  {
+    "id": "pk-geometri-ruang-koordinat-005",
+    "subtest": "pk",
+    "topic": "geometri-ruang-koordinat",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Sebuah kubus mempunyai volume 64 cm³. Luas permukaan kubus itu adalah .... cm².",
+    "answer": 96,
+    "explanation": "1. Rusuk: $\\sqrt[3]{64} = 4$ cm.\n2. Luas permukaan: $6 \\times 4^2 = 96$ cm²."
+  },
+  {
+    "id": "pk-geometri-ruang-koordinat-006",
+    "subtest": "pk",
+    "topic": "geometri-ruang-koordinat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Sebuah kerucut mempunyai jari-jari alas 6 cm dan tinggi 8 cm. Luas selimut kerucut itu adalah .... cm².",
+    "options": [
+      {
+        "key": "A",
+        "text": "$48\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$36\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$120\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$60\\pi$"
+      },
+      {
+        "key": "E",
+        "text": "$96\\pi$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Garis pelukis: $s = \\sqrt{6^2 + 8^2} = 10$ cm.\n2. Luas selimut: $\\pi r s = \\pi \\times 6 \\times 10 = 60\\pi$ cm².",
+    "whyWrong": {
+      "A": "Dipakai $\\pi r t$; tinggi dipakai sebagai garis pelukis.",
+      "B": "Ini luas alasnya.",
+      "C": "Dipakai $2\\pi r s$.",
+      "E": "Ini luas permukaan (selimut + alas)."
+    }
+  },
+  {
+    "id": "pk-geometri-ruang-koordinat-007",
+    "subtest": "pk",
+    "topic": "geometri-ruang-koordinat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Volume bola berjari-jari 3 cm adalah .... cm³.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$9\\pi$"
+      },
+      {
+        "key": "B",
+        "text": "$12\\pi$"
+      },
+      {
+        "key": "C",
+        "text": "$27\\pi$"
+      },
+      {
+        "key": "D",
+        "text": "$108\\pi$"
+      },
+      {
+        "key": "E",
+        "text": "$36\\pi$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "$V = \\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi \\times 27 = 36\\pi$ cm³.",
+    "whyWrong": {
+      "A": "Dipakai $\\pi r^2$.",
+      "B": "Dipakai $\\frac{4}{3}\\pi r^2$.",
+      "C": "Dipakai $\\pi r^3$.",
+      "D": "Lupa membagi 3."
+    }
+  },
+  {
+    "id": "pk-geometri-ruang-koordinat-008",
+    "subtest": "pk",
+    "topic": "geometri-ruang-koordinat",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Diketahui titik $A(3, -4)$. Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Titik $A$ berada di kuadran IV.",
+        "correct": true
+      },
+      {
+        "text": "Jarak titik $A$ ke titik asal adalah 5.",
+        "correct": true
+      },
+      {
+        "text": "Bayangan $A$ oleh pencerminan terhadap sumbu-$y$ adalah $(3, 4)$.",
+        "correct": false
+      },
+      {
+        "text": "Titik $A$ terletak pada garis $y = x - 7$.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. $x > 0$, $y < 0$: kuadran IV. Benar.\n2. $\\sqrt{9 + 16} = 5$. Benar.\n3. Pencerminan terhadap sumbu-$y$ mengubah tanda $x$: $(-3, -4)$. Salah.\n4. $3 - 7 = -4$. Benar."
+  },
+  {
+    "id": "pk-geometri-ruang-koordinat-009",
+    "subtest": "pk",
+    "topic": "geometri-ruang-koordinat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Sebuah kubus berusuk 30 cm penuh berisi air. Seluruh airnya dituang ke wadah berbentuk balok kosong dengan alas $45 \\text{ cm} \\times 40 \\text{ cm}$. Tinggi air dalam wadah adalah .... cm.",
+    "options": [
+      {
+        "key": "A",
+        "text": "15"
+      },
+      {
+        "key": "B",
+        "text": "20"
+      },
+      {
+        "key": "C",
+        "text": "27"
+      },
+      {
+        "key": "D",
+        "text": "10"
+      },
+      {
+        "key": "E",
+        "text": "30"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Volume air: $30^3 = 27.000$ cm³.\n2. Tinggi: $27.000 : (45 \\times 40) = 27.000 : 1.800 = 15$ cm.",
+    "whyWrong": {
+      "B": "Volume dibagi $45 \\times 30$.",
+      "C": "Volume ditulis 27 (ribu) tanpa dibagi luas alas.",
+      "D": "Volume dibagi $45 \\times 60$.",
+      "E": "Dianggap tinggi air sama dengan rusuk kubus."
+    }
+  },
+  {
+    "id": "pk-geometri-ruang-koordinat-010",
+    "subtest": "pk",
+    "topic": "geometri-ruang-koordinat",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Panjang diagonal ruang balok berukuran $12 \\text{ cm} \\times 4 \\text{ cm} \\times 3 \\text{ cm}$ adalah .... cm.",
+    "answer": 13,
+    "explanation": "$d = \\sqrt{12^2 + 4^2 + 3^2} = \\sqrt{144 + 16 + 9} = \\sqrt{169} = 13$ cm."
+  }
+]

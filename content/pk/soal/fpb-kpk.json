@@ -1,0 +1,287 @@
+[
+  {
+    "id": "pk-fpb-kpk-001",
+    "subtest": "pk",
+    "topic": "fpb-kpk",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "FPB dari 36 dan 60 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "360"
+      },
+      {
+        "key": "B",
+        "text": "18"
+      },
+      {
+        "key": "C",
+        "text": "12"
+      },
+      {
+        "key": "D",
+        "text": "180"
+      },
+      {
+        "key": "E",
+        "text": "6"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. $36 = 2^2 \\cdot 3^2$ dan $60 = 2^2 \\cdot 3 \\cdot 5$.\n2. FPB: faktor yang sama dengan pangkat terkecil: $2^2 \\cdot 3 = 12$.",
+    "whyWrong": {
+      "A": "Ini hasil kali faktor yang tidak disederhanakan.",
+      "B": "18 bukan faktor dari 60.",
+      "D": "Ini KPK, bukan FPB.",
+      "E": "6 memang faktor persekutuan, tetapi bukan yang terbesar."
+    }
+  },
+  {
+    "id": "pk-fpb-kpk-002",
+    "subtest": "pk",
+    "topic": "fpb-kpk",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "KPK dari 8, 12, dan 18 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.728"
+      },
+      {
+        "key": "B",
+        "text": "144"
+      },
+      {
+        "key": "C",
+        "text": "24"
+      },
+      {
+        "key": "D",
+        "text": "72"
+      },
+      {
+        "key": "E",
+        "text": "36"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. $8 = 2^3$, $12 = 2^2 \\cdot 3$, $18 = 2 \\cdot 3^2$.\n2. KPK: semua faktor dengan pangkat terbesar: $2^3 \\cdot 3^2 = 72$.",
+    "whyWrong": {
+      "A": "Ketiga bilangan dikalikan langsung.",
+      "B": "144 kelipatan persekutuan, tetapi bukan yang terkecil.",
+      "C": "24 bukan kelipatan 18.",
+      "E": "36 bukan kelipatan 8."
+    }
+  },
+  {
+    "id": "pk-fpb-kpk-003",
+    "subtest": "pk",
+    "topic": "fpb-kpk",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Lampu A berkedip setiap 6 detik dan lampu B setiap 10 detik. Keduanya berkedip bersamaan pada detik ke-0. Keduanya berkedip bersamaan lagi pertama kali pada detik ke- ....",
+    "answer": 30,
+    "explanation": "Waktu berkedip bersama adalah kelipatan persekutuan 6 dan 10. Yang pertama adalah KPK(6, 10) = 30."
+  },
+  {
+    "id": "pk-fpb-kpk-004",
+    "subtest": "pk",
+    "topic": "fpb-kpk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bu Rina memiliki 48 donat, 72 risol, dan 60 lemper. Semua kue dimasukkan ke kotak sebanyak-banyaknya dengan isi setiap kotak sama persis. Banyak risol dalam setiap kotak adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "12"
+      },
+      {
+        "key": "B",
+        "text": "24"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "5"
+      },
+      {
+        "key": "E",
+        "text": "6"
+      }
+    ],
+    "answer": "E",
+    "explanation": "1. Banyak kotak = FPB(48, 72, 60) = 12.\n2. Risol per kotak: $72 : 12 = 6$.",
+    "whyWrong": {
+      "A": "Ini banyak kotak, bukan isi risol per kotak.",
+      "B": "Dipakai FPB(48, 72) saja, lupa lemper.",
+      "C": "Ini banyak donat per kotak.",
+      "D": "Ini banyak lemper per kotak."
+    }
+  },
+  {
+    "id": "pk-fpb-kpk-005",
+    "subtest": "pk",
+    "topic": "fpb-kpk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bus A berangkat dari terminal setiap 15 menit dan bus B setiap 20 menit. Keduanya berangkat bersamaan pukul 06.00. Keduanya berangkat bersamaan untuk kedua kalinya setelah pukul 06.00 pada pukul ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "08.00"
+      },
+      {
+        "key": "B",
+        "text": "06.35"
+      },
+      {
+        "key": "C",
+        "text": "09.00"
+      },
+      {
+        "key": "D",
+        "text": "11.00"
+      },
+      {
+        "key": "E",
+        "text": "07.00"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. KPK(15, 20) = 60 menit, jadi keberangkatan bersama terjadi setiap 60 menit.\n2. Setelah 06.00: pertama 07.00, kedua **08.00**.",
+    "whyWrong": {
+      "B": "Selang waktu dijumlah: 15 + 20.",
+      "C": "Ini yang ketiga.",
+      "D": "Selang dihitung $15 \\times 20 = 300$ menit.",
+      "E": "Ini keberangkatan bersama yang pertama."
+    }
+  },
+  {
+    "id": "pk-fpb-kpk-006",
+    "subtest": "pk",
+    "topic": "fpb-kpk",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "FPB dari $2^3 \\cdot 3^2 \\cdot 5$ dan $2^2 \\cdot 3^4 \\cdot 7$ adalah ....",
+    "answer": 36,
+    "explanation": "Ambil faktor yang muncul di keduanya dengan pangkat terkecil: $2^2 \\cdot 3^2 = 36$. Faktor 5 dan 7 hanya ada di salah satu bilangan."
+  },
+  {
+    "id": "pk-fpb-kpk-007",
+    "subtest": "pk",
+    "topic": "fpb-kpk",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "FPB dua bilangan adalah 6 dan KPK-nya 72. Jika salah satu bilangan 18, bilangan yang lain adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "36"
+      },
+      {
+        "key": "B",
+        "text": "24"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "54"
+      },
+      {
+        "key": "E",
+        "text": "12"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Untuk dua bilangan $a$ dan $b$: $a \\times b = \\text{FPB} \\times \\text{KPK}$.\n2. $18 \\times b = 6 \\times 72 = 432$, jadi $b = 24$.\n3. Cek: FPB(18, 24) = 6 dan KPK(18, 24) = 72.",
+    "whyWrong": {
+      "A": "FPB(18, 36) adalah 18, bukan 6.",
+      "C": "Dihitung $72 : 18$.",
+      "D": "KPK(18, 54) adalah 54.",
+      "E": "FPB(18, 12) memang 6, tetapi KPK-nya 36."
+    }
+  },
+  {
+    "id": "pk-fpb-kpk-008",
+    "subtest": "pk",
+    "topic": "fpb-kpk",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Tentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "FPB(14, 21) = 7",
+        "correct": true
+      },
+      {
+        "text": "KPK(4, 6) = 24",
+        "correct": false
+      },
+      {
+        "text": "FPB dua bilangan prima yang berbeda selalu 1",
+        "correct": true
+      },
+      {
+        "text": "KPK dua bilangan selalu sama dengan hasil kali kedua bilangan itu",
+        "correct": false
+      }
+    ],
+    "explanation": "1. $14 = 2 \\cdot 7$, $21 = 3 \\cdot 7$, FPB = 7. Benar.\n2. KPK(4, 6) = 12. Salah.\n3. Bilangan prima hanya habis dibagi 1 dan dirinya sendiri, jadi dua prima berbeda tidak punya faktor bersama selain 1. Benar.\n4. Contoh penyangkal: KPK(4, 6) = 12, sedangkan $4 \\times 6 = 24$. Salah."
+  },
+  {
+    "id": "pk-fpb-kpk-009",
+    "subtest": "pk",
+    "topic": "fpb-kpk",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Tiga pelari mulai bersamaan dari garis start. Satu putaran ditempuh Ayu dalam 4 menit, Bayu 6 menit, dan Cici 9 menit. Saat ketiganya pertama kali bersamaan lagi di garis start, Ayu sudah menempuh .... putaran.",
+    "options": [
+      {
+        "key": "A",
+        "text": "36"
+      },
+      {
+        "key": "B",
+        "text": "12"
+      },
+      {
+        "key": "C",
+        "text": "9"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      },
+      {
+        "key": "E",
+        "text": "6"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Bertemu lagi setelah KPK(4, 6, 9) = 36 menit.\n2. Putaran Ayu: $36 : 4 = 9$.",
+    "whyWrong": {
+      "A": "Ini waktunya dalam menit, bukan banyak putaran.",
+      "B": "KPK(4, 6) = 12 langsung dijadikan jawaban; waktu Cici terlewat dan belum dibagi 4.",
+      "D": "Ini banyak putaran Cici.",
+      "E": "Ini banyak putaran Bayu."
+    }
+  },
+  {
+    "id": "pk-fpb-kpk-010",
+    "subtest": "pk",
+    "topic": "fpb-kpk",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Bilangan terkecil yang lebih dari 100 dan bersisa 3 jika dibagi 4, 6, maupun 10 adalah ....",
+    "answer": 123,
+    "explanation": "1. Bilangan itu dikurangi 3 harus habis dibagi 4, 6, dan 10, yaitu kelipatan KPK = 60.\n2. Bentuknya $60k + 3$: 63, 123, ...\n3. Yang pertama lebih dari 100: **123**."
+  }
+]

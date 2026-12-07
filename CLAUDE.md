@@ -134,7 +134,7 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - **Fase 1 (selesai):** layout, navigasi, dashboard, halaman subtes dan topik, komponen keempat tipe soal,
   MDX + KaTeX, penyimpanan progres, pengaturan.
 - **Fase 2 (selesai):** konten lengkap PU (standar kualitas).
-- **Fase 3:** konten subtes lain, satu per satu: LBE (selesai, menunggu review) → PK → PM → LBI → PBM → PPU.
+- **Fase 3:** konten subtes lain, satu per satu: LBE (selesai) → PK (selesai, menunggu review) → PM → LBI → PBM → PPU.
 - **Fase 4:** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
 - **Fase 5:** dark mode, aksesibilitas, performa, PWA opsional, panduan deploy Vercel di README.
 
@@ -178,6 +178,18 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - Setiap teks punya satu soal untuk tiap topik bacaan (9 topik), jadi tiap topik bacaan berisi 10 soal dari 10 teks.
 - Kunci mcq disebar merata A–E (posisi opsi diacak setelah ditulis). Soal yang merujuk huruf opsi di pembahasan
   harus ikut disesuaikan. PU belum diseimbangkan (kunci masih menumpuk di B/C).
+
+## Catatan Fase 3 (PK)
+
+- 16 topik, 160 soal. Setiap soal PK punya fungsi cek di `scripts/checks/pk.ts`. Helper di sana:
+  `pick(id, nilai)` membaca opsi dari file soal dan mencocokkan nilai hasil hitung (lewat `parseOption` di
+  `scripts/checks/types.ts`, yang memahami `Rp`, titik ribuan, koma desimal, `\frac`, `\sqrt`, `\pi`);
+  `pickText` untuk opsi teks; `compare` untuk soal P vs Q (diuji pada semua kasus); `sufficiency` untuk
+  kecukupan data (brute force domain kandidat, menghasilkan huruf A–E).
+- Opsi soal P vs Q dan kecukupan data selalu memakai teks baku yang sama (lihat soalnya); urutannya tetap.
+- Opsi angka diacak supaya kunci tersebar merata A–E (21/21/21/21/20).
+- Soal geometri belum memakai gambar SVG; bangunnya dideskripsikan lengkap dalam teks.
+- Di MDX, tulis `\lt` dan `\gt` di dalam rumus, bukan `<` dan `>` (bisa terbaca sebagai JSX).
 
 ## Halaman (target)
 

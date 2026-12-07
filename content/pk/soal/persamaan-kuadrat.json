@@ -1,0 +1,300 @@
+[
+  {
+    "id": "pk-persamaan-kuadrat-001",
+    "subtest": "pk",
+    "topic": "persamaan-kuadrat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Akar-akar persamaan $x^2 - 7x + 12 = 0$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 dan 6"
+      },
+      {
+        "key": "B",
+        "text": "3 dan 4"
+      },
+      {
+        "key": "C",
+        "text": "−3 dan 4"
+      },
+      {
+        "key": "D",
+        "text": "−3 dan −4"
+      },
+      {
+        "key": "E",
+        "text": "1 dan 12"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Cari dua bilangan dengan hasil kali 12 dan jumlah 7: 3 dan 4. Jadi $(x - 3)(x - 4) = 0$, akarnya 3 dan 4.",
+    "whyWrong": {
+      "A": "Hasil kalinya 12, tetapi jumlahnya 8.",
+      "C": "Hasil kalinya $-12$.",
+      "D": "Tanda akar terbalik; dari $(x - 3)$ akarnya $+3$.",
+      "E": "Jumlahnya 13."
+    }
+  },
+  {
+    "id": "pk-persamaan-kuadrat-002",
+    "subtest": "pk",
+    "topic": "persamaan-kuadrat",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Jika $\\alpha$ dan $\\beta$ adalah akar-akar $x^2 - 5x - 14 = 0$, nilai $\\alpha + \\beta$ adalah ....",
+    "answer": 5,
+    "explanation": "Jumlah akar: $\\alpha + \\beta = -\\frac{b}{a} = -\\frac{-5}{1} = 5$. (Akarnya 7 dan $-2$.)"
+  },
+  {
+    "id": "pk-persamaan-kuadrat-003",
+    "subtest": "pk",
+    "topic": "persamaan-kuadrat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Diskriminan persamaan $2x^2 - 3x - 5 = 0$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "7"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "49"
+      },
+      {
+        "key": "D",
+        "text": "−31"
+      },
+      {
+        "key": "E",
+        "text": "31"
+      }
+    ],
+    "answer": "C",
+    "explanation": "$D = b^2 - 4ac = (-3)^2 - 4(2)(-5) = 9 + 40 = 49$.",
+    "whyWrong": {
+      "A": "Ini akar dari diskriminan.",
+      "B": "Dihitung $9 - 8$.",
+      "D": "Dihitung $9 - 40$; tanda $c$ diabaikan.",
+      "E": "Dihitung $40 - 9$."
+    }
+  },
+  {
+    "id": "pk-persamaan-kuadrat-004",
+    "subtest": "pk",
+    "topic": "persamaan-kuadrat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Akar-akar $2x^2 + 5x - 3 = 0$ adalah $p$ dan $q$ dengan $p > q$. Nilai $p - q$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "7"
+      },
+      {
+        "key": "B",
+        "text": "$-\\frac{7}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{7}{2}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{5}{2}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Faktorkan: $(2x - 1)(x + 3) = 0$, akarnya $\\frac{1}{2}$ dan $-3$.\n2. $p - q = \\frac{1}{2} - (-3) = \\frac{7}{2}$.",
+    "whyWrong": {
+      "A": "Dipakai $\\sqrt{D} = 7$ tanpa dibagi $a = 2$.",
+      "B": "Ini $q - p$.",
+      "C": "Dipakai $|\\alpha\\beta| = \\frac{3}{2}$.",
+      "E": "Dipakai $|\\alpha + \\beta| = \\frac{5}{2}$."
+    }
+  },
+  {
+    "id": "pk-persamaan-kuadrat-005",
+    "subtest": "pk",
+    "topic": "persamaan-kuadrat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Akar-akar $x^2 - 4x + 1 = 0$ adalah $\\alpha$ dan $\\beta$. Nilai $\\alpha^2 + \\beta^2$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "12"
+      },
+      {
+        "key": "B",
+        "text": "18"
+      },
+      {
+        "key": "C",
+        "text": "15"
+      },
+      {
+        "key": "D",
+        "text": "16"
+      },
+      {
+        "key": "E",
+        "text": "14"
+      }
+    ],
+    "answer": "E",
+    "explanation": "1. $\\alpha + \\beta = 4$, $\\alpha\\beta = 1$.\n2. $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta = 16 - 2 = 14$.",
+    "whyWrong": {
+      "A": "Dihitung $(\\alpha + \\beta)^2 - 4\\alpha\\beta$.",
+      "B": "Dihitung $16 + 2$.",
+      "C": "Dihitung $16 - 1$.",
+      "D": "Dihitung $(\\alpha + \\beta)^2$ saja."
+    }
+  },
+  {
+    "id": "pk-persamaan-kuadrat-006",
+    "subtest": "pk",
+    "topic": "persamaan-kuadrat",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Nilai $m$ agar persamaan $x^2 + 6x + m = 0$ mempunyai dua akar yang sama (kembar) adalah ....",
+    "answer": 9,
+    "explanation": "Akar kembar jika $D = 0$: $6^2 - 4(1)(m) = 0$, jadi $36 = 4m$ dan $m = 9$."
+  },
+  {
+    "id": "pk-persamaan-kuadrat-007",
+    "subtest": "pk",
+    "topic": "persamaan-kuadrat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Persamaan kuadrat yang akar-akarnya 2 dan $-5$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x^2 + 3x - 10 = 0$"
+      },
+      {
+        "key": "B",
+        "text": "$x^2 + 7x - 10 = 0$"
+      },
+      {
+        "key": "C",
+        "text": "$x^2 - 7x + 10 = 0$"
+      },
+      {
+        "key": "D",
+        "text": "$x^2 + 3x + 10 = 0$"
+      },
+      {
+        "key": "E",
+        "text": "$x^2 - 3x - 10 = 0$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Jumlah akar $2 + (-5) = -3$, hasil kali $-10$.\n2. $x^2 - (\\text{jumlah})x + (\\text{hasil kali}) = x^2 + 3x - 10 = 0$.",
+    "whyWrong": {
+      "B": "Jumlah akar dihitung $2 + 5$.",
+      "C": "Dipakai akar 2 dan 5.",
+      "D": "Tanda hasil kali salah.",
+      "E": "Tanda jumlah akar tidak dibalik (akarnya $-2$ dan 5)."
+    }
+  },
+  {
+    "id": "pk-persamaan-kuadrat-008",
+    "subtest": "pk",
+    "topic": "persamaan-kuadrat",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Manakah persamaan yang mempunyai dua akar real berbeda? Pilih semua yang benar.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x^2 - 4x + 3 = 0$"
+      },
+      {
+        "key": "B",
+        "text": "$x^2 + 2x + 5 = 0$"
+      },
+      {
+        "key": "C",
+        "text": "$2x^2 - x - 1 = 0$"
+      },
+      {
+        "key": "D",
+        "text": "$x^2 - 6x + 9 = 0$"
+      },
+      {
+        "key": "E",
+        "text": "$-x^2 + 3x + 4 = 0$"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "E"
+    ],
+    "explanation": "Dua akar real berbeda jika $D > 0$.\n- A: $16 - 12 = 4$.\n- C: $1 + 8 = 9$.\n- E: $9 + 16 = 25$.",
+    "whyWrong": {
+      "B": "$D = 4 - 20 = -16 < 0$, tidak punya akar real.",
+      "D": "$D = 36 - 36 = 0$, akarnya kembar."
+    }
+  },
+  {
+    "id": "pk-persamaan-kuadrat-009",
+    "subtest": "pk",
+    "topic": "persamaan-kuadrat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Luas sebuah persegi panjang 96 cm² dan panjangnya 4 cm lebih dari lebarnya. Keliling persegi panjang itu adalah .... cm.",
+    "options": [
+      {
+        "key": "A",
+        "text": "32"
+      },
+      {
+        "key": "B",
+        "text": "40"
+      },
+      {
+        "key": "C",
+        "text": "20"
+      },
+      {
+        "key": "D",
+        "text": "48"
+      },
+      {
+        "key": "E",
+        "text": "96"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Misalkan lebar $l$: $l(l + 4) = 96$, atau $l^2 + 4l - 96 = 0$.\n2. $(l + 12)(l - 8) = 0$, jadi $l = 8$ (panjang tidak negatif), panjang 12.\n3. Keliling: $2(12 + 8) = 40$ cm.",
+    "whyWrong": {
+      "A": "Dipakai lebar 8 dan panjang 8.",
+      "C": "Ini jumlah panjang dan lebar.",
+      "D": "Dipakai panjang 12 dan lebar 12.",
+      "E": "Ini luasnya."
+    }
+  },
+  {
+    "id": "pk-persamaan-kuadrat-010",
+    "subtest": "pk",
+    "topic": "persamaan-kuadrat",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Akar-akar $x^2 - 3x - 2 = 0$ adalah $\\alpha$ dan $\\beta$. Nilai $(\\alpha + 2)(\\beta + 2)$ adalah ....",
+    "answer": 8,
+    "explanation": "1. $\\alpha + \\beta = 3$, $\\alpha\\beta = -2$.\n2. $(\\alpha + 2)(\\beta + 2) = \\alpha\\beta + 2(\\alpha + \\beta) + 4 = -2 + 6 + 4 = 8$."
+  }
+]

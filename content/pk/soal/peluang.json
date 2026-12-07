@@ -1,0 +1,287 @@
+[
+  {
+    "id": "pk-peluang-001",
+    "subtest": "pk",
+    "topic": "peluang",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Sebuah dadu dilempar sekali. Peluang muncul mata dadu bilangan prima adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{5}{6}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{6}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{2}{3}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Bilangan prima pada dadu: 2, 3, 5, yaitu 3 dari 6 kemungkinan. Peluangnya $\\frac{3}{6} = \\frac{1}{2}$. (Angka 1 bukan bilangan prima.)",
+    "whyWrong": {
+      "A": "Dianggap bilangan primanya hanya 2 dan 3.",
+      "B": "Semua kecuali 1 dianggap prima.",
+      "C": "Hanya satu bilangan prima yang dihitung.",
+      "E": "Angka 1 ikut dianggap prima."
+    }
+  },
+  {
+    "id": "pk-peluang-002",
+    "subtest": "pk",
+    "topic": "peluang",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Dua koin dilempar bersamaan. Peluang muncul angka pada kedua koin adalah .... (tulis dalam bentuk desimal)",
+    "answer": 0.25,
+    "explanation": "Ruang sampel: AA, AG, GA, GG (4 kemungkinan). Kejadian AA hanya 1, jadi peluangnya $\\frac{1}{4} = 0{,}25$."
+  },
+  {
+    "id": "pk-peluang-003",
+    "subtest": "pk",
+    "topic": "peluang",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Sebuah kotak berisi 4 bola merah, 5 bola biru, dan 3 bola hijau. Satu bola diambil secara acak. Peluang terambil bola yang bukan biru adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{5}{12}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{7}{5}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{7}{12}$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Bola bukan biru: $4 + 3 = 7$ dari 12 bola. Peluangnya $\\frac{7}{12}$. (Atau $1 - \\frac{5}{12}$.)",
+    "whyWrong": {
+      "A": "Ini peluang terambil bola hijau.",
+      "B": "Ini peluang terambil bola merah.",
+      "C": "Ini peluang terambil bola biru.",
+      "D": "Dibagi banyak bola biru; peluang tidak mungkin lebih dari 1."
+    }
+  },
+  {
+    "id": "pk-peluang-004",
+    "subtest": "pk",
+    "topic": "peluang",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Dua dadu dilempar bersamaan. Peluang jumlah mata dadu sama dengan 8 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{5}{36}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2}{9}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{12}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{9}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{1}{6}$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pasangan berjumlah 8: $(2,6), (3,5), (4,4), (5,3), (6,2)$, yaitu 5 dari 36. Peluangnya $\\frac{5}{36}$.",
+    "whyWrong": {
+      "B": "Pasangan $(4, 4)$ dihitung dua kali dan ada pasangan yang salah.",
+      "C": "Pasangan $(4, 4)$ dan pasangan terbalik tidak dihitung lengkap.",
+      "D": "Ini peluang jumlah 9.",
+      "E": "Ini peluang jumlah 7."
+    }
+  },
+  {
+    "id": "pk-peluang-005",
+    "subtest": "pk",
+    "topic": "peluang",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Sebuah dadu dilempar 120 kali. Frekuensi harapan muncul mata dadu kelipatan 3 adalah ....",
+    "answer": 40,
+    "explanation": "1. Kelipatan 3 pada dadu: 3 dan 6, peluangnya $\\frac{2}{6} = \\frac{1}{3}$.\n2. Frekuensi harapan: $\\frac{1}{3} \\times 120 = 40$."
+  },
+  {
+    "id": "pk-peluang-006",
+    "subtest": "pk",
+    "topic": "peluang",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Dari sebuah kotak berisi 5 bola merah dan 3 bola putih diambil 2 bola sekaligus secara acak. Peluang kedua bola berwarna merah adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{5}{8}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{5}{14}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{3}{28}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{15}{28}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{25}{64}$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "$P = \\frac{C(5, 2)}{C(8, 2)} = \\frac{10}{28} = \\frac{5}{14}$.\n\nAtau: $\\frac{5}{8} \\times \\frac{4}{7} = \\frac{20}{56} = \\frac{5}{14}$.",
+    "whyWrong": {
+      "A": "Ini peluang satu bola merah saja.",
+      "C": "Ini peluang kedua bola putih.",
+      "D": "Ini peluang terambil satu merah dan satu putih.",
+      "E": "Dihitung seolah bola dikembalikan: $\\frac{5}{8} \\times \\frac{5}{8}$."
+    }
+  },
+  {
+    "id": "pk-peluang-007",
+    "subtest": "pk",
+    "topic": "peluang",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Peluang Andi lulus seleksi 0,8 dan peluang Bela lulus 0,6. Keduanya tidak saling memengaruhi. Peluang tepat satu dari mereka lulus adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "0,48"
+      },
+      {
+        "key": "B",
+        "text": "0,92"
+      },
+      {
+        "key": "C",
+        "text": "0,44"
+      },
+      {
+        "key": "D",
+        "text": "0,56"
+      },
+      {
+        "key": "E",
+        "text": "0,32"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Tepat satu lulus:\n- Andi lulus, Bela tidak: $0{,}8 \\times 0{,}4 = 0{,}32$.\n- Andi tidak, Bela lulus: $0{,}2 \\times 0{,}6 = 0{,}12$.\n\nJumlah: $0{,}44$.",
+    "whyWrong": {
+      "A": "Ini peluang keduanya lulus.",
+      "B": "Ini peluang paling sedikit satu lulus.",
+      "D": "Dihitung $1 - 0{,}44$.",
+      "E": "Hanya kasus Andi lulus dan Bela gagal."
+    }
+  },
+  {
+    "id": "pk-peluang-008",
+    "subtest": "pk",
+    "topic": "peluang",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Sebuah dadu dilempar sekali. Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Peluang muncul mata genap adalah $\\frac{1}{2}$.",
+        "correct": true
+      },
+      {
+        "text": "Peluang muncul mata 7 adalah 0.",
+        "correct": true
+      },
+      {
+        "text": "Peluang muncul mata lebih dari 4 adalah $\\frac{1}{2}$.",
+        "correct": false
+      },
+      {
+        "text": "Peluang muncul mata genap ditambah peluang muncul mata ganjil sama dengan 1.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Mata genap 2, 4, 6: $\\frac{3}{6}$. Benar.\n2. Tidak ada mata 7, kejadian mustahil. Benar.\n3. Mata 5 dan 6: $\\frac{2}{6} = \\frac{1}{3}$. Salah.\n4. Genap dan ganjil saling komplemen. Benar."
+  },
+  {
+    "id": "pk-peluang-009",
+    "subtest": "pk",
+    "topic": "peluang",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Empat koin dilempar bersamaan. Peluang muncul paling sedikit tiga gambar adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{11}{16}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{16}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{5}{16}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{3}{8}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Ruang sampel $2^4 = 16$.\n2. Tepat tiga gambar: $C(4, 3) = 4$. Empat gambar: 1.\n3. Peluang: $\\frac{4 + 1}{16} = \\frac{5}{16}$.",
+    "whyWrong": {
+      "A": "Hanya kasus tepat tiga gambar.",
+      "B": "Ini peluang paling banyak dua gambar.",
+      "C": "Hanya kasus empat gambar.",
+      "E": "Ini peluang tepat dua gambar."
+    }
+  },
+  {
+    "id": "pk-peluang-010",
+    "subtest": "pk",
+    "topic": "peluang",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Dua angka berbeda dipilih secara acak dari angka 1 sampai 9. Peluang jumlah kedua angka itu genap dapat ditulis $\\frac{p}{q}$ dalam bentuk paling sederhana. Nilai $p + q$ adalah ....",
+    "answer": 13,
+    "explanation": "1. Banyak pasangan: $C(9, 2) = 36$.\n2. Jumlah genap jika keduanya genap atau keduanya ganjil. Genap: 2, 4, 6, 8 ($C(4,2) = 6$). Ganjil: 1, 3, 5, 7, 9 ($C(5,2) = 10$).\n3. Peluang $\\frac{16}{36} = \\frac{4}{9}$, jadi $p + q = 13$."
+  }
+]
