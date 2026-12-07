@@ -1,0 +1,94 @@
+---
+title: Silogisme
+topic: silogisme
+kind: materi
+summary: Menggabungkan dua premis atau lebih menjadi satu simpulan, baik dalam bentuk "jika–maka", kuantor, maupun "atau".
+---
+
+## Konsep inti
+
+Silogisme adalah penarikan simpulan dari dua premis atau lebih yang saling terhubung. Ada tiga bentuk yang sering muncul.
+
+**1. Silogisme hipotetis (rantai implikasi)**
+
+$$p \Rightarrow q,\quad q \Rightarrow r \quad\vdash\quad p \Rightarrow r$$
+
+Syaratnya: akibat premis pertama **sama persis** dengan sebab premis kedua. Kalau tidak sama, ubah dulu bentuknya, misalnya dengan kontraposisi atau mengubah "atau" menjadi "jika–maka".
+
+**2. Silogisme kategoris (dengan kuantor)**
+
+- Semua $A$ adalah $B$, semua $B$ adalah $C$ → semua $A$ adalah $C$.
+- Semua $A$ adalah $B$, $x$ adalah $A$ → $x$ adalah $B$.
+- Beberapa $A$ adalah $B$, semua $B$ adalah $C$ → beberapa $A$ adalah $C$.
+
+Untuk pola kategoris yang meragukan, uji dengan diagram Venn (lihat topik fundamental).
+
+**3. Silogisme disjungtif**
+
+$$p \vee q,\quad \sim p \quad\vdash\quad q$$
+
+Jika hanya ada dua kemungkinan dan satu ditolak, yang lain pasti benar.
+
+**Bentuk setara simpulan.** Soal sering tidak menulis simpulan $p \Rightarrow r$ secara langsung, tetapi bentuk setaranya: kontraposisi $\sim r \Rightarrow \sim p$ atau disjungsi $\sim p \vee r$.
+
+## Contoh soal
+
+<Contoh judul="Contoh 1">
+Jika Bayu mengikuti les, nilai matematikanya naik. Nilai matematika Bayu tidak naik atau ia diizinkan ikut olimpiade.
+
+Simpulan yang tepat adalah ....
+
+A. Jika Bayu diizinkan ikut olimpiade, ia mengikuti les.
+
+B. Jika Bayu mengikuti les, ia diizinkan ikut olimpiade.
+
+C. Bayu tidak mengikuti les.
+
+D. Bayu diizinkan ikut olimpiade.
+
+E. Jika Bayu tidak mengikuti les, ia tidak diizinkan ikut olimpiade.
+
+<Pembahasan>
+1. Premis 2 berbentuk $\sim q \vee r$, setara dengan $q \Rightarrow r$: "Jika nilai naik, Bayu diizinkan ikut olimpiade".
+2. Rantai: les → nilai naik → olimpiade.
+3. Simpulan: "Jika Bayu mengikuti les, ia diizinkan ikut olimpiade".
+
+Jawaban: **B**. A adalah konvers dan E adalah invers dari simpulan; C dan D tidak dipastikan.
+</Pembahasan>
+</Contoh>
+
+<Contoh judul="Contoh 2">
+Semua peserta kemah membawa tenda. Semua yang membawa tenda mendapat kaveling di area utara. Raka tidak mendapat kaveling di area utara.
+
+Simpulan yang tepat adalah ....
+
+<Pembahasan>
+1. Rantai kategoris: semua peserta kemah mendapat kaveling di area utara.
+2. Raka tidak mendapat kaveling di area utara, jadi Raka bukan peserta kemah (modus tollens).
+
+Simpulan: **Raka bukan peserta kemah.**
+</Pembahasan>
+</Contoh>
+
+## Trik dan jebakan
+
+<Trik>
+- Susun premis seperti rantai domino: cari bagian yang muncul di dua premis, lalu sambungkan.
+- Kalau opsi tidak ada yang berbentuk $p \Rightarrow r$, langsung cari kontraposisinya ($\sim r \Rightarrow \sim p$) atau bentuk "atau"-nya ($\sim p \vee r$).
+</Trik>
+
+<Jebakan>
+- Rantai hanya bisa disambung jika bagian penghubungnya sama persis. "$p \Rightarrow q$" dan "$\sim q \Rightarrow r$" tidak bisa langsung disambung.
+- Konvers dan invers dari simpulan sering muncul sebagai pengecoh yang "terdengar benar".
+- Premis "beberapa" hanya menghasilkan simpulan "beberapa", bukan "semua".
+</Jebakan>
+
+## Ringkasan
+
+<KartuRumus judul="Kartu rumus: silogisme">
+- $p \Rightarrow q,\ q \Rightarrow r \ \vdash\ p \Rightarrow r \equiv \sim r \Rightarrow \sim p \equiv \sim p \vee r$
+- $p \vee q,\ \sim p \ \vdash\ q$
+- Semua $A$ adalah $B$ + semua $B$ adalah $C$ → semua $A$ adalah $C$.
+- Beberapa $A$ adalah $B$ + semua $B$ adalah $C$ → beberapa $A$ adalah $C$.
+- Ubah "$\sim q \vee r$" menjadi "$q \Rightarrow r$" sebelum menyambung rantai.
+</KartuRumus>

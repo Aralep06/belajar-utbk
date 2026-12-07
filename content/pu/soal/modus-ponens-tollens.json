@@ -1,0 +1,373 @@
+[
+  {
+    "id": "pu-modus-ponens-tollens-001",
+    "subtest": "pu",
+    "topic": "modus-ponens-tollens",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jika hujan deras, sekolah memulangkan siswa lebih awal. Hari ini hujan deras.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hari ini tidak hujan deras."
+      },
+      {
+        "key": "B",
+        "text": "Sekolah memulangkan siswa lebih awal."
+      },
+      {
+        "key": "C",
+        "text": "Sekolah tidak memulangkan siswa lebih awal."
+      },
+      {
+        "key": "D",
+        "text": "Siswa pulang tepat waktu."
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat disimpulkan apa pun."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pola **modus ponens**: $p \\Rightarrow q$ dan $p$, maka $q$. Syaratnya terpenuhi, jadi akibatnya pasti terjadi.",
+    "whyWrong": {
+      "A": "Bertentangan dengan premis kedua.",
+      "C": "Bertentangan dengan modus ponens.",
+      "D": "Bertentangan dengan simpulan yang pasti.",
+      "E": "Premis cukup untuk menyimpulkan B."
+    }
+  },
+  {
+    "id": "pu-modus-ponens-tollens-002",
+    "subtest": "pu",
+    "topic": "modus-ponens-tollens",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jika Tono lolos SNBT, ia kuliah di Yogyakarta. Tono tidak kuliah di Yogyakarta.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tono lolos SNBT."
+      },
+      {
+        "key": "B",
+        "text": "Tono tidak lolos SNBT."
+      },
+      {
+        "key": "C",
+        "text": "Tono kuliah di kota lain."
+      },
+      {
+        "key": "D",
+        "text": "Tono lolos SNBT, tetapi tidak kuliah."
+      },
+      {
+        "key": "E",
+        "text": "Tono tidak mendaftar SNBT."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pola **modus tollens**: $p \\Rightarrow q$ dan $\\sim q$, maka $\\sim p$. Akibatnya tidak terjadi, jadi syaratnya pasti tidak terpenuhi.",
+    "whyWrong": {
+      "A": "Bertentangan dengan modus tollens.",
+      "C": "Premis tidak menyebut Tono kuliah di kota lain; bisa saja ia tidak kuliah.",
+      "D": "Bertentangan dengan premis pertama.",
+      "E": "Tidak lolos tidak sama dengan tidak mendaftar; premis tidak membahas pendaftaran."
+    }
+  },
+  {
+    "id": "pu-modus-ponens-tollens-003",
+    "subtest": "pu",
+    "topic": "modus-ponens-tollens",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jika lampu kamar menyala, listrik di rumah itu mengalir. Listrik di rumah itu mengalir.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lampu kamar menyala."
+      },
+      {
+        "key": "B",
+        "text": "Lampu kamar tidak menyala."
+      },
+      {
+        "key": "C",
+        "text": "Listrik di rumah itu tidak mengalir."
+      },
+      {
+        "key": "D",
+        "text": "Belum dapat dipastikan apakah lampu kamar menyala."
+      },
+      {
+        "key": "E",
+        "text": "Lampu kamar menyala dan listrik tidak mengalir."
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Premis berbentuk $p \\Rightarrow q$ dan $q$.\n2. Menyimpulkan $p$ dari $q$ adalah kesalahan **mengiyakan akibat**. Listrik bisa mengalir walaupun lampu kamar mati.\n3. Jadi, nyala atau tidaknya lampu belum dapat dipastikan.",
+    "whyWrong": {
+      "A": "Kesalahan mengiyakan akibat.",
+      "B": "Juga tidak dapat dipastikan dari premis.",
+      "C": "Bertentangan dengan premis kedua.",
+      "E": "Bertentangan dengan premis kedua."
+    }
+  },
+  {
+    "id": "pu-modus-ponens-tollens-004",
+    "subtest": "pu",
+    "topic": "modus-ponens-tollens",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jika suatu bilangan habis dibagi 6, bilangan itu habis dibagi 3. Bilangan $n$ tidak habis dibagi 3.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$n$ habis dibagi 6."
+      },
+      {
+        "key": "B",
+        "text": "$n$ tidak habis dibagi 6."
+      },
+      {
+        "key": "C",
+        "text": "$n$ habis dibagi 2."
+      },
+      {
+        "key": "D",
+        "text": "$n$ bilangan ganjil."
+      },
+      {
+        "key": "E",
+        "text": "$n$ tidak habis dibagi 2."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Modus tollens: $p \\Rightarrow q$ dan $\\sim q$, maka $\\sim p$. Karena $n$ tidak habis dibagi 3, $n$ pasti tidak habis dibagi 6.",
+    "whyWrong": {
+      "A": "Bertentangan dengan modus tollens.",
+      "C": "Tidak dapat dipastikan; contohnya 4 habis dibagi 2, tetapi 5 tidak.",
+      "D": "Tidak pasti; 4 tidak habis dibagi 3, tetapi genap.",
+      "E": "Tidak pasti; 4 tidak habis dibagi 3, tetapi habis dibagi 2."
+    }
+  },
+  {
+    "id": "pu-modus-ponens-tollens-005",
+    "subtest": "pu",
+    "topic": "modus-ponens-tollens",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jika Mira tidak sarapan, ia mengantuk di kelas. Pagi ini Mira tidak mengantuk di kelas.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mira tidak sarapan."
+      },
+      {
+        "key": "B",
+        "text": "Mira sarapan."
+      },
+      {
+        "key": "C",
+        "text": "Mira mengantuk di kelas."
+      },
+      {
+        "key": "D",
+        "text": "Mira tidur cukup."
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat disimpulkan apa pun."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. $p$: Mira tidak sarapan, $q$: Mira mengantuk.\n2. Diketahui $\\sim q$. Dengan modus tollens, $\\sim p$: **tidak benar bahwa Mira tidak sarapan**, artinya Mira sarapan.",
+    "whyWrong": {
+      "A": "Bertentangan dengan modus tollens.",
+      "C": "Bertentangan dengan premis kedua.",
+      "D": "Premis tidak membahas waktu tidur.",
+      "E": "Modus tollens memberi simpulan yang pasti."
+    }
+  },
+  {
+    "id": "pu-modus-ponens-tollens-006",
+    "subtest": "pu",
+    "topic": "modus-ponens-tollens",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Diketahui premis: \"Jika toko itu memberi diskon, pembelinya ramai.\" Tentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "Jika diketahui toko itu memberi diskon, dapat disimpulkan pembelinya ramai.",
+        "correct": true
+      },
+      {
+        "text": "Jika diketahui pembelinya ramai, dapat disimpulkan toko itu memberi diskon.",
+        "correct": false
+      },
+      {
+        "text": "Jika diketahui pembelinya tidak ramai, dapat disimpulkan toko itu tidak memberi diskon.",
+        "correct": true
+      },
+      {
+        "text": "Jika diketahui toko itu tidak memberi diskon, dapat disimpulkan pembelinya tidak ramai.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Pernyataan 1: modus ponens, sah.\n2. Pernyataan 2: mengiyakan akibat, tidak sah. Toko bisa ramai karena alasan lain.\n3. Pernyataan 3: modus tollens, sah.\n4. Pernyataan 4: mengingkari sebab, tidak sah. Tanpa diskon pun toko bisa ramai."
+  },
+  {
+    "id": "pu-modus-ponens-tollens-007",
+    "subtest": "pu",
+    "topic": "modus-ponens-tollens",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jika Sari menang lomba, ia mendapat hadiah. Jika Sari mendapat hadiah, ia mentraktir teman-temannya. Sari tidak mentraktir teman-temannya.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sari menang lomba."
+      },
+      {
+        "key": "B",
+        "text": "Sari mendapat hadiah."
+      },
+      {
+        "key": "C",
+        "text": "Sari tidak menang lomba."
+      },
+      {
+        "key": "D",
+        "text": "Sari menang lomba, tetapi tidak mendapat hadiah."
+      },
+      {
+        "key": "E",
+        "text": "Sari mendapat hadiah, tetapi tidak menang lomba."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Dari premis 2 dan 3 (modus tollens): Sari tidak mendapat hadiah.\n2. Dari premis 1 dan hasil langkah 1 (modus tollens lagi): Sari tidak menang lomba.",
+    "whyWrong": {
+      "A": "Bertentangan dengan simpulan berantai.",
+      "B": "Bertentangan dengan langkah 1.",
+      "D": "Bertentangan dengan premis 1.",
+      "E": "Sari pasti tidak mendapat hadiah."
+    }
+  },
+  {
+    "id": "pu-modus-ponens-tollens-008",
+    "subtest": "pu",
+    "topic": "modus-ponens-tollens",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jika harga gula naik, permintaan gula turun. Jika permintaan gula turun, pedagang mengurangi stok gula. Bulan ini harga gula naik.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Permintaan gula naik."
+      },
+      {
+        "key": "B",
+        "text": "Pedagang menambah stok gula."
+      },
+      {
+        "key": "C",
+        "text": "Pedagang mengurangi stok gula."
+      },
+      {
+        "key": "D",
+        "text": "Harga gula akan turun bulan depan."
+      },
+      {
+        "key": "E",
+        "text": "Pedagang tidak mengubah stok gula."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Harga naik (modus ponens) → permintaan turun.\n2. Permintaan turun (modus ponens) → pedagang mengurangi stok.",
+    "whyWrong": {
+      "A": "Bertentangan dengan premis 1.",
+      "B": "Bertentangan dengan simpulan.",
+      "D": "Premis tidak membahas harga bulan depan.",
+      "E": "Bertentangan dengan simpulan."
+    }
+  },
+  {
+    "id": "pu-modus-ponens-tollens-009",
+    "subtest": "pu",
+    "topic": "modus-ponens-tollens",
+    "difficulty": 3,
+    "type": "multi",
+    "prompt": "Perhatikan premis berikut.\n\n1. Jika Rafi berlatih setiap hari, ia lolos seleksi.\n2. Rafi tidak lolos seleksi atau ia masuk tim inti.\n3. Rafi tidak masuk tim inti.\n\nManakah simpulan yang **pasti benar**? Pilih semua yang tepat.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rafi tidak lolos seleksi."
+      },
+      {
+        "key": "B",
+        "text": "Rafi tidak berlatih setiap hari."
+      },
+      {
+        "key": "C",
+        "text": "Rafi berlatih setiap hari, tetapi tidak lolos seleksi."
+      },
+      {
+        "key": "D",
+        "text": "Rafi lolos seleksi."
+      },
+      {
+        "key": "E",
+        "text": "Jika Rafi lolos seleksi, ia masuk tim inti."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "E"
+    ],
+    "explanation": "1. Premis 2 berbentuk $\\sim q \\vee r$, setara dengan $q \\Rightarrow r$ (lolos → tim inti). Jadi, E pasti benar.\n2. Premis 3: $\\sim r$. Modus tollens dengan langkah 1: Rafi tidak lolos seleksi (A).\n3. Modus tollens dengan premis 1: Rafi tidak berlatih setiap hari (B).",
+    "whyWrong": {
+      "C": "Rafi pasti tidak berlatih setiap hari.",
+      "D": "Bertentangan dengan A."
+    }
+  },
+  {
+    "id": "pu-modus-ponens-tollens-010",
+    "subtest": "pu",
+    "topic": "modus-ponens-tollens",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jika jalan tol macet, Pak Andi naik KRL. Jika Pak Andi naik KRL, ia tiba di kantor sebelum pukul 08.00. Hari ini Pak Andi tiba di kantor pukul 08.20.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pak Andi naik KRL."
+      },
+      {
+        "key": "B",
+        "text": "Jalan tol macet."
+      },
+      {
+        "key": "C",
+        "text": "Jalan tol tidak macet."
+      },
+      {
+        "key": "D",
+        "text": "Jalan tol macet, tetapi Pak Andi tidak naik KRL."
+      },
+      {
+        "key": "E",
+        "text": "Pak Andi tiba sebelum pukul 08.00."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Tiba pukul 08.20 berarti **tidak** tiba sebelum 08.00.\n2. Modus tollens dengan premis 2: Pak Andi tidak naik KRL.\n3. Modus tollens dengan premis 1: jalan tol tidak macet.",
+    "whyWrong": {
+      "A": "Bertentangan dengan langkah 2.",
+      "B": "Bertentangan dengan langkah 3.",
+      "D": "Bertentangan dengan premis 1.",
+      "E": "Bertentangan dengan informasi pukul 08.20."
+    }
+  }
+]
