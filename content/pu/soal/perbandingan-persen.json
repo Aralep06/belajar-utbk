@@ -1,0 +1,315 @@
+[
+  {
+    "id": "pu-perbandingan-persen-001",
+    "subtest": "pu",
+    "topic": "perbandingan-persen",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Harga sebuah kemeja Rp150.000. Toko memberi diskon 20%. Harga yang harus dibayar adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp110.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp120.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp125.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp130.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp135.000"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Diskon: $20\\% \\times 150.000 = 30.000$.\n2. Harga bayar: $150.000 - 30.000 = 120.000$.",
+    "whyWrong": {
+      "A": "Diskon dihitung 40.000.",
+      "C": "Diskon dihitung 25.000.",
+      "D": "Diskon dihitung Rp20.000, seolah 20% sama dengan Rp20.000.",
+      "E": "Diskon dihitung 10%."
+    }
+  },
+  {
+    "id": "pu-perbandingan-persen-002",
+    "subtest": "pu",
+    "topic": "perbandingan-persen",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Perbandingan uang Ani dan Budi adalah 3 : 5. Jumlah uang mereka Rp240.000. Uang Budi adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp90.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp120.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp144.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp150.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp160.000"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Total bagian: $3 + 5 = 8$.\n2. Uang Budi: $\\dfrac{5}{8} \\times 240.000 = 150.000$.",
+    "whyWrong": {
+      "A": "Ini uang Ani.",
+      "B": "Setengah dari total.",
+      "C": "Memakai 3/5 dari total.",
+      "E": "Tidak sesuai perhitungan."
+    }
+  },
+  {
+    "id": "pu-perbandingan-persen-003",
+    "subtest": "pu",
+    "topic": "perbandingan-persen",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Berapakah 15% dari 360?",
+    "answer": 54,
+    "explanation": "$\\dfrac{15}{100} \\times 360 = 54$."
+  },
+  {
+    "id": "pu-perbandingan-persen-004",
+    "subtest": "pu",
+    "topic": "perbandingan-persen",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Harga sebuah tas Rp200.000. Harganya dinaikkan 10%, lalu bulan berikutnya diturunkan 10% dari harga baru. Harga tas sekarang adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp180.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp198.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp200.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp202.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp220.000"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Setelah naik 10%: $200.000 \\times 1{,}1 = 220.000$.\n2. Setelah turun 10%: $220.000 \\times 0{,}9 = 198.000$.\n3. Naik lalu turun dengan persen yang sama tidak kembali ke harga awal.",
+    "whyWrong": {
+      "A": "Hanya menerapkan penurunan pada harga awal.",
+      "C": "Menganggap naik dan turun saling meniadakan.",
+      "D": "Tidak sesuai perhitungan.",
+      "E": "Hanya menerapkan kenaikan."
+    }
+  },
+  {
+    "id": "pu-perbandingan-persen-005",
+    "subtest": "pu",
+    "topic": "perbandingan-persen",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Perbandingan umur ayah dan anaknya sekarang 7 : 2. Lima tahun lagi, perbandingannya menjadi 8 : 3. Umur anak sekarang adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "8 tahun"
+      },
+      {
+        "key": "B",
+        "text": "10 tahun"
+      },
+      {
+        "key": "C",
+        "text": "12 tahun"
+      },
+      {
+        "key": "D",
+        "text": "14 tahun"
+      },
+      {
+        "key": "E",
+        "text": "15 tahun"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Misalkan umur ayah $7k$ dan anak $2k$.\n2. $\\dfrac{7k + 5}{2k + 5} = \\dfrac{8}{3}$, sehingga $21k + 15 = 16k + 40$, dan $k = 5$.\n3. Umur anak $2 \\times 5 = 10$ tahun (ayah 35 tahun).",
+    "whyWrong": {
+      "A": "Jika anak 8 tahun, ayah 28 tahun; lima tahun lagi 33 : 13, bukan 8 : 3.",
+      "C": "Jika anak 12 tahun, ayah 42 tahun; lima tahun lagi 47 : 17, bukan 8 : 3.",
+      "D": "Tidak memenuhi kedua perbandingan.",
+      "E": "Ini umur anak lima tahun lagi."
+    }
+  },
+  {
+    "id": "pu-perbandingan-persen-006",
+    "subtest": "pu",
+    "topic": "perbandingan-persen",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Sebuah kelas berisi 36 siswa dengan perbandingan laki-laki dan perempuan 4 : 5. Kemudian 4 siswa laki-laki pindah sekolah. Berapa persen siswa laki-laki dari seluruh siswa kelas itu sekarang?",
+    "answer": 37.5,
+    "explanation": "1. Awalnya laki-laki $\\dfrac{4}{9} \\times 36 = 16$ dan perempuan 20.\n2. Setelah 4 pindah: laki-laki 12, total 32.\n3. Persentase: $\\dfrac{12}{32} \\times 100\\% = 37{,}5\\%$."
+  },
+  {
+    "id": "pu-perbandingan-persen-007",
+    "subtest": "pu",
+    "topic": "perbandingan-persen",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Sebuah pekerjaan dapat diselesaikan 12 pekerja dalam 15 hari. Jika dikerjakan 18 pekerja dengan kecepatan kerja yang sama, pekerjaan itu selesai dalam ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "8 hari"
+      },
+      {
+        "key": "B",
+        "text": "9 hari"
+      },
+      {
+        "key": "C",
+        "text": "10 hari"
+      },
+      {
+        "key": "D",
+        "text": "12 hari"
+      },
+      {
+        "key": "E",
+        "text": "22,5 hari"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Ini perbandingan **berbalik nilai**: makin banyak pekerja, makin sedikit hari.\n2. Total kerja $12 \\times 15 = 180$ hari-orang.\n3. $180 \\div 18 = 10$ hari.",
+    "whyWrong": {
+      "A": "Tidak sesuai perhitungan.",
+      "B": "Tidak sesuai perhitungan.",
+      "D": "Tidak sesuai perhitungan.",
+      "E": "Memakai perbandingan senilai."
+    }
+  },
+  {
+    "id": "pu-perbandingan-persen-008",
+    "subtest": "pu",
+    "topic": "perbandingan-persen",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Harga sebuah sepatu Rp80.000. Toko A memberi diskon 25%. Toko B memberi diskon 20%, lalu diskon tambahan 5% dari harga setelah diskon pertama.\n\nTentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "Harga di Toko A lebih murah daripada di Toko B.",
+        "correct": true
+      },
+      {
+        "text": "Total diskon di Toko B sama dengan 25%.",
+        "correct": false
+      },
+      {
+        "text": "Selisih harga di kedua toko adalah Rp800.",
+        "correct": true
+      },
+      {
+        "text": "Harga di Toko B adalah Rp60.800.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Toko A: $80.000 \\times 0{,}75 = 60.000$.\n2. Toko B: $80.000 \\times 0{,}8 = 64.000$, lalu $64.000 \\times 0{,}95 = 60.800$.\n3. Total diskon B: $(80.000 - 60.800)/80.000 = 24\\%$, bukan 25%.\n4. Selisih: $60.800 - 60.000 = 800$."
+  },
+  {
+    "id": "pu-perbandingan-persen-009",
+    "subtest": "pu",
+    "topic": "perbandingan-persen",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Sebanyak 40 liter larutan gula berkadar 15% akan diencerkan dengan menambahkan air sehingga kadarnya menjadi 10%. Banyak air yang harus ditambahkan adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "10 liter"
+      },
+      {
+        "key": "B",
+        "text": "15 liter"
+      },
+      {
+        "key": "C",
+        "text": "20 liter"
+      },
+      {
+        "key": "D",
+        "text": "25 liter"
+      },
+      {
+        "key": "E",
+        "text": "60 liter"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Gula murni: $15\\% \\times 40 = 6$ liter (tetap setelah diencerkan).\n2. Volume akhir $V$ memenuhi $10\\% \\times V = 6$, jadi $V = 60$ liter.\n3. Air yang ditambahkan: $60 - 40 = 20$ liter.",
+    "whyWrong": {
+      "A": "Tidak sesuai perhitungan.",
+      "B": "Tidak sesuai perhitungan.",
+      "D": "Tidak sesuai perhitungan.",
+      "E": "Ini volume akhir, bukan tambahan air."
+    }
+  },
+  {
+    "id": "pu-perbandingan-persen-010",
+    "subtest": "pu",
+    "topic": "perbandingan-persen",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Pedagang membeli 50 kg jeruk seharga Rp12.000 per kg. Ternyata 10% jeruk busuk dan tidak bisa dijual. Sisanya dijual Rp15.000 per kg. Persentase keuntungan pedagang adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "10%"
+      },
+      {
+        "key": "B",
+        "text": "12,5%"
+      },
+      {
+        "key": "C",
+        "text": "15%"
+      },
+      {
+        "key": "D",
+        "text": "20%"
+      },
+      {
+        "key": "E",
+        "text": "25%"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Modal: $50 \\times 12.000 = 600.000$.\n2. Jeruk yang dijual: $90\\% \\times 50 = 45$ kg, pendapatan $45 \\times 15.000 = 675.000$.\n3. Untung $75.000$, persentase $\\dfrac{75.000}{600.000} \\times 100\\% = 12{,}5\\%$.",
+    "whyWrong": {
+      "A": "Tidak sesuai perhitungan.",
+      "C": "Tidak sesuai perhitungan.",
+      "D": "Tidak sesuai perhitungan.",
+      "E": "Mengabaikan jeruk busuk."
+    }
+  }
+]

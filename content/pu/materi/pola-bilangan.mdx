@@ -1,0 +1,81 @@
+---
+title: Pola bilangan
+topic: pola-bilangan
+kind: materi
+summary: Menemukan aturan barisan bilangan dengan cepat lewat selisih, rasio, dan pola bergantian.
+---
+
+## Konsep inti
+
+Soal pola bilangan meminta suku berikutnya atau suku ke-$n$. Periksa pola dengan urutan berikut; biasanya jawaban muncul di langkah 1–3.
+
+| Langkah | Cek | Contoh |
+|---|---|---|
+| 1 | **Selisih tetap** (aritmetika) | 3, 7, 11, 15 → +4 |
+| 2 | **Rasio tetap** (geometri) | 2, 6, 18, 54 → ×3 |
+| 3 | **Selisih berpola** (selisih bertingkat) | 3, 4, 8, 17, 33 → selisih 1, 4, 9, 16 (kuadrat) |
+| 4 | **Dua pola bergantian** | 4, 9, 7, 12, 10 → +5, −2 bergantian |
+| 5 | **Bergantung dua suku sebelumnya** | 1, 1, 2, 3, 5 → dijumlah; 2, 3, 6, 18 → dikali |
+| 6 | **Bilangan khusus** | kuadrat ($n^2$), kubik ($n^3$), prima |
+
+Rumus yang membantu:
+- Barisan aritmetika: $U_n = a + (n-1)b$.
+- Barisan geometri: $U_n = a \cdot r^{\,n-1}$.
+- Jika selisih bertambah tetap (selisih tingkat dua konstan), rumus suku ke-$n$ berbentuk kuadrat $an^2 + bn + c$.
+
+## Contoh soal
+
+<Contoh judul="Contoh 1">
+Suku berikutnya dari barisan 2, 3, 5, 9, 17, ... adalah ....
+
+A. 25
+
+B. 31
+
+C. 33
+
+D. 34
+
+E. 35
+
+<Pembahasan>
+1. Selisih: 1, 2, 4, 8 (dikali 2).
+2. Selisih berikutnya 16, jadi $17 + 16 = 33$.
+
+Jawaban: **C**. (Pola lain yang setara: setiap suku = suku sebelumnya × 2 − 1.)
+</Pembahasan>
+</Contoh>
+
+<Contoh judul="Contoh 2">
+Suku ke-20 dari barisan 5, 8, 11, 14, ... adalah ....
+
+<Pembahasan>
+1. Barisan aritmetika dengan $a = 5$ dan $b = 3$.
+2. $U_{20} = 5 + 19 \times 3 = 62$.
+
+Jawaban: **62**.
+</Pembahasan>
+</Contoh>
+
+## Trik dan jebakan
+
+<Trik>
+- Tulis selisih di bawah barisan. Kalau selisihnya belum berpola, tulis selisih dari selisih.
+- Kalau angka naik turun, pisahkan suku ganjil (ke-1, 3, 5) dan suku genap (ke-2, 4, 6). Seringnya masing-masing punya pola sederhana.
+- Untuk suku ke-$n$ yang jauh, cari rumus, jangan menulis satu per satu.
+</Trik>
+
+<Jebakan>
+- Satu barisan bisa cocok dengan dua pola berbeda. Uji polamu ke **semua** suku yang diberikan, bukan hanya dua suku pertama.
+- Pada pola bergantian, perhatikan giliran operasi berikutnya.
+- "Suku ke-$n$" dihitung dari suku pertama, bukan suku ke-0.
+</Jebakan>
+
+## Ringkasan
+
+<KartuRumus judul="Kartu rumus: pola bilangan">
+- Aritmetika: $U_n = a + (n-1)b$.
+- Geometri: $U_n = a r^{n-1}$.
+- Urutan cek: selisih → rasio → selisih bertingkat → bergantian → dua suku sebelumnya → bilangan khusus.
+- Kuadrat: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100.
+</KartuRumus>

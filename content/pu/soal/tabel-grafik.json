@@ -1,0 +1,297 @@
+[
+  {
+    "id": "pu-tabel-grafik-001",
+    "subtest": "pu",
+    "topic": "tabel-grafik",
+    "difficulty": 1,
+    "type": "short",
+    "stimulusId": "pu-tabel-toko-pena",
+    "prompt": "Berapa total buku (fiksi dan nonfiksi) yang terjual pada bulan Mei?",
+    "answer": 300,
+    "explanation": "Total Mei = $180 + 120 = 300$ eksemplar."
+  },
+  {
+    "id": "pu-tabel-grafik-002",
+    "subtest": "pu",
+    "topic": "tabel-grafik",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pu-tabel-toko-pena",
+    "prompt": "Pada bulan apa penjualan buku nonfiksi lebih banyak daripada fiksi?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Januari"
+      },
+      {
+        "key": "B",
+        "text": "Februari"
+      },
+      {
+        "key": "C",
+        "text": "Maret"
+      },
+      {
+        "key": "D",
+        "text": "April"
+      },
+      {
+        "key": "E",
+        "text": "Juni"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Bandingkan tiap baris. Hanya Juni yang nonfiksinya lebih besar: $160 > 140$.",
+    "whyWrong": {
+      "A": "120 fiksi > 80 nonfiksi.",
+      "B": "150 > 90.",
+      "C": "135 > 110.",
+      "D": "160 > 100."
+    }
+  },
+  {
+    "id": "pu-tabel-grafik-003",
+    "subtest": "pu",
+    "topic": "tabel-grafik",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pu-tabel-toko-pena",
+    "prompt": "Persentase kenaikan penjualan buku fiksi dari Januari ke Mei adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "25%"
+      },
+      {
+        "key": "B",
+        "text": "40%"
+      },
+      {
+        "key": "C",
+        "text": "50%"
+      },
+      {
+        "key": "D",
+        "text": "60%"
+      },
+      {
+        "key": "E",
+        "text": "150%"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Kenaikan: $180 - 120 = 60$.\n2. Persentase: $\\dfrac{60}{120} \\times 100\\% = 50\\%$.",
+    "whyWrong": {
+      "A": "Tidak sesuai hitungan.",
+      "B": "Tidak sesuai hitungan.",
+      "D": "Membagi dengan 100, bukan nilai awal 120.",
+      "E": "Ini rasio 180/120, bukan kenaikannya."
+    }
+  },
+  {
+    "id": "pu-tabel-grafik-004",
+    "subtest": "pu",
+    "topic": "tabel-grafik",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pu-tabel-toko-pena",
+    "prompt": "Berapa rata-rata penjualan buku nonfiksi per bulan dari Januari sampai Juni?",
+    "answer": 110,
+    "explanation": "1. Jumlah: $80 + 90 + 110 + 100 + 120 + 160 = 660$.\n2. Rata-rata: $660 \\div 6 = 110$."
+  },
+  {
+    "id": "pu-tabel-grafik-005",
+    "subtest": "pu",
+    "topic": "tabel-grafik",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "pu-tabel-toko-pena",
+    "prompt": "Tentukan benar atau salah setiap pernyataan berikut berdasarkan tabel.",
+    "statements": [
+      {
+        "text": "Penjualan fiksi tertinggi terjadi pada bulan Mei.",
+        "correct": true
+      },
+      {
+        "text": "Total penjualan Februari lebih besar daripada total penjualan Maret.",
+        "correct": false
+      },
+      {
+        "text": "Penjualan nonfiksi naik setiap bulan.",
+        "correct": false
+      },
+      {
+        "text": "Total penjualan bulan Juni adalah 300 eksemplar.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Fiksi tertinggi 180 pada Mei. Benar.\n2. Februari $150 + 90 = 240$; Maret $135 + 110 = 245$. Salah.\n3. Nonfiksi turun dari 110 (Maret) ke 100 (April). Salah.\n4. Juni $140 + 160 = 300$. Benar."
+  },
+  {
+    "id": "pu-tabel-grafik-006",
+    "subtest": "pu",
+    "topic": "tabel-grafik",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pu-tabel-perpustakaan",
+    "prompt": "Rata-rata pengunjung perpustakaan per hari buka dalam pekan itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "80"
+      },
+      {
+        "key": "B",
+        "text": "85"
+      },
+      {
+        "key": "C",
+        "text": "90"
+      },
+      {
+        "key": "D",
+        "text": "95"
+      },
+      {
+        "key": "E",
+        "text": "100"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Jumlah: $85 + 70 + 95 + 60 + 110 + 120 = 540$.\n2. Ada 6 hari buka, jadi rata-rata $540 \\div 6 = 90$.",
+    "whyWrong": {
+      "A": "Tidak sesuai hitungan.",
+      "B": "Ini data Senin.",
+      "D": "Ini data Rabu.",
+      "E": "Tidak sesuai hitungan."
+    }
+  },
+  {
+    "id": "pu-tabel-grafik-007",
+    "subtest": "pu",
+    "topic": "tabel-grafik",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pu-tabel-perpustakaan",
+    "prompt": "Berapa hari jumlah pengunjungnya **di atas** rata-rata pekan itu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 hari"
+      },
+      {
+        "key": "B",
+        "text": "2 hari"
+      },
+      {
+        "key": "C",
+        "text": "3 hari"
+      },
+      {
+        "key": "D",
+        "text": "4 hari"
+      },
+      {
+        "key": "E",
+        "text": "5 hari"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Rata-rata 90. Hari di atas 90: Rabu (95), Jumat (110), Sabtu (120). Jadi, **3 hari**.",
+    "whyWrong": {
+      "A": "Hanya menghitung hari tertinggi.",
+      "B": "Melewatkan Rabu.",
+      "D": "Memasukkan Senin (85), padahal di bawah 90.",
+      "E": "Terlalu banyak."
+    }
+  },
+  {
+    "id": "pu-tabel-grafik-008",
+    "subtest": "pu",
+    "topic": "tabel-grafik",
+    "difficulty": 3,
+    "type": "short",
+    "stimulusId": "pu-tabel-perpustakaan",
+    "prompt": "Misalkan perpustakaan juga buka pada hari Minggu, sehingga rata-rata pengunjung per hari selama 7 hari menjadi 95. Berapa pengunjung pada hari Minggu?",
+    "answer": 125,
+    "explanation": "1. Total 7 hari = $95 \\times 7 = 665$.\n2. Total Senin–Sabtu = 540.\n3. Minggu = $665 - 540 = 125$."
+  },
+  {
+    "id": "pu-tabel-grafik-009",
+    "subtest": "pu",
+    "topic": "tabel-grafik",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "pu-tabel-perpustakaan",
+    "prompt": "Persentase pengunjung hari Sabtu terhadap total pengunjung sepekan paling dekat dengan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "18%"
+      },
+      {
+        "key": "B",
+        "text": "20%"
+      },
+      {
+        "key": "C",
+        "text": "22%"
+      },
+      {
+        "key": "D",
+        "text": "24%"
+      },
+      {
+        "key": "E",
+        "text": "30%"
+      }
+    ],
+    "answer": "C",
+    "explanation": "$\\dfrac{120}{540} \\times 100\\% \\approx 22{,}2\\%$, paling dekat dengan 22%.",
+    "whyWrong": {
+      "A": "Terlalu kecil.",
+      "B": "Ini kira-kira persentase Jumat ($110/540 \\approx 20{,}4\\%$).",
+      "D": "Terlalu besar.",
+      "E": "Terlalu besar."
+    }
+  },
+  {
+    "id": "pu-tabel-grafik-010",
+    "subtest": "pu",
+    "topic": "tabel-grafik",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pu-tabel-perpustakaan",
+    "prompt": "Selisih jumlah pengunjung pada hari terbanyak dan hari tersedikit adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "40"
+      },
+      {
+        "key": "B",
+        "text": "50"
+      },
+      {
+        "key": "C",
+        "text": "60"
+      },
+      {
+        "key": "D",
+        "text": "70"
+      },
+      {
+        "key": "E",
+        "text": "80"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Terbanyak Sabtu (120), tersedikit Kamis (60). Selisih $120 - 60 = 60$.",
+    "whyWrong": {
+      "A": "Tidak sesuai data.",
+      "B": "Ini selisih Sabtu dan Selasa.",
+      "D": "Tidak sesuai data.",
+      "E": "Tidak sesuai data."
+    }
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "pu-tabel-toko-pena",
+    "subtest": "pu",
+    "title": "Penjualan buku Toko Pena (eksemplar)",
+    "body": "| Bulan | Fiksi | Nonfiksi |\n|---|---|---|\n| Januari | 120 | 80 |\n| Februari | 150 | 90 |\n| Maret | 135 | 110 |\n| April | 160 | 100 |\n| Mei | 180 | 120 |\n| Juni | 140 | 160 |"
+  },
+  {
+    "id": "pu-tabel-perpustakaan",
+    "subtest": "pu",
+    "title": "Pengunjung perpustakaan daerah dalam satu pekan",
+    "body": "| Hari | Jumlah pengunjung |\n|---|---|\n| Senin | 85 |\n| Selasa | 70 |\n| Rabu | 95 |\n| Kamis | 60 |\n| Jumat | 110 |\n| Sabtu | 120 |\n\nPerpustakaan tutup pada hari Minggu."
+  }
+]
