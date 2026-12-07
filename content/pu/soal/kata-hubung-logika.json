@@ -1,0 +1,345 @@
+[
+  {
+    "id": "pu-kata-hubung-logika-001",
+    "subtest": "pu",
+    "topic": "kata-hubung-logika",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Diketahui $p$ bernilai benar dan $q$ bernilai salah. Pernyataan majemuk yang bernilai **benar** adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$p \\wedge q$"
+      },
+      {
+        "key": "B",
+        "text": "$p \\Rightarrow q$"
+      },
+      {
+        "key": "C",
+        "text": "$p \\vee q$"
+      },
+      {
+        "key": "D",
+        "text": "$p \\Leftrightarrow q$"
+      },
+      {
+        "key": "E",
+        "text": "$\\sim p \\vee q$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Disjungsi $p \\vee q$ benar jika minimal satu komponennya benar. Karena $p$ benar, $p \\vee q$ **benar**.\n2. Cek opsi lain dengan $p = B$, $q = S$ (lihat alasan di bawah).",
+    "whyWrong": {
+      "A": "Konjungsi butuh keduanya benar; $q$ salah, jadi $p \\wedge q$ salah.",
+      "B": "Implikasi salah tepat ketika B $\\Rightarrow$ S.",
+      "D": "Biimplikasi benar hanya jika nilai keduanya sama; di sini berbeda.",
+      "E": "$\\sim p$ salah dan $q$ salah, jadi disjungsinya salah."
+    }
+  },
+  {
+    "id": "pu-kata-hubung-logika-002",
+    "subtest": "pu",
+    "topic": "kata-hubung-logika",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Pernyataan \"Jika hujan turun, jalan di depan sekolah tergenang\" bernilai **salah** ketika ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "hujan turun dan jalan tergenang"
+      },
+      {
+        "key": "B",
+        "text": "hujan tidak turun dan jalan tergenang"
+      },
+      {
+        "key": "C",
+        "text": "hujan turun dan jalan tidak tergenang"
+      },
+      {
+        "key": "D",
+        "text": "hujan tidak turun dan jalan tidak tergenang"
+      },
+      {
+        "key": "E",
+        "text": "hujan turun pada malam hari"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Implikasi $p \\Rightarrow q$ hanya salah ketika $p$ benar dan $q$ salah.\n2. $p$: hujan turun (benar), $q$: jalan tergenang (salah). Jadi, implikasi salah saat hujan turun tetapi jalan **tidak** tergenang.",
+    "whyWrong": {
+      "A": "B $\\Rightarrow$ B bernilai benar.",
+      "B": "S $\\Rightarrow$ B bernilai benar: janji tidak dilanggar karena syaratnya tidak terjadi.",
+      "D": "S $\\Rightarrow$ S bernilai benar.",
+      "E": "Waktu hujan tidak memengaruhi nilai implikasi; yang menentukan adalah jalan tergenang atau tidak."
+    }
+  },
+  {
+    "id": "pu-kata-hubung-logika-003",
+    "subtest": "pu",
+    "topic": "kata-hubung-logika",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Pada tabel kebenaran implikasi $p \\Rightarrow q$ terdapat 4 baris kombinasi nilai $p$ dan $q$. Berapa banyak baris yang bernilai **benar**?",
+    "answer": 3,
+    "explanation": "1. Kombinasinya: B-B, B-S, S-B, S-S.\n2. Implikasi hanya salah pada B-S.\n3. Jadi, ada $4 - 1 = 3$ baris yang bernilai benar."
+  },
+  {
+    "id": "pu-kata-hubung-logika-004",
+    "subtest": "pu",
+    "topic": "kata-hubung-logika",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Rina rajin belajar dan mengerjakan PR\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rina tidak rajin belajar dan tidak mengerjakan PR."
+      },
+      {
+        "key": "B",
+        "text": "Rina tidak rajin belajar atau tidak mengerjakan PR."
+      },
+      {
+        "key": "C",
+        "text": "Rina rajin belajar atau tidak mengerjakan PR."
+      },
+      {
+        "key": "D",
+        "text": "Jika Rina rajin belajar, ia mengerjakan PR."
+      },
+      {
+        "key": "E",
+        "text": "Rina tidak rajin belajar, tetapi mengerjakan PR."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Bentuknya $p \\wedge q$.\n2. Hukum De Morgan: $\\sim(p \\wedge q) \\equiv \\sim p \\vee \\sim q$.\n3. Jadi, \"Rina **tidak** rajin belajar **atau** tidak mengerjakan PR\".",
+    "whyWrong": {
+      "A": "$\\sim p \\wedge \\sim q$ adalah negasi dari $p \\vee q$, bukan $p \\wedge q$.",
+      "C": "$p \\vee \\sim q$ tidak menegasikan $p$.",
+      "D": "Ini implikasi, bentuknya berbeda dan tidak menyangkal pernyataan awal.",
+      "E": "Hanya satu kemungkinan dari negasi; Rina rajin tetapi tidak mengerjakan PR juga membuat pernyataan awal salah."
+    }
+  },
+  {
+    "id": "pu-kata-hubung-logika-005",
+    "subtest": "pu",
+    "topic": "kata-hubung-logika",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Jika harga BBM naik, ongkos angkot naik\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika harga BBM tidak naik, ongkos angkot tidak naik."
+      },
+      {
+        "key": "B",
+        "text": "Harga BBM naik dan ongkos angkot tidak naik."
+      },
+      {
+        "key": "C",
+        "text": "Harga BBM tidak naik dan ongkos angkot naik."
+      },
+      {
+        "key": "D",
+        "text": "Jika ongkos angkot tidak naik, harga BBM tidak naik."
+      },
+      {
+        "key": "E",
+        "text": "Harga BBM tidak naik atau ongkos angkot naik."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Bentuknya $p \\Rightarrow q$.\n2. $\\sim(p \\Rightarrow q) \\equiv p \\wedge \\sim q$.\n3. Jadi, \"Harga BBM naik **dan** ongkos angkot **tidak** naik\". Inilah satu-satunya keadaan yang membuat implikasi salah.",
+    "whyWrong": {
+      "A": "Ini invers ($\\sim p \\Rightarrow \\sim q$), bukan negasi.",
+      "C": "$\\sim p \\wedge q$ justru membuat implikasi awal bernilai benar.",
+      "D": "Ini kontraposisi, yang ekuivalen dengan pernyataan awal.",
+      "E": "$\\sim p \\vee q$ ekuivalen dengan pernyataan awal, bukan negasinya."
+    }
+  },
+  {
+    "id": "pu-kata-hubung-logika-006",
+    "subtest": "pu",
+    "topic": "kata-hubung-logika",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Diketahui $p$: \"$5 > 3$\" dan $q$: \"$2 + 2 = 5$\". Tentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "$p \\wedge q$ bernilai salah.",
+        "correct": true
+      },
+      {
+        "text": "$p \\Rightarrow q$ bernilai benar.",
+        "correct": false
+      },
+      {
+        "text": "$q \\Rightarrow p$ bernilai benar.",
+        "correct": true
+      },
+      {
+        "text": "$p \\Leftrightarrow q$ bernilai benar.",
+        "correct": false
+      }
+    ],
+    "explanation": "$p$ benar dan $q$ salah ($2 + 2 = 4$).\n\n1. $p \\wedge q$ = B $\\wedge$ S = **S**. Pernyataan 1 benar.\n2. $p \\Rightarrow q$ = B $\\Rightarrow$ S = **S**. Pernyataan 2 salah.\n3. $q \\Rightarrow p$ = S $\\Rightarrow$ B = **B**. Pernyataan 3 benar.\n4. $p \\Leftrightarrow q$: nilainya berbeda, jadi **S**. Pernyataan 4 salah."
+  },
+  {
+    "id": "pu-kata-hubung-logika-007",
+    "subtest": "pu",
+    "topic": "kata-hubung-logika",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Dimas memilih jurusan IPA atau IPS\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dimas tidak memilih IPA atau tidak memilih IPS."
+      },
+      {
+        "key": "B",
+        "text": "Dimas tidak memilih IPA dan tidak memilih IPS."
+      },
+      {
+        "key": "C",
+        "text": "Dimas memilih IPA dan IPS."
+      },
+      {
+        "key": "D",
+        "text": "Dimas memilih IPA, tetapi tidak memilih IPS."
+      },
+      {
+        "key": "E",
+        "text": "Jika Dimas tidak memilih IPA, ia memilih IPS."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Bentuknya $p \\vee q$.\n2. Hukum De Morgan: $\\sim(p \\vee q) \\equiv \\sim p \\wedge \\sim q$.\n3. Jadi, \"Dimas tidak memilih IPA **dan** tidak memilih IPS\".",
+    "whyWrong": {
+      "A": "$\\sim p \\vee \\sim q$ adalah negasi dari $p \\wedge q$.",
+      "C": "Ini memperkuat pernyataan awal, bukan menyangkalnya.",
+      "D": "Keadaan ini membuat pernyataan awal benar.",
+      "E": "$\\sim p \\Rightarrow q$ ekuivalen dengan $p \\vee q$, yaitu pernyataan awal itu sendiri."
+    }
+  },
+  {
+    "id": "pu-kata-hubung-logika-008",
+    "subtest": "pu",
+    "topic": "kata-hubung-logika",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Diketahui pernyataan $p \\Rightarrow q$ bernilai **salah**. Manakah pernyataan berikut yang **pasti benar**? Pilih semua yang tepat.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$p$ bernilai benar."
+      },
+      {
+        "key": "B",
+        "text": "$q$ bernilai salah."
+      },
+      {
+        "key": "C",
+        "text": "$p \\wedge q$ bernilai benar."
+      },
+      {
+        "key": "D",
+        "text": "$p \\vee q$ bernilai benar."
+      },
+      {
+        "key": "E",
+        "text": "$\\sim p$ bernilai benar."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "1. Implikasi hanya salah ketika $p$ benar dan $q$ salah. Jadi, A dan B pasti benar.\n2. $p \\vee q$ = B $\\vee$ S = B, jadi D juga pasti benar.",
+    "whyWrong": {
+      "C": "$p \\wedge q$ = B $\\wedge$ S = S.",
+      "E": "$p$ benar, jadi $\\sim p$ salah."
+    }
+  },
+  {
+    "id": "pu-kata-hubung-logika-009",
+    "subtest": "pu",
+    "topic": "kata-hubung-logika",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Diketahui $p \\Rightarrow q$ bernilai salah dan $q \\Leftrightarrow r$ bernilai benar. Pernyataan yang bernilai **benar** adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$r$"
+      },
+      {
+        "key": "B",
+        "text": "$p \\wedge r$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sim q \\wedge \\sim r$"
+      },
+      {
+        "key": "D",
+        "text": "$q \\vee r$"
+      },
+      {
+        "key": "E",
+        "text": "$p \\Rightarrow r$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. $p \\Rightarrow q$ salah, jadi $p$ = B dan $q$ = S.\n2. $q \\Leftrightarrow r$ benar berarti $r$ bernilai sama dengan $q$, yaitu S.\n3. $\\sim q \\wedge \\sim r$ = B $\\wedge$ B = **B**.",
+    "whyWrong": {
+      "A": "$r$ bernilai salah.",
+      "B": "B $\\wedge$ S = S.",
+      "D": "S $\\vee$ S = S.",
+      "E": "B $\\Rightarrow$ S = S."
+    }
+  },
+  {
+    "id": "pu-kata-hubung-logika-010",
+    "subtest": "pu",
+    "topic": "kata-hubung-logika",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Kamu lulus jika dan hanya jika nilaimu di atas 75\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kamu tidak lulus jika dan hanya jika nilaimu tidak di atas 75."
+      },
+      {
+        "key": "B",
+        "text": "Kamu lulus dan nilaimu tidak di atas 75."
+      },
+      {
+        "key": "C",
+        "text": "Kamu lulus dan nilaimu tidak di atas 75, atau nilaimu di atas 75 dan kamu tidak lulus."
+      },
+      {
+        "key": "D",
+        "text": "Jika kamu lulus, nilaimu tidak di atas 75."
+      },
+      {
+        "key": "E",
+        "text": "Kamu tidak lulus atau nilaimu tidak di atas 75."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. $p \\Leftrightarrow q$ salah jika nilai $p$ dan $q$ berbeda.\n2. Ada dua cara berbeda: ($p$ benar, $q$ salah) atau ($q$ benar, $p$ salah).\n3. Jadi, $\\sim(p \\Leftrightarrow q) \\equiv (p \\wedge \\sim q) \\vee (q \\wedge \\sim p)$.",
+    "whyWrong": {
+      "A": "$\\sim p \\Leftrightarrow \\sim q$ ekuivalen dengan $p \\Leftrightarrow q$, bukan negasinya.",
+      "B": "Hanya satu dari dua kemungkinan; nilai di atas 75 tetapi tidak lulus juga membuat pernyataan awal salah.",
+      "D": "$p \\Rightarrow \\sim q$ bernilai benar ketika keduanya salah, padahal saat itu pernyataan awal juga benar.",
+      "E": "$\\sim p \\vee \\sim q$ benar ketika keduanya salah, yang membuat pernyataan awal juga benar."
+    }
+  }
+]

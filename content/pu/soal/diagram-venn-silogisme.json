@@ -1,0 +1,373 @@
+[
+  {
+    "id": "pu-diagram-venn-silogisme-001",
+    "subtest": "pu",
+    "topic": "diagram-venn-silogisme",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Semua mawar adalah bunga. Semua bunga adalah tumbuhan.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua tumbuhan adalah mawar."
+      },
+      {
+        "key": "B",
+        "text": "Semua mawar adalah tumbuhan."
+      },
+      {
+        "key": "C",
+        "text": "Beberapa tumbuhan bukan bunga."
+      },
+      {
+        "key": "D",
+        "text": "Semua bunga adalah mawar."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada tumbuhan yang mawar."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Lingkaran mawar ada di dalam lingkaran bunga, dan lingkaran bunga ada di dalam lingkaran tumbuhan.\n2. Jadi, lingkaran mawar pasti ada di dalam lingkaran tumbuhan: semua mawar adalah tumbuhan.",
+    "whyWrong": {
+      "A": "Membalik arah; tumbuhan bisa saja bukan mawar.",
+      "C": "Mungkin benar, tetapi tidak dipastikan premis.",
+      "D": "Membalik premis pertama.",
+      "E": "Bertentangan dengan simpulan yang pasti benar."
+    }
+  },
+  {
+    "id": "pu-diagram-venn-silogisme-002",
+    "subtest": "pu",
+    "topic": "diagram-venn-silogisme",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Semua dokter di rumah sakit itu adalah lulusan perguruan tinggi. Rina bukan lulusan perguruan tinggi.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rina dokter di rumah sakit itu."
+      },
+      {
+        "key": "B",
+        "text": "Rina bukan dokter di rumah sakit itu."
+      },
+      {
+        "key": "C",
+        "text": "Rina bekerja di rumah sakit itu."
+      },
+      {
+        "key": "D",
+        "text": "Rina mungkin dokter di rumah sakit itu."
+      },
+      {
+        "key": "E",
+        "text": "Tidak dapat disimpulkan apa pun tentang Rina."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Lingkaran \"dokter\" ada di dalam lingkaran \"lulusan perguruan tinggi\".\n2. Rina berada di luar lingkaran besar, jadi pasti di luar lingkaran \"dokter\".",
+    "whyWrong": {
+      "A": "Bertentangan dengan premis.",
+      "C": "Premis tidak membicarakan tempat kerja Rina.",
+      "D": "Tidak mungkin, karena semua dokter itu lulusan perguruan tinggi.",
+      "E": "Ada simpulan yang pasti, yaitu B."
+    }
+  },
+  {
+    "id": "pu-diagram-venn-silogisme-003",
+    "subtest": "pu",
+    "topic": "diagram-venn-silogisme",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Dua lingkaran $A$ dan $B$ yang sama sekali **tidak beririsan** menggambarkan pernyataan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua $A$ adalah $B$."
+      },
+      {
+        "key": "B",
+        "text": "Beberapa $A$ adalah $B$."
+      },
+      {
+        "key": "C",
+        "text": "Tidak ada $A$ yang $B$."
+      },
+      {
+        "key": "D",
+        "text": "Beberapa $A$ bukan $B$."
+      },
+      {
+        "key": "E",
+        "text": "Semua $B$ adalah $A$."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Lingkaran yang terpisah berarti tidak ada anggota bersama, yaitu \"Tidak ada $A$ yang $B$\".",
+    "whyWrong": {
+      "A": "Digambarkan dengan lingkaran $A$ di dalam $B$.",
+      "B": "Digambarkan dengan lingkaran yang beririsan.",
+      "D": "Hanya butuh sebagian $A$ di luar $B$; tidak harus terpisah total.",
+      "E": "Digambarkan dengan lingkaran $B$ di dalam $A$."
+    }
+  },
+  {
+    "id": "pu-diagram-venn-silogisme-004",
+    "subtest": "pu",
+    "topic": "diagram-venn-silogisme",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Semua siswa kelas 12A adalah anggota OSIS. Beberapa anggota OSIS adalah atlet. Kelas 12A memiliki siswa.\n\nSimpulan yang **pasti benar** adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Beberapa siswa kelas 12A adalah atlet."
+      },
+      {
+        "key": "B",
+        "text": "Semua atlet adalah anggota OSIS."
+      },
+      {
+        "key": "C",
+        "text": "Semua siswa kelas 12A bukan atlet."
+      },
+      {
+        "key": "D",
+        "text": "Beberapa anggota OSIS adalah siswa kelas 12A."
+      },
+      {
+        "key": "E",
+        "text": "Semua anggota OSIS adalah siswa kelas 12A."
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Lingkaran 12A ada di dalam lingkaran OSIS dan tidak kosong.\n2. Jadi, sebagian anggota OSIS pasti siswa 12A.\n3. Hubungan 12A dengan atlet tidak dapat dipastikan: atlet bisa berada di bagian OSIS yang bukan 12A.",
+    "whyWrong": {
+      "A": "Mungkin benar, tetapi atlet bisa saja hanya berada di bagian OSIS di luar 12A.",
+      "B": "Premis tidak mengatakan semua atlet adalah anggota OSIS.",
+      "C": "Mungkin benar, tetapi tidak pasti.",
+      "E": "Membalik premis pertama."
+    }
+  },
+  {
+    "id": "pu-diagram-venn-silogisme-005",
+    "subtest": "pu",
+    "topic": "diagram-venn-silogisme",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Tidak ada ikan yang bernapas dengan paru-paru. Semua lumba-lumba bernapas dengan paru-paru.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Beberapa lumba-lumba adalah ikan."
+      },
+      {
+        "key": "B",
+        "text": "Tidak ada lumba-lumba yang merupakan ikan."
+      },
+      {
+        "key": "C",
+        "text": "Semua hewan yang bernapas dengan paru-paru adalah lumba-lumba."
+      },
+      {
+        "key": "D",
+        "text": "Beberapa ikan bernapas dengan paru-paru."
+      },
+      {
+        "key": "E",
+        "text": "Semua ikan adalah lumba-lumba."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Lingkaran \"ikan\" terpisah dari lingkaran \"bernapas dengan paru-paru\".\n2. Lingkaran \"lumba-lumba\" ada di dalam lingkaran \"bernapas dengan paru-paru\".\n3. Jadi, lumba-lumba terpisah dari ikan.",
+    "whyWrong": {
+      "A": "Bertentangan dengan premis.",
+      "C": "Membalik premis kedua.",
+      "D": "Bertentangan dengan premis pertama.",
+      "E": "Bertentangan dengan kedua premis."
+    }
+  },
+  {
+    "id": "pu-diagram-venn-silogisme-006",
+    "subtest": "pu",
+    "topic": "diagram-venn-silogisme",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Beberapa pelajar di kota itu suka membaca. Semua orang yang suka membaca berwawasan luas.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua pelajar di kota itu berwawasan luas."
+      },
+      {
+        "key": "B",
+        "text": "Beberapa pelajar di kota itu berwawasan luas."
+      },
+      {
+        "key": "C",
+        "text": "Semua orang berwawasan luas suka membaca."
+      },
+      {
+        "key": "D",
+        "text": "Beberapa pelajar di kota itu tidak berwawasan luas."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada pelajar di kota itu yang berwawasan luas."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Ada bagian lingkaran \"pelajar\" yang beririsan dengan \"suka membaca\".\n2. Seluruh lingkaran \"suka membaca\" ada di dalam \"berwawasan luas\".\n3. Jadi, bagian pelajar yang suka membaca pasti berwawasan luas.",
+    "whyWrong": {
+      "A": "Hanya sebagian pelajar yang dipastikan.",
+      "C": "Membalik premis kedua.",
+      "D": "Mungkin benar, tetapi tidak pasti.",
+      "E": "Bertentangan dengan simpulan yang pasti benar."
+    }
+  },
+  {
+    "id": "pu-diagram-venn-silogisme-007",
+    "subtest": "pu",
+    "topic": "diagram-venn-silogisme",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Premis: Semua $A$ adalah $B$. Tidak ada $B$ yang $C$.\n\nTentukan apakah setiap simpulan berikut **pasti benar** (Benar) atau tidak pasti benar (Salah).",
+    "statements": [
+      {
+        "text": "Tidak ada $A$ yang $C$.",
+        "correct": true
+      },
+      {
+        "text": "Tidak ada $C$ yang $B$.",
+        "correct": true
+      },
+      {
+        "text": "Semua $B$ adalah $A$.",
+        "correct": false
+      },
+      {
+        "text": "Beberapa $C$ adalah $A$.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. $A$ di dalam $B$, sedangkan $B$ terpisah dari $C$. Jadi, $A$ juga terpisah dari $C$: simpulan 1 pasti benar.\n2. \"Tidak ada $B$ yang $C$\" sama dengan \"tidak ada $C$ yang $B$\": simpulan 2 pasti benar.\n3. $B$ bisa lebih besar dari $A$, jadi simpulan 3 tidak pasti.\n4. $A$ dan $C$ terpisah, jadi simpulan 4 tidak mungkin benar."
+  },
+  {
+    "id": "pu-diagram-venn-silogisme-008",
+    "subtest": "pu",
+    "topic": "diagram-venn-silogisme",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Semua peserta olimpiade mendapat sertifikat. Beberapa peserta olimpiade adalah siswa SMA Harapan.\n\nSimpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua siswa SMA Harapan mendapat sertifikat."
+      },
+      {
+        "key": "B",
+        "text": "Beberapa siswa SMA Harapan mendapat sertifikat."
+      },
+      {
+        "key": "C",
+        "text": "Semua yang mendapat sertifikat adalah siswa SMA Harapan."
+      },
+      {
+        "key": "D",
+        "text": "Beberapa siswa SMA Harapan tidak mendapat sertifikat."
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada siswa SMA Harapan yang mendapat sertifikat."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Siswa SMA Harapan yang ikut olimpiade berada di dalam lingkaran \"peserta olimpiade\".\n2. Lingkaran \"peserta olimpiade\" ada di dalam \"mendapat sertifikat\".\n3. Jadi, setidaknya sebagian siswa SMA Harapan mendapat sertifikat.",
+    "whyWrong": {
+      "A": "Siswa SMA Harapan yang tidak ikut olimpiade belum tentu mendapat sertifikat.",
+      "C": "Membalik arah hubungan.",
+      "D": "Mungkin benar, tetapi tidak pasti.",
+      "E": "Bertentangan dengan simpulan yang pasti."
+    }
+  },
+  {
+    "id": "pu-diagram-venn-silogisme-009",
+    "subtest": "pu",
+    "topic": "diagram-venn-silogisme",
+    "difficulty": 3,
+    "type": "multi",
+    "prompt": "Premis: Beberapa $A$ adalah $B$. Semua $B$ adalah $C$.\n\nManakah simpulan yang **pasti benar**? Pilih semua yang tepat.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Beberapa $A$ adalah $C$."
+      },
+      {
+        "key": "B",
+        "text": "Beberapa $C$ adalah $A$."
+      },
+      {
+        "key": "C",
+        "text": "Semua $A$ adalah $C$."
+      },
+      {
+        "key": "D",
+        "text": "Beberapa $C$ adalah $B$."
+      },
+      {
+        "key": "E",
+        "text": "Semua $C$ adalah $B$."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "1. Ada anggota yang termasuk $A$ sekaligus $B$. Karena semua $B$ adalah $C$, anggota itu juga termasuk $C$. Jadi, A dan B pasti benar (\"beberapa\" berlaku dua arah).\n2. $B$ tidak kosong (ada anggota $A$ yang $B$), dan seluruh $B$ ada di dalam $C$. Jadi, D pasti benar.",
+    "whyWrong": {
+      "C": "Bagian $A$ yang bukan $B$ bisa berada di luar $C$.",
+      "E": "Membalik premis kedua; $C$ bisa lebih besar dari $B$."
+    }
+  },
+  {
+    "id": "pu-diagram-venn-silogisme-010",
+    "subtest": "pu",
+    "topic": "diagram-venn-silogisme",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Semua penulis buku itu adalah guru. Beberapa guru adalah peneliti. Tidak ada peneliti yang menjadi pejabat.\n\nSimpulan yang **pasti benar** adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Beberapa penulis buku itu adalah peneliti."
+      },
+      {
+        "key": "B",
+        "text": "Tidak ada penulis buku itu yang menjadi pejabat."
+      },
+      {
+        "key": "C",
+        "text": "Beberapa guru bukan pejabat."
+      },
+      {
+        "key": "D",
+        "text": "Semua peneliti adalah guru."
+      },
+      {
+        "key": "E",
+        "text": "Beberapa pejabat adalah penulis buku itu."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Ada guru yang juga peneliti (premis 2).\n2. Peneliti terpisah dari pejabat (premis 3), jadi guru-peneliti itu pasti bukan pejabat.\n3. Karena itu, \"beberapa guru bukan pejabat\" pasti benar.",
+    "whyWrong": {
+      "A": "Penulis bisa saja berada di bagian guru yang bukan peneliti.",
+      "B": "Penulis yang bukan peneliti bisa saja pejabat; premis tidak melarangnya.",
+      "D": "Premis hanya menyebut beberapa guru adalah peneliti, bukan sebaliknya semua peneliti guru.",
+      "E": "Mungkin, tetapi tidak dipastikan premis."
+    }
+  }
+]

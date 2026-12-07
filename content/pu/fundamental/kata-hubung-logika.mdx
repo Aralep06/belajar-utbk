@@ -1,0 +1,101 @@
+---
+title: Konjungsi, disjungsi, implikasi, biimplikasi
+topic: kata-hubung-logika
+kind: fundamental
+summary: Empat kata hubung logika, tabel kebenarannya, dan cara menegasikan pernyataan majemuk.
+---
+
+## Konsep inti
+
+Dua pernyataan $p$ dan $q$ bisa digabung menjadi **pernyataan majemuk**. Nilai kebenarannya hanya bergantung pada nilai $p$ dan $q$.
+
+| Nama | Simbol | Dibaca | Bernilai **salah** hanya jika ... |
+|---|---|---|---|
+| Konjungsi | $p \wedge q$ | $p$ dan $q$ | salah satu atau keduanya salah (benar hanya jika keduanya benar) |
+| Disjungsi | $p \vee q$ | $p$ atau $q$ | keduanya salah |
+| Implikasi | $p \Rightarrow q$ | jika $p$, maka $q$ | $p$ benar dan $q$ salah |
+| Biimplikasi | $p \Leftrightarrow q$ | $p$ jika dan hanya jika $q$ | nilai $p$ dan $q$ berbeda |
+
+Tabel kebenaran lengkap:
+
+| $p$ | $q$ | $p \wedge q$ | $p \vee q$ | $p \Rightarrow q$ | $p \Leftrightarrow q$ |
+|---|---|---|---|---|---|
+| B | B | B | B | B | B |
+| B | S | S | B | S | S |
+| S | B | S | B | B | S |
+| S | S | S | S | B | B |
+
+**Implikasi itu seperti janji.** "Jika kamu juara, kamu dapat hadiah" hanya dilanggar ketika kamu juara tetapi tidak dapat hadiah. Kalau kamu tidak juara, janji itu tidak dilanggar, apa pun hasilnya. Itulah sebabnya S $\Rightarrow$ B dan S $\Rightarrow$ S bernilai benar.
+
+Kata lain yang sering muncul di soal: "tetapi", "meskipun", dan "sedangkan" bermakna **dan**. "Jika ... maka" kadang ditulis "... asalkan ..." atau "... hanya jika ...".
+
+### Negasi pernyataan majemuk
+
+| Pernyataan | Negasi |
+|---|---|
+| $p \wedge q$ | $\sim p \vee \sim q$ |
+| $p \vee q$ | $\sim p \wedge \sim q$ |
+| $p \Rightarrow q$ | $p \wedge \sim q$ |
+| $p \Leftrightarrow q$ | $(p \wedge \sim q) \vee (q \wedge \sim p)$ |
+
+Dua baris pertama disebut **hukum De Morgan**: "dan" berubah menjadi "atau", dan sebaliknya.
+
+## Contoh soal
+
+<Contoh judul="Contoh 1">
+Diketahui $p$ bernilai benar dan $q$ bernilai salah. Nilai kebenaran $(p \vee q) \Rightarrow (p \wedge q)$ adalah ....
+
+<Pembahasan>
+1. $p \vee q$ = B $\vee$ S = **B**.
+2. $p \wedge q$ = B $\wedge$ S = **S**.
+3. B $\Rightarrow$ S = **S**.
+
+Jadi, pernyataan itu bernilai **salah**.
+</Pembahasan>
+</Contoh>
+
+<Contoh judul="Contoh 2">
+Negasi dari "Jika Lina lolos SNBT, ia kuliah di Bandung" adalah ....
+
+A. Jika Lina tidak lolos SNBT, ia tidak kuliah di Bandung.
+
+B. Lina lolos SNBT dan tidak kuliah di Bandung.
+
+C. Lina tidak lolos SNBT dan kuliah di Bandung.
+
+D. Lina tidak lolos SNBT atau kuliah di Bandung.
+
+E. Jika Lina kuliah di Bandung, ia lolos SNBT.
+
+<Pembahasan>
+1. Pernyataannya berbentuk $p \Rightarrow q$.
+2. Negasinya $p \wedge \sim q$: kejadian yang "melanggar janji".
+3. Jadi, "Lina lolos SNBT **dan tidak** kuliah di Bandung".
+
+Jawaban: **B**. Opsi D justru ekuivalen dengan pernyataan awal, sedangkan A dan E adalah invers dan konvers.
+</Pembahasan>
+</Contoh>
+
+## Trik dan jebakan
+
+<Trik>
+- Hafalkan cukup **kapan salahnya**: konjungsi salah jika ada yang salah, disjungsi salah jika semua salah, implikasi salah jika B $\Rightarrow$ S, biimplikasi salah jika nilainya berbeda.
+- Negasi implikasi tidak lagi berbentuk "jika ... maka". Kalau semua opsi masih memakai "jika", pasti ada yang salah ketik atau itu jebakan.
+</Trik>
+
+<Jebakan>
+- Menegasikan $p \Rightarrow q$ menjadi $\sim p \Rightarrow \sim q$. Itu **invers**, bukan negasi.
+- Lupa mengganti "dan" menjadi "atau" (atau sebaliknya) saat menegasikan.
+- Menganggap S $\Rightarrow$ B bernilai salah. Ingat analogi janji: syaratnya tidak terjadi, jadi janji tidak dilanggar.
+</Jebakan>
+
+## Ringkasan
+
+<KartuRumus judul="Kartu rumus: kata hubung logika">
+- $p \wedge q$ benar ⇔ keduanya benar.
+- $p \vee q$ salah ⇔ keduanya salah.
+- $p \Rightarrow q$ salah ⇔ $p$ = B dan $q$ = S.
+- $p \Leftrightarrow q$ benar ⇔ nilai $p$ dan $q$ sama.
+- $\sim(p \wedge q) \equiv \sim p \vee \sim q$, $\sim(p \vee q) \equiv \sim p \wedge \sim q$.
+- $\sim(p \Rightarrow q) \equiv p \wedge \sim q$.
+</KartuRumus>

@@ -18,6 +18,10 @@ import {
   type Stimulus,
 } from "@/lib/schema";
 
+export const MIN_QUESTIONS_PER_TOPIC = 10;
+/** Target sebaran kesulitan soal latihan per subtes: mudah/sedang/sulit. */
+export const DIFFICULTY_TARGET = { 1: 0.3, 2: 0.5, 3: 0.2 } as const;
+
 export interface ValidationReport {
   errors: string[];
   warnings: string[];
@@ -198,6 +202,29 @@ export function validateContent(
 
     if ((q.type === "mcq" || q.type === "multi") && q.options && !q.whyWrong)
       warnings.push(`${file}: soal ${q.id} belum punya whyWrong (alasan opsi lain salah)`);
+  }
+
+  // Jumlah soal per topik dan sebaran kesulitan (hanya soal latihan, bukan tryout).
+  for (const st of subtests) {
+    const practice = allQuestions.filter((x) => x.folderSubtest === st.id).map((x) => x.q);
+    for (const t of st.topics) {
+      const n = practice.filter((q) => q.topic === t.slug).length;
+      const hasDoc = fs.existsSync(path.join(root, st.id, t.kind, `${t.slug}.mdx`));
+      if ((hasDoc || n > 0) && n < MIN_QUESTIONS_PER_TOPIC)
+        warnings.push(`${st.id}/${t.slug}: baru ${n} soal latihan, minimal ${MIN_QUESTIONS_PER_TOPIC}`);
+      if (hasDoc === false && n > 0) warnings.push(`${st.id}/${t.slug}: ada soal tetapi materi MDX belum ada`);
+    }
+    if (practice.length >= 10) {
+      const share = (d: number) => practice.filter((q) => q.difficulty === d).length / practice.length;
+      const label = { 1: "mudah", 2: "sedang", 3: "sulit" } as const;
+      for (const d of [1, 2, 3] as const) {
+        const diff = share(d) - DIFFICULTY_TARGET[d];
+        if (Math.abs(diff) > 0.1)
+          warnings.push(
+            `${st.id}: soal ${label[d]} ${Math.round(share(d) * 100)}%, target sekitar ${DIFFICULTY_TARGET[d] * 100}%`,
+          );
+      }
+    }
   }
 
   for (const id of stimuli.keys())

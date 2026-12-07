@@ -7,11 +7,26 @@
     "type": "mcq",
     "prompt": "Negasi dari \"Harga tiket kereta itu kurang dari Rp150.000\" adalah ....",
     "options": [
-      { "key": "A", "text": "Harga tiket kereta itu lebih dari Rp150.000." },
-      { "key": "B", "text": "Harga tiket kereta itu lebih dari atau sama dengan Rp150.000." },
-      { "key": "C", "text": "Harga tiket kereta itu kurang dari atau sama dengan Rp150.000." },
-      { "key": "D", "text": "Harga tiket kereta itu sama dengan Rp150.000." },
-      { "key": "E", "text": "Harga tiket kereta itu tidak lebih dari Rp150.000." }
+      {
+        "key": "A",
+        "text": "Harga tiket kereta itu lebih dari Rp150.000."
+      },
+      {
+        "key": "B",
+        "text": "Harga tiket kereta itu lebih dari atau sama dengan Rp150.000."
+      },
+      {
+        "key": "C",
+        "text": "Harga tiket kereta itu kurang dari atau sama dengan Rp150.000."
+      },
+      {
+        "key": "D",
+        "text": "Harga tiket kereta itu sama dengan Rp150.000."
+      },
+      {
+        "key": "E",
+        "text": "Harga tiket kereta itu tidak lebih dari Rp150.000."
+      }
     ],
     "answer": "B",
     "explanation": "1. Negasinya: \"Harga tiket kereta itu **tidak** kurang dari Rp150.000\".\n2. \"Tidak kurang dari\" berarti lebih dari **atau** sama dengan. Jadi, harga $\\ge$ Rp150.000.\n3. Pasangan negasi perbandingan: $< \\leftrightarrow \\ge$.",
@@ -30,13 +45,31 @@
     "type": "multi",
     "prompt": "Manakah dari kalimat berikut yang merupakan **pernyataan**? Pilih semua yang tepat.",
     "options": [
-      { "key": "A", "text": "Danau Toba terletak di Provinsi Sumatra Utara." },
-      { "key": "B", "text": "Bilangan 51 adalah bilangan prima." },
-      { "key": "C", "text": "Kerjakan soal nomor 5 sekarang!" },
-      { "key": "D", "text": "$x - 4 = 10$" },
-      { "key": "E", "text": "Lagu itu paling enak didengar." }
+      {
+        "key": "A",
+        "text": "Danau Toba terletak di Provinsi Sumatra Utara."
+      },
+      {
+        "key": "B",
+        "text": "Bilangan 51 adalah bilangan prima."
+      },
+      {
+        "key": "C",
+        "text": "Kerjakan soal nomor 5 sekarang!"
+      },
+      {
+        "key": "D",
+        "text": "$x - 4 = 10$"
+      },
+      {
+        "key": "E",
+        "text": "Lagu itu paling enak didengar."
+      }
     ],
-    "answer": ["A", "B"],
+    "answer": [
+      "A",
+      "B"
+    ],
     "explanation": "1. A bernilai **benar**, jadi pernyataan.\n2. B bernilai **salah** karena $51 = 3 \\times 17$, bukan bilangan prima. Kalimat yang salah tetap pernyataan.\n3. C kalimat perintah, D kalimat terbuka, dan E bergantung selera. Ketiganya tidak punya nilai kebenaran yang pasti.",
     "whyWrong": {
       "C": "Kalimat perintah tidak bernilai benar atau salah.",
@@ -52,10 +85,22 @@
     "type": "true-false",
     "prompt": "Diketahui pernyataan $p$: \"Bilangan 12 habis dibagi 5.\"\n\nTentukan benar atau salah setiap pernyataan berikut.",
     "statements": [
-      { "text": "Nilai kebenaran $p$ adalah salah.", "correct": true },
-      { "text": "Negasi $p$ adalah \"Bilangan 12 tidak habis dibagi 5.\"", "correct": true },
-      { "text": "Negasi $p$ bernilai salah.", "correct": false },
-      { "text": "\"Bilangan 12 habis dibagi 4\" adalah negasi dari $p$.", "correct": false }
+      {
+        "text": "Nilai kebenaran $p$ adalah salah.",
+        "correct": true
+      },
+      {
+        "text": "Negasi $p$ adalah \"Bilangan 12 tidak habis dibagi 5.\"",
+        "correct": true
+      },
+      {
+        "text": "Negasi $p$ bernilai salah.",
+        "correct": false
+      },
+      {
+        "text": "\"Bilangan 12 habis dibagi 4\" adalah negasi dari $p$.",
+        "correct": false
+      }
     ],
     "explanation": "1. $12 \\div 5 = 2$ sisa $2$, jadi $p$ **salah**. Pernyataan 1 benar.\n2. Negasi dibuat dengan menambahkan \"tidak\": \"Bilangan 12 tidak habis dibagi 5\". Pernyataan 2 benar.\n3. Negasi selalu bernilai kebalikan. Karena $p$ salah, $\\sim p$ **benar**. Pernyataan 3 salah.\n4. \"12 habis dibagi 4\" membicarakan hal lain (pembagi 4), bukan kebalikan dari $p$. Pernyataan 4 salah."
   },
@@ -77,11 +122,26 @@
     "type": "mcq",
     "prompt": "Negasi yang tepat dari pernyataan \"Ani lebih tinggi daripada Budi\" adalah ....",
     "options": [
-      { "key": "A", "text": "Ani lebih pendek daripada Budi." },
-      { "key": "B", "text": "Budi lebih tinggi daripada Ani." },
-      { "key": "C", "text": "Ani tidak lebih tinggi daripada Budi." },
-      { "key": "D", "text": "Ani sama tinggi dengan Budi." },
-      { "key": "E", "text": "Tinggi Ani dan Budi tidak sama." }
+      {
+        "key": "A",
+        "text": "Ani lebih pendek daripada Budi."
+      },
+      {
+        "key": "B",
+        "text": "Budi lebih tinggi daripada Ani."
+      },
+      {
+        "key": "C",
+        "text": "Ani tidak lebih tinggi daripada Budi."
+      },
+      {
+        "key": "D",
+        "text": "Ani sama tinggi dengan Budi."
+      },
+      {
+        "key": "E",
+        "text": "Tinggi Ani dan Budi tidak sama."
+      }
     ],
     "answer": "C",
     "explanation": "1. Tambahkan \"tidak\": \"Ani **tidak** lebih tinggi daripada Budi\".\n2. Kalimat ini mencakup dua kemungkinan: Ani lebih pendek **atau** sama tinggi dengan Budi. Dalam simbol, $t_A \\le t_B$.\n3. Cek: pernyataan awal ($t_A > t_B$) dan negasinya ($t_A \\le t_B$) tidak mungkin benar bersamaan dan tidak mungkin salah bersamaan.",
@@ -90,6 +150,185 @@
       "B": "Sama artinya dengan A ($t_B > t_A$); kemungkinan sama tinggi terlewat.",
       "D": "Hanya satu kemungkinan; Ani lebih pendek juga membuat pernyataan awal salah.",
       "E": "\"Tidak sama\" juga benar ketika Ani lebih tinggi, jadi bisa benar bersamaan dengan pernyataan awal."
+    }
+  },
+  {
+    "id": "pu-pernyataan-negasi-006",
+    "subtest": "pu",
+    "topic": "pernyataan-negasi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Manakah kalimat berikut yang **bukan** pernyataan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "15 habis dibagi 3."
+      },
+      {
+        "key": "B",
+        "text": "Surabaya adalah ibu kota Provinsi Jawa Timur."
+      },
+      {
+        "key": "C",
+        "text": "Bersihkan mejamu sebelum pulang!"
+      },
+      {
+        "key": "D",
+        "text": "Semua bilangan genap habis dibagi 2."
+      },
+      {
+        "key": "E",
+        "text": "9 adalah bilangan prima."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Pernyataan harus punya nilai benar atau salah.\n2. A, B, dan D bernilai benar. E bernilai salah ($9 = 3 \\times 3$), tetapi tetap pernyataan.\n3. C adalah kalimat perintah, jadi tidak punya nilai kebenaran.",
+    "whyWrong": {
+      "A": "Bernilai benar, jadi pernyataan.",
+      "B": "Bernilai benar, jadi pernyataan.",
+      "D": "Bernilai benar, jadi pernyataan.",
+      "E": "Bernilai salah, tetapi kalimat yang salah tetap pernyataan."
+    }
+  },
+  {
+    "id": "pu-pernyataan-negasi-007",
+    "subtest": "pu",
+    "topic": "pernyataan-negasi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Harga cabai di pasar hari ini naik\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Harga cabai di pasar hari ini turun."
+      },
+      {
+        "key": "B",
+        "text": "Harga cabai di pasar hari ini tetap."
+      },
+      {
+        "key": "C",
+        "text": "Harga cabai di pasar hari ini tidak naik."
+      },
+      {
+        "key": "D",
+        "text": "Harga cabai di pasar hari ini naik sedikit."
+      },
+      {
+        "key": "E",
+        "text": "Harga cabai di pasar hari ini tidak turun."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Negasi dibuat dengan menambahkan \"tidak\": \"Harga cabai hari ini **tidak** naik\".\n2. \"Tidak naik\" mencakup dua kemungkinan: turun atau tetap. Karena itu, opsi yang hanya menyebut salah satunya belum tepat.",
+    "whyWrong": {
+      "A": "\"Turun\" adalah lawan kata. Kemungkinan harga tetap terlewat.",
+      "B": "Hanya satu kemungkinan; harga turun juga membuat pernyataan awal salah.",
+      "D": "Naik sedikit tetap naik, jadi sejalan dengan pernyataan awal.",
+      "E": "\"Tidak turun\" juga benar ketika harga naik, jadi bisa benar bersamaan dengan pernyataan awal."
+    }
+  },
+  {
+    "id": "pu-pernyataan-negasi-008",
+    "subtest": "pu",
+    "topic": "pernyataan-negasi",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Diketahui:\n\n- $p$: \"Bilangan 2 adalah bilangan prima.\"\n- $q$: \"Satu jam sama dengan 100 menit.\"\n\nTentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "$p$ bernilai benar.",
+        "correct": true
+      },
+      {
+        "text": "$\\sim q$ bernilai benar.",
+        "correct": true
+      },
+      {
+        "text": "$\\sim p$ bernilai benar.",
+        "correct": false
+      },
+      {
+        "text": "$\\sim q$ dapat ditulis \"Satu jam tidak sama dengan 100 menit.\"",
+        "correct": true
+      }
+    ],
+    "explanation": "1. 2 hanya punya faktor 1 dan 2, jadi $p$ **benar**.\n2. Satu jam = 60 menit, jadi $q$ **salah** dan $\\sim q$ **benar**.\n3. Karena $p$ benar, $\\sim p$ salah.\n4. Negasi $q$ cukup dengan menambahkan \"tidak\": \"Satu jam **tidak** sama dengan 100 menit\"."
+  },
+  {
+    "id": "pu-pernyataan-negasi-009",
+    "subtest": "pu",
+    "topic": "pernyataan-negasi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Negasi dari pernyataan \"$x \\ge 7$\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$x < 7$"
+      },
+      {
+        "key": "B",
+        "text": "$x \\le 7$"
+      },
+      {
+        "key": "C",
+        "text": "$x > 7$"
+      },
+      {
+        "key": "D",
+        "text": "$x \\ne 7$"
+      },
+      {
+        "key": "E",
+        "text": "$x = 7$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. $x \\ge 7$ berarti $x > 7$ atau $x = 7$.\n2. Negasinya harus mencakup semua nilai sisanya, yaitu $x < 7$.\n3. Pasangan negasi: $\\ge \\leftrightarrow <$.",
+    "whyWrong": {
+      "B": "$x = 7$ membuat $x \\ge 7$ dan $x \\le 7$ sama-sama benar, jadi bukan negasi.",
+      "C": "Masih bagian dari pernyataan awal.",
+      "D": "$x = 8$ membuat $x \\ge 7$ dan $x \\ne 7$ sama-sama benar.",
+      "E": "Masih bagian dari pernyataan awal."
+    }
+  },
+  {
+    "id": "pu-pernyataan-negasi-010",
+    "subtest": "pu",
+    "topic": "pernyataan-negasi",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Negasi dari \"Nilai tukar rupiah hari ini tidak melemah\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nilai tukar rupiah hari ini menguat."
+      },
+      {
+        "key": "B",
+        "text": "Nilai tukar rupiah hari ini melemah."
+      },
+      {
+        "key": "C",
+        "text": "Nilai tukar rupiah hari ini tidak menguat."
+      },
+      {
+        "key": "D",
+        "text": "Nilai tukar rupiah hari ini stabil."
+      },
+      {
+        "key": "E",
+        "text": "Nilai tukar rupiah hari ini tidak berubah."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Pernyataan awal sudah berbentuk negasi: $\\sim p$ dengan $p$: \"rupiah melemah\".\n2. Negasi dari negasi kembali ke pernyataan asal: $\\sim(\\sim p) = p$.\n3. Jadi, negasinya \"Nilai tukar rupiah hari ini melemah\".",
+    "whyWrong": {
+      "A": "Menguat adalah salah satu kemungkinan \"tidak melemah\", jadi justru sejalan dengan pernyataan awal.",
+      "C": "\"Tidak menguat\" mencakup stabil, yang juga membuat pernyataan awal benar.",
+      "D": "Stabil termasuk \"tidak melemah\", jadi sejalan dengan pernyataan awal.",
+      "E": "Tidak berubah termasuk \"tidak melemah\"."
     }
   }
 ]
