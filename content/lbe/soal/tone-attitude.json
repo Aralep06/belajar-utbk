@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbe-tone-attitude-001",
+    "subtest": "lbe",
+    "topic": "tone-attitude",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-mangrove",
+    "prompt": "The author's attitude toward mangrove restoration is best described as ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "dismissive"
+      },
+      {
+        "key": "B",
+        "text": "indifferent"
+      },
+      {
+        "key": "C",
+        "text": "angry"
+      },
+      {
+        "key": "D",
+        "text": "cautiously optimistic"
+      },
+      {
+        "key": "E",
+        "text": "completely certain"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Penulis mengatakan restorasi \"possible, but ... not as simple\" dan proyek yang tepat \"tend to last longer\". Ada harapan, tetapi disertai syarat.",
+    "whyWrong": {
+      "A": "Penulis tidak meremehkan restorasi.",
+      "B": "Penulis jelas peduli pada topik ini.",
+      "C": "Tidak ada nada marah.",
+      "E": "Penulis menyebut ada proyek yang gagal, jadi tidak sepenuhnya yakin."
+    }
+  },
+  {
+    "id": "lbe-tone-attitude-002",
+    "subtest": "lbe",
+    "topic": "tone-attitude",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-teen-sleep",
+    "prompt": "The author's attitude toward teenagers is best described as ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "mocking"
+      },
+      {
+        "key": "B",
+        "text": "fearful"
+      },
+      {
+        "key": "C",
+        "text": "critical"
+      },
+      {
+        "key": "D",
+        "text": "uninterested"
+      },
+      {
+        "key": "E",
+        "text": "understanding"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Penulis menjelaskan bahwa kesulitan bangun pagi sebagian besar karena biologi dan mengajak berhenti menyalahkan remaja. Sikapnya **memahami**.",
+    "whyWrong": {
+      "A": "Tidak ada ejekan.",
+      "B": "Tidak ada rasa takut.",
+      "C": "Penulis tidak mengkritik remaja.",
+      "D": "Penulis jelas peduli."
+    }
+  },
+  {
+    "id": "lbe-tone-attitude-003",
+    "subtest": "lbe",
+    "topic": "tone-attitude",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-urban-heat",
+    "prompt": "The author's attitude toward green roofs is best described as ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "balanced"
+      },
+      {
+        "key": "B",
+        "text": "hostile"
+      },
+      {
+        "key": "C",
+        "text": "confused"
+      },
+      {
+        "key": "D",
+        "text": "enthusiastic without reservation"
+      },
+      {
+        "key": "E",
+        "text": "sarcastic"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Penulis menyebut manfaat green roof (menurunkan suhu, menahan air) sekaligus kritiknya (mahal, butuh bangunan kuat). Sikapnya **seimbang**.",
+    "whyWrong": {
+      "B": "Penulis tidak menolak.",
+      "C": "Penjelasannya runtut.",
+      "D": "Penulis juga menyebut kekurangan.",
+      "E": "Tidak ada sindiran."
+    }
+  },
+  {
+    "id": "lbe-tone-attitude-004",
+    "subtest": "lbe",
+    "topic": "tone-attitude",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-batik",
+    "prompt": "The tone of the passage is best described as ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "humorous"
+      },
+      {
+        "key": "B",
+        "text": "objective"
+      },
+      {
+        "key": "C",
+        "text": "furious"
+      },
+      {
+        "key": "D",
+        "text": "nostalgic and sad"
+      },
+      {
+        "key": "E",
+        "text": "persuasive"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Penulis memaparkan dua sisi perdebatan secara seimbang tanpa menunjukkan emosi atau memihak. Nadanya **objektif**.",
+    "whyWrong": {
+      "A": "Tidak ada humor.",
+      "C": "Tidak ada kemarahan.",
+      "D": "Tidak ada nuansa sedih.",
+      "E": "Penulis tidak mengajak pembaca memilih sisi."
+    }
+  },
+  {
+    "id": "lbe-tone-attitude-005",
+    "subtest": "lbe",
+    "topic": "tone-attitude",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-study-methods",
+    "prompt": "The author's attitude toward rereading notes as an exam strategy is ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "uncertain"
+      },
+      {
+        "key": "B",
+        "text": "neutral"
+      },
+      {
+        "key": "C",
+        "text": "critical"
+      },
+      {
+        "key": "D",
+        "text": "amused"
+      },
+      {
+        "key": "E",
+        "text": "approving"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Penulis menyebut rasa familier \"easily mistaken for understanding\" dan materi yang dihafal \"fades within days\". Sikapnya **kritis**.",
+    "whyWrong": {
+      "A": "Penulis cukup tegas.",
+      "B": "Penulis jelas menilai cara itu lemah.",
+      "D": "Tidak ada nada geli.",
+      "E": "Penulis tidak menyetujui cara itu."
+    }
+  },
+  {
+    "id": "lbe-tone-attitude-006",
+    "subtest": "lbe",
+    "topic": "tone-attitude",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-food-waste",
+    "prompt": "Which word best describes the tone of paragraph 4?",
+    "options": [
+      {
+        "key": "A",
+        "text": "fearful"
+      },
+      {
+        "key": "B",
+        "text": "bitter"
+      },
+      {
+        "key": "C",
+        "text": "humorous"
+      },
+      {
+        "key": "D",
+        "text": "hopeful"
+      },
+      {
+        "key": "E",
+        "text": "indifferent"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Penulis mengakui tidak ada solusi tunggal, tetapi menegaskan kebiasaan itu \"not fixed\" dan keramahan bisa ditunjukkan dengan cara lain. Nadanya **penuh harapan**.",
+    "whyWrong": {
+      "A": "Tidak ada nada takut.",
+      "B": "Tidak ada nada getir.",
+      "C": "Tidak ada humor.",
+      "E": "Penulis jelas peduli."
+    }
+  },
+  {
+    "id": "lbe-tone-attitude-007",
+    "subtest": "lbe",
+    "topic": "tone-attitude",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-coral",
+    "prompt": "The author's attitude toward no-take zones is best described as ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "suspicious"
+      },
+      {
+        "key": "B",
+        "text": "uninterested"
+      },
+      {
+        "key": "C",
+        "text": "amused"
+      },
+      {
+        "key": "D",
+        "text": "entirely negative"
+      },
+      {
+        "key": "E",
+        "text": "realistic but supportive"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Penulis mendukung (zona itu \"buy reefs time\"), tetapi realistis karena mengakui zona itu \"cannot stop ocean temperatures from rising\".",
+    "whyWrong": {
+      "A": "Tidak ada kecurigaan.",
+      "B": "Penulis jelas memberi penilaian.",
+      "C": "Tidak ada nada geli.",
+      "D": "Penulis menyebut manfaatnya."
+    }
+  },
+  {
+    "id": "lbe-tone-attitude-008",
+    "subtest": "lbe",
+    "topic": "tone-attitude",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-bilingual",
+    "prompt": "How does the author treat the claim that bilingualism improves attention?",
+    "options": [
+      {
+        "key": "A",
+        "text": "with careful caution"
+      },
+      {
+        "key": "B",
+        "text": "with humor"
+      },
+      {
+        "key": "C",
+        "text": "with complete confidence"
+      },
+      {
+        "key": "D",
+        "text": "with open anger"
+      },
+      {
+        "key": "E",
+        "text": "with no interest"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Penulis menyebut beberapa penelitian mendukung, tetapi penelitian lain menemukan efek lebih kecil dan masih diperdebatkan. Sikapnya **hati-hati**.",
+    "whyWrong": {
+      "B": "Tidak ada humor.",
+      "C": "Penulis tidak menyajikannya sebagai kepastian.",
+      "D": "Tidak ada nada marah.",
+      "E": "Penulis membahasnya sampai satu paragraf."
+    }
+  },
+  {
+    "id": "lbe-tone-attitude-009",
+    "subtest": "lbe",
+    "topic": "tone-attitude",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-subak",
+    "prompt": "The author's attitude toward subak is best described as ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "purely nostalgic and unrealistic"
+      },
+      {
+        "key": "B",
+        "text": "respectful but concerned about its future"
+      },
+      {
+        "key": "C",
+        "text": "dismissive"
+      },
+      {
+        "key": "D",
+        "text": "angry at farmers"
+      },
+      {
+        "key": "E",
+        "text": "neutral and uninterested"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Penulis menghargai subak (\"local knowledge can be sophisticated\"), tetapi khawatir dengan tantangannya (\"history alone cannot guarantee its future\").",
+    "whyWrong": {
+      "A": "Penulis menyebut tantangan nyata, jadi tidak sekadar nostalgia.",
+      "C": "Penulis menghargai subak.",
+      "D": "Tidak ada kemarahan.",
+      "E": "Penulis jelas memberi penilaian."
+    }
+  },
+  {
+    "id": "lbe-tone-attitude-010",
+    "subtest": "lbe",
+    "topic": "tone-attitude",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-news-feed",
+    "prompt": "The tone of the passage is best described as ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "celebratory"
+      },
+      {
+        "key": "B",
+        "text": "sarcastic"
+      },
+      {
+        "key": "C",
+        "text": "balanced and practical"
+      },
+      {
+        "key": "D",
+        "text": "nostalgic"
+      },
+      {
+        "key": "E",
+        "text": "alarmed and hopeless"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Penulis menyebut kelebihan dan risiko media sosial, lalu memberi kebiasaan praktis. Nadanya **seimbang dan praktis**.",
+    "whyWrong": {
+      "A": "Penulis juga menyebut risiko.",
+      "B": "Tidak ada sindiran.",
+      "D": "Penulis tidak merindukan koran.",
+      "E": "Penulis memberi solusi, jadi tidak putus asa."
+    }
+  }
+]

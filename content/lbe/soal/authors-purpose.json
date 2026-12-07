@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbe-authors-purpose-001",
+    "subtest": "lbe",
+    "topic": "authors-purpose",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-mangrove",
+    "prompt": "What is the author's main purpose in writing the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "To describe how carbon is measured in soil"
+      },
+      {
+        "key": "B",
+        "text": "To compare mangroves in Indonesia with those in other countries"
+      },
+      {
+        "key": "C",
+        "text": "To persuade readers to invest in shrimp farming"
+      },
+      {
+        "key": "D",
+        "text": "To criticize coastal villages for cutting trees"
+      },
+      {
+        "key": "E",
+        "text": "To explain the value of mangroves and what makes their restoration succeed"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Penulis menjelaskan manfaat mangrove, ancamannya, lalu syarat restorasi yang berhasil. Tujuannya informatif.",
+    "whyWrong": {
+      "A": "Cara mengukur karbon tidak dibahas.",
+      "B": "Tidak ada perbandingan antarnegara.",
+      "C": "Tambak justru digambarkan bermasalah.",
+      "D": "Tidak ada kritik langsung kepada desa pesisir."
+    }
+  },
+  {
+    "id": "lbe-authors-purpose-002",
+    "subtest": "lbe",
+    "topic": "authors-purpose",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-teen-sleep",
+    "prompt": "What is the author's main purpose in writing the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "To challenge a common assumption about teenage sleep and explain why it matters"
+      },
+      {
+        "key": "B",
+        "text": "To advertise a sleep medicine"
+      },
+      {
+        "key": "C",
+        "text": "To argue that phones should be banned"
+      },
+      {
+        "key": "D",
+        "text": "To describe the history of school timetables"
+      },
+      {
+        "key": "E",
+        "text": "To blame teenagers for being lazy"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Penulis membantah anggapan umum (malas, ponsel) dengan penjelasan biologis, lalu menjelaskan dampak dan arah perbaikannya.",
+    "whyWrong": {
+      "B": "Tidak ada iklan obat.",
+      "C": "Pelarangan ponsel tidak diusulkan.",
+      "D": "Sejarah jadwal sekolah tidak dibahas.",
+      "E": "Penulis justru menolak menyalahkan remaja."
+    }
+  },
+  {
+    "id": "lbe-authors-purpose-003",
+    "subtest": "lbe",
+    "topic": "authors-purpose",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-urban-heat",
+    "prompt": "What is the author's main purpose in writing the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "To argue that cities should stop building roads"
+      },
+      {
+        "key": "B",
+        "text": "To explain a city problem and compare possible solutions"
+      },
+      {
+        "key": "C",
+        "text": "To report the weather forecast"
+      },
+      {
+        "key": "D",
+        "text": "To sell air conditioners"
+      },
+      {
+        "key": "E",
+        "text": "To describe life on farms"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Penulis menjelaskan fenomena urban heat island lalu membahas kelebihan dan kekurangan beberapa solusi.",
+    "whyWrong": {
+      "A": "Tidak ada usulan berhenti membangun jalan.",
+      "C": "Bukan prakiraan cuaca.",
+      "D": "AC justru disebut menambah masalah.",
+      "E": "Lahan pertanian hanya pembanding suhu."
+    }
+  },
+  {
+    "id": "lbe-authors-purpose-004",
+    "subtest": "lbe",
+    "topic": "authors-purpose",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-batik",
+    "prompt": "What is the author's main purpose in writing the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "To prove that printed cloth is illegal"
+      },
+      {
+        "key": "B",
+        "text": "To teach readers how to make batik"
+      },
+      {
+        "key": "C",
+        "text": "To present different views on a change in batik production"
+      },
+      {
+        "key": "D",
+        "text": "To promote a particular factory"
+      },
+      {
+        "key": "E",
+        "text": "To describe the history of Solo"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Penulis menampilkan pandangan perajin yang keberatan dan pandangan lain yang lebih santai tanpa memihak.",
+    "whyWrong": {
+      "A": "Tidak ada pembahasan hukum.",
+      "B": "Cara membuat batik hanya disebut singkat.",
+      "D": "Tidak ada promosi.",
+      "E": "Solo hanya disebut sebagai contoh."
+    }
+  },
+  {
+    "id": "lbe-authors-purpose-005",
+    "subtest": "lbe",
+    "topic": "authors-purpose",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-study-methods",
+    "prompt": "What is the author's main purpose in writing the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "To argue that exams should be abolished"
+      },
+      {
+        "key": "B",
+        "text": "To describe the life of memory researchers"
+      },
+      {
+        "key": "C",
+        "text": "To compare students in different countries"
+      },
+      {
+        "key": "D",
+        "text": "To explain why some study methods work better than others"
+      },
+      {
+        "key": "E",
+        "text": "To advertise a study app"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Penulis menjelaskan kelemahan membaca ulang dan alasan dua teknik lain lebih efektif.",
+    "whyWrong": {
+      "A": "Penghapusan ujian tidak dibahas.",
+      "B": "Kehidupan peneliti tidak dibahas.",
+      "C": "Tidak ada perbandingan negara.",
+      "E": "Tidak ada aplikasi yang disebut."
+    }
+  },
+  {
+    "id": "lbe-authors-purpose-006",
+    "subtest": "lbe",
+    "topic": "authors-purpose",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-food-waste",
+    "prompt": "What is the author's main purpose in writing the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "To criticize volunteers who collect food"
+      },
+      {
+        "key": "B",
+        "text": "To teach readers a wedding recipe"
+      },
+      {
+        "key": "C",
+        "text": "To argue that hospitality is unimportant"
+      },
+      {
+        "key": "D",
+        "text": "To explain how methane is produced in factories"
+      },
+      {
+        "key": "E",
+        "text": "To show that food waste matters and that it can be reduced"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Penulis menjelaskan dampak sisa makanan lalu menunjukkan langkah-langkah yang bisa menguranginya.",
+    "whyWrong": {
+      "A": "Relawan disebut secara positif.",
+      "B": "Tidak ada resep.",
+      "C": "Penulis justru mengusulkan cara lain menunjukkan keramahan.",
+      "D": "Metana dibahas dari tempat pembuangan, bukan pabrik."
+    }
+  },
+  {
+    "id": "lbe-authors-purpose-007",
+    "subtest": "lbe",
+    "topic": "authors-purpose",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-coral",
+    "prompt": "Why does the author mention customary rules in paragraph 3?",
+    "options": [
+      {
+        "key": "A",
+        "text": "To show that some local protection draws on long-standing traditions"
+      },
+      {
+        "key": "B",
+        "text": "To describe how divers are trained"
+      },
+      {
+        "key": "C",
+        "text": "To explain how bleaching happens"
+      },
+      {
+        "key": "D",
+        "text": "To compare Indonesian law with foreign law"
+      },
+      {
+        "key": "E",
+        "text": "To argue that traditions harm coral reefs"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Penulis menyebut aturan adat yang \"existed for generations\" untuk menunjukkan bahwa sebagian perlindungan terumbu berakar pada tradisi setempat.",
+    "whyWrong": {
+      "B": "Pelatihan penyelam tidak dibahas.",
+      "C": "Pemutihan dijelaskan di paragraf 2.",
+      "D": "Tidak ada perbandingan hukum.",
+      "E": "Teks menggambarkan perlindungan itu secara positif."
+    }
+  },
+  {
+    "id": "lbe-authors-purpose-008",
+    "subtest": "lbe",
+    "topic": "authors-purpose",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-bilingual",
+    "prompt": "Why does the author mention songs and jokes in paragraph 4?",
+    "options": [
+      {
+        "key": "A",
+        "text": "To show that regional languages are mainly for entertainment"
+      },
+      {
+        "key": "B",
+        "text": "To give examples of what a regional language carries"
+      },
+      {
+        "key": "C",
+        "text": "To prove that Indonesian has no songs"
+      },
+      {
+        "key": "D",
+        "text": "To explain how attention is measured"
+      },
+      {
+        "key": "E",
+        "text": "To criticize children who sing"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Lagu, lelucon, dan cara memandang dunia adalah contoh kekayaan budaya yang dibawa sebuah bahasa daerah.",
+    "whyWrong": {
+      "A": "Penulis tidak membatasi fungsi bahasa daerah pada hiburan.",
+      "C": "Tidak ada dasar.",
+      "D": "Atensi dibahas di paragraf 3.",
+      "E": "Tidak ada kritik."
+    }
+  },
+  {
+    "id": "lbe-authors-purpose-009",
+    "subtest": "lbe",
+    "topic": "authors-purpose",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-subak",
+    "prompt": "Why does the author describe the events of the 1970s in paragraph 3?",
+    "options": [
+      {
+        "key": "A",
+        "text": "To praise the new rice varieties"
+      },
+      {
+        "key": "B",
+        "text": "To explain how tunnels were built"
+      },
+      {
+        "key": "C",
+        "text": "To show what happened when the shared schedule was ignored"
+      },
+      {
+        "key": "D",
+        "text": "To argue that research is unnecessary"
+      },
+      {
+        "key": "E",
+        "text": "To describe the history of hotels in Bali"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Peristiwa 1970-an menjadi bukti: ketika jadwal bersama ditinggalkan, hama dan kekurangan air muncul. Ini menunjukkan fungsi penting subak.",
+    "whyWrong": {
+      "A": "Penulis justru menunjukkan akibat buruknya.",
+      "B": "Terowongan tidak dibahas di paragraf 3.",
+      "D": "Penelitian justru mengungkap masalahnya.",
+      "E": "Hotel dibahas di paragraf 4."
+    }
+  },
+  {
+    "id": "lbe-authors-purpose-010",
+    "subtest": "lbe",
+    "topic": "authors-purpose",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-news-feed",
+    "prompt": "What is the purpose of paragraph 4?",
+    "options": [
+      {
+        "key": "A",
+        "text": "To advertise a news application"
+      },
+      {
+        "key": "B",
+        "text": "To give a final list of fake news examples"
+      },
+      {
+        "key": "C",
+        "text": "To explain how feeds rank posts"
+      },
+      {
+        "key": "D",
+        "text": "To prevent readers from concluding that social media has no value for news"
+      },
+      {
+        "key": "E",
+        "text": "To criticize journalists"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Setelah membahas risikonya, penulis menegaskan media sosial tetap berguna. Tujuannya mencegah pembaca menyimpulkan bahwa media sosial tidak berguna sama sekali.",
+    "whyWrong": {
+      "A": "Tidak ada iklan.",
+      "B": "Tidak ada daftar contoh hoaks.",
+      "C": "Dibahas di paragraf 2.",
+      "E": "Jurnalis disebut secara positif."
+    }
+  }
+]

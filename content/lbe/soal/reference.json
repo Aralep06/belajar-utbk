@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbe-reference-001",
+    "subtest": "lbe",
+    "topic": "reference",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-mangrove",
+    "prompt": "The word \"Their\" in paragraph 1 (\"Their tangled roots\") refers to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "young fish"
+      },
+      {
+        "key": "B",
+        "text": "the land and sea"
+      },
+      {
+        "key": "C",
+        "text": "incoming waves"
+      },
+      {
+        "key": "D",
+        "text": "coastal villages"
+      },
+      {
+        "key": "E",
+        "text": "mangrove forests"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kalimat sebelumnya membahas \"mangrove forests\". Yang memiliki akar adalah hutan mangrove.",
+    "whyWrong": {
+      "A": "Ikan muda adalah yang berlindung di akar.",
+      "B": "Darat dan laut tidak memiliki akar.",
+      "C": "Ombak tidak memiliki akar.",
+      "D": "Desa disebut sesudahnya dan tidak memiliki akar."
+    }
+  },
+  {
+    "id": "lbe-reference-002",
+    "subtest": "lbe",
+    "topic": "reference",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-teen-sleep",
+    "prompt": "The word \"it\" in paragraph 4 (\"since it affects transport\") refers to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "changing a school timetable"
+      },
+      {
+        "key": "B",
+        "text": "the conversation"
+      },
+      {
+        "key": "C",
+        "text": "teenage sleep"
+      },
+      {
+        "key": "D",
+        "text": "an after-school activity"
+      },
+      {
+        "key": "E",
+        "text": "biology"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Subjek kalimat adalah \"Changing a school timetable\". Mengubah jadwal sekolahlah yang memengaruhi transportasi dan jam kerja orang tua.",
+    "whyWrong": {
+      "B": "Percakapan disebut di kalimat berikutnya.",
+      "C": "Tidak sesuai susunan kalimat.",
+      "D": "Kegiatan setelah sekolah adalah hal yang terpengaruh.",
+      "E": "Biologi tidak memengaruhi transportasi."
+    }
+  },
+  {
+    "id": "lbe-reference-003",
+    "subtest": "lbe",
+    "topic": "reference",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-urban-heat",
+    "prompt": "The word \"They\" at the beginning of the second sentence in paragraph 3 refers to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "buildings"
+      },
+      {
+        "key": "B",
+        "text": "green roofs"
+      },
+      {
+        "key": "C",
+        "text": "storms"
+      },
+      {
+        "key": "D",
+        "text": "critics"
+      },
+      {
+        "key": "E",
+        "text": "tropical cities"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat sebelumnya memperkenalkan \"Green roofs\". Yang dapat menurunkan suhu bangunan dan menahan air hujan adalah green roof.",
+    "whyWrong": {
+      "A": "Bangunan berada di bawah green roof.",
+      "C": "Badai tidak menurunkan suhu bangunan.",
+      "D": "Kritik disebut sesudahnya.",
+      "E": "Disebut di paragraf sebelumnya."
+    }
+  },
+  {
+    "id": "lbe-reference-004",
+    "subtest": "lbe",
+    "topic": "reference",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-batik",
+    "prompt": "The word \"they\" in paragraph 4 (\"once they become interested\") refers to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "cooperatives"
+      },
+      {
+        "key": "B",
+        "text": "factories"
+      },
+      {
+        "key": "C",
+        "text": "buyers"
+      },
+      {
+        "key": "D",
+        "text": "artisans"
+      },
+      {
+        "key": "E",
+        "text": "motifs"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kalimatnya: \"many buyers eventually seek out hand-made pieces once they become interested.\" Yang menjadi tertarik adalah pembeli.",
+    "whyWrong": {
+      "A": "Koperasi dibahas di paragraf 3.",
+      "B": "Pabrik tidak mencari batik tulis.",
+      "D": "Perajin tidak sedang \"menjadi tertarik\" pada batik.",
+      "E": "Motif tidak bisa tertarik."
+    }
+  },
+  {
+    "id": "lbe-reference-005",
+    "subtest": "lbe",
+    "topic": "reference",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-study-methods",
+    "prompt": "The word \"them\" in paragraph 4 (\"students tend to avoid them\") refers to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "students' notes"
+      },
+      {
+        "key": "B",
+        "text": "exams"
+      },
+      {
+        "key": "C",
+        "text": "wrong answers"
+      },
+      {
+        "key": "D",
+        "text": "spaced practice and retrieval practice"
+      },
+      {
+        "key": "E",
+        "text": "researchers"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kalimat dimulai dengan \"Neither technique\", yaitu dua teknik yang dibahas: latihan berjarak dan latihan mengingat kembali. Itulah yang dihindari siswa.",
+    "whyWrong": {
+      "A": "Catatan justru dibaca berulang.",
+      "B": "Ujian tidak dihindari karena terasa kurang nyaman.",
+      "C": "Tidak sesuai konteks.",
+      "E": "Peneliti disebut di paragraf 2."
+    }
+  },
+  {
+    "id": "lbe-reference-006",
+    "subtest": "lbe",
+    "topic": "reference",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-food-waste",
+    "prompt": "The word \"it\" in paragraph 2 (\"When it rots in a landfill\") refers to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "fertilizer"
+      },
+      {
+        "key": "B",
+        "text": "the atmosphere"
+      },
+      {
+        "key": "C",
+        "text": "carbon dioxide"
+      },
+      {
+        "key": "D",
+        "text": "the problem"
+      },
+      {
+        "key": "E",
+        "text": "food that is thrown away"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kalimat sebelumnya membahas \"Food that is thrown away\". Yang membusuk di tempat pembuangan akhir adalah makanan yang dibuang itu.",
+    "whyWrong": {
+      "A": "Pupuk hanya salah satu sumber daya yang terbuang.",
+      "B": "Atmosfer tidak membusuk.",
+      "C": "Karbon dioksida disebut sesudahnya sebagai pembanding.",
+      "D": "Masalah tidak bisa membusuk."
+    }
+  },
+  {
+    "id": "lbe-reference-007",
+    "subtest": "lbe",
+    "topic": "reference",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-coral",
+    "prompt": "The word \"them\" in paragraph 1 (\"the coral offers them shelter\") refers to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "the algae"
+      },
+      {
+        "key": "B",
+        "text": "tiny animals"
+      },
+      {
+        "key": "C",
+        "text": "visitors"
+      },
+      {
+        "key": "D",
+        "text": "rocks"
+      },
+      {
+        "key": "E",
+        "text": "coral reefs"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat sebelumnya membahas alga yang hidup di jaringan karang. Karang memberi tempat berlindung kepada alga.",
+    "whyWrong": {
+      "B": "Hewan kecil itu adalah karang itu sendiri.",
+      "C": "Tidak disebutkan.",
+      "D": "Batu hanya perbandingan di awal.",
+      "E": "Terumbu tidak memberi tempat berlindung kepada dirinya sendiri."
+    }
+  },
+  {
+    "id": "lbe-reference-008",
+    "subtest": "lbe",
+    "topic": "reference",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-bilingual",
+    "prompt": "The word \"it\" in paragraph 4 (\"When children stop using it\") refers to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "a song"
+      },
+      {
+        "key": "B",
+        "text": "a regional language"
+      },
+      {
+        "key": "C",
+        "text": "the community"
+      },
+      {
+        "key": "D",
+        "text": "the world"
+      },
+      {
+        "key": "E",
+        "text": "a joke"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 4 membahas \"a regional language\" yang memuat lagu, lelucon, dan cara memandang dunia. Yang berhenti dipakai anak adalah bahasa daerah itu.",
+    "whyWrong": {
+      "A": "Lagu adalah isi bahasa, bukan yang dipakai berbicara.",
+      "C": "Komunitas disebut sebagai pihak yang ikut kehilangan.",
+      "D": "Tidak sesuai konteks.",
+      "E": "Lelucon adalah salah satu isi bahasa."
+    }
+  },
+  {
+    "id": "lbe-reference-009",
+    "subtest": "lbe",
+    "topic": "reference",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-subak",
+    "prompt": "The word \"it\" in paragraph 1 (\"decide how it will be divided\") refers to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "the meeting"
+      },
+      {
+        "key": "B",
+        "text": "the rice"
+      },
+      {
+        "key": "C",
+        "text": "the water"
+      },
+      {
+        "key": "D",
+        "text": "the temple"
+      },
+      {
+        "key": "E",
+        "text": "the tunnel"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Petani yang berbagi sumber air yang sama bertemu untuk memutuskan cara membagi **air** itu.",
+    "whyWrong": {
+      "A": "Pertemuan adalah tempat keputusan dibuat.",
+      "B": "Yang dibagi melalui irigasi adalah air.",
+      "D": "Pura disebut di paragraf 2.",
+      "E": "Terowongan adalah salurannya."
+    }
+  },
+  {
+    "id": "lbe-reference-010",
+    "subtest": "lbe",
+    "topic": "reference",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-news-feed",
+    "prompt": "The word \"it\" in paragraph 4 (\"Many journalists use it\") refers to ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "the headline"
+      },
+      {
+        "key": "B",
+        "text": "the event"
+      },
+      {
+        "key": "C",
+        "text": "the newsroom"
+      },
+      {
+        "key": "D",
+        "text": "social media"
+      },
+      {
+        "key": "E",
+        "text": "the point"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kalimat sebelumnya membahas \"social media\". Jurnalis memakai media sosial untuk melaporkan peristiwa secara langsung.",
+    "whyWrong": {
+      "A": "Judul tidak dibahas di paragraf 4.",
+      "B": "Peristiwa adalah yang dilaporkan.",
+      "C": "Ruang redaksi disebut sesudahnya.",
+      "E": "Tidak sesuai konteks."
+    }
+  }
+]

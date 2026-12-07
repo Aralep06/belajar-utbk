@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbe-inference-001",
+    "subtest": "lbe",
+    "topic": "inference",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-mangrove",
+    "prompt": "Which of the following can be inferred from the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mangroves grow best in soil rich in oxygen."
+      },
+      {
+        "key": "B",
+        "text": "Restoration projects never involve local people."
+      },
+      {
+        "key": "C",
+        "text": "Shrimp ponds prevent coastal erosion."
+      },
+      {
+        "key": "D",
+        "text": "Young fish avoid mangrove roots."
+      },
+      {
+        "key": "E",
+        "text": "Clearing mangroves can contribute to climate change."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 2 menyebut karbon tersimpan di tanah mangrove dan dapat **lepas** saat hutan ditebang. Karbon yang lepas ke udara menambah gas rumah kaca, jadi dapat disimpulkan penebangan mangrove ikut memperparah perubahan iklim.",
+    "whyWrong": {
+      "A": "Teks menyebut lumpurnya sedikit oksigen.",
+      "B": "Paragraf 4 menyebut nelayan lokal kadang ikut memantau.",
+      "C": "Bertentangan dengan paragraf 3.",
+      "D": "Paragraf 1 menyebut akar mangrove menjadi tempat berlindung ikan muda."
+    }
+  },
+  {
+    "id": "lbe-inference-002",
+    "subtest": "lbe",
+    "topic": "inference",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-teen-sleep",
+    "prompt": "It can be inferred that a teenager who goes to bed at 9 p.m. in order to sleep longer may ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "lie awake for a long time because they do not yet feel sleepy"
+      },
+      {
+        "key": "B",
+        "text": "need less sleep than adults"
+      },
+      {
+        "key": "C",
+        "text": "wake up at midnight"
+      },
+      {
+        "key": "D",
+        "text": "fall asleep immediately because of melatonin"
+      },
+      {
+        "key": "E",
+        "text": "no longer need to wake up early"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 1: melatonin remaja dilepaskan lebih malam, sehingga mereka belum merasa mengantuk sampai mendekati tengah malam. Tidur pukul 21.00 kemungkinan besar diisi berbaring tanpa bisa tidur.",
+    "whyWrong": {
+      "B": "Paragraf 2 menyebut kebutuhan 8–10 jam.",
+      "C": "Tidak ada dasar dari teks.",
+      "D": "Melatonin belum dilepaskan pada jam itu.",
+      "E": "Jam bangun ditentukan jadwal sekolah, bukan jam tidur."
+    }
+  },
+  {
+    "id": "lbe-inference-003",
+    "subtest": "lbe",
+    "topic": "inference",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-urban-heat",
+    "prompt": "Which of the following can be inferred about air conditioners from the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "They reflect sunlight away from buildings."
+      },
+      {
+        "key": "B",
+        "text": "They cool indoor spaces but can make the streets outside warmer."
+      },
+      {
+        "key": "C",
+        "text": "They are used mainly by farmers."
+      },
+      {
+        "key": "D",
+        "text": "They are required on every green roof."
+      },
+      {
+        "key": "E",
+        "text": "They make the outdoor air in cities cooler."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 1: AC \"pumping warm air outside\". AC mendinginkan ruangan, tetapi membuang panas ke luar sehingga jalan makin panas.",
+    "whyWrong": {
+      "A": "Fungsi itu milik atap berwarna terang.",
+      "C": "Tidak ada dasar.",
+      "D": "Tidak ada dasar.",
+      "E": "Berlawanan dengan teks."
+    }
+  },
+  {
+    "id": "lbe-inference-004",
+    "subtest": "lbe",
+    "topic": "inference",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-batik",
+    "prompt": "Artisans who object to printed cloth would most likely agree that ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "batik tulis takes only a few hours"
+      },
+      {
+        "key": "B",
+        "text": "batik motifs should never be shown to new audiences"
+      },
+      {
+        "key": "C",
+        "text": "the wax-resist process is essential to what batik is"
+      },
+      {
+        "key": "D",
+        "text": "printed cloth should be more expensive"
+      },
+      {
+        "key": "E",
+        "text": "customers can always tell the difference"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 2: mereka menilai sebutan \"batik\" untuk kain cetak menyesatkan karena melewatkan teknik rintang lilin \"that defines the craft\". Artinya, teknik lilin dianggap inti batik.",
+    "whyWrong": {
+      "A": "Batik tulis bisa memakan waktu berminggu-minggu.",
+      "B": "Terlalu jauh dari teks.",
+      "D": "Tidak ada dasar dari teks.",
+      "E": "Paragraf 3 justru menyebut pembeli sering tidak bisa membedakan."
+    }
+  },
+  {
+    "id": "lbe-inference-005",
+    "subtest": "lbe",
+    "topic": "inference",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-study-methods",
+    "prompt": "It can be inferred that a student who scores well on a quiz the morning after cramming ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "used spaced practice"
+      },
+      {
+        "key": "B",
+        "text": "should stop studying"
+      },
+      {
+        "key": "C",
+        "text": "has mastered the material permanently"
+      },
+      {
+        "key": "D",
+        "text": "may not remember much of the material a week later"
+      },
+      {
+        "key": "E",
+        "text": "answered the questions from memory over several weeks"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 1: materi yang dihafal mendadak \"fades within days\". Nilai bagus keesokan harinya tidak menjamin materinya masih diingat seminggu kemudian.",
+    "whyWrong": {
+      "A": "Belajar semalam bukan latihan berjarak.",
+      "B": "Tidak ada dasar.",
+      "C": "Bertentangan dengan paragraf 1.",
+      "E": "Bertentangan dengan situasi belajar semalam."
+    }
+  },
+  {
+    "id": "lbe-inference-006",
+    "subtest": "lbe",
+    "topic": "inference",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-food-waste",
+    "prompt": "Which of the following can be inferred from paragraph 1?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Caterers refuse to cook large amounts."
+      },
+      {
+        "key": "B",
+        "text": "Leftovers are always given to orphanages."
+      },
+      {
+        "key": "C",
+        "text": "Guests prefer to take food home."
+      },
+      {
+        "key": "D",
+        "text": "Office events never serve rice."
+      },
+      {
+        "key": "E",
+        "text": "Hosts worry that guests will judge them if the food runs out."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 1 menyebut kehabisan makanan dianggap memalukan. Dapat disimpulkan tuan rumah khawatir dinilai buruk oleh tamu bila makanan habis.",
+    "whyWrong": {
+      "A": "Tidak ada dasar.",
+      "B": "Paragraf 1 menyebut sisa makanan biasanya dibuang.",
+      "C": "Tidak ada dasar.",
+      "D": "Judul dan isi teks justru menyinggung nasi di piring."
+    }
+  },
+  {
+    "id": "lbe-inference-007",
+    "subtest": "lbe",
+    "topic": "inference",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-coral",
+    "prompt": "Based on paragraphs 2 and 3, it can be inferred that if plant-eating fish disappear from a reef, ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "seaweed is more likely to spread and crowd out young corals"
+      },
+      {
+        "key": "B",
+        "text": "fishing will become illegal"
+      },
+      {
+        "key": "C",
+        "text": "algae will return to the coral faster"
+      },
+      {
+        "key": "D",
+        "text": "corals will stop bleaching"
+      },
+      {
+        "key": "E",
+        "text": "the water will become cooler"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 3: ikan pemakan tumbuhan mengendalikan rumput laut dan memberi ruang bagi karang muda. Tanpa ikan itu, rumput laut lebih mudah menyebar dan karang muda sulit tumbuh.",
+    "whyWrong": {
+      "B": "Tidak ada dasar.",
+      "C": "Tidak ada dasar.",
+      "D": "Pemutihan disebabkan suhu, bukan ikan.",
+      "E": "Ikan tidak memengaruhi suhu air."
+    }
+  },
+  {
+    "id": "lbe-inference-008",
+    "subtest": "lbe",
+    "topic": "inference",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-bilingual",
+    "prompt": "Which of the following can be inferred from paragraph 3?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bilingual children have poor attention."
+      },
+      {
+        "key": "B",
+        "text": "Early findings on bilingualism and attention may have been overstated."
+      },
+      {
+        "key": "C",
+        "text": "All researchers agree that bilingualism improves attention."
+      },
+      {
+        "key": "D",
+        "text": "Later studies proved that bilingualism harms the brain."
+      },
+      {
+        "key": "E",
+        "text": "Attention cannot be studied scientifically."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Penelitian lanjutan menemukan manfaatnya \"smaller or less consistent than first reported\". Artinya, temuan awal mungkin dilebih-lebihkan.",
+    "whyWrong": {
+      "A": "Tidak ada dasar.",
+      "C": "Paragraf 3 menyebut masih ada perdebatan.",
+      "D": "Penelitian lanjutan hanya menemukan efek yang lebih kecil, bukan merugikan.",
+      "E": "Teks justru membahas penelitiannya."
+    }
+  },
+  {
+    "id": "lbe-inference-009",
+    "subtest": "lbe",
+    "topic": "inference",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-subak",
+    "prompt": "What can be inferred about the government programs mentioned in paragraph 3?",
+    "options": [
+      {
+        "key": "A",
+        "text": "They were designed by subak farmers."
+      },
+      {
+        "key": "B",
+        "text": "They solved Bali's water shortages."
+      },
+      {
+        "key": "C",
+        "text": "They underestimated the value of traditional coordination."
+      },
+      {
+        "key": "D",
+        "text": "They required farmers to visit temples more often."
+      },
+      {
+        "key": "E",
+        "text": "They reduced harvests from the beginning."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Program itu mengabaikan jadwal bersama, lalu muncul hama dan kekurangan air. Peneliti menyimpulkan koordinasi lama punya fungsi ekologis yang \"outsiders had not recognized\". Artinya, program itu meremehkan nilai koordinasi tradisional.",
+    "whyWrong": {
+      "A": "Program datang dari pemerintah.",
+      "B": "Justru muncul kekurangan air.",
+      "D": "Tidak ada dasar.",
+      "E": "Panen naik di awal."
+    }
+  },
+  {
+    "id": "lbe-inference-010",
+    "subtest": "lbe",
+    "topic": "inference",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-news-feed",
+    "prompt": "It can be inferred from paragraph 2 that a calm, carefully worded correction of a false post ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "will probably spread faster than the false post"
+      },
+      {
+        "key": "B",
+        "text": "is usually written by anonymous accounts"
+      },
+      {
+        "key": "C",
+        "text": "is always ranked first in the feed"
+      },
+      {
+        "key": "D",
+        "text": "may spread less widely than the emotional false post"
+      },
+      {
+        "key": "E",
+        "text": "cannot be posted on social media"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 2: konten yang memancing emosi kuat lebih banyak dibagikan. Ralat yang tenang cenderung kurang memancing emosi sehingga kemungkinan menyebar lebih sedikit.",
+    "whyWrong": {
+      "A": "Bertentangan dengan logika paragraf 2.",
+      "B": "Tidak ada dasar.",
+      "C": "Peringkat ditentukan perhatian, bukan kebenaran.",
+      "E": "Tidak ada dasar."
+    }
+  }
+]

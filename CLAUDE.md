@@ -133,8 +133,8 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - **Fase 0 (selesai):** proyek, git, CLAUDE.md, konfigurasi subtes, skema Zod, skrip validasi, tes dasar.
 - **Fase 1 (selesai):** layout, navigasi, dashboard, halaman subtes dan topik, komponen keempat tipe soal,
   MDX + KaTeX, penyimpanan progres, pengaturan.
-- **Fase 2 (selesai, menunggu review):** konten lengkap PU (standar kualitas).
-- **Fase 3:** konten subtes lain, satu per satu: LBE → PK → PM → LBI → PBM → PPU.
+- **Fase 2 (selesai):** konten lengkap PU (standar kualitas).
+- **Fase 3:** konten subtes lain, satu per satu: LBE (selesai, menunggu review) → PK → PM → LBI → PBM → PPU.
 - **Fase 4:** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
 - **Fase 5:** dark mode, aksesibilitas, performa, PWA opsional, panduan deploy Vercel di README.
 
@@ -170,6 +170,14 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - Soal "menilai simpulan" memakai 4 opsi tetap: Pasti benar, Mungkin benar, Pasti salah, Tidak dapat
   ditentukan karena informasi tidak tersedia (definisi ada di materinya).
 - Belum ada grafik SVG; data PU disajikan sebagai tabel Markdown. Komponen grafik SVG bisa ditambah nanti.
+
+## Catatan Fase 3 (LBE)
+
+- 10 teks bacaan orisinal (±170–220 kata, 4 paragraf bernomor "(1)" dst.) di `content/stimulus/lbe-bacaan.json`,
+  tema beragam: lingkungan, kesehatan, kota, budaya, belajar, pangan, laut, bahasa, pertanian, media.
+- Setiap teks punya satu soal untuk tiap topik bacaan (9 topik), jadi tiap topik bacaan berisi 10 soal dari 10 teks.
+- Kunci mcq disebar merata A–E (posisi opsi diacak setelah ditulis). Soal yang merujuk huruf opsi di pembahasan
+  harus ikut disesuaikan. PU belum diseimbangkan (kunci masih menumpuk di B/C).
 
 ## Halaman (target)
 

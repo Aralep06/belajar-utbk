@@ -1,0 +1,323 @@
+[
+  {
+    "id": "lbe-supported-statements-001",
+    "subtest": "lbe",
+    "topic": "supported-statements",
+    "difficulty": 3,
+    "type": "true-false",
+    "stimulusId": "lbe-mangrove",
+    "prompt": "Based on the passage, decide whether each statement is supported (True) or not supported (False).",
+    "statements": [
+      {
+        "text": "Mangrove roots help slow incoming waves.",
+        "correct": true
+      },
+      {
+        "text": "Most shrimp ponds remain productive for decades.",
+        "correct": false
+      },
+      {
+        "text": "Some restoration projects failed because seedlings were planted in unsuitable places.",
+        "correct": true
+      },
+      {
+        "text": "Every restoration project must be monitored by local fishers.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Paragraf 1: \"Their tangled roots slow incoming waves.\" Didukung.\n2. Paragraf 3: banyak tambak ditinggalkan setelah beberapa tahun. Tidak didukung.\n3. Paragraf 4: bibit ditanam di tempat yang pasang surutnya tidak cocok. Didukung.\n4. Paragraf 4 memakai kata \"sometimes\", bukan wajib. Tidak didukung."
+  },
+  {
+    "id": "lbe-supported-statements-002",
+    "subtest": "lbe",
+    "topic": "supported-statements",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbe-teen-sleep",
+    "prompt": "Which of the following statements is NOT supported by the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sleep loss can add up over weeks and months."
+      },
+      {
+        "key": "B",
+        "text": "Every school that starts later sees the same improvement in alertness."
+      },
+      {
+        "key": "C",
+        "text": "Changing school start times can affect parents' working hours."
+      },
+      {
+        "key": "D",
+        "text": "Health experts recommend eight to ten hours of sleep for teenagers."
+      },
+      {
+        "key": "E",
+        "text": "Melatonin is released later in the evening during adolescence."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 3 menyebut manfaatnya \"varies from school to school\". Jadi, pernyataan bahwa semua sekolah mendapat manfaat yang sama tidak didukung.",
+    "whyWrong": {
+      "A": "Didukung paragraf 2.",
+      "C": "Didukung paragraf 4.",
+      "D": "Didukung paragraf 2.",
+      "E": "Didukung paragraf 1."
+    }
+  },
+  {
+    "id": "lbe-supported-statements-003",
+    "subtest": "lbe",
+    "topic": "supported-statements",
+    "difficulty": 1,
+    "type": "true-false",
+    "stimulusId": "lbe-urban-heat",
+    "prompt": "Based on the passage, decide whether each statement is supported (True) or not supported (False).",
+    "statements": [
+      {
+        "text": "Concrete walls release heat slowly after sunset.",
+        "correct": true
+      },
+      {
+        "text": "Planting trees is a new and expensive cooling method.",
+        "correct": false
+      },
+      {
+        "text": "Green roofs can hold rainwater during storms.",
+        "correct": true
+      },
+      {
+        "text": "The author believes reflective roofs alone can solve the problem.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Paragraf 1: panas dilepaskan perlahan setelah matahari terbenam. Didukung.\n2. Paragraf 2: menanam pohon termasuk cara \"oldest and cheapest\". Tidak didukung.\n3. Paragraf 3: green roof dapat menahan air hujan. Didukung.\n4. Paragraf 4: \"No single measure will solve the problem.\" Tidak didukung."
+  },
+  {
+    "id": "lbe-supported-statements-004",
+    "subtest": "lbe",
+    "topic": "supported-statements",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbe-batik",
+    "prompt": "Which of the following statements is supported by the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cooperatives oppose informing buyers."
+      },
+      {
+        "key": "B",
+        "text": "Wax is not used in batik tulis."
+      },
+      {
+        "key": "C",
+        "text": "A single piece of hand-drawn batik can take weeks to finish."
+      },
+      {
+        "key": "D",
+        "text": "All buyers prefer printed cloth."
+      },
+      {
+        "key": "E",
+        "text": "Printed batik-style cloth takes weeks to produce."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 1: \"A single piece of hand-drawn batik ... can take weeks to finish.\"",
+    "whyWrong": {
+      "A": "Koperasi justru memberi label informasi.",
+      "B": "Batik tulis dibuat dengan lilin panas.",
+      "D": "Paragraf 4 menyebut banyak pembeli kemudian mencari batik tulis.",
+      "E": "Kain cetak justru lebih cepat dibuat."
+    }
+  },
+  {
+    "id": "lbe-supported-statements-005",
+    "subtest": "lbe",
+    "topic": "supported-statements",
+    "difficulty": 1,
+    "type": "true-false",
+    "stimulusId": "lbe-study-methods",
+    "prompt": "Based on the passage, decide whether each statement is supported (True) or not supported (False).",
+    "statements": [
+      {
+        "text": "Feeling familiar with material always means understanding it.",
+        "correct": false
+      },
+      {
+        "text": "Wrong answers during self-testing can still help learning.",
+        "correct": true
+      },
+      {
+        "text": "Spaced practice involves returning to a topic several times.",
+        "correct": true
+      },
+      {
+        "text": "Rereading feels more comfortable than retrieval practice.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Paragraf 1: rasa familier \"easily mistaken for understanding\", jadi tidak selalu berarti paham. Tidak didukung.\n2. Paragraf 3: menjawab dari ingatan \"even when the answers are wrong at first\" tetap membantu. Didukung.\n3. Paragraf 2: belajar kembali beberapa kali selama beberapa hari atau minggu. Didukung.\n4. Paragraf 4: kedua teknik itu tidak senyaman membaca ulang. Didukung."
+  },
+  {
+    "id": "lbe-supported-statements-006",
+    "subtest": "lbe",
+    "topic": "supported-statements",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "lbe-food-waste",
+    "prompt": "Based on the passage, decide whether each statement is supported (True) or not supported (False).",
+    "statements": [
+      {
+        "text": "Serving smaller portions first can help families waste less food.",
+        "correct": true
+      },
+      {
+        "text": "Methane traps less heat than carbon dioxide in the short term.",
+        "correct": false
+      },
+      {
+        "text": "Some volunteer groups deliver leftover food to night workers.",
+        "correct": true
+      },
+      {
+        "text": "The author believes that one solution alone will end food waste.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Paragraf 3: keluarga yang menyajikan porsi kecil lebih dulu membuang lebih sedikit. Didukung.\n2. Paragraf 2: metana memerangkap panas **jauh lebih banyak**. Tidak didukung.\n3. Paragraf 3: relawan mengantar makanan ke panti asuhan dan pekerja malam. Didukung.\n4. Paragraf 4: \"None of these steps will end food waste by itself.\" Tidak didukung."
+  },
+  {
+    "id": "lbe-supported-statements-007",
+    "subtest": "lbe",
+    "topic": "supported-statements",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbe-coral",
+    "prompt": "Which of the following statements is supported by the passage?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Plant-eating fish destroy young corals."
+      },
+      {
+        "key": "B",
+        "text": "Algae give corals their shelter."
+      },
+      {
+        "key": "C",
+        "text": "A bleached coral is already dead."
+      },
+      {
+        "key": "D",
+        "text": "Bleached corals can recover if water temperatures drop soon enough."
+      },
+      {
+        "key": "E",
+        "text": "No-take zones can stop ocean warming."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 2: \"If temperatures fall soon enough, the algae can return.\" Karang yang memutih masih bisa pulih.",
+    "whyWrong": {
+      "A": "Paragraf 3: ikan itu justru memberi ruang bagi karang muda.",
+      "B": "Karanglah yang memberi tempat berlindung kepada alga.",
+      "C": "Paragraf 2: \"A bleached coral is not dead yet.\"",
+      "E": "Paragraf 4 menyatakan sebaliknya."
+    }
+  },
+  {
+    "id": "lbe-supported-statements-008",
+    "subtest": "lbe",
+    "topic": "supported-statements",
+    "difficulty": 2,
+    "type": "multi",
+    "stimulusId": "lbe-bilingual",
+    "prompt": "Which of the following statements are supported by the passage? Choose all that apply.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bilingual children always know more words in each language than monolingual children."
+      },
+      {
+        "key": "B",
+        "text": "Bilingual children often switch languages depending on the listener."
+      },
+      {
+        "key": "C",
+        "text": "Losing a regional language affects the wider community."
+      },
+      {
+        "key": "D",
+        "text": "Researchers still debate how strong the attention advantage is."
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "A didukung paragraf 2 (\"switching accordingly\"). B didukung paragraf 3 (\"continue to debate\"). D didukung paragraf 4 (\"shared by the whole community\").",
+    "whyWrong": {
+      "A": "Paragraf 2: anak bilingual mungkin tahu lebih sedikit kata pada masing-masing bahasa."
+    }
+  },
+  {
+    "id": "lbe-supported-statements-009",
+    "subtest": "lbe",
+    "topic": "supported-statements",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "lbe-subak",
+    "prompt": "Based on the passage, decide whether each statement is supported (True) or not supported (False).",
+    "statements": [
+      {
+        "text": "Water temples are places where planting schedules are agreed.",
+        "correct": true
+      },
+      {
+        "text": "Harvests fell immediately after the government programs began.",
+        "correct": false
+      },
+      {
+        "text": "Some farmland in Bali is being sold for villas and hotels.",
+        "correct": true
+      },
+      {
+        "text": "The author is certain that subak will survive because of its long history.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Paragraf 2: pura air menjadi tempat menyepakati jadwal tanam. Didukung.\n2. Paragraf 3: panen **naik** di awal. Tidak didukung.\n3. Paragraf 4: lahan dijual untuk vila dan hotel. Didukung.\n4. Paragraf 4: \"history alone cannot guarantee its future\". Tidak didukung."
+  },
+  {
+    "id": "lbe-supported-statements-010",
+    "subtest": "lbe",
+    "topic": "supported-statements",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "lbe-news-feed",
+    "prompt": "Based on the passage, decide whether each statement is supported (True) or not supported (False).",
+    "statements": [
+      {
+        "text": "Posts in a feed are ranked largely by how much attention they attract.",
+        "correct": true
+      },
+      {
+        "text": "Posts from newsrooms always look very different from posts by anonymous accounts.",
+        "correct": false
+      },
+      {
+        "text": "Ordinary citizens have sometimes recorded important moments that newsrooms missed.",
+        "correct": true
+      },
+      {
+        "text": "The author advises readers to stop using social media for news.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Paragraf 2: unggahan diurutkan terutama berdasarkan perhatian yang didapat. Didukung.\n2. Paragraf 2: keduanya bisa \"look almost identical\". Tidak didukung.\n3. Paragraf 4 menyatakannya secara langsung. Didukung.\n4. Paragraf 4: \"The point is not to abandon the feed\". Tidak didukung."
+  }
+]

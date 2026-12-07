@@ -1,0 +1,371 @@
+[
+  {
+    "id": "lbe-tenses-sentence-structure-001",
+    "subtest": "lbe",
+    "topic": "tenses-sentence-structure",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nThe sun ____ in the east every morning.",
+    "options": [
+      {
+        "key": "A",
+        "text": "is rising"
+      },
+      {
+        "key": "B",
+        "text": "rose"
+      },
+      {
+        "key": "C",
+        "text": "rise"
+      },
+      {
+        "key": "D",
+        "text": "has risen"
+      },
+      {
+        "key": "E",
+        "text": "rises"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Fakta umum memakai **simple present**. Subjek tunggal (the sun) → verb + s: **rises**.",
+    "whyWrong": {
+      "A": "Present continuous untuk kegiatan yang sedang berlangsung, bukan fakta umum.",
+      "B": "Simple past tidak cocok dengan \"every morning\" sebagai fakta umum.",
+      "C": "Subjek tunggal butuh -s.",
+      "D": "Present perfect tidak cocok untuk fakta rutin."
+    }
+  },
+  {
+    "id": "lbe-tenses-sentence-structure-002",
+    "subtest": "lbe",
+    "topic": "tenses-sentence-structure",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nThe new library ____ by the mayor last Saturday.",
+    "options": [
+      {
+        "key": "A",
+        "text": "was opened"
+      },
+      {
+        "key": "B",
+        "text": "opened"
+      },
+      {
+        "key": "C",
+        "text": "opens"
+      },
+      {
+        "key": "D",
+        "text": "has opening"
+      },
+      {
+        "key": "E",
+        "text": "is opening"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Perpustakaan tidak membuka dirinya sendiri; ia **dibuka** oleh wali kota → pasif. \"Last Saturday\" → lampau: **was opened**.",
+    "whyWrong": {
+      "B": "Kalimat aktif, padahal ada \"by the mayor\".",
+      "C": "Bentuk aktif dan bukan lampau.",
+      "D": "Tidak gramatikal.",
+      "E": "Bentuk aktif dan bukan lampau."
+    }
+  },
+  {
+    "id": "lbe-tenses-sentence-structure-003",
+    "subtest": "lbe",
+    "topic": "tenses-sentence-structure",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "\"When Rina arrived at the station, the train had already left.\"\n\nWhich event happened first?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rina bought a ticket."
+      },
+      {
+        "key": "B",
+        "text": "The train left."
+      },
+      {
+        "key": "C",
+        "text": "The order cannot be known."
+      },
+      {
+        "key": "D",
+        "text": "Rina arrived at the station."
+      },
+      {
+        "key": "E",
+        "text": "Both happened at the same time."
+      }
+    ],
+    "answer": "B",
+    "explanation": "**Past perfect** (had left) menunjukkan peristiwa yang terjadi lebih dulu dibanding peristiwa lampau lain (arrived). Kereta berangkat lebih dulu.",
+    "whyWrong": {
+      "A": "Tidak disebutkan.",
+      "C": "Urutannya bisa diketahui dari tenses.",
+      "D": "Kedatangan Rina terjadi kemudian.",
+      "E": "Past perfect justru menandai urutan."
+    }
+  },
+  {
+    "id": "lbe-tenses-sentence-structure-004",
+    "subtest": "lbe",
+    "topic": "tenses-sentence-structure",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "\"The students who joined the robotics club last year now teach younger members.\"\n\nWhat are the main subject and main verb of the sentence?",
+    "options": [
+      {
+        "key": "A",
+        "text": "members … teach"
+      },
+      {
+        "key": "B",
+        "text": "year … joined"
+      },
+      {
+        "key": "C",
+        "text": "students … teach"
+      },
+      {
+        "key": "D",
+        "text": "students … joined"
+      },
+      {
+        "key": "E",
+        "text": "club … teach"
+      }
+    ],
+    "answer": "C",
+    "explanation": "\"Who joined the robotics club last year\" adalah anak kalimat yang menerangkan \"students\". Inti kalimatnya: **The students … teach** younger members.",
+    "whyWrong": {
+      "A": "\"Members\" adalah objek.",
+      "B": "\"Year\" bagian dari keterangan waktu.",
+      "D": "\"Joined\" adalah kata kerja anak kalimat.",
+      "E": "\"Club\" bagian dari anak kalimat."
+    }
+  },
+  {
+    "id": "lbe-tenses-sentence-structure-005",
+    "subtest": "lbe",
+    "topic": "tenses-sentence-structure",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nIf it rains tomorrow, the school ____ the sports day.",
+    "options": [
+      {
+        "key": "A",
+        "text": "would have postponed"
+      },
+      {
+        "key": "B",
+        "text": "postponed"
+      },
+      {
+        "key": "C",
+        "text": "postpones yesterday"
+      },
+      {
+        "key": "D",
+        "text": "will postpone"
+      },
+      {
+        "key": "E",
+        "text": "had postponed"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pengandaian yang mungkin terjadi (first conditional): **If + simple present, will + verb**.",
+    "whyWrong": {
+      "A": "Bentuk third conditional untuk masa lalu.",
+      "B": "Bentuk lampau tidak cocok dengan \"tomorrow\".",
+      "C": "Tidak gramatikal.",
+      "E": "Past perfect tidak cocok."
+    }
+  },
+  {
+    "id": "lbe-tenses-sentence-structure-006",
+    "subtest": "lbe",
+    "topic": "tenses-sentence-structure",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nThe bridge ____ at the moment, so cars must take another road.",
+    "options": [
+      {
+        "key": "A",
+        "text": "repairs"
+      },
+      {
+        "key": "B",
+        "text": "was repaired"
+      },
+      {
+        "key": "C",
+        "text": "has repair"
+      },
+      {
+        "key": "D",
+        "text": "is repairing"
+      },
+      {
+        "key": "E",
+        "text": "is being repaired"
+      }
+    ],
+    "answer": "E",
+    "explanation": "\"At the moment\" → sedang berlangsung, dan jembatan **sedang diperbaiki** (pasif) → **present continuous passive**: is being repaired.",
+    "whyWrong": {
+      "A": "Aktif dan tidak menunjukkan sedang berlangsung.",
+      "B": "Lampau, padahal \"at the moment\".",
+      "C": "Tidak gramatikal.",
+      "D": "Aktif: jembatan tidak memperbaiki sesuatu."
+    }
+  },
+  {
+    "id": "lbe-tenses-sentence-structure-007",
+    "subtest": "lbe",
+    "topic": "tenses-sentence-structure",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Decide whether each sentence is grammatically correct (True) or incorrect (False).",
+    "statements": [
+      {
+        "text": "She has lived in Medan since 2019.",
+        "correct": true
+      },
+      {
+        "text": "They have visited Bandung last month.",
+        "correct": false
+      },
+      {
+        "text": "I have already finished my homework.",
+        "correct": true
+      },
+      {
+        "text": "He has went to the market.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Present perfect + since + titik waktu. Benar.\n2. \"Last month\" adalah waktu lampau yang jelas, jadi harus simple past (visited). Salah.\n3. Present perfect dengan \"already\". Benar.\n4. Bentuk ketiga \"go\" adalah \"gone\", bukan \"went\". Salah."
+  },
+  {
+    "id": "lbe-tenses-sentence-structure-008",
+    "subtest": "lbe",
+    "topic": "tenses-sentence-structure",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\nThe program not only improves reading skills ____ builds students' confidence.",
+    "options": [
+      {
+        "key": "A",
+        "text": "but also"
+      },
+      {
+        "key": "B",
+        "text": "and also not"
+      },
+      {
+        "key": "C",
+        "text": "either"
+      },
+      {
+        "key": "D",
+        "text": "so that"
+      },
+      {
+        "key": "E",
+        "text": "or"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pasangan korelatif yang benar: **not only … but also**.",
+    "whyWrong": {
+      "B": "Tidak gramatikal.",
+      "C": "\"Either\" berpasangan dengan \"or\".",
+      "D": "\"So that\" menyatakan tujuan.",
+      "E": "\"Or\" berpasangan dengan \"either\"."
+    }
+  },
+  {
+    "id": "lbe-tenses-sentence-structure-009",
+    "subtest": "lbe",
+    "topic": "tenses-sentence-structure",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Choose the word or phrase that best completes the sentence.\n\n____ the warning earlier, the villagers could have moved their livestock to higher ground.",
+    "options": [
+      {
+        "key": "A",
+        "text": "If they receive"
+      },
+      {
+        "key": "B",
+        "text": "Had they received"
+      },
+      {
+        "key": "C",
+        "text": "Were they receiving"
+      },
+      {
+        "key": "D",
+        "text": "Having receive"
+      },
+      {
+        "key": "E",
+        "text": "They had received"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Third conditional bentuk inversi: **Had + subjek + V3**, sama dengan \"If they had received\". Klausa utamanya \"could have moved\" (pengandaian masa lalu).",
+    "whyWrong": {
+      "A": "First conditional, tidak cocok dengan \"could have moved\".",
+      "C": "Inversi second conditional bentuk progresif, tidak cocok.",
+      "D": "Tidak gramatikal.",
+      "E": "Tanpa \"if\" atau inversi, kalimat tidak menjadi syarat."
+    }
+  },
+  {
+    "id": "lbe-tenses-sentence-structure-010",
+    "subtest": "lbe",
+    "topic": "tenses-sentence-structure",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Which sentence uses a relative clause correctly?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The book who I borrowed is missing."
+      },
+      {
+        "key": "B",
+        "text": "The day which we met, it rained."
+      },
+      {
+        "key": "C",
+        "text": "The village where my grandmother grew up is near Solo."
+      },
+      {
+        "key": "D",
+        "text": "The girl whom won the debate is my cousin."
+      },
+      {
+        "key": "E",
+        "text": "The teacher which taught us math has retired."
+      }
+    ],
+    "answer": "C",
+    "explanation": "\"Where\" dipakai untuk tempat: **The village where my grandmother grew up**. Kalimat itu benar.",
+    "whyWrong": {
+      "A": "Untuk benda dipakai \"which/that\", bukan \"who\".",
+      "B": "Waktu memakai \"when\" (atau \"on which\"), dan ada subjek ganda \"it\".",
+      "D": "Subjek anak kalimat butuh \"who\", bukan \"whom\".",
+      "E": "Untuk orang dipakai \"who\", bukan \"which\"."
+    }
+  }
+]
