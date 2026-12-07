@@ -1,0 +1,373 @@
+[
+  {
+    "id": "pu-memperkuat-memperlemah-001",
+    "subtest": "pu",
+    "topic": "memperkuat-memperlemah",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Argumen: \"Kantin sekolah sebaiknya menyediakan lebih banyak buah karena siswa yang makan buah lebih jarang sakit.\"\n\nPernyataan yang paling **memperkuat** argumen tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Harga buah di pasar sedang naik."
+      },
+      {
+        "key": "B",
+        "text": "Catatan UKS menunjukkan siswa yang rutin makan buah lebih jarang izin sakit."
+      },
+      {
+        "key": "C",
+        "text": "Banyak siswa lebih suka gorengan daripada buah."
+      },
+      {
+        "key": "D",
+        "text": "Kantin sekolah buka sejak pukul 06.30."
+      },
+      {
+        "key": "E",
+        "text": "Beberapa guru membawa bekal dari rumah."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Argumen bertumpu pada klaim \"siswa yang makan buah lebih jarang sakit\". Data UKS mendukung langsung klaim itu.",
+    "whyWrong": {
+      "A": "Justru bisa menjadi hambatan, bukan penguat.",
+      "C": "Cenderung memperlemah (buah mungkin tidak laku).",
+      "D": "Tidak relevan.",
+      "E": "Tidak relevan."
+    }
+  },
+  {
+    "id": "pu-memperkuat-memperlemah-002",
+    "subtest": "pu",
+    "topic": "memperkuat-memperlemah",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Argumen: \"Sejak CCTV dipasang di parkiran, pencurian helm di sekolah kami turun. Jadi, CCTV efektif mencegah pencurian helm.\"\n\nPernyataan yang paling **memperlemah** argumen tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "CCTV itu merekam 24 jam."
+      },
+      {
+        "key": "B",
+        "text": "Pada periode yang sama, pencurian helm juga turun di sekolah-sekolah sekitar yang tidak memasang CCTV."
+      },
+      {
+        "key": "C",
+        "text": "Harga CCTV makin murah."
+      },
+      {
+        "key": "D",
+        "text": "Satpam sekolah sudah bekerja lima tahun."
+      },
+      {
+        "key": "E",
+        "text": "Parkiran sekolah dicat ulang."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Jika pencurian juga turun di tempat tanpa CCTV, penurunan itu bisa disebabkan faktor lain. Klaim bahwa CCTV penyebabnya menjadi lemah.",
+    "whyWrong": {
+      "A": "Cenderung memperkuat, bukan memperlemah.",
+      "C": "Tidak relevan dengan efektivitas.",
+      "D": "Tidak relevan.",
+      "E": "Tidak relevan."
+    }
+  },
+  {
+    "id": "pu-memperkuat-memperlemah-003",
+    "subtest": "pu",
+    "topic": "memperkuat-memperlemah",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Argumen: \"Perpustakaan sekolah sebaiknya buka sampai pukul 17.00 karena banyak siswa membutuhkan tempat belajar setelah jam pelajaran.\"\n\nPernyataan yang paling **memperkuat** argumen tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Survei menunjukkan 70% siswa menyatakan butuh tempat belajar yang tenang setelah pukul 15.00."
+      },
+      {
+        "key": "B",
+        "text": "Perpustakaan baru saja membeli 200 buku baru."
+      },
+      {
+        "key": "C",
+        "text": "Sebagian besar siswa pulang naik angkot."
+      },
+      {
+        "key": "D",
+        "text": "Petugas perpustakaan berjumlah dua orang."
+      },
+      {
+        "key": "E",
+        "text": "Perpustakaan kota buka sampai pukul 20.00."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Opsi A memberi bukti langsung atas premis \"banyak siswa membutuhkan tempat belajar setelah jam pelajaran\".",
+    "whyWrong": {
+      "B": "Tidak berkaitan dengan jam buka.",
+      "C": "Tidak langsung berkaitan.",
+      "D": "Bisa menjadi kendala, bukan penguat.",
+      "E": "Cenderung memperlemah: siswa punya alternatif tempat belajar."
+    }
+  },
+  {
+    "id": "pu-memperkuat-memperlemah-004",
+    "subtest": "pu",
+    "topic": "memperkuat-memperlemah",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Argumen: \"Program bank sampah di Desa Mekar berhasil mengurangi sampah plastik di sungai. Sejak program dimulai, sampah plastik yang terjaring di pintu air turun 40%.\"\n\nPernyataan yang paling **memperlemah** argumen tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jumlah nasabah bank sampah bertambah setiap bulan."
+      },
+      {
+        "key": "B",
+        "text": "Pada periode yang sama, curah hujan jauh lebih rendah sehingga lebih sedikit sampah terbawa arus ke pintu air."
+      },
+      {
+        "key": "C",
+        "text": "Bank sampah juga menerima sampah kertas."
+      },
+      {
+        "key": "D",
+        "text": "Desa tetangga ingin meniru program itu."
+      },
+      {
+        "key": "E",
+        "text": "Sampah plastik yang dikumpulkan dijual ke pengepul."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Penurunan sampah yang terjaring bisa dijelaskan oleh hujan yang lebih sedikit, bukan oleh program bank sampah. Ini **penjelasan alternatif** yang memperlemah argumen.",
+    "whyWrong": {
+      "A": "Cenderung memperkuat.",
+      "C": "Tidak relevan dengan sampah plastik di sungai.",
+      "D": "Tidak membuktikan atau menyangkal efektivitas.",
+      "E": "Tidak relevan dengan penurunan sampah di sungai."
+    }
+  },
+  {
+    "id": "pu-memperkuat-memperlemah-005",
+    "subtest": "pu",
+    "topic": "memperkuat-memperlemah",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Argumen: \"Belajar dengan latihan soal berkala lebih efektif daripada membaca ulang catatan.\"\n\nPernyataan yang paling **memperkuat** argumen tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Banyak siswa merasa membaca ulang catatan lebih nyaman."
+      },
+      {
+        "key": "B",
+        "text": "Dalam sebuah percobaan, 80 siswa dibagi acak ke dua kelompok dengan waktu belajar sama; kelompok latihan soal mendapat nilai tes akhir lebih tinggi."
+      },
+      {
+        "key": "C",
+        "text": "Buku latihan soal dijual di banyak toko."
+      },
+      {
+        "key": "D",
+        "text": "Guru menyarankan siswa mencatat dengan rapi."
+      },
+      {
+        "key": "E",
+        "text": "Sebagian siswa belajar sambil mendengarkan musik."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Percobaan dengan pembagian acak dan waktu belajar yang sama menyingkirkan faktor lain, sehingga perbedaan nilai paling mungkin disebabkan metode belajar.",
+    "whyWrong": {
+      "A": "Rasa nyaman tidak sama dengan efektivitas.",
+      "C": "Tidak relevan.",
+      "D": "Tidak membandingkan kedua metode.",
+      "E": "Tidak relevan."
+    }
+  },
+  {
+    "id": "pu-memperkuat-memperlemah-006",
+    "subtest": "pu",
+    "topic": "memperkuat-memperlemah",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Argumen: \"Pemerintah Kota Bahari sebaiknya menambah armada bus kota, karena jumlah pengguna bus naik 25% dalam setahun terakhir dan banyak halte penuh pada jam sibuk.\"\n\nTentukan apakah setiap pernyataan berikut **memperkuat** argumen (Benar) atau tidak (Salah).",
+    "statements": [
+      {
+        "text": "Pada jam sibuk, rata-rata waktu tunggu bus mencapai 25 menit.",
+        "correct": true
+      },
+      {
+        "text": "Sebagian besar pengguna baru adalah wisatawan yang hanya datang saat musim libur.",
+        "correct": false
+      },
+      {
+        "text": "Jalan yang dilalui bus sudah sangat padat sehingga bus tambahan akan ikut terjebak macet.",
+        "correct": false
+      },
+      {
+        "text": "Banyak calon penumpang batal naik karena bus yang datang sudah penuh.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Waktu tunggu lama menunjukkan armada kurang: memperkuat.\n2. Jika lonjakan hanya musiman, kebutuhan armada tetap dipertanyakan: memperlemah.\n3. Menunjukkan tambahan bus mungkin tidak efektif: memperlemah.\n4. Menunjukkan kapasitas bus tidak mencukupi: memperkuat."
+  },
+  {
+    "id": "pu-memperkuat-memperlemah-007",
+    "subtest": "pu",
+    "topic": "memperkuat-memperlemah",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Argumen: \"Toko buku di Jalan Melati sepi pengunjung karena harga bukunya mahal.\"\n\nPernyataan yang paling **memperlemah** argumen tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Harga buku di toko itu 20% lebih mahal daripada toko daring."
+      },
+      {
+        "key": "B",
+        "text": "Toko buku lain di dekatnya yang harganya jauh lebih murah juga sepi pengunjung."
+      },
+      {
+        "key": "C",
+        "text": "Toko itu menjual buku pelajaran."
+      },
+      {
+        "key": "D",
+        "text": "Pemilik toko berencana membuka cabang baru."
+      },
+      {
+        "key": "E",
+        "text": "Toko itu buka setiap hari."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Jika toko yang lebih murah juga sepi, harga bukan penjelas utama. Ada faktor lain (misalnya lokasi atau kebiasaan membeli daring).",
+    "whyWrong": {
+      "A": "Cenderung memperkuat.",
+      "C": "Tidak relevan.",
+      "D": "Tidak relevan.",
+      "E": "Tidak relevan."
+    }
+  },
+  {
+    "id": "pu-memperkuat-memperlemah-008",
+    "subtest": "pu",
+    "topic": "memperkuat-memperlemah",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Argumen: \"Penggunaan ponsel di kelas menurunkan konsentrasi siswa. Karena itu, sekolah sebaiknya melarang ponsel selama pelajaran.\"\n\nPilih semua pernyataan yang **memperkuat** argumen tersebut.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Setelah sekolah serupa menerapkan larangan, skor tes konsentrasi siswanya naik."
+      },
+      {
+        "key": "B",
+        "text": "Penelitian menunjukkan setiap notifikasi ponsel mengalihkan perhatian rata-rata 20 detik."
+      },
+      {
+        "key": "C",
+        "text": "Banyak siswa memakai ponsel sebagai kamus daring saat pelajaran bahasa."
+      },
+      {
+        "key": "D",
+        "text": "Siswa yang memakai ponsel di kelas lebih sering salah menjawab pertanyaan tentang materi yang baru dijelaskan."
+      },
+      {
+        "key": "E",
+        "text": "Harga ponsel makin terjangkau."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "A, B, dan D sama-sama memberi bukti bahwa ponsel mengganggu konsentrasi atau bahwa larangan membantu.",
+    "whyWrong": {
+      "C": "Menunjukkan manfaat ponsel, sehingga cenderung memperlemah.",
+      "E": "Tidak relevan."
+    }
+  },
+  {
+    "id": "pu-memperkuat-memperlemah-009",
+    "subtest": "pu",
+    "topic": "memperkuat-memperlemah",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Argumen: \"Sejak aplikasi ojek daring masuk ke Kota Lestari tiga tahun lalu, jumlah angkot turun 30%. Jadi, ojek daring menyebabkan berkurangnya angkot.\"\n\nPernyataan yang paling **memperlemah** argumen tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tarif ojek daring lebih mahal daripada angkot."
+      },
+      {
+        "key": "B",
+        "text": "Jumlah angkot sudah turun dengan laju yang hampir sama sejak lima tahun sebelum ojek daring masuk, karena banyak izin trayek tidak diperpanjang."
+      },
+      {
+        "key": "C",
+        "text": "Banyak sopir angkot beralih menjadi pengemudi ojek daring."
+      },
+      {
+        "key": "D",
+        "text": "Pengguna ojek daring kebanyakan berusia 18–30 tahun."
+      },
+      {
+        "key": "E",
+        "text": "Pemerintah kota berencana membangun terminal baru."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Jika penurunan sudah terjadi dengan laju sama sebelum ojek daring ada, tren itu tidak bisa dikaitkan dengan ojek daring. Ada sebab lain (izin trayek).",
+    "whyWrong": {
+      "A": "Tidak langsung menyangkal hubungan sebab.",
+      "C": "Cenderung memperkuat: ojek daring menarik sopir angkot.",
+      "D": "Tidak relevan dengan jumlah angkot.",
+      "E": "Tidak relevan dengan penyebab penurunan."
+    }
+  },
+  {
+    "id": "pu-memperkuat-memperlemah-010",
+    "subtest": "pu",
+    "topic": "memperkuat-memperlemah",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Argumen: \"Taman kota baru membuat warga lebih sering berolahraga, karena jumlah warga yang jogging di sekitar taman naik dua kali lipat sejak taman dibuka.\"\n\nPernyataan yang **tidak** memengaruhi kekuatan argumen tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Banyak warga yang kini jogging di taman sebelumnya jogging di stadion yang sedang direnovasi."
+      },
+      {
+        "key": "B",
+        "text": "Survei rumah tangga menunjukkan total waktu olahraga warga per minggu naik sejak taman dibuka."
+      },
+      {
+        "key": "C",
+        "text": "Taman dibuka pada awal musim kemarau, saat warga biasanya lebih sering berolahraga di luar ruangan."
+      },
+      {
+        "key": "D",
+        "text": "Taman kota itu dirancang oleh arsitek dari Bandung."
+      },
+      {
+        "key": "E",
+        "text": "Jumlah pengunjung pusat kebugaran di kota itu tidak berkurang sejak taman dibuka."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Asal arsitek tidak berkaitan dengan apakah warga lebih sering berolahraga. Opsi lain memperkuat atau memperlemah argumen.",
+    "whyWrong": {
+      "A": "Memperlemah: pelari hanya pindah tempat, bukan bertambah.",
+      "B": "Memperkuat: total olahraga benar-benar naik.",
+      "C": "Memperlemah: ada penjelasan musiman.",
+      "E": "Memperkuat: kenaikan jogging bukan karena orang pindah dari pusat kebugaran."
+    }
+  }
+]

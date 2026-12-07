@@ -1,0 +1,373 @@
+[
+  {
+    "id": "pu-generalisasi-001",
+    "subtest": "pu",
+    "topic": "generalisasi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kelompok tani di lima desa di Kabupaten Garut menanam cabai dengan pupuk organik. Di kelima desa itu, tanaman cabai yang diberi pupuk organik tumbuh lebih tinggi daripada yang tidak diberi pupuk.\n\nGeneralisasi yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua tanaman tumbuh lebih tinggi dengan pupuk organik."
+      },
+      {
+        "key": "B",
+        "text": "Pupuk organik cenderung membuat tanaman cabai tumbuh lebih tinggi."
+      },
+      {
+        "key": "C",
+        "text": "Pupuk kimia membuat tanaman cabai tumbuh lebih pendek."
+      },
+      {
+        "key": "D",
+        "text": "Cabai hanya bisa tumbuh di Kabupaten Garut."
+      },
+      {
+        "key": "E",
+        "text": "Pupuk organik selalu meningkatkan hasil panen cabai."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Data hanya tentang tanaman **cabai** dan **tinggi tanaman**.\n2. Generalisasi yang wajar tidak melampaui data itu, dan memakai kata yang tidak terlalu mutlak (\"cenderung\").",
+    "whyWrong": {
+      "A": "Melampaui data: data hanya tentang cabai.",
+      "C": "Data tidak membahas pupuk kimia.",
+      "D": "Tidak ada data tentang daerah lain.",
+      "E": "Data tentang tinggi tanaman, bukan hasil panen; \"selalu\" juga terlalu mutlak."
+    }
+  },
+  {
+    "id": "pu-generalisasi-002",
+    "subtest": "pu",
+    "topic": "generalisasi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Ani, Bayu, Cici, Doni, dan Eva tidur minimal 7 jam setiap malam selama sebulan sebelum ujian. Kelimanya mendapat nilai ujian di atas 80.\n\nGeneralisasi yang paling sesuai dengan data adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Siswa yang tidur cukup cenderung mendapat nilai ujian yang baik."
+      },
+      {
+        "key": "B",
+        "text": "Siswa yang tidur kurang dari 7 jam pasti mendapat nilai di bawah 80."
+      },
+      {
+        "key": "C",
+        "text": "Tidur 7 jam membuat nilai ujian selalu di atas 90."
+      },
+      {
+        "key": "D",
+        "text": "Semua siswa di sekolah itu mendapat nilai di atas 80."
+      },
+      {
+        "key": "E",
+        "text": "Nilai ujian tidak berhubungan dengan lama tidur."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kelima data menunjukkan pola yang sama: tidur cukup dan nilai baik. Generalisasi yang wajar menyatakan kecenderungan tanpa klaim mutlak.",
+    "whyWrong": {
+      "B": "Data tidak memuat siswa yang tidur kurang dari 7 jam.",
+      "C": "Data menyebut di atas 80, bukan di atas 90.",
+      "D": "Data hanya tentang lima siswa.",
+      "E": "Bertentangan dengan pola data."
+    }
+  },
+  {
+    "id": "pu-generalisasi-003",
+    "subtest": "pu",
+    "topic": "generalisasi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Manakah pernyataan berikut yang merupakan **generalisasi**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Raka memenangkan lomba pidato tingkat kota tahun ini."
+      },
+      {
+        "key": "B",
+        "text": "Siswa yang aktif berorganisasi umumnya lebih percaya diri berbicara di depan umum."
+      },
+      {
+        "key": "C",
+        "text": "Sekolah kami punya 12 ekstrakurikuler."
+      },
+      {
+        "key": "D",
+        "text": "Lomba pidato diadakan setiap bulan Agustus di sekolah kami."
+      },
+      {
+        "key": "E",
+        "text": "Raka berlatih pidato tiga kali seminggu."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Generalisasi adalah pernyataan umum yang berlaku untuk banyak anggota suatu kelompok. Opsi B menyimpulkan sifat umum \"siswa yang aktif berorganisasi\".",
+    "whyWrong": {
+      "A": "Fakta tentang satu orang.",
+      "C": "Fakta tentang satu sekolah.",
+      "D": "Fakta tentang jadwal satu kegiatan.",
+      "E": "Fakta tentang satu orang."
+    }
+  },
+  {
+    "id": "pu-generalisasi-004",
+    "subtest": "pu",
+    "topic": "generalisasi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Data suhu rata-rata dan ketinggian empat kota:\n\n| Kota | Ketinggian (m dpl) | Suhu rata-rata (°C) |\n|---|---|---|\n| P | 10 | 29 |\n| Q | 450 | 26 |\n| R | 900 | 23 |\n| S | 1.400 | 20 |\n\nGeneralisasi yang paling didukung data adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kota di dataran tinggi lebih padat penduduknya."
+      },
+      {
+        "key": "B",
+        "text": "Makin tinggi letak kota, makin rendah suhu rata-ratanya."
+      },
+      {
+        "key": "C",
+        "text": "Suhu kota hanya ditentukan oleh ketinggiannya."
+      },
+      {
+        "key": "D",
+        "text": "Kota S paling banyak dikunjungi wisatawan."
+      },
+      {
+        "key": "E",
+        "text": "Kota dengan ketinggian 1.000 m pasti bersuhu 22 °C."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Saat ketinggian naik (10 → 450 → 900 → 1.400), suhu rata-rata turun (29 → 26 → 23 → 20). Generalisasi B sesuai pola ini.",
+    "whyWrong": {
+      "A": "Data tidak membahas penduduk.",
+      "C": "\"Hanya\" terlalu mutlak; data tidak menunjukkan faktor lain tidak berpengaruh.",
+      "D": "Data tidak membahas wisatawan.",
+      "E": "\"Pasti\" terlalu mutlak; data hanya menunjukkan kecenderungan."
+    }
+  },
+  {
+    "id": "pu-generalisasi-005",
+    "subtest": "pu",
+    "topic": "generalisasi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Generalisasi manakah yang **paling lemah** dasarnya?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dari survei 1.200 siswa di 34 provinsi, 70% siswa belajar daring minimal sekali seminggu. Jadi, sebagian besar siswa Indonesia belajar daring."
+      },
+      {
+        "key": "B",
+        "text": "Dari survei 20 anggota klub sains sebuah SMA, semuanya suka eksperimen. Jadi, siswa SMA di Indonesia menyukai sains."
+      },
+      {
+        "key": "C",
+        "text": "Dari catatan 10 tahun di stasiun cuaca Bogor, hujan paling sering turun sore hari. Jadi, hujan di Bogor umumnya turun sore hari."
+      },
+      {
+        "key": "D",
+        "text": "Dari 500 pembeli acak di tiga pasar, 60% membawa tas belanja sendiri. Jadi, banyak pembeli di pasar itu membawa tas sendiri."
+      },
+      {
+        "key": "E",
+        "text": "Dari pengukuran 50 bayi di puskesmas, berat lahir rata-rata 3,1 kg. Jadi, berat lahir bayi di wilayah puskesmas itu rata-rata sekitar 3 kg."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Sampel B kecil (20 orang) dan **tidak mewakili** karena semuanya anggota klub sains, yang tentu suka sains. Kesimpulannya juga diperluas ke seluruh siswa SMA di Indonesia.",
+    "whyWrong": {
+      "A": "Sampel besar dan tersebar di banyak provinsi.",
+      "C": "Data jangka panjang dan simpulan tidak melampaui wilayah Bogor.",
+      "D": "Sampel acak dan simpulan tetap di pasar itu.",
+      "E": "Simpulan tidak melampaui wilayah sampel."
+    }
+  },
+  {
+    "id": "pu-generalisasi-006",
+    "subtest": "pu",
+    "topic": "generalisasi",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Tabel penjualan es teh di empat kantin selama satu pekan:\n\n| Kantin | Harga per gelas | Gelas terjual |\n|---|---|---|\n| A | Rp3.000 | 420 |\n| B | Rp4.000 | 350 |\n| C | Rp5.000 | 260 |\n| D | Rp6.000 | 190 |\n\nTentukan apakah setiap pernyataan berikut **didukung** data (Benar) atau tidak (Salah).",
+    "statements": [
+      {
+        "text": "Makin mahal harga es teh, makin sedikit gelas yang terjual.",
+        "correct": true
+      },
+      {
+        "text": "Pendapatan terbesar tidak diperoleh kantin dengan harga termurah.",
+        "correct": true
+      },
+      {
+        "text": "Es teh adalah minuman yang paling laku di keempat kantin.",
+        "correct": false
+      },
+      {
+        "text": "Menaikkan harga selalu menaikkan pendapatan kantin.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Harga naik (Rp3.000 → Rp6.000), penjualan turun (420 → 190). Pernyataan 1 didukung.\n2. Pendapatan = harga × gelas: A Rp1.260.000; B Rp1.400.000; C Rp1.300.000; D Rp1.140.000. Pendapatan terbesar di B, bukan A. Pernyataan 2 didukung.\n3. Data tidak membandingkan es teh dengan minuman lain. Pernyataan 3 tidak didukung.\n4. Dari B ke C harga naik, tetapi pendapatan turun. Pernyataan 4 tidak didukung."
+  },
+  {
+    "id": "pu-generalisasi-007",
+    "subtest": "pu",
+    "topic": "generalisasi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Hasil pengamatan siswa di lima kelas:\n\n| Kelas | Jumlah siswa | Siswa membawa botol minum sendiri |\n|---|---|---|\n| X-1 | 36 | 30 |\n| X-2 | 35 | 29 |\n| X-3 | 36 | 31 |\n| X-4 | 34 | 28 |\n| X-5 | 35 | 30 |\n\nGeneralisasi yang **tidak** didukung data adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian besar siswa di kelima kelas membawa botol minum sendiri."
+      },
+      {
+        "key": "B",
+        "text": "Di setiap kelas, lebih dari tiga perempat siswa membawa botol minum sendiri."
+      },
+      {
+        "key": "C",
+        "text": "Semua siswa kelas X-3 membawa botol minum sendiri."
+      },
+      {
+        "key": "D",
+        "text": "Di setiap kelas, ada siswa yang tidak membawa botol minum sendiri."
+      },
+      {
+        "key": "E",
+        "text": "Kebiasaan membawa botol minum cukup merata di kelima kelas."
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Kelas X-3 berisi 36 siswa, tetapi hanya 31 yang membawa botol minum. Jadi, tidak semua.\n2. Cek B: proporsi terkecil adalah X-4, yaitu $28/34 \\approx 82\\%$, masih di atas 75%.",
+    "whyWrong": {
+      "A": "Total 148 dari 176 siswa (sekitar 84%) membawa botol minum.",
+      "B": "Semua kelas di atas 75% (terendah sekitar 82%).",
+      "D": "Di setiap kelas jumlah pembawa botol lebih kecil dari jumlah siswa.",
+      "E": "Proporsinya berkisar 82–86%, cukup merata."
+    }
+  },
+  {
+    "id": "pu-generalisasi-008",
+    "subtest": "pu",
+    "topic": "generalisasi",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Sebuah lembaga menguji ketahanan enam jenis kertas daur ulang terhadap sobekan. Kertas dengan campuran serat bambu (jenis 1, 3, dan 5) bertahan rata-rata 40% lebih lama daripada kertas tanpa serat bambu (jenis 2, 4, dan 6). Semua jenis diuji dengan alat dan cara yang sama.\n\nPilih semua pernyataan yang merupakan generalisasi yang **wajar** dari data tersebut.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Serat bambu cenderung membuat kertas daur ulang lebih tahan sobek."
+      },
+      {
+        "key": "B",
+        "text": "Kertas daur ulang tanpa serat bambu cenderung lebih mudah sobek dibandingkan yang bercampur serat bambu."
+      },
+      {
+        "key": "C",
+        "text": "Kertas daur ulang lebih kuat daripada kertas biasa."
+      },
+      {
+        "key": "D",
+        "text": "Serat bambu membuat semua jenis kertas tahan air."
+      },
+      {
+        "key": "E",
+        "text": "Serat bambu pasti menggandakan ketahanan kertas."
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Data membandingkan kertas daur ulang dengan dan tanpa serat bambu, dengan cara uji yang sama. Simpulan A dan B adalah dua sisi dari pola itu.",
+    "whyWrong": {
+      "C": "Data tidak menguji kertas biasa.",
+      "D": "Data menguji ketahanan sobek, bukan ketahanan air.",
+      "E": "Data menyebut 40% lebih lama, bukan dua kali lipat; \"pasti\" juga terlalu mutlak."
+    }
+  },
+  {
+    "id": "pu-generalisasi-009",
+    "subtest": "pu",
+    "topic": "generalisasi",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Dari 120 responden survei di tiga kota, 80 orang menyatakan lebih sering berbelanja kebutuhan harian di warung dekat rumah daripada di minimarket.\n\nGeneralisasi yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua warga di tiga kota itu berbelanja di warung."
+      },
+      {
+        "key": "B",
+        "text": "Sekitar dua pertiga responden lebih sering berbelanja kebutuhan harian di warung."
+      },
+      {
+        "key": "C",
+        "text": "Minimarket akan tutup di tiga kota itu."
+      },
+      {
+        "key": "D",
+        "text": "Sebagian kecil responden lebih suka warung."
+      },
+      {
+        "key": "E",
+        "text": "Warung lebih murah daripada minimarket."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Proporsi: $80/120 = 2/3$.\n2. Generalisasi yang tepat menyebut kelompok yang diteliti (responden) dan besarnya proporsi.",
+    "whyWrong": {
+      "A": "Melampaui data: hanya 80 dari 120, dan hanya responden.",
+      "C": "Prediksi yang tidak didukung data.",
+      "D": "Dua pertiga adalah sebagian besar, bukan sebagian kecil.",
+      "E": "Data tidak membahas harga."
+    }
+  },
+  {
+    "id": "pu-generalisasi-010",
+    "subtest": "pu",
+    "topic": "generalisasi",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Peneliti mencatat bahwa di 8 dari 10 sekolah yang menerapkan program membaca 15 menit sebelum pelajaran, nilai rata-rata literasi naik setelah satu tahun. Di 2 sekolah lainnya, nilai tetap. Tidak ada sekolah yang nilainya turun.\n\nGeneralisasi yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Program membaca 15 menit pasti menaikkan nilai literasi di semua sekolah."
+      },
+      {
+        "key": "B",
+        "text": "Program membaca 15 menit cenderung diikuti kenaikan nilai literasi."
+      },
+      {
+        "key": "C",
+        "text": "Program membaca 15 menit tidak berpengaruh terhadap nilai literasi."
+      },
+      {
+        "key": "D",
+        "text": "Program membaca 15 menit menurunkan nilai literasi di sebagian sekolah."
+      },
+      {
+        "key": "E",
+        "text": "Sekolah tanpa program membaca pasti nilainya turun."
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Sebagian besar sekolah (8 dari 10) mengalami kenaikan, sisanya tetap.\n2. Karena ada pengecualian, generalisasi yang tepat memakai kata \"cenderung\", bukan \"pasti\".",
+    "whyWrong": {
+      "A": "Ada 2 sekolah yang nilainya tetap; \"pasti\" dan \"semua\" terlalu mutlak.",
+      "C": "Bertentangan dengan pola mayoritas.",
+      "D": "Tidak ada sekolah yang nilainya turun.",
+      "E": "Data tidak memuat sekolah tanpa program."
+    }
+  }
+]
