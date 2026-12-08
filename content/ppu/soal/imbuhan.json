@@ -1,0 +1,382 @@
+[
+  {
+    "id": "ppu-imbuhan-001",
+    "subtest": "ppu",
+    "topic": "imbuhan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Imbuhan *pe-* pada kata *penulis* bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "orang yang melakukan pekerjaan menulis"
+      },
+      {
+        "key": "B",
+        "text": "proses menulis"
+      },
+      {
+        "key": "C",
+        "text": "hasil menulis"
+      },
+      {
+        "key": "D",
+        "text": "tempat menulis"
+      },
+      {
+        "key": "E",
+        "text": "alat untuk menulis"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Imbuhan *pe-* pada kata kerja sering menyatakan pelaku: *penulis*, *pembaca*, *penyanyi*.",
+    "whyWrong": {
+      "B": "Proses menulis adalah *penulisan*.",
+      "C": "Hasil menulis adalah *tulisan*.",
+      "D": "Tidak sesuai.",
+      "E": "Alat menulis disebut *alat tulis*, bukan penulis."
+    }
+  },
+  {
+    "id": "ppu-imbuhan-002",
+    "subtest": "ppu",
+    "topic": "imbuhan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Imbuhan *ber-* pada kata *bersepeda* bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "dalam keadaan"
+      },
+      {
+        "key": "B",
+        "text": "mengendarai atau menggunakan"
+      },
+      {
+        "key": "C",
+        "text": "mempunyai"
+      },
+      {
+        "key": "D",
+        "text": "saling"
+      },
+      {
+        "key": "E",
+        "text": "menghasilkan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "*Bersepeda* berarti mengendarai sepeda, seperti *berkuda* dan *bermotor*.",
+    "whyWrong": {
+      "A": "Tidak sesuai.",
+      "C": "*Bersepeda* tidak berarti memiliki sepeda.",
+      "D": "Makna *saling* misalnya pada *bertinju*.",
+      "E": "Tidak sesuai."
+    }
+  },
+  {
+    "id": "ppu-imbuhan-003",
+    "subtest": "ppu",
+    "topic": "imbuhan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Akhiran *-an* pada kata *makanan* bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "tempat makan"
+      },
+      {
+        "key": "B",
+        "text": "orang yang makan"
+      },
+      {
+        "key": "C",
+        "text": "sesuatu yang dimakan"
+      },
+      {
+        "key": "D",
+        "text": "proses makan"
+      },
+      {
+        "key": "E",
+        "text": "alat makan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Akhiran *-an* sering membentuk nomina yang berarti sesuatu yang di-...: *makanan* (yang dimakan), *minuman* (yang diminum).",
+    "whyWrong": {
+      "A": "Tempat makan disebut *rumah makan*.",
+      "B": "Tidak sesuai.",
+      "D": "Tidak sesuai.",
+      "E": "Tidak sesuai."
+    }
+  },
+  {
+    "id": "ppu-imbuhan-004",
+    "subtest": "ppu",
+    "topic": "imbuhan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Imbuhan *ter-* pada kalimat *Bukunya terbawa ke sekolah temannya* bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sudah dalam keadaan"
+      },
+      {
+        "key": "B",
+        "text": "dapat di-"
+      },
+      {
+        "key": "C",
+        "text": "saling"
+      },
+      {
+        "key": "D",
+        "text": "tidak sengaja"
+      },
+      {
+        "key": "E",
+        "text": "paling"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Buku itu dibawa tanpa disengaja, jadi *ter-* bermakna tidak sengaja.",
+    "whyWrong": {
+      "A": "Makna ini misalnya *tertutup*.",
+      "B": "Makna ini misalnya *terangkat* (dapat diangkat).",
+      "C": "Imbuhan *ter-* tidak bermakna saling.",
+      "E": "Makna *paling* misalnya *tertinggi*."
+    }
+  },
+  {
+    "id": "ppu-imbuhan-005",
+    "subtest": "ppu",
+    "topic": "imbuhan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Konfiks *ke-an* pada kata *kehujanan* bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "hal atau keadaan"
+      },
+      {
+        "key": "B",
+        "text": "agak"
+      },
+      {
+        "key": "C",
+        "text": "tempat"
+      },
+      {
+        "key": "D",
+        "text": "terlalu"
+      },
+      {
+        "key": "E",
+        "text": "terkena atau mengalami"
+      }
+    ],
+    "answer": "E",
+    "explanation": "*Kehujanan* berarti terkena hujan, seperti *kepanasan* dan *kecopetan*.",
+    "whyWrong": {
+      "A": "Makna ini misalnya *kebersihan*.",
+      "B": "Tidak sesuai.",
+      "C": "Makna tempat misalnya *kelurahan*.",
+      "D": "Makna *terlalu* misalnya *kebesaran*."
+    }
+  },
+  {
+    "id": "ppu-imbuhan-006",
+    "subtest": "ppu",
+    "topic": "imbuhan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Imbuhan *me-kan* pada kata *menghitamkan* bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "membuat menjadi hitam"
+      },
+      {
+        "key": "B",
+        "text": "sedikit hitam"
+      },
+      {
+        "key": "C",
+        "text": "memberi warna kepada orang lain"
+      },
+      {
+        "key": "D",
+        "text": "paling hitam"
+      },
+      {
+        "key": "E",
+        "text": "menjadi hitam dengan sendirinya"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Me-kan* pada kata sifat bermakna kausatif: membuat sesuatu menjadi ... (*menghitamkan*, *membersihkan*).",
+    "whyWrong": {
+      "B": "Tidak sesuai.",
+      "C": "Tidak sesuai.",
+      "D": "Tidak sesuai.",
+      "E": "Makna ini untuk *menghitam*."
+    }
+  },
+  {
+    "id": "ppu-imbuhan-007",
+    "subtest": "ppu",
+    "topic": "imbuhan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Imbuhan *memper-* pada kata *memperluas* bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "paling luas"
+      },
+      {
+        "key": "B",
+        "text": "membuat menjadi lebih luas"
+      },
+      {
+        "key": "C",
+        "text": "menganggap luas"
+      },
+      {
+        "key": "D",
+        "text": "saling meluaskan"
+      },
+      {
+        "key": "E",
+        "text": "menjadi luas dengan sendirinya"
+      }
+    ],
+    "answer": "B",
+    "explanation": "*Memper-* pada kata sifat bermakna membuat lebih: *memperluas*, *memperbesar*, *mempercepat*.",
+    "whyWrong": {
+      "A": "Tidak sesuai.",
+      "C": "Tidak sesuai.",
+      "D": "Tidak sesuai.",
+      "E": "Makna ini untuk *meluas*."
+    }
+  },
+  {
+    "id": "ppu-imbuhan-008",
+    "subtest": "ppu",
+    "topic": "imbuhan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata berimbuhan *ter-* yang bermakna *paling* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "tertidur"
+      },
+      {
+        "key": "B",
+        "text": "terbawa"
+      },
+      {
+        "key": "C",
+        "text": "tertinggi"
+      },
+      {
+        "key": "D",
+        "text": "terangkat"
+      },
+      {
+        "key": "E",
+        "text": "tertutup"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Ter-* pada kata sifat bermakna paling: *tertinggi* = paling tinggi.",
+    "whyWrong": {
+      "A": "Bermakna tidak sengaja.",
+      "B": "Bermakna tidak sengaja.",
+      "D": "Bermakna dapat diangkat atau sudah diangkat.",
+      "E": "Bermakna dalam keadaan ditutup."
+    }
+  },
+  {
+    "id": "ppu-imbuhan-009",
+    "subtest": "ppu",
+    "topic": "imbuhan",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Makna imbuhan pada kata *pelari* sama dengan makna imbuhan pada kata ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "pendingin"
+      },
+      {
+        "key": "B",
+        "text": "pemalu"
+      },
+      {
+        "key": "C",
+        "text": "penggaris"
+      },
+      {
+        "key": "D",
+        "text": "penyanyi"
+      },
+      {
+        "key": "E",
+        "text": "pemanas"
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Pelari* dan *penyanyi* sama-sama bermakna orang yang melakukan perbuatan (berlari, menyanyi).",
+    "whyWrong": {
+      "A": "Bermakna alat untuk mendinginkan.",
+      "B": "Bermakna orang yang bersifat malu, bukan pelaku perbuatan.",
+      "C": "Bermakna alat untuk menggaris.",
+      "E": "Bermakna alat untuk memanaskan."
+    }
+  },
+  {
+    "id": "ppu-imbuhan-010",
+    "subtest": "ppu",
+    "topic": "imbuhan",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat yang penggunaan imbuhan *-i* atau *-kan*-nya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Petani menanamkan sawah itu dengan padi."
+      },
+      {
+        "key": "B",
+        "text": "Panitia memberikan peserta hadiah."
+      },
+      {
+        "key": "C",
+        "text": "Ia melempari batu ke sungai."
+      },
+      {
+        "key": "D",
+        "text": "Ia mengirimi surat kepada ibunya."
+      },
+      {
+        "key": "E",
+        "text": "Petani menanami sawah itu dengan padi."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Akhiran *-i* biasanya membuat tempat atau sasaran menjadi objek (*menanami sawah*), sedangkan *-kan* membuat benda yang dipindahkan menjadi objek (*menanamkan padi*).",
+    "whyWrong": {
+      "A": "*Menanamkan* bermakna menanam sesuatu, jadi objeknya benda yang ditanam (padi), bukan tempatnya.",
+      "B": "Pola yang tepat: *memberi peserta hadiah* atau *memberikan hadiah kepada peserta*.",
+      "C": "*Melempari* objeknya sasaran; untuk benda yang dilempar dipakai *melemparkan batu*.",
+      "D": "Pola yang tepat: *mengirimi ibunya surat* atau *mengirimkan surat kepada ibunya*."
+    }
+  }
+]

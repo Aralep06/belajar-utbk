@@ -1,0 +1,387 @@
+[
+  {
+    "id": "ppu-frasa-001",
+    "subtest": "ppu",
+    "topic": "frasa",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "ppu-koperasi-sekolah",
+    "prompt": "Kelompok kata pada kalimat (2) yang merupakan frasa nomina adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "makanan ringan"
+      },
+      {
+        "key": "B",
+        "text": "sejak dua tahun lalu"
+      },
+      {
+        "key": "C",
+        "text": "tetap menjaga"
+      },
+      {
+        "key": "D",
+        "text": "memperluas usahanya"
+      },
+      {
+        "key": "E",
+        "text": "dengan menjual"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Frasa nomina berinti kata benda. *Makanan ringan* berinti *makanan*, dengan *ringan* sebagai penjelasnya.",
+    "whyWrong": {
+      "B": "Diawali preposisi *sejak*, jadi frasa preposisional.",
+      "C": "Dari kalimat (3) dan berinti kata kerja.",
+      "D": "Intinya kata kerja *memperluas*, jadi frasa verba.",
+      "E": "Bukan frasa nomina; diawali preposisi *dengan* dan berinti kata kerja."
+    }
+  },
+  {
+    "id": "ppu-frasa-002",
+    "subtest": "ppu",
+    "topic": "frasa",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "ppu-pemutihan-karang",
+    "prompt": "Kelompok kata pada kalimat (2) yang merupakan frasa preposisional adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "alga kecil"
+      },
+      {
+        "key": "B",
+        "text": "di dalam jaringannya"
+      },
+      {
+        "key": "C",
+        "text": "mendapatkan warna"
+      },
+      {
+        "key": "D",
+        "text": "yang hidup"
+      },
+      {
+        "key": "E",
+        "text": "sebagian besar makanannya"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Frasa preposisional diawali kata depan (*di, ke, dari, dalam, pada*) yang diikuti kata atau frasa lain: *di dalam jaringannya*.",
+    "whyWrong": {
+      "A": "Frasa nomina.",
+      "C": "Berinti kata kerja, jadi frasa verba.",
+      "D": "Bukan frasa preposisional; *yang* bukan preposisi.",
+      "E": "Berinti kata benda, jadi frasa nomina."
+    }
+  },
+  {
+    "id": "ppu-frasa-003",
+    "subtest": "ppu",
+    "topic": "frasa",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "ppu-ronda-malam",
+    "prompt": "Frasa *bertukar kabar* pada kalimat (4) termasuk ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "frasa adjektiva"
+      },
+      {
+        "key": "B",
+        "text": "frasa nomina"
+      },
+      {
+        "key": "C",
+        "text": "frasa verba"
+      },
+      {
+        "key": "D",
+        "text": "frasa numeralia"
+      },
+      {
+        "key": "E",
+        "text": "frasa preposisional"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Inti frasa adalah kata kerja *bertukar*, sedangkan *kabar* melengkapinya.",
+    "whyWrong": {
+      "A": "Intinya bukan kata sifat.",
+      "B": "Intinya bukan kata benda.",
+      "D": "Tidak ada kata bilangan.",
+      "E": "Tidak diawali kata depan."
+    }
+  },
+  {
+    "id": "ppu-frasa-004",
+    "subtest": "ppu",
+    "topic": "frasa",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "ppu-drone-sawah",
+    "prompt": "Frasa *relatif mahal* pada kalimat (5) termasuk ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "frasa nomina"
+      },
+      {
+        "key": "B",
+        "text": "frasa numeralia"
+      },
+      {
+        "key": "C",
+        "text": "frasa verba"
+      },
+      {
+        "key": "D",
+        "text": "frasa adjektiva"
+      },
+      {
+        "key": "E",
+        "text": "frasa preposisional"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Inti frasa adalah kata sifat *mahal*; *relatif* menerangkan tingkatnya.",
+    "whyWrong": {
+      "A": "Intinya bukan kata benda.",
+      "B": "Tidak ada kata bilangan.",
+      "C": "Intinya bukan kata kerja.",
+      "E": "Tidak diawali kata depan."
+    }
+  },
+  {
+    "id": "ppu-frasa-005",
+    "subtest": "ppu",
+    "topic": "frasa",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "ppu-bersepeda-sekolah",
+    "prompt": "Inti frasa *angkutan umum* pada kalimat (3) adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "umum, karena terletak di akhir frasa"
+      },
+      {
+        "key": "B",
+        "text": "keduanya, karena frasa itu setara"
+      },
+      {
+        "key": "C",
+        "text": "naik, karena frasa itu didahului kata kerja"
+      },
+      {
+        "key": "D",
+        "text": "tidak ada, karena frasa itu idiom"
+      },
+      {
+        "key": "E",
+        "text": "angkutan, karena *umum* hanya menerangkannya"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Uji inti: *angkutan umum* adalah sejenis *angkutan*, bukan sejenis *umum*. Jadi, intinya *angkutan* dan *umum* adalah penjelas (atribut).",
+    "whyWrong": {
+      "A": "Dalam frasa nomina bahasa Indonesia, inti biasanya di depan dan penjelas di belakang.",
+      "B": "*Angkutan* dan *umum* tidak setara; tidak dapat disisipi *dan*.",
+      "C": "*Naik* berada di luar frasa *angkutan umum*.",
+      "D": "*Angkutan umum* bukan idiom; maknanya dapat ditelusuri dari unsurnya."
+    }
+  },
+  {
+    "id": "ppu-frasa-006",
+    "subtest": "ppu",
+    "topic": "frasa",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kelompok kata yang merupakan frasa (bukan klausa) adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "baju baru adik"
+      },
+      {
+        "key": "B",
+        "text": "adik membeli baju"
+      },
+      {
+        "key": "C",
+        "text": "adik sedang tidur"
+      },
+      {
+        "key": "D",
+        "text": "baju itu baru"
+      },
+      {
+        "key": "E",
+        "text": "ibu memasak"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Frasa adalah gabungan kata yang tidak memiliki predikat. *Baju baru adik* hanya menduduki satu fungsi, misalnya objek.",
+    "whyWrong": {
+      "B": "Ada subjek dan predikat, jadi klausa.",
+      "C": "Ada subjek dan predikat, jadi klausa.",
+      "D": "Ada subjek (*baju itu*) dan predikat (*baru*), jadi klausa.",
+      "E": "Ada subjek dan predikat, jadi klausa."
+    }
+  },
+  {
+    "id": "ppu-frasa-007",
+    "subtest": "ppu",
+    "topic": "frasa",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Frasa *sangat indah* termasuk ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "frasa nomina"
+      },
+      {
+        "key": "B",
+        "text": "frasa adjektiva"
+      },
+      {
+        "key": "C",
+        "text": "frasa numeralia"
+      },
+      {
+        "key": "D",
+        "text": "frasa verba"
+      },
+      {
+        "key": "E",
+        "text": "frasa preposisional"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Inti frasa adalah kata sifat *indah*; *sangat* menerangkan tingkatnya.",
+    "whyWrong": {
+      "A": "Intinya bukan kata benda.",
+      "C": "Tidak ada kata bilangan.",
+      "D": "Intinya bukan kata kerja.",
+      "E": "Tidak diawali kata depan."
+    }
+  },
+  {
+    "id": "ppu-frasa-008",
+    "subtest": "ppu",
+    "topic": "frasa",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Frasa yang termasuk frasa eksosentris adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sangat rajin"
+      },
+      {
+        "key": "B",
+        "text": "tiga buku"
+      },
+      {
+        "key": "C",
+        "text": "ke sekolah"
+      },
+      {
+        "key": "D",
+        "text": "sedang belajar"
+      },
+      {
+        "key": "E",
+        "text": "rumah besar"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Frasa eksosentris tidak memiliki unsur yang dapat mewakili seluruh frasa. Dalam *Ia pergi ke sekolah*, baik *ke* maupun *sekolah* saja tidak dapat menggantikan *ke sekolah*.",
+    "whyWrong": {
+      "A": "Endosentris: *rajin* dapat mewakili.",
+      "B": "Endosentris: *buku* dapat mewakili.",
+      "D": "Endosentris: *belajar* dapat mewakili.",
+      "E": "Endosentris: *rumah* dapat mewakili seluruh frasa."
+    }
+  },
+  {
+    "id": "ppu-frasa-009",
+    "subtest": "ppu",
+    "topic": "frasa",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Frasa *istri lurah yang baru* bermakna ganda karena ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "frasa itu tidak memiliki inti"
+      },
+      {
+        "key": "B",
+        "text": "kata *yang* tidak boleh dipakai dalam frasa"
+      },
+      {
+        "key": "C",
+        "text": "kata *istri* memiliki dua arti"
+      },
+      {
+        "key": "D",
+        "text": "tidak jelas apakah yang baru adalah istrinya atau lurahnya"
+      },
+      {
+        "key": "E",
+        "text": "kata *lurah* tidak baku"
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Yang baru* dapat menerangkan *istri* (istri yang baru dari lurah) atau *lurah* (istri dari lurah yang baru). Perbaikannya, misalnya, *lurah baru itu beserta istrinya*.",
+    "whyWrong": {
+      "A": "Frasa itu berinti *istri*.",
+      "B": "*Yang* lazim dipakai dalam frasa nomina.",
+      "C": "Kata *istri* tidak bermakna ganda.",
+      "E": "*Lurah* adalah kata baku."
+    }
+  },
+  {
+    "id": "ppu-frasa-010",
+    "subtest": "ppu",
+    "topic": "frasa",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Frasa yang unsur-unsurnya setara (koordinatif) adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "anak muda"
+      },
+      {
+        "key": "B",
+        "text": "rumah tua"
+      },
+      {
+        "key": "C",
+        "text": "lebih muda"
+      },
+      {
+        "key": "D",
+        "text": "sangat tua"
+      },
+      {
+        "key": "E",
+        "text": "tua muda"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Frasa koordinatif terdiri atas unsur setara yang dapat disisipi *dan* atau *atau*: *tua (dan) muda*.",
+    "whyWrong": {
+      "A": "Atributif: *muda* menerangkan *anak*.",
+      "B": "Atributif: *tua* menerangkan *rumah*.",
+      "C": "Atributif: *lebih* menerangkan *muda*.",
+      "D": "Atributif: *sangat* menerangkan *tua*."
+    }
+  }
+]

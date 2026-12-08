@@ -1,0 +1,387 @@
+[
+  {
+    "id": "ppu-relasi-makna-001",
+    "subtest": "ppu",
+    "topic": "relasi-makna",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "ppu-koperasi-sekolah",
+    "prompt": "Sinonim kata *pesat* pada kalimat (3) adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sedikit"
+      },
+      {
+        "key": "B",
+        "text": "teratur"
+      },
+      {
+        "key": "C",
+        "text": "stabil"
+      },
+      {
+        "key": "D",
+        "text": "cepat"
+      },
+      {
+        "key": "E",
+        "text": "lambat"
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Meningkat pesat* berarti meningkat dengan cepat.",
+    "whyWrong": {
+      "A": "Tidak bermakna sama.",
+      "B": "Tidak bermakna sama.",
+      "C": "Stabil berarti tetap, bukan cepat.",
+      "E": "Antonim."
+    }
+  },
+  {
+    "id": "ppu-relasi-makna-002",
+    "subtest": "ppu",
+    "topic": "relasi-makna",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "ppu-pemutihan-karang",
+    "prompt": "Hubungan makna kata *ikan* dan *biota laut* pada kalimat (1) adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "polisemi, karena satu kata bermakna banyak"
+      },
+      {
+        "key": "B",
+        "text": "antonimi, karena keduanya berlawanan"
+      },
+      {
+        "key": "C",
+        "text": "homonimi, karena bentuknya sama"
+      },
+      {
+        "key": "D",
+        "text": "sinonimi, karena keduanya bermakna sama"
+      },
+      {
+        "key": "E",
+        "text": "hiponimi, karena *ikan* termasuk dalam *biota laut*"
+      }
+    ],
+    "answer": "E",
+    "explanation": "*Biota laut* adalah kategori umum (hipernim), dan *ikan* salah satu anggotanya (hiponim). Kalimat (1) bahkan memakai *ikan dan biota laut lainnya*.",
+    "whyWrong": {
+      "A": "Ini hubungan dua kata, bukan makna ganda satu kata.",
+      "B": "Tidak berlawanan makna.",
+      "C": "Bentuk kedua kata berbeda.",
+      "D": "Biota laut tidak hanya ikan."
+    }
+  },
+  {
+    "id": "ppu-relasi-makna-003",
+    "subtest": "ppu",
+    "topic": "relasi-makna",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "ppu-ronda-malam",
+    "prompt": "Antonim kata *enggan* pada kalimat (5) adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "bersedia"
+      },
+      {
+        "key": "B",
+        "text": "takut"
+      },
+      {
+        "key": "C",
+        "text": "ragu"
+      },
+      {
+        "key": "D",
+        "text": "segan"
+      },
+      {
+        "key": "E",
+        "text": "malas"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Enggan* berarti tidak mau. Lawan katanya *bersedia* atau *mau*.",
+    "whyWrong": {
+      "B": "Tidak berlawanan makna.",
+      "C": "Tidak berlawanan makna.",
+      "D": "Sinonim, bukan antonim.",
+      "E": "Bermakna dekat dengan *enggan*."
+    }
+  },
+  {
+    "id": "ppu-relasi-makna-004",
+    "subtest": "ppu",
+    "topic": "relasi-makna",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "ppu-drone-sawah",
+    "prompt": "Kata *memakan* pada kalimat (3) (*memakan waktu*) dan kata *memakan* pada kalimat *Kambing memakan rumput* memiliki hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "antonimi, karena maknanya berlawanan"
+      },
+      {
+        "key": "B",
+        "text": "polisemi, karena maknanya berbeda tetapi masih berkaitan"
+      },
+      {
+        "key": "C",
+        "text": "hiponimi, karena yang satu bagian dari yang lain"
+      },
+      {
+        "key": "D",
+        "text": "homonimi, karena maknanya sama sekali tidak berkaitan"
+      },
+      {
+        "key": "E",
+        "text": "sinonimi, karena maknanya sama persis"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Polisemi adalah satu kata dengan beberapa makna yang masih berhubungan. *Memakan rumput* (makna asal) dan *memakan waktu* (menghabiskan waktu) berkaitan melalui gagasan *menghabiskan*.",
+    "whyWrong": {
+      "A": "Tidak berlawanan.",
+      "C": "Tidak ada hubungan kategori-anggota.",
+      "D": "Kedua makna berkaitan: sama-sama *menghabiskan*.",
+      "E": "Makna dalam kedua kalimat berbeda."
+    }
+  },
+  {
+    "id": "ppu-relasi-makna-005",
+    "subtest": "ppu",
+    "topic": "relasi-makna",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "ppu-bersepeda-sekolah",
+    "prompt": "Sinonim kata *memadai* pada kalimat (6) adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "mewah"
+      },
+      {
+        "key": "B",
+        "text": "sempit"
+      },
+      {
+        "key": "C",
+        "text": "cukup"
+      },
+      {
+        "key": "D",
+        "text": "kurang"
+      },
+      {
+        "key": "E",
+        "text": "baru"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Memadai* berarti cukup atau sesuai dengan kebutuhan.",
+    "whyWrong": {
+      "A": "Lebih dari cukup; maknanya tidak sama.",
+      "B": "Tidak bermakna sama.",
+      "D": "Berlawanan makna.",
+      "E": "Tidak bermakna sama."
+    }
+  },
+  {
+    "id": "ppu-relasi-makna-006",
+    "subtest": "ppu",
+    "topic": "relasi-makna",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Sinonim kata *cerdas* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "bodoh"
+      },
+      {
+        "key": "B",
+        "text": "cepat"
+      },
+      {
+        "key": "C",
+        "text": "jujur"
+      },
+      {
+        "key": "D",
+        "text": "pandai"
+      },
+      {
+        "key": "E",
+        "text": "rajin"
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Cerdas* dan *pandai* sama-sama berarti tajam pikiran.",
+    "whyWrong": {
+      "A": "Antonim.",
+      "B": "Tidak bermakna sama.",
+      "C": "Tidak bermakna sama.",
+      "E": "Rajin berkaitan dengan usaha, bukan kecerdasan."
+    }
+  },
+  {
+    "id": "ppu-relasi-makna-007",
+    "subtest": "ppu",
+    "topic": "relasi-makna",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Antonim kata *optimistis* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "idealis"
+      },
+      {
+        "key": "B",
+        "text": "realistis"
+      },
+      {
+        "key": "C",
+        "text": "antusias"
+      },
+      {
+        "key": "D",
+        "text": "optimal"
+      },
+      {
+        "key": "E",
+        "text": "pesimistis"
+      }
+    ],
+    "answer": "E",
+    "explanation": "*Optimistis* berarti berpengharapan baik; lawannya *pesimistis* (berpengharapan buruk). Bentuk bakunya memakai akhiran *-istis*.",
+    "whyWrong": {
+      "A": "Tidak berlawanan makna.",
+      "B": "Tidak berlawanan makna.",
+      "C": "Bermakna dekat, bukan berlawanan.",
+      "D": "Kata lain dengan makna berbeda."
+    }
+  },
+  {
+    "id": "ppu-relasi-makna-008",
+    "subtest": "ppu",
+    "topic": "relasi-makna",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata *bisa* dalam *bisa ular* dan *bisa* dalam *Ia bisa berenang* memiliki hubungan makna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "homonimi"
+      },
+      {
+        "key": "B",
+        "text": "hiponimi"
+      },
+      {
+        "key": "C",
+        "text": "polisemi"
+      },
+      {
+        "key": "D",
+        "text": "sinonimi"
+      },
+      {
+        "key": "E",
+        "text": "antonimi"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Homonimi adalah kata yang sama bentuk dan bunyinya, tetapi maknanya tidak berhubungan sama sekali: *bisa* (racun) dan *bisa* (dapat).",
+    "whyWrong": {
+      "B": "Tidak ada hubungan kategori-anggota.",
+      "C": "Kedua makna tidak berkaitan; *racun* dan *dapat* tidak berhubungan.",
+      "D": "Maknanya berbeda.",
+      "E": "Maknanya tidak berlawanan."
+    }
+  },
+  {
+    "id": "ppu-relasi-makna-009",
+    "subtest": "ppu",
+    "topic": "relasi-makna",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata yang merupakan hipernim dari *mawar*, *melati*, dan *anggrek* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "taman"
+      },
+      {
+        "key": "B",
+        "text": "bunga"
+      },
+      {
+        "key": "C",
+        "text": "harum"
+      },
+      {
+        "key": "D",
+        "text": "kelopak"
+      },
+      {
+        "key": "E",
+        "text": "tanaman obat"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Hipernim adalah kata yang maknanya mencakup kata-kata lain (hiponim). *Bunga* mencakup mawar, melati, dan anggrek.",
+    "whyWrong": {
+      "A": "Taman adalah tempat, bukan kategori.",
+      "C": "Kata sifat, bukan kategori.",
+      "D": "Bagian bunga, bukan kategori.",
+      "E": "Mawar, melati, dan anggrek tidak dikelompokkan sebagai tanaman obat."
+    }
+  },
+  {
+    "id": "ppu-relasi-makna-010",
+    "subtest": "ppu",
+    "topic": "relasi-makna",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Pasangan kata yang hubungan antonimnya sama dengan *hidup : mati* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "panas : dingin"
+      },
+      {
+        "key": "B",
+        "text": "atas : bawah"
+      },
+      {
+        "key": "C",
+        "text": "jantan : betina"
+      },
+      {
+        "key": "D",
+        "text": "besar : kecil"
+      },
+      {
+        "key": "E",
+        "text": "membeli : menjual"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Hidup : mati* adalah antonim mutlak (komplementer): menyangkal yang satu berarti menegaskan yang lain dan tidak ada tingkat di antaranya. *Jantan : betina* memiliki sifat yang sama.",
+    "whyWrong": {
+      "A": "Antonim bertingkat: ada *hangat* dan *sejuk* di antaranya.",
+      "B": "Antonim arah atau relasional.",
+      "D": "Antonim bertingkat: ada ukuran sedang.",
+      "E": "Antonim relasional: yang satu mengandaikan yang lain."
+    }
+  }
+]
