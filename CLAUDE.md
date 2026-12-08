@@ -134,8 +134,8 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - **Fase 1 (selesai):** layout, navigasi, dashboard, halaman subtes dan topik, komponen keempat tipe soal,
   MDX + KaTeX, penyimpanan progres, pengaturan.
 - **Fase 2 (selesai):** konten lengkap PU (standar kualitas).
-- **Fase 3:** konten subtes lain, satu per satu: LBE (selesai) → PK (selesai) → PM (selesai) → LBI (selesai) → PBM (selesai) → PPU (selesai, menunggu review).
-- **Fase 4:** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
+- **Fase 3 (selesai):** konten subtes lain, satu per satu: LBE → PK → PM → LBI → PBM → PPU.
+- **Fase 4 (selesai, menunggu review):** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
 - **Fase 5:** dark mode, aksesibilitas, performa, PWA opsional, panduan deploy Vercel di README.
 
 ## Catatan Fase 1
@@ -153,8 +153,6 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
   tinggal membaca data yang sudah ada.
 - Progres topik = (materi ditandai dibaca + soal yang pernah benar) / (1 + jumlah soal).
 - Tema: `system`/`light`/`dark` di pengaturan; kelas `dark` di `<html>` dipasang skrip sebelum render.
-- Halaman Fase 4 (`/tryout`, `/rencana`, `/bank-kesalahan`, `/bookmark`, `/latihan/[id]`,
-  `/subtes/[id]/diagnostik`) sementara berisi penanda "dibangun di Fase 4".
 
 ## Catatan Fase 2 (standar konten)
 
@@ -228,6 +226,32 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
   analogi kata, dan bahasa buatan.
 - Soal bahasa buatan harus terpecahkan tunggal dari data yang diberikan (cek silang semua data).
 - Soal kata baku dan imbuhan mengacu pada KBBI dan EYD Edisi V; hindari kata yang punya dua bentuk baku.
+
+## Catatan Fase 4
+
+- Mesin sesi ujian di `src/lib/exam/` (fungsi murni, dites di `tests/exam.test.ts`):
+  - `session.ts`: sesi = beberapa bagian berurutan, tiap bagian punya timer sendiri (`durationMs`, `null` = tanpa batas).
+    Bagian yang ditutup tidak bisa dibuka lagi; `tick` menutup bagian tepat di batas waktunya; waktu per soal dicatat
+    saat pindah soal. Waktu ketika halaman tertutup tidak dihitung sebagai waktu soal, tetapi timer bagian tetap jalan.
+  - `compose.ts`: penyusun soal latihan subtes (merata per topik, PU merata per sub-bagian, soal yang belum pernah
+    dijawab didahulukan), diagnostik (10 soal, satu per topik, soal sedang didahulukan), rekomendasi diagnostik
+    (fundamental dulu), dan bagian tryout (PU dipecah tiga sub-bagian, jadi tryout punya 9 bagian berwaktu).
+  - `score.ts`: benar/salah/kosong, persentase, dan skor berbobot kesulitan (1/2/3) berlabel `ESTIMATE_LABEL`.
+  - `storage.ts`: sesi berjalan disimpan di localStorage (`belajar-utbk:sesi:<nama>`) supaya bisa dilanjutkan.
+- Komponen di `src/components/ujian/`: `ExamRunner` (tampilan CBT: grid nomor, ragu-ragu, konfirmasi lewat `<dialog>`,
+  navigasi situs disembunyikan lewat `html[data-exam]`), `ExamResults`, `SubtestPractice`, `Diagnostic`, `Tryout`,
+  `QuestionCollection` (bank kesalahan dan bookmark). Komponen induk memproses hasil ketika `finishedAt` terisi.
+- Soal dimuat klien dari JSON statis: `/data/soal/<subtes>` dan `/data/tryout/<paket>` (route handler `force-static`).
+  Bank kesalahan menentukan sumber dari awalan ID soal (`<subtes>-` atau `<paket>-`).
+- Progres: `tryouts` berisi `TryoutResult` (hasil per soal + jawaban, maksimal 20 riwayat), `diagnostics` berisi hasil
+  diagnostik terakhir per subtes. Entri rusak dibuang satu per satu saat dibaca, tanpa menghapus progres lain.
+- Rencana belajar: `src/lib/plan.ts` (dites di `tests/plan.test.ts`). Minggu terakhir (maks. 2, maks. seperempat
+  rencana) untuk pemantapan dan tryout; fundamental sebelum topik UTBK; subtes fokus dua kali lebih sering; topik
+  tuntas dilewati; topik lemah = ditandai diagnostik atau akurasi < 60% dari minimal 3 soal.
+- Paket tryout `content/tryout/paket-01.json`: 160 soal baru (bukan salinan bank latihan), ID `paket-01-<subtes>-NNN`,
+  stimulus di `content/stimulus/tryout-01.json` (ID `to01-...`). Sebaran kesulitan tiap subtes 30/50/20.
+  Kunci dihitung ulang di `scripts/checks/tryout.ts`; soal "menilai simpulan", P vs Q, dan kecukupan data memakai
+  urutan opsi baku (tidak diacak).
 
 ## Halaman (target)
 

@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { SUBTESTS } from "../src/config/subtests";
-import { questionFileSchema, type Question } from "../src/lib/schema";
+import { questionFileSchema, tryoutSchema, type Question } from "../src/lib/schema";
 import type { Checks, Expected } from "./checks/types";
 
 const root = path.resolve("content");
@@ -32,18 +32,15 @@ function same(a: Expected | undefined, b: Expected): boolean {
   return JSON.stringify(a) === JSON.stringify(b);
 }
 
+async function loadChecks(name: string): Promise<Checks> {
+  const file = path.join(__dirname, "checks", `${name}.ts`);
+  return fs.existsSync(file) ? (await import(file)).checks : {};
+}
+
 async function main() {
   const errors: string[] = [];
   let checked = 0;
-  for (const s of SUBTESTS) {
-    const dir = path.join(root, s.id, "soal");
-    if (!fs.existsSync(dir)) continue;
-    const questions = fs
-      .readdirSync(dir)
-      .filter((f) => f.endsWith(".json"))
-      .flatMap((f) => questionFileSchema.parse(JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))));
-    const checkFile = path.join(__dirname, "checks", `${s.id}.ts`);
-    const checks: Checks = fs.existsSync(checkFile) ? (await import(checkFile)).checks : {};
+  const run = (questions: Question[], checks: Checks) => {
     for (const id of Object.keys(checks))
       if (!questions.some((q) => q.id === id)) errors.push(`cek untuk soal ${id} tidak punya soal`);
     for (const q of questions) {
@@ -61,7 +58,30 @@ async function main() {
         errors.push(`${q.id}: ${(e as Error).message}`);
       }
     }
+  };
+
+  for (const s of SUBTESTS) {
+    const dir = path.join(root, s.id, "soal");
+    if (!fs.existsSync(dir)) continue;
+    const questions = fs
+      .readdirSync(dir)
+      .filter((f) => f.endsWith(".json"))
+      .flatMap((f) => questionFileSchema.parse(JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))));
+    run(questions, await loadChecks(s.id));
   }
+
+  // Paket tryout: semua cek ada di scripts/checks/tryout.ts (ID soal tryout unik di seluruh konten).
+  const tryoutDir = path.join(root, "tryout");
+  const tryoutQuestions = fs.existsSync(tryoutDir)
+    ? fs
+        .readdirSync(tryoutDir)
+        .filter((f) => f.endsWith(".json"))
+        .flatMap((f) =>
+          tryoutSchema.parse(JSON.parse(fs.readFileSync(path.join(tryoutDir, f), "utf8"))).subtests.flatMap((b) => b.questions),
+        )
+    : [];
+  run(tryoutQuestions, await loadChecks("tryout"));
+
   for (const e of errors) console.error(`✗  ${e}`);
   if (errors.length) {
     console.error(`Verifikasi GAGAL: ${errors.length} masalah.`);

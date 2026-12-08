@@ -1,5 +1,16 @@
-import { ComingSoon } from "@/components/ComingSoon";
+import { QuestionCollection } from "@/components/ujian/QuestionCollection";
+import { getTryouts } from "@/lib/content/load";
+
 export const metadata = { title: "Bookmark" };
+
 export default function Page() {
-  return <ComingSoon title="Bookmark" phase="Fase 4">Soal yang kamu tandai sudah tersimpan sejak sekarang.</ComingSoon>;
+  return (
+    <div className="space-y-6">
+      <div className="max-w-3xl space-y-2">
+        <h1 className="text-3xl font-bold">Bookmark</h1>
+        <p className="text-lg text-muted">Soal yang kamu tandai dengan ☆ Tandai, terbaru di atas.</p>
+      </div>
+      <QuestionCollection kind="bookmark" tryoutIds={getTryouts().map((t) => t.id)} />
+    </div>
+  );
 }

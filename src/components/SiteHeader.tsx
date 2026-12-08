@@ -14,7 +14,7 @@ const MAIN_NAV = [
 
 export function SiteHeader() {
   return (
-    <header className="no-print sticky top-0 z-30 border-b border-line bg-paper/90 backdrop-blur">
+    <header className="site-chrome no-print sticky top-0 z-30 border-b border-line bg-paper/90 backdrop-blur">
       <a href="#konten" className="sr-only focus:not-sr-only focus:absolute focus:m-2 focus:rounded focus:bg-surface focus:p-2">
         Lewati ke konten
       </a>

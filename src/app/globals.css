@@ -177,6 +177,11 @@ body {
   padding: 0.25em 0;
 }
 
+/* Mode ujian: navigasi situs disembunyikan supaya fokus. */
+html[data-exam] .site-chrome {
+  display: none;
+}
+
 @media print {
   :root,
   .dark {
@@ -188,6 +193,12 @@ body {
   }
   .no-print {
     display: none !important;
+  }
+  .plan-week {
+    break-inside: avoid;
+  }
+  a {
+    text-decoration: none !important;
   }
   .prose-baca {
     max-width: none;

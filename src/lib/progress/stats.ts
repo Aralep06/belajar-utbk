@@ -88,3 +88,19 @@ export function weakestTopics(
     .sort((a, b) => a.stats.accuracy! - b.stats.accuracy! || b.stats.attempted - a.stats.attempted)
     .slice(0, limit);
 }
+
+/**
+ * Soal untuk bank kesalahan, urut dari kesalahan terbaru.
+ * `stillWrong`: hanya soal yang jawaban terakhirnya masih salah.
+ */
+export function mistakeIds(p: Progress, stillWrong: boolean): string[] {
+  const rows: { id: string; at: string }[] = [];
+  for (const [id, list] of Object.entries(p.attempts)) {
+    const answered = list.filter((a) => a.answered);
+    const wrong = answered.filter((a) => !a.correct);
+    if (!wrong.length) continue;
+    if (stillWrong && last(answered)!.correct) continue;
+    rows.push({ id, at: last(wrong)!.at });
+  }
+  return rows.sort((a, b) => b.at.localeCompare(a.at) || a.id.localeCompare(b.id)).map((r) => r.id);
+}

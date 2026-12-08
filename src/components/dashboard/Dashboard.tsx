@@ -6,6 +6,7 @@ import { ProgressBar } from "@/components/ProgressBar";
 import { computeStreak, daysUntil, effectiveUtbkDate } from "@/lib/progress/model";
 import { subtestStats, weakestTopics, type QuestionRef } from "@/lib/progress/stats";
 import { useHydrated, useProgress } from "@/lib/progress/store";
+import { summarize } from "@/lib/exam/score";
 
 export interface DashSubtest {
   id: SubtestId;
@@ -147,7 +148,23 @@ export function Dashboard({ subtests, questions }: { subtests: DashSubtest[]; qu
           )}
         </Card>
         <Card title="Riwayat tryout">
-          <p className="text-muted">Belum ada tryout yang dikerjakan.</p>
+          {progress.tryouts.length === 0 ? (
+            <p className="text-muted">Belum ada tryout yang dikerjakan.</p>
+          ) : (
+            <ol className="space-y-1.5">
+              {[...progress.tryouts].reverse().slice(0, 3).map((t) => {
+                const s = summarize(t.outcomes);
+                return (
+                  <li key={t.runId} className="flex justify-between gap-3">
+                    <Link href={`/tryout/${t.paket}/hasil?r=${encodeURIComponent(t.runId)}`} className="hover:underline">
+                      {new Date(t.finishedAt).toLocaleDateString("id-ID", { dateStyle: "medium" })}
+                    </Link>
+                    <span className="font-semibold tabular-nums">{s.percent.toLocaleString("id-ID")}% benar</span>
+                  </li>
+                );
+              })}
+            </ol>
+          )}
           <Link href="/tryout" className="mt-2 inline-block text-sm text-brand underline underline-offset-4">
             Lihat tryout
           </Link>

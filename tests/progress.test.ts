@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
+  MAX_TRYOUT_HISTORY,
+  addTryoutResult,
+  setDiagnostic,
   computeStreak,
   daysUntil,
   defaultProgress,
@@ -12,7 +15,7 @@ import {
   toggleBookmark,
   updateSettings,
 } from "@/lib/progress/model";
-import { subtestStats, topicStats, weakestTopics, type QuestionRef } from "@/lib/progress/stats";
+import { mistakeIds, subtestStats, topicStats, weakestTopics, type QuestionRef } from "@/lib/progress/stats";
 
 const at = (y: number, m: number, d: number, h = 10) => new Date(y, m - 1, d, h);
 const ok = { answered: true, correct: true, partsCorrect: 1, partsTotal: 1 };
@@ -110,5 +113,55 @@ describe("statistik progres", () => {
     const w = weakestTopics(p, [{ subtest: "pu", slug: "a" }, { subtest: "pu", slug: "b" }], qs);
     expect(w.map((x) => x.slug)).toEqual(["a", "b"]);
     expect(weakestTopics(p, [{ subtest: "pu", slug: "a" }], qs, 3, 4)).toEqual([]);
+  });
+});
+
+describe("riwayat tryout, diagnostik, dan bank kesalahan", () => {
+  const result = (runId: string) => ({
+    runId,
+    paket: "paket-01",
+    startedAt: "2026-12-08T01:00:00.000Z",
+    finishedAt: "2026-12-08T04:15:00.000Z",
+    outcomes: [
+      { id: "q1", subtest: "pu", topic: "silogisme", difficulty: 2 as const, answered: true, correct: false, partsCorrect: 0, partsTotal: 1, timeMs: 5000 },
+    ],
+    responses: { q1: { type: "mcq" as const, value: "A" } },
+    doubtful: [],
+  });
+
+  it("menyimpan hasil tryout tanpa duplikat dan membatasi panjang riwayat", () => {
+    let p = defaultProgress();
+    for (let i = 0; i < MAX_TRYOUT_HISTORY + 3; i++) p = addTryoutResult(p, result(`r${i}`));
+    p = addTryoutResult(p, result(`r${MAX_TRYOUT_HISTORY + 2}`));
+    expect(p.tryouts).toHaveLength(MAX_TRYOUT_HISTORY);
+    expect(p.tryouts.at(-1)!.runId).toBe(`r${MAX_TRYOUT_HISTORY + 2}`);
+  });
+
+  it("entri riwayat yang rusak dibuang tanpa menghapus progres lain", () => {
+    const p = addTryoutResult(setDiagnostic(defaultProgress(), "pu", { at: "x", weak: ["kuantor"], strong: [] }), result("ok"));
+    const stored = JSON.parse(exportProgress(toggleBookmark(p, "q9")));
+    stored.tryouts.push({ runId: 5 });
+    stored.diagnostics.pk = { weak: "rusak" };
+    const n = normalizeStored(stored);
+    expect(n.tryouts.map((t) => t.runId)).toEqual(["ok"]);
+    expect(Object.keys(n.diagnostics)).toEqual(["pu"]);
+    expect(n.bookmarks).toEqual(["q9"]);
+  });
+
+  it("progres lama tanpa field diagnostik tetap terbaca", () => {
+    const old = { ...defaultProgress(), tryouts: [] } as Record<string, unknown>;
+    delete old.diagnostics;
+    expect(normalizeStored(old).diagnostics).toEqual({});
+  });
+
+  it("bank kesalahan memisahkan soal yang masih salah dan yang sudah diperbaiki", () => {
+    let p = defaultProgress();
+    p = recordAttempt(p, "a", bad, "topik", at(2026, 12, 1));
+    p = recordAttempt(p, "a", ok, "ulang", at(2026, 12, 2));
+    p = recordAttempt(p, "b", bad, "tryout", at(2026, 12, 3));
+    p = recordAttempt(p, "c", ok, "topik", at(2026, 12, 3));
+    p = recordAttempt(p, "d", { answered: false, correct: false, partsCorrect: 0, partsTotal: 1 }, "tryout", at(2026, 12, 4));
+    expect(mistakeIds(p, true)).toEqual(["b"]);
+    expect(mistakeIds(p, false)).toEqual(["b", "a"]);
   });
 });

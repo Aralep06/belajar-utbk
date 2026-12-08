@@ -4,8 +4,8 @@ import { useState } from "react";
 import { Markdown } from "@/components/Markdown";
 import { Explanation } from "@/components/soal/Explanation";
 import { QuestionInput, TYPE_LABEL, emptyResponse } from "@/components/soal/QuestionInput";
-import { gradeQuestion, type GradeResult, type Response } from "@/lib/grading";
-import { recordAttempt, toggleBookmark } from "@/lib/progress/model";
+import { gradeQuestion, hasResponse, type GradeResult, type Response } from "@/lib/grading";
+import { recordAttempt, toggleBookmark, type AttemptMode } from "@/lib/progress/model";
 import { setProgress, useHydrated, useProgress } from "@/lib/progress/store";
 import type { Question, Stimulus } from "@/lib/schema";
 
@@ -27,20 +27,16 @@ export function BookmarkButton({ id }: { id: string }) {
   );
 }
 
-function hasAnswer(r: Response): boolean {
-  switch (r.type) {
-    case "mcq":
-      return r.value !== null;
-    case "multi":
-      return r.value.length > 0;
-    case "true-false":
-      return r.value.some((v) => v !== null);
-    case "short":
-      return r.value.trim() !== "";
-  }
-}
-
-export function PracticeQuestion({ question: q, number }: { question: Question; number: number }) {
+export function PracticeQuestion({
+  question: q,
+  number,
+  mode = "topik",
+}: {
+  question: Question;
+  number: number;
+  /** "topik" untuk latihan topik, "ulang" untuk bank kesalahan dan bookmark */
+  mode?: AttemptMode;
+}) {
   const [response, setResponse] = useState<Response>(() => emptyResponse(q));
   const [result, setResult] = useState<GradeResult | null>(null);
   const [startedAt, setStartedAt] = useState<number | null>(null);
@@ -49,7 +45,7 @@ export function PracticeQuestion({ question: q, number }: { question: Question; 
     const r = gradeQuestion(q, response);
     setResult(r);
     const now = new Date();
-    setProgress((p) => recordAttempt(p, q.id, r, "topik", now, startedAt ? now.getTime() - startedAt : undefined));
+    setProgress((p) => recordAttempt(p, q.id, r, mode, now, startedAt ? now.getTime() - startedAt : undefined));
   };
 
   const partsInfo =
@@ -86,7 +82,7 @@ export function PracticeQuestion({ question: q, number }: { question: Question; 
           <button
             type="button"
             onClick={check}
-            disabled={!hasAnswer(response)}
+            disabled={!hasResponse(response)}
             className="rounded-lg bg-brand px-4 py-2 font-semibold text-brand-ink disabled:opacity-40"
           >
             Cek jawaban
