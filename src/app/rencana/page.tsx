@@ -1,5 +1,9 @@
-import { ComingSoon } from "@/components/ComingSoon";
+import { StudyPlan } from "@/components/rencana/StudyPlan";
+import { SUBTEST_IDS } from "@/config/subtests";
+import { getQuestionIndex } from "@/lib/content/load";
+
 export const metadata = { title: "Rencana belajar" };
+
 export default function Page() {
-  return <ComingSoon title="Rencana belajar" phase="Fase 4">Timeline mingguan sampai hari UTBK.</ComingSoon>;
+  return <StudyPlan questions={getQuestionIndex(SUBTEST_IDS)} />;
 }

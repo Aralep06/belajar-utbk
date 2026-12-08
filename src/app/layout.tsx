@@ -27,7 +27,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main id="konten" className="mx-auto w-full max-w-5xl flex-1 px-4 py-8">
           {children}
         </main>
-        <footer className="no-print border-t border-line py-6 text-center text-sm text-muted">
+        <footer className="site-chrome no-print border-t border-line py-6 text-center text-sm text-muted">
           {SITE_NAME} bukan situs resmi SNPMB. <Link href="/tentang" className="underline">Tentang web ini</Link>
         </footer>
       </body>

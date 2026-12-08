@@ -8,9 +8,11 @@ import {
   questionFileSchema,
   stimulusFileSchema,
   topicFrontmatterSchema,
+  tryoutSchema,
   type Question,
   type Stimulus,
   type TopicFrontmatter,
+  type Tryout,
 } from "@/lib/schema";
 import type { QuestionRef } from "@/lib/progress/stats";
 
@@ -73,4 +75,19 @@ export const getTopicDoc = cache((subtest: SubtestId, slug: string): TopicDoc | 
 
 export function hasTopicDoc(subtest: SubtestId, slug: string): boolean {
   return getTopicDoc(subtest, slug) !== null;
+}
+
+/** Semua paket tryout di content/tryout, urut nama file. */
+export const getTryouts = cache((): Tryout[] =>
+  jsonFiles(path.join(CONTENT, "tryout")).map((f) => tryoutSchema.parse(JSON.parse(fs.readFileSync(f, "utf8")))),
+);
+
+export function getTryout(id: string): Tryout | undefined {
+  return getTryouts().find((t) => t.id === id);
+}
+
+/** Data satu kelompok soal yang dikirim ke klien: soal beserta stimulus yang dipakainya. */
+export interface QuestionBundle {
+  questions: Question[];
+  stimuli: Record<string, Stimulus>;
 }

@@ -15,6 +15,21 @@ export interface GradeResult {
   partsTotal: number;
 }
 
+/** true kalau pengguna sudah mengisi sesuatu (belum tentu lengkap). */
+export function hasResponse(r: Response | undefined): boolean {
+  if (!r) return false;
+  switch (r.type) {
+    case "mcq":
+      return r.value !== null;
+    case "multi":
+      return r.value.length > 0;
+    case "true-false":
+      return r.value.some((v) => v !== null && v !== undefined);
+    case "short":
+      return r.value.trim() !== "";
+  }
+}
+
 const EPSILON = 1e-9;
 
 /**

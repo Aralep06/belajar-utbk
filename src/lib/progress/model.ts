@@ -25,6 +25,45 @@ export const attemptSchema = z.object({
 });
 export type Attempt = z.infer<typeof attemptSchema>;
 
+export const responseSchema = z.discriminatedUnion("type", [
+  z.object({ type: z.literal("mcq"), value: z.string().nullable() }),
+  z.object({ type: z.literal("multi"), value: z.array(z.string()) }),
+  z.object({ type: z.literal("true-false"), value: z.array(z.boolean().nullable()) }),
+  z.object({ type: z.literal("short"), value: z.string() }),
+]);
+
+export const outcomeSchema = z.object({
+  id: z.string(),
+  subtest: z.string(),
+  topic: z.string(),
+  difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  answered: z.boolean(),
+  correct: z.boolean(),
+  partsCorrect: z.number().int().min(0),
+  partsTotal: z.number().int().min(0),
+  timeMs: z.number().min(0),
+});
+
+/** Hasil satu kali tryout, cukup untuk menampilkan ulang halaman hasil dan pembahasan. */
+export const tryoutResultSchema = z.object({
+  runId: z.string(),
+  paket: z.string(),
+  startedAt: z.string(),
+  finishedAt: z.string(),
+  outcomes: z.array(outcomeSchema),
+  responses: z.record(z.string(), responseSchema),
+  doubtful: z.array(z.string()),
+});
+export type TryoutResult = z.infer<typeof tryoutResultSchema>;
+
+/** Hasil diagnostik terakhir per subtes: slug topik yang lemah dan yang sudah benar. */
+export const diagnosticResultSchema = z.object({
+  at: z.string(),
+  weak: z.array(z.string()),
+  strong: z.array(z.string()),
+});
+export type DiagnosticResult = z.infer<typeof diagnosticResultSchema>;
+
 export const THEMES = ["system", "light", "dark"] as const;
 export type Theme = (typeof THEMES)[number];
 
@@ -49,8 +88,10 @@ export const progressSchema = z.object({
   bookmarks: z.array(z.string()),
   /** hari-hari (tanggal lokal) ketika pengguna belajar */
   activeDays: z.array(isoDate),
-  /** riwayat tryout, diisi di Fase 4 */
-  tryouts: z.array(z.unknown()),
+  /** riwayat tryout, terlama dulu */
+  tryouts: z.array(tryoutResultSchema),
+  /** hasil diagnostik terakhir per subtes */
+  diagnostics: z.record(z.string(), diagnosticResultSchema),
 });
 export type Progress = z.infer<typeof progressSchema>;
 
@@ -70,6 +111,7 @@ export function defaultProgress(): Progress {
     bookmarks: [],
     activeDays: [],
     tryouts: [],
+    diagnostics: {},
   };
 }
 
@@ -126,6 +168,18 @@ export function toggleBookmark(p: Progress, questionId: string): Progress {
     ...p,
     bookmarks: has ? p.bookmarks.filter((x) => x !== questionId) : [...p.bookmarks, questionId],
   };
+}
+
+/** Jumlah maksimal riwayat tryout yang disimpan, supaya localStorage tidak penuh. */
+export const MAX_TRYOUT_HISTORY = 20;
+
+export function addTryoutResult(p: Progress, result: TryoutResult): Progress {
+  const others = p.tryouts.filter((t) => t.runId !== result.runId);
+  return { ...p, tryouts: [...others, result].slice(-MAX_TRYOUT_HISTORY) };
+}
+
+export function setDiagnostic(p: Progress, subtest: string, result: DiagnosticResult): Progress {
+  return { ...p, diagnostics: { ...p.diagnostics, [subtest]: result } };
 }
 
 export function updateSettings(p: Progress, patch: Partial<Settings>): Progress {
@@ -194,10 +248,19 @@ export function importProgress(json: string): ImportResult {
 export function normalizeStored(data: unknown): Progress {
   const base = defaultProgress();
   if (!data || typeof data !== "object") return base;
+  const raw = data as { settings?: object; tryouts?: unknown; diagnostics?: unknown };
   const merged = {
     ...base,
     ...(data as object),
-    settings: { ...base.settings, ...((data as { settings?: object }).settings ?? {}) },
+    settings: { ...base.settings, ...(raw.settings ?? {}) },
+    // entri riwayat yang rusak dibuang satu per satu, bukan membuang seluruh progres
+    tryouts: Array.isArray(raw.tryouts) ? raw.tryouts.filter((t) => tryoutResultSchema.safeParse(t).success) : [],
+    diagnostics:
+      raw.diagnostics && typeof raw.diagnostics === "object"
+        ? Object.fromEntries(
+            Object.entries(raw.diagnostics).filter(([, v]) => diagnosticResultSchema.safeParse(v).success),
+          )
+        : {},
   };
   const parsed = progressSchema.safeParse(merged);
   return parsed.success ? parsed.data : base;
