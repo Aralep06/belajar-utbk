@@ -1,0 +1,297 @@
+[
+  {
+    "id": "pm-barisan-deret-kontekstual-001",
+    "subtest": "pm",
+    "topic": "barisan-deret-kontekstual",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-tabungan-sinta",
+    "prompt": "Besar tabungan Sinta pada minggu ke-10 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp70.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp60.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp50.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp425.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp65.000"
+      }
+    ],
+    "answer": "E",
+    "explanation": "$U_{10} = 20.000 + 9 \\times 5.000 = 65.000$.",
+    "whyWrong": {
+      "A": "Dihitung $20.000 + 10 \\times 5.000$.",
+      "B": "Ini minggu ke-9.",
+      "C": "Dihitung $10 \\times 5.000$.",
+      "D": "Ini jumlah 10 minggu."
+    }
+  },
+  {
+    "id": "pm-barisan-deret-kontekstual-002",
+    "subtest": "pm",
+    "topic": "barisan-deret-kontekstual",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pm-tabungan-sinta",
+    "prompt": "Jumlah tabungan Sinta selama 10 minggu pertama adalah Rp ....",
+    "answer": 425000,
+    "explanation": "$S_{10} = \\frac{10}{2}(20.000 + 65.000) = 5 \\times 85.000 = 425.000$."
+  },
+  {
+    "id": "pm-barisan-deret-kontekstual-003",
+    "subtest": "pm",
+    "topic": "barisan-deret-kontekstual",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "pm-tabungan-sinta",
+    "prompt": "Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Pada minggu ke-20, Sinta menabung Rp115.000.",
+        "correct": true
+      },
+      {
+        "text": "Jumlah tabungan 4 minggu pertama Rp110.000.",
+        "correct": true
+      },
+      {
+        "text": "Ada minggu ketika Sinta menabung tepat Rp100.000.",
+        "correct": true
+      },
+      {
+        "text": "Jumlah tabungan 20 minggu pertama kurang dari Rp1.300.000.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. $20.000 + 19 \\times 5.000 = 115.000$. Benar.\n2. $20 + 25 + 30 + 35 = 110$ ribu. Benar.\n3. $20.000 + (n - 1)5.000 = 100.000 \\Rightarrow n = 17$. Benar.\n4. $S_{20} = 10(20.000 + 115.000) = 1.350.000$. Salah."
+  },
+  {
+    "id": "pm-barisan-deret-kontekstual-004",
+    "subtest": "pm",
+    "topic": "barisan-deret-kontekstual",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "pm-tabungan-sinta",
+    "prompt": "Jumlah tabungan Sinta pertama kali mencapai paling sedikit Rp1.000.000 pada minggu ke- ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "17"
+      },
+      {
+        "key": "B",
+        "text": "18"
+      },
+      {
+        "key": "C",
+        "text": "20"
+      },
+      {
+        "key": "D",
+        "text": "15"
+      },
+      {
+        "key": "E",
+        "text": "16"
+      }
+    ],
+    "answer": "A",
+    "explanation": "$S_n = \\frac{n}{2}(40.000 + 5.000(n - 1))$.\n- $S_{16} = 8(40.000 + 75.000) = 920.000$.\n- $S_{17} = 8{,}5(40.000 + 80.000) = 1.020.000$.\n\nJadi minggu ke-17.",
+    "whyWrong": {
+      "B": "Melewati minggu pertama kali mencapai 1 juta.",
+      "C": "Dihitung $1.000.000 : 50.000$.",
+      "D": "Dihitung $U_n \\ge 90.000$.",
+      "E": "$S_{16} = 920.000$ belum mencapai 1 juta."
+    }
+  },
+  {
+    "id": "pm-barisan-deret-kontekstual-005",
+    "subtest": "pm",
+    "topic": "barisan-deret-kontekstual",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-bakteri",
+    "prompt": "Banyak bakteri pada pukul 09.00 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "8.000"
+      },
+      {
+        "key": "B",
+        "text": "4.000"
+      },
+      {
+        "key": "C",
+        "text": "2.000"
+      },
+      {
+        "key": "D",
+        "text": "30.000"
+      },
+      {
+        "key": "E",
+        "text": "1.500"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Dari 08.00 ke 09.00 ada $60 : 20 = 3$ kali pembelahan: $500 \\times 2^3 = 4.000$.",
+    "whyWrong": {
+      "A": "Dihitung empat kali pembelahan.",
+      "C": "Dihitung dua kali pembelahan.",
+      "D": "Dihitung $500 \\times 60$.",
+      "E": "Dihitung $500 \\times 3$."
+    }
+  },
+  {
+    "id": "pm-barisan-deret-kontekstual-006",
+    "subtest": "pm",
+    "topic": "barisan-deret-kontekstual",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pm-bakteri",
+    "prompt": "Banyak bakteri pertama kali mencapai 64.000 sel pada pukul ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "09.40"
+      },
+      {
+        "key": "B",
+        "text": "10.00"
+      },
+      {
+        "key": "C",
+        "text": "10.20"
+      },
+      {
+        "key": "D",
+        "text": "10.40"
+      },
+      {
+        "key": "E",
+        "text": "09.00"
+      }
+    ],
+    "answer": "C",
+    "explanation": "$500 \\times 2^n = 64.000 \\Rightarrow 2^n = 128 \\Rightarrow n = 7$ pembelahan $= 140$ menit. $08.00 + 2$ jam $20$ menit $= 10.20$.",
+    "whyWrong": {
+      "A": "Dipakai 5 kali pembelahan.",
+      "B": "Dipakai 6 kali pembelahan.",
+      "D": "Dipakai 8 kali pembelahan.",
+      "E": "Dipakai 3 kali pembelahan (4.000 sel)."
+    }
+  },
+  {
+    "id": "pm-barisan-deret-kontekstual-007",
+    "subtest": "pm",
+    "topic": "barisan-deret-kontekstual",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pm-bakteri",
+    "prompt": "Pada pukul 09.00 (setelah pembelahan pukul 09.00), peneliti menambahkan zat yang langsung membunuh 75% bakteri. Setelah itu pembelahan berlanjut seperti biasa. Banyak bakteri pada pukul 10.00 adalah ....",
+    "answer": 8000,
+    "explanation": "1. Pukul 09.00: 4.000 sel; tersisa $25\\% \\times 4.000 = 1.000$ sel.\n2. Sampai 10.00 ada 3 kali pembelahan: $1.000 \\times 2^3 = 8.000$."
+  },
+  {
+    "id": "pm-barisan-deret-kontekstual-008",
+    "subtest": "pm",
+    "topic": "barisan-deret-kontekstual",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-gedung-kursi",
+    "prompt": "Banyak kursi pada baris ke-15 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "59"
+      },
+      {
+        "key": "B",
+        "text": "65"
+      },
+      {
+        "key": "C",
+        "text": "615"
+      },
+      {
+        "key": "D",
+        "text": "62"
+      },
+      {
+        "key": "E",
+        "text": "45"
+      }
+    ],
+    "answer": "D",
+    "explanation": "$U_{15} = 20 + 14 \\times 3 = 62$.",
+    "whyWrong": {
+      "A": "Ini baris ke-14.",
+      "B": "Dihitung $20 + 15 \\times 3$.",
+      "C": "Ini jumlah seluruh kursi.",
+      "E": "Dihitung $15 \\times 3$."
+    }
+  },
+  {
+    "id": "pm-barisan-deret-kontekstual-009",
+    "subtest": "pm",
+    "topic": "barisan-deret-kontekstual",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pm-gedung-kursi",
+    "prompt": "Banyak seluruh kursi di gedung itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "300"
+      },
+      {
+        "key": "B",
+        "text": "645"
+      },
+      {
+        "key": "C",
+        "text": "1.230"
+      },
+      {
+        "key": "D",
+        "text": "600"
+      },
+      {
+        "key": "E",
+        "text": "615"
+      }
+    ],
+    "answer": "E",
+    "explanation": "$S_{15} = \\frac{15}{2}(20 + 62) = \\frac{15}{2} \\times 82 = 615$.",
+    "whyWrong": {
+      "A": "Dihitung $15 \\times 20$.",
+      "B": "Dipakai suku terakhir 66.",
+      "C": "Lupa membagi 2.",
+      "D": "Dihitung $15 \\times 40$, seolah rata-rata 40 kursi per baris."
+    }
+  },
+  {
+    "id": "pm-barisan-deret-kontekstual-010",
+    "subtest": "pm",
+    "topic": "barisan-deret-kontekstual",
+    "difficulty": 3,
+    "type": "short",
+    "stimulusId": "pm-gedung-kursi",
+    "prompt": "Jika semua kursi terjual, pendapatan dari tiket adalah Rp ....",
+    "answer": 42100000,
+    "explanation": "1. Baris 1–5: $20 + 23 + 26 + 29 + 32 = 130$ kursi, pendapatan $130 \\times 100.000 = 13.000.000$.\n2. Baris 6–15: $615 - 130 = 485$ kursi, pendapatan $485 \\times 60.000 = 29.100.000$.\n3. Total: $42.100.000$."
+  }
+]

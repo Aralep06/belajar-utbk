@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pm-nilai-dua-kelas",
+    "subtest": "pm",
+    "title": "Nilai ulangan dua kelas",
+    "body": "Nilai ulangan matematika delapan siswa dari dua kelas:\n\n| Kelas | Nilai |\n|---|---|\n| XII-1 | 70, 85, 90, 65, 80, 75, 95, 80 |\n| XII-2 | 60, 95, 100, 55, 85, 70, 90, 85 |"
+  },
+  {
+    "id": "pm-es-krim",
+    "subtest": "pm",
+    "title": "Penjualan es krim",
+    "body": "Penjualan es krim (dalam cup) sebuah kedai di Malang selama enam bulan:\n\n| Bulan | Jan | Feb | Mar | Apr | Mei | Jun |\n|---|---|---|---|---|---|---|\n| Terjual | 120 | 150 | 180 | 240 | 330 | 264 |"
+  },
+  {
+    "id": "pm-survei-transportasi",
+    "subtest": "pm",
+    "title": "Survei transportasi siswa",
+    "body": "OSIS mensurvei 200 siswa tentang cara mereka berangkat ke sekolah. Setiap siswa memilih satu jawaban.\n\n| Moda | Banyak siswa |\n|---|---|\n| Jalan kaki | 30 |\n| Sepeda | 24 |\n| Diantar motor | 70 |\n| Angkot | 46 |\n| Mobil | 30 |"
+  }
+]

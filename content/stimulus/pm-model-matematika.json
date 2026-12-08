@@ -1,0 +1,8 @@
+[
+  {
+    "id": "pm-model-kantin",
+    "subtest": "pm",
+    "title": "Kantin Bu Wati",
+    "body": "Kantin Bu Wati di sebuah SMA menjual dua menu:\n\n| Menu | Harga jual | Modal bahan |\n|---|---|---|\n| Nasi goreng (porsi) | Rp12.000 | Rp7.000 |\n| Es teh (gelas) | Rp4.000 | Rp1.500 |\n\nSetiap hari kantin juga menanggung biaya tetap (sewa tempat dan gas) sebesar Rp150.000, berapa pun banyak menu yang terjual."
+  }
+]

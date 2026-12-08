@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pm-laptop-cicilan",
+    "subtest": "pm",
+    "title": "Membeli laptop",
+    "body": "Sebuah toko menjual laptop seharga Rp8.000.000. Selama promo, harga itu didiskon 15%. Setelah diskon, pembeli dikenai PPN 11% dari harga setelah diskon. Harga inilah yang disebut **harga akhir**.\n\nPembeli dapat membayar tunai sebesar harga akhir, atau mencicil 12 bulan dengan ketentuan:\n- uang muka 20% dari harga akhir;\n- sisa harga akhir menjadi pinjaman, dibayar rata selama 12 bulan;\n- bunga flat 1,5% per bulan dari pinjaman awal, dibayar setiap bulan bersama cicilan pokok."
+  },
+  {
+    "id": "pm-bunga-bank",
+    "subtest": "pm",
+    "title": "Dua pilihan tabungan",
+    "body": "Raka menyimpan Rp10.000.000 dan membandingkan dua bank. Tidak ada setoran tambahan, penarikan, maupun pajak bunga.\n\n| Bank | Jenis bunga | Besar bunga |\n|---|---|---|\n| Bank A | Tunggal (dari setoran awal) | 6% per tahun |\n| Bank B | Majemuk (dihitung tiap akhir tahun) | 5% per tahun |"
+  },
+  {
+    "id": "pm-gaji-dina",
+    "subtest": "pm",
+    "title": "Gaji pertama Kak Dina",
+    "body": "Gaji pokok Kak Dina Rp6.000.000 per bulan. Setiap bulan gajinya dipotong iuran jaminan kesehatan 1% dan iuran pensiun 2% dari gaji pokok. Sisanya disebut **gaji bersih**.\n\nDari gaji bersih, Kak Dina menyisihkan 20% untuk tabungan dan 35% untuk sewa kamar kos."
+  }
+]

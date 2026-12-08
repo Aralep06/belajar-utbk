@@ -1,79 +1,10 @@
 /**
  * Hitung ulang kunci soal PK. Setiap fungsi menghitung dari data soal, bukan menyalin kunci.
- * `pick` mencari opsi yang nilainya sama dengan hasil hitung (dibaca dari file soal).
  */
-import fs from "node:fs";
-import path from "node:path";
-import { parseOption, permutations, type Checks } from "./types";
+import { permutations, type Checks } from "./types";
+import { pickers, sufficiency, range, gcd, lcm, sum, mean, median, fact, nPr, nCr, roots, findOne, solve2, round6 } from "./helpers";
 
-const dir = path.resolve("content/pk/soal");
-const options: Record<string, { key: string; text: string }[]> = {};
-if (fs.existsSync(dir))
-  for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".json")))
-    for (const q of JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))) if (q.options) options[q.id] = q.options;
-
-/** Huruf opsi bernilai `value`; harus tepat satu. */
-function pick(id: string, value: number): string {
-  const hits = (options[id] ?? []).filter((o) => Math.abs(parseOption(o.text) - value) < 1e-6);
-  if (hits.length !== 1) throw new Error(`nilai ${value} cocok dengan ${hits.length} opsi`);
-  return hits[0].key;
-}
-/** Huruf opsi yang teksnya persis `text`. */
-function pickText(id: string, text: string): string {
-  const hits = (options[id] ?? []).filter((o) => o.text === text);
-  if (hits.length !== 1) throw new Error(`teks "${text}" cocok dengan ${hits.length} opsi`);
-  return hits[0].key;
-}
-const PQ = { ">": "$P > Q$", "<": "$P < Q$", "=": "$P = Q$", "?": "Hubungan $P$ dan $Q$ tidak dapat ditentukan" };
-/** Bandingkan P dan Q pada semua kasus yang mungkin. */
-function compare(id: string, cases: [number, number][]): string {
-  const rel = new Set(cases.map(([p, q]) => (Math.abs(p - q) < 1e-9 ? "=" : p > q ? ">" : "<")));
-  return pickText(id, PQ[rel.size === 1 ? ([...rel][0] as "=") : "?"]);
-}
-/**
- * Kecukupan data dengan brute force: `domain` semua kemungkinan, `s1`/`s2` pernyataan,
- * `ask` nilai yang ditanya. Cukup = semua kandidat yang lolos memberi jawaban yang sama.
- */
-function sufficiency<T>(domain: T[], s1: (x: T) => boolean, s2: (x: T) => boolean, ask: (x: T) => unknown): string {
-  const enough = (f: (x: T) => boolean) => {
-    const vals = new Set(domain.filter(f).map((x) => JSON.stringify(ask(x))));
-    if (vals.size === 0) throw new Error("tidak ada kandidat");
-    return vals.size === 1;
-  };
-  const a = enough(s1), b = enough(s2), both = enough((x) => s1(x) && s2(x));
-  return a && b ? "D" : a ? "A" : b ? "B" : both ? "C" : "E";
-}
-const range = (lo: number, hi: number, step = 1) => Array.from({ length: Math.floor((hi - lo) / step) + 1 }, (_, i) => lo + i * step);
-const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : Math.abs(a));
-const lcm = (a: number, b: number) => (a * b) / gcd(a, b);
-const sum = (a: number[]) => a.reduce((x, y) => x + y, 0);
-const mean = (a: number[]) => sum(a) / a.length;
-const median = (a: number[]) => {
-  const s = [...a].sort((x, y) => x - y), n = s.length;
-  return n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2;
-};
-const fact = (n: number): number => (n <= 1 ? 1 : n * fact(n - 1));
-const nPr = (n: number, r: number) => fact(n) / fact(n - r);
-const nCr = (n: number, r: number) => fact(n) / (fact(r) * fact(n - r));
-/** Akar real persamaan kuadrat ax^2 + bx + c = 0. */
-const roots = (a: number, b: number, c: number) => {
-  const D = b * b - 4 * a * c;
-  return D < 0 ? [] : [(-b - Math.sqrt(D)) / (2 * a), (-b + Math.sqrt(D)) / (2 * a)];
-};
-/** Satu-satunya anggota yang memenuhi syarat. */
-function findOne<T>(xs: T[], ok: (x: T) => boolean): T {
-  const hits = xs.filter(ok);
-  if (hits.length !== 1) throw new Error(`ditemukan ${hits.length} solusi`);
-  return hits[0];
-}
-/** Selesaikan a1 x + b1 y = c1, a2 x + b2 y = c2 (aturan Cramer). */
-function solve2(a1: number, b1: number, c1: number, a2: number, b2: number, c2: number): [number, number] {
-  const d = a1 * b2 - a2 * b1;
-  return [(c1 * b2 - c2 * b1) / d, (a1 * c2 - a2 * c1) / d];
-}
-const round6 = (x: number) => Math.round(x * 1e6) / 1e6;
-void findOne; void round6; void pickText; void pick; void gcd; void fact;
-void permutations; void lcm; void median; void nPr; void nCr; void roots; void range; void sufficiency; void compare; void mean;
+const { pick, pickText, compare } = pickers("pk");
 
 export const checks: Checks = {
   // operasi-bilangan

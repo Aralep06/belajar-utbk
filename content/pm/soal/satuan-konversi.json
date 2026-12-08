@@ -1,0 +1,291 @@
+[
+  {
+    "id": "pm-satuan-konversi-001",
+    "subtest": "pm",
+    "topic": "satuan-konversi",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-satuan-resep",
+    "prompt": "Banyak mentega untuk satu loyang dalam gram adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.000"
+      },
+      {
+        "key": "B",
+        "text": "100"
+      },
+      {
+        "key": "C",
+        "text": "0,1"
+      },
+      {
+        "key": "D",
+        "text": "10"
+      },
+      {
+        "key": "E",
+        "text": "1"
+      }
+    ],
+    "answer": "B",
+    "explanation": "$1 \\text{ kg} = 1.000 \\text{ g}$, jadi $0{,}1 \\text{ kg} = 100 \\text{ g}$.",
+    "whyWrong": {
+      "A": "Dikali 10.000.",
+      "C": "Satuan belum diubah; masih dalam kg.",
+      "D": "Dikali 100, bukan 1.000.",
+      "E": "Dikali 10, bukan 1.000."
+    }
+  },
+  {
+    "id": "pm-satuan-konversi-002",
+    "subtest": "pm",
+    "topic": "satuan-konversi",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pm-satuan-resep",
+    "prompt": "Untuk membuat 6 loyang, susu yang dibutuhkan adalah .... liter.",
+    "answer": 1.2,
+    "explanation": "$6 \\times 200 \\text{ mL} = 1.200 \\text{ mL} = 1{,}2$ liter."
+  },
+  {
+    "id": "pm-satuan-konversi-003",
+    "subtest": "pm",
+    "topic": "satuan-konversi",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "pm-satuan-resep",
+    "prompt": "Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Untuk 4 loyang dibutuhkan tepung tepat 1 kg.",
+        "correct": true
+      },
+      {
+        "text": "Biaya tepung untuk satu loyang Rp3.500.",
+        "correct": true
+      },
+      {
+        "text": "Satu kotak susu 1 liter cukup untuk 3 loyang.",
+        "correct": true
+      },
+      {
+        "text": "Gula untuk 2 loyang lebih berat daripada mentega untuk 3 loyang.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. $4 \\times 250 = 1.000$ g. Benar.\n2. $\\frac{250}{1.000} \\times 14.000 = 3.500$. Benar.\n3. $3 \\times 200 = 600$ mL $\\le 1.000$ mL. Benar.\n4. Gula $2 \\times 150 = 300$ g, mentega $3 \\times 100 = 300$ g: sama berat. Salah."
+  },
+  {
+    "id": "pm-satuan-konversi-004",
+    "subtest": "pm",
+    "topic": "satuan-konversi",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "pm-satuan-resep",
+    "prompt": "Fathir punya 2 kg tepung, 15 butir telur, dan 1 liter susu, sedangkan gula dan mentega tersedia cukup. Paling banyak berapa loyang bolu yang dapat ia buat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "4"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "8"
+      },
+      {
+        "key": "E",
+        "text": "5"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Batas tiap bahan:\n- Tepung: $2.000 : 250 = 8$ loyang.\n- Telur: $15 : 4 = 3{,}75$, jadi 3 loyang.\n- Susu: $1.000 : 200 = 5$ loyang.\n\nBahan yang paling membatasi adalah telur: **3 loyang**.",
+    "whyWrong": {
+      "A": "$15 : 4 = 3{,}75$ dibulatkan ke atas.",
+      "B": "Telur dihitung untuk 2 loyang saja.",
+      "D": "Hanya tepung yang diperhitungkan.",
+      "E": "Hanya susu yang diperhitungkan."
+    }
+  },
+  {
+    "id": "pm-satuan-konversi-005",
+    "subtest": "pm",
+    "topic": "satuan-konversi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Durasi 2,5 jam sama dengan .... menit.",
+    "options": [
+      {
+        "key": "A",
+        "text": "125"
+      },
+      {
+        "key": "B",
+        "text": "120"
+      },
+      {
+        "key": "C",
+        "text": "250"
+      },
+      {
+        "key": "D",
+        "text": "150"
+      },
+      {
+        "key": "E",
+        "text": "25"
+      }
+    ],
+    "answer": "D",
+    "explanation": "$2{,}5 \\times 60 = 150$ menit.",
+    "whyWrong": {
+      "A": "2,5 jam dibaca 2 jam 5 menit: $120 + 5$.",
+      "B": "Bagian 0,5 jam terlewat.",
+      "C": "Dikali 100, seolah 1 jam = 100 menit.",
+      "E": "Hanya dikali 10."
+    }
+  },
+  {
+    "id": "pm-satuan-konversi-006",
+    "subtest": "pm",
+    "topic": "satuan-konversi",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kecepatan 72 km/jam sama dengan .... m/s.",
+    "options": [
+      {
+        "key": "A",
+        "text": "72"
+      },
+      {
+        "key": "B",
+        "text": "1.200"
+      },
+      {
+        "key": "C",
+        "text": "7,2"
+      },
+      {
+        "key": "D",
+        "text": "200"
+      },
+      {
+        "key": "E",
+        "text": "20"
+      }
+    ],
+    "answer": "E",
+    "explanation": "$72 \\text{ km/jam} = \\frac{72.000 \\text{ m}}{3.600 \\text{ s}} = 20$ m/s.",
+    "whyWrong": {
+      "A": "Satuan tidak diubah.",
+      "B": "Ini kecepatan dalam m/menit.",
+      "C": "Dibagi 10.",
+      "D": "Dikali 1.000 lalu dibagi 360."
+    }
+  },
+  {
+    "id": "pm-satuan-konversi-007",
+    "subtest": "pm",
+    "topic": "satuan-konversi",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Luas sebidang sawah 0,4 hektare. Luas sawah itu dalam m² adalah ....",
+    "answer": 4000,
+    "explanation": "$1$ hektare $= 10.000$ m², jadi $0{,}4 \\times 10.000 = 4.000$ m²."
+  },
+  {
+    "id": "pm-satuan-konversi-008",
+    "subtest": "pm",
+    "topic": "satuan-konversi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Sebuah akuarium berbentuk balok berukuran $60 \\text{ cm} \\times 30 \\text{ cm} \\times 40 \\text{ cm}$ diisi air sampai penuh. Volume air dalam akuarium adalah .... liter.",
+    "options": [
+      {
+        "key": "A",
+        "text": "72"
+      },
+      {
+        "key": "B",
+        "text": "0,72"
+      },
+      {
+        "key": "C",
+        "text": "7,2"
+      },
+      {
+        "key": "D",
+        "text": "72.000"
+      },
+      {
+        "key": "E",
+        "text": "720"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Volume: $60 \\times 30 \\times 40 = 72.000$ cm³.\n2. $1$ liter $= 1.000$ cm³, jadi $72$ liter.",
+    "whyWrong": {
+      "B": "Dibagi 100.000.",
+      "C": "Dibagi 10.000.",
+      "D": "Masih dalam cm³.",
+      "E": "Dibagi 100."
+    }
+  },
+  {
+    "id": "pm-satuan-konversi-009",
+    "subtest": "pm",
+    "topic": "satuan-konversi",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kecepatan unduh internet di rumah Sinta 2,5 MB/s. Ia mengunduh berkas berukuran 1,2 GB (anggap 1 GB = 1.000 MB). Waktu yang dibutuhkan adalah .... menit.",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "8"
+      },
+      {
+        "key": "C",
+        "text": "480"
+      },
+      {
+        "key": "D",
+        "text": "48"
+      },
+      {
+        "key": "E",
+        "text": "0,48"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. $1{,}2 \\text{ GB} = 1.200 \\text{ MB}$.\n2. Waktu: $1.200 : 2{,}5 = 480$ detik $= 8$ menit.",
+    "whyWrong": {
+      "A": "Dihitung $1{,}2 \\times 2{,}5$.",
+      "C": "Ini waktunya dalam detik.",
+      "D": "Dibagi 10 untuk mengubah detik ke menit.",
+      "E": "GB tidak diubah ke MB."
+    }
+  },
+  {
+    "id": "pm-satuan-konversi-010",
+    "subtest": "pm",
+    "topic": "satuan-konversi",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Sebuah bak mandi berbentuk kubus dengan rusuk 1,2 m mula-mula kosong. Bak itu diisi dari keran yang mengalirkan 12 liter air per menit. Waktu yang dibutuhkan sampai bak penuh adalah .... menit.",
+    "answer": 144,
+    "explanation": "1. Volume: $1{,}2^3 = 1{,}728$ m³ $= 1.728$ liter (1 m³ = 1.000 L).\n2. Waktu: $1.728 : 12 = 144$ menit."
+  }
+]

@@ -1,0 +1,82 @@
+---
+title: "Barisan dan deret dalam konteks"
+topic: barisan-deret-kontekstual
+kind: materi
+summary: "Mengenali pola aritmetika dan geometri dalam tabungan, pertumbuhan, susunan kursi, dan peluruhan."
+---
+
+## Konsep inti
+
+**Ciri aritmetika:** bertambah atau berkurang **jumlah tetap** (Rp5.000 per minggu, 3 kursi per baris).
+- $U_n = a + (n - 1)b$, $S_n = \frac{n}{2}(a + U_n)$.
+
+**Ciri geometri:** berlipat dengan **faktor tetap** (membelah dua, naik 10% per tahun, tinggal 75%).
+- $U_n = ar^{n-1}$; jika dihitung dari waktu 0: $N(t) = N_0 \cdot r^{t/T}$ dengan $T$ periode.
+
+**Membaca waktu:** pembelahan setiap 20 menit selama 2 jam berarti $120 : 20 = 6$ kali pembelahan.
+
+**Pertanyaan "pertama kali mencapai":** cari $n$ terkecil yang memenuhi; cek $n$ dan $n - 1$.
+
+**Bagian deret:** jumlah baris 6–15 $= S_{15} - S_5$.
+
+**Gangguan di tengah proses:** (misalnya 75% bakteri mati) kalikan dengan sisa persen, lalu lanjutkan pola dari nilai baru.
+
+## Contoh soal
+
+<Contoh judul="Contoh 1">
+Harga sebuah mobil turun 10% setiap tahun dari harga tahun sebelumnya. Harga sekarang Rp200.000.000. Harga mobil 3 tahun lagi adalah ....
+
+A. Rp140.000.000
+
+B. Rp145.800.000
+
+C. Rp150.000.000
+
+D. Rp162.000.000
+
+E. Rp180.000.000
+
+<Pembahasan>
+$200.000.000 \times 0{,}9^3 = 145.800.000$. Jawaban: **B**. (Rp140 juta jika dikira turun tetap Rp20 juta per tahun.)
+</Pembahasan>
+</Contoh>
+
+<Contoh judul="Contoh 2">
+Sebuah tumpukan kaleng: lapisan paling atas 1 kaleng, lapisan di bawahnya 3, lalu 5, dan seterusnya. Jika ada 8 lapisan, banyak kaleng seluruhnya adalah ....
+
+A. 15
+
+B. 36
+
+C. 49
+
+D. 64
+
+E. 72
+
+<Pembahasan>
+Deret aritmetika $a = 1$, $b = 2$: $S_8 = \frac{8}{2}(1 + 15) = 64$. Jawaban: **D**.
+</Pembahasan>
+</Contoh>
+
+## Trik dan jebakan
+
+<Trik>
+- Tentukan dulu: bertambah tetap (aritmetika) atau berlipat tetap (geometri)?
+- Hitung banyak periode dari selang waktu sebelum memakai rumus.
+- Untuk 'pertama kali', cek dua nilai $n$ yang bersebelahan.
+</Trik>
+
+<Jebakan>
+- Pertumbuhan persen diperlakukan sebagai aritmetika.
+- $U_n$ memakai $n - 1$, bukan $n$.
+- Lupa menghitung suku pertama saat menghitung waktu.
+</Jebakan>
+
+## Ringkasan
+
+<KartuRumus judul="Kartu: deret kontekstual">
+- Tetap +b → aritmetika; tetap ×r → geometri.
+- $N(t) = N_0 r^{t/T}$.
+- Baris $p$–$q$: $S_q - S_{p-1}$.
+</KartuRumus>

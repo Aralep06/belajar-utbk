@@ -1,0 +1,297 @@
+[
+  {
+    "id": "pm-peluang-pencacahan-001",
+    "subtest": "pm",
+    "topic": "peluang-pencacahan",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-perwakilan-kelas",
+    "prompt": "Jika dipilih satu siswa, peluang yang terpilih perempuan adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2}{5}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{3}{5}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{18}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{2}{3}$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "$P = \\frac{18}{30} = \\frac{3}{5}$.",
+    "whyWrong": {
+      "A": "Dihitung $\\frac{18}{12}$; peluang tidak mungkin lebih dari 1.",
+      "B": "Ini peluang terpilih laki-laki.",
+      "D": "Dipakai $\\frac{1}{18}$, peluang satu siswa perempuan tertentu.",
+      "E": "Dihitung $\\frac{12}{18}$."
+    }
+  },
+  {
+    "id": "pm-peluang-pencacahan-002",
+    "subtest": "pm",
+    "topic": "peluang-pencacahan",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pm-perwakilan-kelas",
+    "prompt": "Jika dipilih dua siswa sekaligus, peluang keduanya laki-laki adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{72}{145}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2}{5}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{4}{25}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{22}{145}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{51}{145}$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "$P = \\frac{C(12, 2)}{C(30, 2)} = \\frac{66}{435} = \\frac{22}{145}$.",
+    "whyWrong": {
+      "A": "Ini peluang terpilih satu laki-laki dan satu perempuan.",
+      "B": "Ini peluang satu siswa laki-laki.",
+      "C": "Dihitung dengan pengembalian: $\\frac{12}{30} \\times \\frac{12}{30}$.",
+      "E": "Ini peluang keduanya perempuan."
+    }
+  },
+  {
+    "id": "pm-peluang-pencacahan-003",
+    "subtest": "pm",
+    "topic": "peluang-pencacahan",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pm-perwakilan-kelas",
+    "prompt": "Banyak cara memilih ketua, wakil ketua, dan sekretaris kelas dari 30 siswa itu (satu orang hanya satu jabatan) adalah ....",
+    "answer": 24360,
+    "explanation": "Jabatan berbeda, jadi urutan penting: $P(30, 3) = 30 \\times 29 \\times 28 = 24.360$."
+  },
+  {
+    "id": "pm-peluang-pencacahan-004",
+    "subtest": "pm",
+    "topic": "peluang-pencacahan",
+    "difficulty": 3,
+    "type": "true-false",
+    "stimulusId": "pm-perwakilan-kelas",
+    "prompt": "Dipilih tiga siswa sekaligus sebagai panitia (tanpa jabatan). Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Banyak cara memilih panitia adalah 4.060.",
+        "correct": true
+      },
+      {
+        "text": "Peluang ketiganya perempuan lebih dari $\\frac{1}{4}$.",
+        "correct": false
+      },
+      {
+        "text": "Peluang paling sedikit satu laki-laki sama dengan $1 - \\frac{816}{4.060}$.",
+        "correct": true
+      },
+      {
+        "text": "Peluang tepat satu perempuan lebih kecil daripada peluang tepat dua perempuan.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. $C(30, 3) = 4.060$. Benar.\n2. $\\frac{C(18,3)}{4.060} = \\frac{816}{4.060} \\approx 0{,}2$. Salah.\n3. Komplemen dari 'semua perempuan'. Benar.\n4. Tepat 1P: $18 \\times C(12,2) = 1.188$; tepat 2P: $C(18,2) \\times 12 = 1.836$. Benar."
+  },
+  {
+    "id": "pm-peluang-pencacahan-005",
+    "subtest": "pm",
+    "topic": "peluang-pencacahan",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-kode-loker",
+    "prompt": "Banyak kode berbeda yang mungkin dibuat jika digit boleh berulang adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "9.999"
+      },
+      {
+        "key": "B",
+        "text": "5.040"
+      },
+      {
+        "key": "C",
+        "text": "40"
+      },
+      {
+        "key": "D",
+        "text": "210"
+      },
+      {
+        "key": "E",
+        "text": "10.000"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Setiap digit 10 pilihan: $10^4 = 10.000$.",
+    "whyWrong": {
+      "A": "Kode 0000 dianggap tidak boleh.",
+      "B": "Ini jika digit tidak boleh berulang.",
+      "C": "Dihitung $10 \\times 4$.",
+      "D": "Dipakai kombinasi $C(10, 4)$."
+    }
+  },
+  {
+    "id": "pm-peluang-pencacahan-006",
+    "subtest": "pm",
+    "topic": "peluang-pencacahan",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pm-kode-loker",
+    "prompt": "Banyak kode jika keempat digitnya harus berbeda adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "5.040"
+      },
+      {
+        "key": "B",
+        "text": "24"
+      },
+      {
+        "key": "C",
+        "text": "4.536"
+      },
+      {
+        "key": "D",
+        "text": "10.000"
+      },
+      {
+        "key": "E",
+        "text": "210"
+      }
+    ],
+    "answer": "A",
+    "explanation": "$P(10, 4) = 10 \\times 9 \\times 8 \\times 7 = 5.040$.",
+    "whyWrong": {
+      "B": "Dihitung $4!$.",
+      "C": "Digit pertama dianggap tidak boleh 0.",
+      "D": "Digit boleh berulang.",
+      "E": "Dipakai kombinasi; padahal urutan digit penting."
+    }
+  },
+  {
+    "id": "pm-peluang-pencacahan-007",
+    "subtest": "pm",
+    "topic": "peluang-pencacahan",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pm-kode-loker",
+    "prompt": "Petugas ingin kode yang jika dibaca sebagai bilangan merupakan bilangan genap empat angka (digit pertama bukan 0, digit boleh berulang). Banyak kode seperti itu adalah ....",
+    "answer": 4500,
+    "explanation": "Digit pertama 9 pilihan (1–9), digit kedua dan ketiga masing-masing 10, digit terakhir 5 pilihan (0, 2, 4, 6, 8): $9 \\times 10 \\times 10 \\times 5 = 4.500$."
+  },
+  {
+    "id": "pm-peluang-pencacahan-008",
+    "subtest": "pm",
+    "topic": "peluang-pencacahan",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-permainan-dadu",
+    "prompt": "Peluang pemain menang dalam satu kali permainan adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{6}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{5}{18}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{12}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{1}{9}$"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Jumlah 10: 3 pasangan; 11: 2 pasangan; 12: 1 pasangan. Total 6 dari 36, jadi $\\frac{1}{6}$.",
+    "whyWrong": {
+      "A": "Pasangan dihitung dua kali.",
+      "C": "Jumlah 9 ikut dihitung menang.",
+      "D": "Hanya jumlah 10 yang dihitung.",
+      "E": "Ini peluang jumlah 9."
+    }
+  },
+  {
+    "id": "pm-peluang-pencacahan-009",
+    "subtest": "pm",
+    "topic": "peluang-pencacahan",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pm-permainan-dadu",
+    "prompt": "Peluang pemain kalah dalam satu kali permainan adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{3}{4}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{5}{6}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{6}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{1}{3}$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Menang $\\frac{6}{36}$, seri (jumlah 7) $\\frac{6}{36}$. Kalah $= 1 - \\frac{12}{36} = \\frac{24}{36} = \\frac{2}{3}$.",
+    "whyWrong": {
+      "A": "Jumlah 10 tidak dihitung menang.",
+      "B": "Hanya peluang menang yang dikurangkan.",
+      "D": "Ini peluang menang atau seri.",
+      "E": "Ini peluang menang atau seri digabung."
+    }
+  },
+  {
+    "id": "pm-peluang-pencacahan-010",
+    "subtest": "pm",
+    "topic": "peluang-pencacahan",
+    "difficulty": 3,
+    "type": "short",
+    "stimulusId": "pm-permainan-dadu",
+    "prompt": "Permainan itu dimainkan 90 kali. Frekuensi harapan pemain menang adalah ....",
+    "answer": 15,
+    "explanation": "$F_h = \\frac{1}{6} \\times 90 = 15$ kali."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pm-tabungan-sinta",
+    "subtest": "pm",
+    "title": "Tabungan mingguan Sinta",
+    "body": "Sinta menabung setiap minggu. Pada minggu pertama ia menabung Rp20.000, dan setiap minggu berikutnya ia menabung Rp5.000 lebih banyak daripada minggu sebelumnya. Ia tidak pernah mengambil tabungannya."
+  },
+  {
+    "id": "pm-bakteri",
+    "subtest": "pm",
+    "title": "Pertumbuhan bakteri di laboratorium",
+    "body": "Pada pukul 08.00, sebuah cawan berisi 500 sel bakteri. Dalam kondisi percobaan, setiap sel membelah menjadi dua setiap 20 menit, dan tidak ada sel yang mati kecuali disebutkan."
+  },
+  {
+    "id": "pm-gedung-kursi",
+    "subtest": "pm",
+    "title": "Kursi gedung pertunjukan",
+    "body": "Sebuah gedung pertunjukan mempunyai 15 baris kursi. Baris pertama (paling depan) berisi 20 kursi, dan setiap baris di belakangnya berisi 3 kursi lebih banyak daripada baris di depannya.\n\nHarga tiket: baris 1–5 Rp100.000 per kursi; baris 6–15 Rp60.000 per kursi."
+  }
+]

@@ -1,0 +1,286 @@
+[
+  {
+    "id": "pm-model-matematika-001",
+    "subtest": "pm",
+    "topic": "model-matematika",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-model-kantin",
+    "prompt": "Keuntungan kotor (harga jual dikurangi modal bahan) untuk satu porsi nasi goreng adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp5.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp2.500"
+      },
+      {
+        "key": "C",
+        "text": "Rp7.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp19.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp12.000"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Keuntungan per porsi = harga jual − modal bahan = $12.000 - 7.000 = 5.000$.",
+    "whyWrong": {
+      "B": "Ini keuntungan per gelas es teh.",
+      "C": "Ini modal bahan, bukan keuntungan.",
+      "D": "Harga jual dan modal dijumlah.",
+      "E": "Ini harga jual."
+    }
+  },
+  {
+    "id": "pm-model-matematika-002",
+    "subtest": "pm",
+    "topic": "model-matematika",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "pm-model-kantin",
+    "prompt": "Berdasarkan informasi tersebut, tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Jika terjual 20 porsi nasi goreng dan 20 gelas es teh, pendapatan kantin Rp320.000.",
+        "correct": true
+      },
+      {
+        "text": "Keuntungan kotor per gelas es teh Rp2.500.",
+        "correct": true
+      },
+      {
+        "text": "Keuntungan bersih harian dapat dimodelkan $K = 5.000n + 2.500t - 150.000$, dengan $n$ porsi nasi goreng dan $t$ gelas es teh.",
+        "correct": true
+      },
+      {
+        "text": "Jika dalam sehari hanya terjual 30 porsi nasi goreng, kantin sudah untung.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. $20 \\times 12.000 + 20 \\times 4.000 = 320.000$. Benar.\n2. $4.000 - 1.500 = 2.500$. Benar.\n3. Keuntungan kotor dikurangi biaya tetap. Benar.\n4. $30 \\times 5.000 - 150.000 = 0$: impas, belum untung. Salah."
+  },
+  {
+    "id": "pm-model-matematika-003",
+    "subtest": "pm",
+    "topic": "model-matematika",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pm-model-kantin",
+    "prompt": "Misalkan setiap hari banyak es teh yang terjual selalu dua kali banyak nasi goreng yang terjual. Paling sedikit berapa porsi nasi goreng harus terjual agar kantin tidak rugi?",
+    "answer": 15,
+    "explanation": "1. Dengan $t = 2n$: $K = 5.000n + 2.500(2n) - 150.000 = 10.000n - 150.000$.\n2. Tidak rugi: $K \\ge 0$, jadi $n \\ge 15$."
+  },
+  {
+    "id": "pm-model-matematika-004",
+    "subtest": "pm",
+    "topic": "model-matematika",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "pm-model-kantin",
+    "prompt": "Pada hari Senin terjual 40 item (nasi goreng dan es teh) dengan keuntungan bersih Rp30.000. Banyak porsi nasi goreng yang terjual adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "36"
+      },
+      {
+        "key": "B",
+        "text": "32"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "28"
+      },
+      {
+        "key": "E",
+        "text": "24"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. $n + t = 40$ dan $5.000n + 2.500t - 150.000 = 30.000$.\n2. Substitusi $t = 40 - n$: $5.000n + 100.000 - 2.500n = 180.000$, jadi $2.500n = 80.000$ dan $n = 32$.",
+    "whyWrong": {
+      "A": "Biaya tetap ditambahkan dua kali.",
+      "C": "Ini banyak es teh.",
+      "D": "Keuntungan bersih dianggap Rp0.",
+      "E": "Biaya tetap tidak dihitung."
+    }
+  },
+  {
+    "id": "pm-model-matematika-005",
+    "subtest": "pm",
+    "topic": "model-matematika",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Umur Rani 4 tahun lebih tua daripada dua kali umur adiknya. Jika umur adiknya $a$ tahun, umur Rani dapat dinyatakan sebagai ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2(a + 4)$"
+      },
+      {
+        "key": "B",
+        "text": "$4a + 2$"
+      },
+      {
+        "key": "C",
+        "text": "$2a + 4$"
+      },
+      {
+        "key": "D",
+        "text": "$2a - 4$"
+      },
+      {
+        "key": "E",
+        "text": "$a + 4$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "\"Dua kali umur adiknya\" adalah $2a$, lalu \"4 tahun lebih tua\" berarti ditambah 4: $2a + 4$.",
+    "whyWrong": {
+      "A": "Ini dua kali (umur adik + 4), artinya 8 tahun lebih dari $2a$.",
+      "B": "Angka 2 dan 4 tertukar.",
+      "D": "\"Lebih tua\" berarti ditambah.",
+      "E": "Kata \"dua kali\" terlewat."
+    }
+  },
+  {
+    "id": "pm-model-matematika-006",
+    "subtest": "pm",
+    "topic": "model-matematika",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Tarif ojek daring Rp8.000 untuk 2 km pertama dan Rp2.500 untuk setiap kilometer berikutnya. Biaya perjalanan sejauh 10 km adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp33.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp30.500"
+      },
+      {
+        "key": "C",
+        "text": "Rp25.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp28.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp20.000"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Biaya $= 8.000 + (10 - 2) \\times 2.500 = 8.000 + 20.000 = 28.000$.",
+    "whyWrong": {
+      "A": "Tarif per kilometer dihitung untuk 10 km, ditambah tarif awal.",
+      "B": "Tarif per kilometer dihitung untuk 9 km.",
+      "C": "Tarif Rp2.500 dikalikan 10 km, tanpa tarif awal.",
+      "E": "Hanya tarif per kilometer untuk 8 km yang dihitung."
+    }
+  },
+  {
+    "id": "pm-model-matematika-007",
+    "subtest": "pm",
+    "topic": "model-matematika",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Paket internet bulanan seharga Rp50.000 sudah termasuk kuota 10 GB. Setiap kelebihan 1 GB dikenai Rp7.000. Tagihan Nadia bulan ini Rp99.000. Pemakaian internet Nadia bulan ini adalah .... GB.",
+    "answer": 17,
+    "explanation": "1. Biaya kelebihan: $99.000 - 50.000 = 49.000$, yaitu $49.000 : 7.000 = 7$ GB.\n2. Pemakaian total: $10 + 7 = 17$ GB."
+  },
+  {
+    "id": "pm-model-matematika-008",
+    "subtest": "pm",
+    "topic": "model-matematika",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Sebuah lift barang mempunyai batas muatan 600 kg. Seorang petugas bermassa 70 kg masuk bersama beberapa kotak yang masing-masing bermassa 40 kg. Banyak kotak paling banyak yang dapat diangkut sekali jalan adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "13"
+      },
+      {
+        "key": "B",
+        "text": "8"
+      },
+      {
+        "key": "C",
+        "text": "15"
+      },
+      {
+        "key": "D",
+        "text": "14"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Model: $70 + 40n \\le 600$, jadi $40n \\le 530$ dan $n \\le 13{,}25$.\n2. Kotak harus utuh: $n = 13$ (muatan 590 kg).",
+    "whyWrong": {
+      "B": "Dihitung $600 : 70$.",
+      "C": "Massa petugas tidak dihitung.",
+      "D": "Dibulatkan ke atas; 14 kotak membuat muatan 630 kg."
+    }
+  },
+  {
+    "id": "pm-model-matematika-009",
+    "subtest": "pm",
+    "topic": "model-matematika",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Harga tiket masuk museum Rp15.000 untuk pelajar dan Rp25.000 untuk umum. Rombongan 40 orang membayar Rp700.000. Banyak pelajar dalam rombongan itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "10"
+      },
+      {
+        "key": "B",
+        "text": "25"
+      },
+      {
+        "key": "C",
+        "text": "35"
+      },
+      {
+        "key": "D",
+        "text": "28"
+      },
+      {
+        "key": "E",
+        "text": "30"
+      }
+    ],
+    "answer": "E",
+    "explanation": "1. $p + u = 40$ dan $15.000p + 25.000u = 700.000$.\n2. Substitusi $u = 40 - p$: $15p + 1.000 - 25p = 700$ (dalam ribuan), jadi $10p = 300$ dan $p = 30$.",
+    "whyWrong": {
+      "A": "Ini banyak pengunjung umum.",
+      "B": "Dihitung $700.000 : 28.000$.",
+      "C": "Selisih harga tiket dianggap Rp8.000.",
+      "D": "Dihitung $700.000 : 25.000$."
+    }
+  },
+  {
+    "id": "pm-model-matematika-010",
+    "subtest": "pm",
+    "topic": "model-matematika",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Persewaan sepeda A memasang tarif Rp20.000 ditambah Rp5.000 per jam. Persewaan B memasang tarif Rp8.000 per jam tanpa biaya awal. Sewa dihitung per jam penuh. Paling sedikit berapa jam sewa agar persewaan A lebih murah daripada B?",
+    "answer": 7,
+    "explanation": "1. A lebih murah jika $20.000 + 5.000h \\lt 8.000h$, yaitu $3.000h \\gt 20.000$ dan $h \\gt 6{,}67$.\n2. Jam penuh terkecil: 7 jam (A Rp55.000, B Rp56.000)."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pm-lapangan",
+    "subtest": "pm",
+    "title": "Renovasi lapangan sekolah",
+    "body": "Lapangan sekolah berbentuk persegi panjang berukuran $40 \\text{ m} \\times 25 \\text{ m}$. Di tengah lapangan dibuat area lingkaran berjari-jari 7 m yang dilapisi rumput sintetis. Seluruh bagian lapangan di luar lingkaran akan dicat. Satu kaleng cat cukup untuk 20 m².\n\nGunakan $\\pi = \\frac{22}{7}$."
+  },
+  {
+    "id": "pm-tandon",
+    "subtest": "pm",
+    "title": "Tandon air keluarga Ardi",
+    "body": "Keluarga Ardi memakai tandon air berbentuk tabung dengan diameter 1,4 m dan tinggi 1,5 m. Keluarga itu memakai rata-rata 231 liter air per hari.\n\nGunakan $\\pi = \\frac{22}{7}$ dan $1 \\text{ m}^3 = 1.000$ liter."
+  },
+  {
+    "id": "pm-kebun-segitiga",
+    "subtest": "pm",
+    "title": "Kebun segitiga",
+    "body": "Bu Lestari mempunyai kebun berbentuk segitiga siku-siku dengan sisi tegak 12 m dan 16 m. Seluruh keliling kebun akan dipagari dengan biaya Rp25.000 per meter."
+  }
+]
