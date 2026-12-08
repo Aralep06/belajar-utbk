@@ -1,0 +1,297 @@
+[
+  {
+    "id": "pm-bilangan-kontekstual-001",
+    "subtest": "pm",
+    "topic": "bilangan-kontekstual",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-laptop-cicilan",
+    "prompt": "Harga laptop setelah diskon (sebelum PPN) adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp1.200.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp9.200.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp7.548.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp6.800.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp7.200.000"
+      }
+    ],
+    "answer": "D",
+    "explanation": "$8.000.000 \\times (1 - 0{,}15) = 6.800.000$.",
+    "whyWrong": {
+      "A": "Ini besar diskonnya.",
+      "B": "Diskon ditambahkan.",
+      "C": "Ini sudah termasuk PPN.",
+      "E": "Diskon dihitung 10%."
+    }
+  },
+  {
+    "id": "pm-bilangan-kontekstual-002",
+    "subtest": "pm",
+    "topic": "bilangan-kontekstual",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pm-laptop-cicilan",
+    "prompt": "Harga akhir laptop adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp8.880.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp7.680.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp6.052.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp6.800.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp7.548.000"
+      }
+    ],
+    "answer": "E",
+    "explanation": "$6.800.000 \\times 1{,}11 = 7.548.000$.",
+    "whyWrong": {
+      "A": "Diskon diabaikan.",
+      "B": "PPN dihitung dari harga sebelum diskon.",
+      "C": "PPN dikurangkan, bukan ditambahkan.",
+      "D": "PPN belum ditambahkan."
+    }
+  },
+  {
+    "id": "pm-bilangan-kontekstual-003",
+    "subtest": "pm",
+    "topic": "bilangan-kontekstual",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pm-laptop-cicilan",
+    "prompt": "Besar pembayaran setiap bulan (cicilan pokok ditambah bunga) jika laptop dibeli secara cicilan adalah Rp ....",
+    "answer": 593776,
+    "explanation": "1. Uang muka: $20\\% \\times 7.548.000 = 1.509.600$. Pinjaman: $6.038.400$.\n2. Pokok per bulan: $6.038.400 : 12 = 503.200$.\n3. Bunga per bulan: $1{,}5\\% \\times 6.038.400 = 90.576$.\n4. Bayar per bulan: $503.200 + 90.576 = 593.776$."
+  },
+  {
+    "id": "pm-bilangan-kontekstual-004",
+    "subtest": "pm",
+    "topic": "bilangan-kontekstual",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "pm-laptop-cicilan",
+    "prompt": "Selisih total uang yang dikeluarkan pembeli secara cicilan dibandingkan secara tunai adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp1.086.912"
+      },
+      {
+        "key": "B",
+        "text": "Rp1.509.600"
+      },
+      {
+        "key": "C",
+        "text": "Rp7.125.312"
+      },
+      {
+        "key": "D",
+        "text": "Rp90.576"
+      },
+      {
+        "key": "E",
+        "text": "Rp1.358.640"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Selisihnya hanya bunga, karena uang muka dan pokok sama dengan harga akhir: $12 \\times 90.576 = 1.086.912$.",
+    "whyWrong": {
+      "B": "Ini besar uang muka.",
+      "C": "Ini total cicilan 12 bulan.",
+      "D": "Ini bunga satu bulan saja.",
+      "E": "Bunga dihitung dari harga akhir, bukan dari pinjaman."
+    }
+  },
+  {
+    "id": "pm-bilangan-kontekstual-005",
+    "subtest": "pm",
+    "topic": "bilangan-kontekstual",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-bunga-bank",
+    "prompt": "Saldo tabungan Raka di Bank A setelah 1 tahun adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp10.060.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp10.600.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp10.500.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp11.200.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp16.000.000"
+      }
+    ],
+    "answer": "B",
+    "explanation": "$10.000.000 + 6\\% \\times 10.000.000 = 10.600.000$.",
+    "whyWrong": {
+      "A": "Bunga dihitung 0,6%.",
+      "C": "Ini saldo di Bank B.",
+      "D": "Ini saldo setelah 2 tahun.",
+      "E": "Bunga dihitung 60%."
+    }
+  },
+  {
+    "id": "pm-bilangan-kontekstual-006",
+    "subtest": "pm",
+    "topic": "bilangan-kontekstual",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "pm-bunga-bank",
+    "prompt": "Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Setelah 2 tahun, saldo di Bank A Rp11.200.000.",
+        "correct": true
+      },
+      {
+        "text": "Setelah 2 tahun, saldo di Bank B Rp11.025.000.",
+        "correct": true
+      },
+      {
+        "text": "Setelah 3 tahun, saldo di Bank B lebih besar daripada di Bank A.",
+        "correct": false
+      },
+      {
+        "text": "Bunga tahun kedua di Bank B lebih besar daripada bunga tahun pertamanya.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. $10 \\text{ jt} + 2 \\times 0{,}6 \\text{ jt} = 11{,}2$ jt. Benar.\n2. $10 \\text{ jt} \\times 1{,}05^2 = 11.025.000$. Benar.\n3. Bank B: $11.576.250$; Bank A: $11.800.000$. Salah.\n4. Tahun pertama 500.000; tahun kedua $5\\% \\times 10.500.000 = 525.000$. Benar."
+  },
+  {
+    "id": "pm-bilangan-kontekstual-007",
+    "subtest": "pm",
+    "topic": "bilangan-kontekstual",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pm-bunga-bank",
+    "prompt": "Setelah berapa tahun saldo di Bank A pertama kali mencapai paling sedikit Rp13.000.000?",
+    "answer": 5,
+    "explanation": "Saldo Bank A $= 10.000.000 + 600.000n \\ge 13.000.000$, jadi $n \\ge 5$."
+  },
+  {
+    "id": "pm-bilangan-kontekstual-008",
+    "subtest": "pm",
+    "topic": "bilangan-kontekstual",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-gaji-dina",
+    "prompt": "Total potongan gaji Kak Dina setiap bulan adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp300.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp60.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp180.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp120.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp5.820.000"
+      }
+    ],
+    "answer": "C",
+    "explanation": "$(1\\% + 2\\%) \\times 6.000.000 = 180.000$.",
+    "whyWrong": {
+      "A": "Potongan dihitung 5%.",
+      "B": "Hanya iuran kesehatan.",
+      "D": "Hanya iuran pensiun.",
+      "E": "Ini gaji bersih."
+    }
+  },
+  {
+    "id": "pm-bilangan-kontekstual-009",
+    "subtest": "pm",
+    "topic": "bilangan-kontekstual",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pm-gaji-dina",
+    "prompt": "Besar tabungan Kak Dina setiap bulan adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp2.037.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp4.656.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp1.200.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp1.164.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp3.201.000"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Gaji bersih: $6.000.000 - 180.000 = 5.820.000$.\n2. Tabungan: $20\\% \\times 5.820.000 = 1.164.000$.",
+    "whyWrong": {
+      "A": "Ini sewa kos.",
+      "B": "Ini 80% dari gaji bersih.",
+      "C": "Dihitung dari gaji pokok, bukan gaji bersih.",
+      "E": "Dihitung 55% dari gaji bersih."
+    }
+  },
+  {
+    "id": "pm-bilangan-kontekstual-010",
+    "subtest": "pm",
+    "topic": "bilangan-kontekstual",
+    "difficulty": 3,
+    "type": "short",
+    "stimulusId": "pm-gaji-dina",
+    "prompt": "Sisa gaji bersih Kak Dina setelah dikurangi tabungan dan sewa kos adalah Rp ....",
+    "answer": 2619000,
+    "explanation": "Sisa $= (100\\% - 20\\% - 35\\%) \\times 5.820.000 = 45\\% \\times 5.820.000 = 2.619.000$."
+  }
+]

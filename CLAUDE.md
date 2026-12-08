@@ -134,7 +134,7 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - **Fase 1 (selesai):** layout, navigasi, dashboard, halaman subtes dan topik, komponen keempat tipe soal,
   MDX + KaTeX, penyimpanan progres, pengaturan.
 - **Fase 2 (selesai):** konten lengkap PU (standar kualitas).
-- **Fase 3:** konten subtes lain, satu per satu: LBE (selesai) → PK (selesai, menunggu review) → PM → LBI → PBM → PPU.
+- **Fase 3:** konten subtes lain, satu per satu: LBE (selesai) → PK (selesai, menunggu review) → PM (selesai, menunggu review) → LBI → PBM → PPU.
 - **Fase 4:** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
 - **Fase 5:** dark mode, aksesibilitas, performa, PWA opsional, panduan deploy Vercel di README.
 
@@ -190,6 +190,14 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - Opsi angka diacak supaya kunci tersebar merata A–E (21/21/21/21/20).
 - Soal geometri belum memakai gambar SVG; bangunnya dideskripsikan lengkap dalam teks.
 - Di MDX, tulis `\lt` dan `\gt` di dalam rumus, bukan `<` dan `>` (bisa terbaca sebagai JSX).
+
+## Catatan Fase 3 (PM)
+
+- 9 topik, 90 soal. Topik UTBK PM seluruhnya berbasis stimulus: 3 stimulus per topik (4 + 3 + 3 soal),
+  campuran mcq, benar-salah, dan isian. Topik fundamental: 1 stimulus (4 soal) + 6 soal mandiri.
+  Stimulus di `content/stimulus/pm-<topik>.json`.
+- Alat cek bersama ada di `scripts/checks/helpers.ts` (`pickers(subtes)`, `range`, `nCr`, `solve2`, dan lain-lain);
+  `pk.ts` dan `pm.ts` memakainya. `nCr`/`nPr` dihitung bertahap supaya tetap bulat untuk n besar.
 
 ## Halaman (target)
 

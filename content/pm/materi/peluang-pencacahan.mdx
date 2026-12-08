@@ -1,0 +1,88 @@
+---
+title: "Peluang dan kaidah pencacahan"
+topic: peluang-pencacahan
+kind: materi
+summary: "Memakai permutasi, kombinasi, dan peluang dalam konteks undian, kode, dan permainan, termasuk frekuensi harapan."
+---
+
+## Konsep inti
+
+**Pilih alat yang tepat:**
+
+| Situasi | Alat |
+|---|---|
+| Kode/nomor, digit boleh berulang | aturan perkalian $n^k$ |
+| Kode, digit tidak berulang | permutasi $P(n, k)$ |
+| Jabatan berbeda | permutasi |
+| Panitia/kelompok tanpa jabatan | kombinasi $C(n, k)$ |
+| Ambil beberapa benda sekaligus | kombinasi |
+
+**Peluang dari pencacahan:** $P = \frac{\text{banyak cara yang diinginkan}}{\text{banyak semua cara}}$.
+
+**Komplemen:** $P(\text{paling sedikit satu}) = 1 - P(\text{tidak ada})$.
+
+**Dua dadu:** buat tabel 6 × 6. Banyak pasangan untuk jumlah 2 sampai 12: 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1.
+
+**Frekuensi harapan** = peluang × banyak percobaan.
+
+**Syarat digit:** isi posisi bersyarat lebih dulu (digit pertama bukan 0, digit terakhir genap).
+
+## Contoh soal
+
+<Contoh judul="Contoh 1">
+Dari 6 siswa putra dan 4 siswa putri akan dipilih 3 siswa untuk lomba cerdas cermat. Peluang terpilih tepat 2 putri adalah ....
+
+A. $\frac{1}{10}$
+
+B. $\frac{3}{10}$
+
+C. $\frac{1}{2}$
+
+D. $\frac{2}{5}$
+
+E. $\frac{1}{6}$
+
+<Pembahasan>
+Banyak cara: $C(4,2) \times C(6,1) = 6 \times 6 = 36$; semua cara $C(10,3) = 120$. Peluang $\frac{36}{120} = \frac{3}{10}$. Jawaban: **B**.
+</Pembahasan>
+</Contoh>
+
+<Contoh judul="Contoh 2">
+Peluang hujan di suatu kota pada hari tertentu 0,3. Dalam 30 hari dengan kondisi serupa, frekuensi harapan hari tidak hujan adalah ....
+
+A. 9
+
+B. 15
+
+C. 21
+
+D. 27
+
+E. 30
+
+<Pembahasan>
+$P(\text{tidak hujan}) = 0{,}7$. $F_h = 0{,}7 \times 30 = 21$ hari. Jawaban: **C**.
+</Pembahasan>
+</Contoh>
+
+## Trik dan jebakan
+
+<Trik>
+- Tanyakan: apakah urutan penting? Ya → permutasi, tidak → kombinasi.
+- Untuk dua dadu, hafalkan pola 1–2–3–4–5–6–5–4–3–2–1.
+- Gunakan komplemen untuk 'paling sedikit'.
+</Trik>
+
+<Jebakan>
+- Memakai pengambilan dengan pengembalian untuk pengambilan sekaligus.
+- Lupa digit pertama tidak boleh 0 pada bilangan.
+- Menghitung peluang lebih dari 1; itu tanda ada yang salah.
+</Jebakan>
+
+## Ringkasan
+
+<KartuRumus judul="Kartu: peluang dan pencacahan">
+- $n^k$; $P(n, k)$; $C(n, k)$.
+- $P = \frac{n(A)}{n(S)}$; $P(A') = 1 - P(A)$.
+- $F_h = P \times n$.
+</KartuRumus>

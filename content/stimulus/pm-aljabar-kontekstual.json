@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pm-paket-data",
+    "subtest": "pm",
+    "title": "Memilih paket data",
+    "body": "Dua operator menawarkan paket internet bulanan:\n\n| Operator | Biaya tetap per bulan | Biaya per GB |\n|---|---|---|\n| X | Rp30.000 | Rp2.000 |\n| Y | Rp50.000 | Rp1.000 |\n\nBiaya bulanan = biaya tetap + (banyak GB × biaya per GB). Pemakaian dihitung dalam GB bulat."
+  },
+  {
+    "id": "pm-kebun-tembok",
+    "subtest": "pm",
+    "title": "Kebun di samping tembok",
+    "body": "Pak Budi mempunyai kawat sepanjang 60 m untuk memagari kebun berbentuk persegi panjang. Salah satu sisi panjang kebun menempel pada tembok rumah, sehingga sisi itu tidak perlu dipagari. Semua kawat dipakai.\n\nMisalkan panjang setiap sisi yang tegak lurus tembok $x$ meter, maka sisi yang sejajar tembok $(60 - 2x)$ meter."
+  },
+  {
+    "id": "pm-ongkir",
+    "subtest": "pm",
+    "title": "Ongkos kirim toko daring",
+    "body": "Sebuah toko daring menetapkan ongkos kirim (ongkir):\n- Rp9.000 untuk berat sampai 1 kg;\n- Rp6.000 untuk setiap kg tambahan.\n\nBerat paket dibulatkan ke atas ke kg terdekat (misalnya 2,3 kg dihitung 3 kg). Belanja minimal Rp150.000 mendapat potongan ongkir Rp10.000, tetapi ongkir tidak pernah kurang dari Rp0."
+  }
+]

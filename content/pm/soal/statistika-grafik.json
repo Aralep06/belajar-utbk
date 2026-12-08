@@ -1,0 +1,297 @@
+[
+  {
+    "id": "pm-statistika-grafik-001",
+    "subtest": "pm",
+    "topic": "statistika-grafik",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-nilai-dua-kelas",
+    "prompt": "Jangkauan nilai kelas XII-2 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "100"
+      },
+      {
+        "key": "B",
+        "text": "45"
+      },
+      {
+        "key": "C",
+        "text": "40"
+      },
+      {
+        "key": "D",
+        "text": "55"
+      },
+      {
+        "key": "E",
+        "text": "30"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Jangkauan $= 100 - 55 = 45$.",
+    "whyWrong": {
+      "A": "Ini nilai terbesar.",
+      "C": "Dihitung $100 - 60$.",
+      "D": "Ini nilai terkecil.",
+      "E": "Ini jangkauan kelas XII-1."
+    }
+  },
+  {
+    "id": "pm-statistika-grafik-002",
+    "subtest": "pm",
+    "topic": "statistika-grafik",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "pm-nilai-dua-kelas",
+    "prompt": "Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Rata-rata nilai kedua kelas sama.",
+        "correct": true
+      },
+      {
+        "text": "Median nilai XII-2 lebih besar daripada median XII-1.",
+        "correct": true
+      },
+      {
+        "text": "Nilai kelas XII-1 lebih menyebar daripada nilai XII-2.",
+        "correct": false
+      },
+      {
+        "text": "Modus nilai XII-1 adalah 80.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Keduanya berjumlah 640, rata-rata 80. Benar.\n2. Median XII-1 $= 80$; XII-2 (55, 60, 70, 85, 85, 90, 95, 100) $= 85$. Benar.\n3. Jangkauan XII-1 30, XII-2 45; XII-2 lebih menyebar. Salah.\n4. 80 muncul dua kali. Benar."
+  },
+  {
+    "id": "pm-statistika-grafik-003",
+    "subtest": "pm",
+    "topic": "statistika-grafik",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pm-nilai-dua-kelas",
+    "prompt": "Seorang siswa XII-1 yang nilainya 65 mengikuti remedial dan nilainya diganti menjadi 81. Rata-rata baru kelas XII-1 adalah ....",
+    "answer": 82,
+    "explanation": "Jumlah bertambah $81 - 65 = 16$, menjadi 656. Rata-rata $= 656 : 8 = 82$."
+  },
+  {
+    "id": "pm-statistika-grafik-004",
+    "subtest": "pm",
+    "topic": "statistika-grafik",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "pm-nilai-dua-kelas",
+    "prompt": "Jika nilai kedua kelas digabung, banyak siswa yang nilainya di atas rata-rata gabungan adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "5"
+      },
+      {
+        "key": "B",
+        "text": "6"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "16"
+      },
+      {
+        "key": "E",
+        "text": "10"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Rata-rata gabungan $= \\frac{640 + 640}{16} = 80$. Di atas 80: XII-1 (85, 90, 95) ada 3; XII-2 (95, 100, 85, 90, 85) ada 5. Total 8.",
+    "whyWrong": {
+      "A": "Hanya siswa XII-2 yang dihitung.",
+      "B": "Nilai 85 di XII-2 hanya dihitung sekali.",
+      "D": "Ini banyak seluruh siswa.",
+      "E": "Nilai sama dengan 80 ikut dihitung."
+    }
+  },
+  {
+    "id": "pm-statistika-grafik-005",
+    "subtest": "pm",
+    "topic": "statistika-grafik",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-es-krim",
+    "prompt": "Kenaikan penjualan terbesar dari satu bulan ke bulan berikutnya terjadi pada ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mei ke Juni"
+      },
+      {
+        "key": "B",
+        "text": "Februari ke Maret"
+      },
+      {
+        "key": "C",
+        "text": "Maret ke April"
+      },
+      {
+        "key": "D",
+        "text": "April ke Mei"
+      },
+      {
+        "key": "E",
+        "text": "Januari ke Februari"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Selisih tiap bulan: +30, +30, +60, +90, −66. Kenaikan terbesar +90, dari April ke Mei.",
+    "whyWrong": {
+      "A": "Justru turun 66.",
+      "B": "Naik 30.",
+      "C": "Naik 60.",
+      "E": "Naik 30."
+    }
+  },
+  {
+    "id": "pm-statistika-grafik-006",
+    "subtest": "pm",
+    "topic": "statistika-grafik",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pm-es-krim",
+    "prompt": "Persentase penurunan penjualan dari Mei ke Juni adalah .... %.",
+    "answer": 20,
+    "explanation": "$\\frac{330 - 264}{330} \\times 100\\% = \\frac{66}{330} \\times 100\\% = 20\\%$."
+  },
+  {
+    "id": "pm-statistika-grafik-007",
+    "subtest": "pm",
+    "topic": "statistika-grafik",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pm-es-krim",
+    "prompt": "Rata-rata penjualan per bulan selama enam bulan itu adalah .... cup.",
+    "options": [
+      {
+        "key": "A",
+        "text": "210"
+      },
+      {
+        "key": "B",
+        "text": "225"
+      },
+      {
+        "key": "C",
+        "text": "256,8"
+      },
+      {
+        "key": "D",
+        "text": "240"
+      },
+      {
+        "key": "E",
+        "text": "214"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Jumlah $= 120 + 150 + 180 + 240 + 330 + 264 = 1.284$. Rata-rata $= 1.284 : 6 = 214$.",
+    "whyWrong": {
+      "A": "Ini median data.",
+      "B": "Dihitung $(120 + 330) : 2$.",
+      "C": "Dibagi 5, bukan 6.",
+      "D": "Ini penjualan April."
+    }
+  },
+  {
+    "id": "pm-statistika-grafik-008",
+    "subtest": "pm",
+    "topic": "statistika-grafik",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-survei-transportasi",
+    "prompt": "Persentase siswa yang naik angkot adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "23%"
+      },
+      {
+        "key": "B",
+        "text": "15%"
+      },
+      {
+        "key": "C",
+        "text": "12%"
+      },
+      {
+        "key": "D",
+        "text": "35%"
+      },
+      {
+        "key": "E",
+        "text": "46%"
+      }
+    ],
+    "answer": "A",
+    "explanation": "$\\frac{46}{200} \\times 100\\% = 23\\%$.",
+    "whyWrong": {
+      "B": "Ini persentase jalan kaki atau mobil.",
+      "C": "Ini persentase pengguna sepeda.",
+      "D": "Ini persentase diantar motor.",
+      "E": "Banyak siswa ditulis sebagai persen."
+    }
+  },
+  {
+    "id": "pm-statistika-grafik-009",
+    "subtest": "pm",
+    "topic": "statistika-grafik",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pm-survei-transportasi",
+    "prompt": "Jika data itu disajikan dalam diagram lingkaran, besar sudut juring untuk siswa yang diantar motor adalah ....°.",
+    "options": [
+      {
+        "key": "A",
+        "text": "252"
+      },
+      {
+        "key": "B",
+        "text": "126"
+      },
+      {
+        "key": "C",
+        "text": "82,8"
+      },
+      {
+        "key": "D",
+        "text": "35"
+      },
+      {
+        "key": "E",
+        "text": "70"
+      }
+    ],
+    "answer": "B",
+    "explanation": "$\\frac{70}{200} \\times 360° = 126°$.",
+    "whyWrong": {
+      "A": "Dikali 720, bukan 360.",
+      "C": "Ini sudut juring angkot.",
+      "D": "Ini persentasenya.",
+      "E": "Banyak siswa ditulis sebagai derajat."
+    }
+  },
+  {
+    "id": "pm-statistika-grafik-010",
+    "subtest": "pm",
+    "topic": "statistika-grafik",
+    "difficulty": 3,
+    "type": "short",
+    "stimulusId": "pm-survei-transportasi",
+    "prompt": "Sekolah menargetkan paling sedikit 30% siswa berangkat dengan jalan kaki atau sepeda. Jika hanya siswa yang diantar motor yang beralih ke sepeda, paling sedikit berapa siswa harus beralih?",
+    "answer": 6,
+    "explanation": "1. Target: $30\\% \\times 200 = 60$ siswa.\n2. Sekarang: $30 + 24 = 54$ siswa.\n3. Kekurangan: $60 - 54 = 6$ siswa."
+  }
+]

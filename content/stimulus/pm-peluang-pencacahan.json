@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pm-perwakilan-kelas",
+    "subtest": "pm",
+    "title": "Memilih perwakilan kelas",
+    "body": "Sebuah kelas terdiri atas 30 siswa: 12 laki-laki dan 18 perempuan. Wali kelas akan memilih perwakilan secara acak; setiap siswa mempunyai kesempatan yang sama."
+  },
+  {
+    "id": "pm-kode-loker",
+    "subtest": "pm",
+    "title": "Kode loker",
+    "body": "Setiap loker di perpustakaan dikunci dengan kode 4 digit. Setiap digit dapat berupa angka 0 sampai 9."
+  },
+  {
+    "id": "pm-permainan-dadu",
+    "subtest": "pm",
+    "title": "Permainan dua dadu",
+    "body": "Dalam sebuah permainan, pemain melempar dua dadu seimbang sekaligus dan menjumlahkan mata dadunya:\n- **menang** jika jumlahnya 10 atau lebih;\n- **seri** jika jumlahnya tepat 7;\n- **kalah** untuk jumlah lainnya."
+  }
+]

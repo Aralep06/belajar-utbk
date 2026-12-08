@@ -1,0 +1,82 @@
+---
+title: "Aljabar kontekstual"
+topic: aljabar-kontekstual
+kind: materi
+summary: "Membandingkan dua tarif linear, mencari titik impas, memaksimalkan luas, dan memodelkan tarif bertingkat."
+---
+
+## Konsep inti
+
+**Dua tarif linear** $y_1 = a_1 + b_1x$ dan $y_2 = a_2 + b_2x$:
+- Titik impas: $a_1 + b_1x = a_2 + b_2x$.
+- Sebelum titik impas, tarif dengan biaya tetap lebih kecil lebih murah; sesudahnya, tarif dengan biaya per satuan lebih kecil lebih murah.
+
+**Anggaran:** kuota maksimum $= \frac{\text{anggaran} - a}{b}$, dibulatkan ke bawah.
+
+**Masalah luas maksimum** (pagar dengan satu sisi tembok, panjang kawat $K$): $L(x) = x(K - 2x)$, maksimum di $x = \frac{K}{4}$, dengan luas $\frac{K^2}{8}$.
+
+**Fungsi kuadrat** $L(x) = ax^2 + bx + c$ dengan $a \lt 0$ mencapai maksimum di $x = -\frac{b}{2a}$.
+
+**Tarif bertingkat dengan pembulatan:** tentukan dulu besaran setelah dibulatkan (misalnya berat 2,3 kg dihitung 3 kg), baru masukkan ke rumus.
+
+**Bekerja mundur:** jika total diketahui, kurangi bagian yang pasti, lalu cari variabel dari sisa.
+
+## Contoh soal
+
+<Contoh judul="Contoh 1">
+Taksi A bertarif Rp10.000 + Rp4.000/km, taksi B Rp4.000 + Rp5.000/km. Untuk jarak berapa km kedua taksi sama mahal?
+
+A. 2
+
+B. 4
+
+C. 6
+
+D. 8
+
+E. 10
+
+<Pembahasan>
+$10.000 + 4.000x = 4.000 + 5.000x \Rightarrow x = 6$ km. Jawaban: **C**. Lebih dari 6 km, taksi A lebih murah.
+</Pembahasan>
+</Contoh>
+
+<Contoh judul="Contoh 2">
+Kawat 80 m dipakai memagari kebun persegi panjang yang satu sisinya tembok. Luas maksimum kebun adalah .... m².
+
+A. 400
+
+B. 600
+
+C. 800
+
+D. 1.200
+
+E. 1.600
+
+<Pembahasan>
+$L(x) = x(80 - 2x)$, maksimum di $x = 20$: $L = 20 \times 40 = 800$ m². Jawaban: **C**.
+</Pembahasan>
+</Contoh>
+
+## Trik dan jebakan
+
+<Trik>
+- Gambar sketsa dua garis tarif untuk melihat kapan masing-masing lebih murah.
+- Titik puncak parabola: $x = -\frac{b}{2a}$.
+- Cek kedua akar persamaan kuadrat dengan syarat cerita.
+</Trik>
+
+<Jebakan>
+- Lupa bahwa sisi tembok tidak dipagari.
+- Membulatkan kuota ke atas sehingga melewati anggaran.
+- Berat tidak dibulatkan sebelum dimasukkan ke rumus tarif.
+</Jebakan>
+
+## Ringkasan
+
+<KartuRumus judul="Kartu: aljabar kontekstual">
+- Impas: samakan kedua model.
+- Pagar + tembok: $x = \frac{K}{4}$, $L_{maks} = \frac{K^2}{8}$.
+- Puncak parabola $x = -\frac{b}{2a}$.
+</KartuRumus>

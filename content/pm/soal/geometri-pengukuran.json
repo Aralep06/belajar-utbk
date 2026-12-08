@@ -1,0 +1,297 @@
+[
+  {
+    "id": "pm-geometri-pengukuran-001",
+    "subtest": "pm",
+    "topic": "geometri-pengukuran",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-lapangan",
+    "prompt": "Keliling lapangan adalah .... m.",
+    "options": [
+      {
+        "key": "A",
+        "text": "130"
+      },
+      {
+        "key": "B",
+        "text": "1.000"
+      },
+      {
+        "key": "C",
+        "text": "100"
+      },
+      {
+        "key": "D",
+        "text": "65"
+      },
+      {
+        "key": "E",
+        "text": "160"
+      }
+    ],
+    "answer": "A",
+    "explanation": "$K = 2(40 + 25) = 130$ m.",
+    "whyWrong": {
+      "B": "Ini luasnya.",
+      "C": "Dihitung $4 \\times 25$.",
+      "D": "Hanya $40 + 25$.",
+      "E": "Dihitung $4 \\times 40$."
+    }
+  },
+  {
+    "id": "pm-geometri-pengukuran-002",
+    "subtest": "pm",
+    "topic": "geometri-pengukuran",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pm-lapangan",
+    "prompt": "Luas area rumput sintetis adalah .... m².",
+    "answer": 154,
+    "explanation": "$L = \\pi r^2 = \\frac{22}{7} \\times 49 = 154$ m²."
+  },
+  {
+    "id": "pm-geometri-pengukuran-003",
+    "subtest": "pm",
+    "topic": "geometri-pengukuran",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pm-lapangan",
+    "prompt": "Banyak kaleng cat paling sedikit yang harus dibeli adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "8"
+      },
+      {
+        "key": "B",
+        "text": "43"
+      },
+      {
+        "key": "C",
+        "text": "50"
+      },
+      {
+        "key": "D",
+        "text": "42"
+      },
+      {
+        "key": "E",
+        "text": "85"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Luas dicat: $1.000 - 154 = 846$ m².\n2. Kaleng: $846 : 20 = 42{,}3$, dibulatkan ke atas menjadi **43** kaleng.",
+    "whyWrong": {
+      "A": "Dihitung $154 : 20$.",
+      "C": "Luas lingkaran tidak dikurangkan.",
+      "D": "$42{,}3$ dibulatkan ke bawah; cat tidak akan cukup.",
+      "E": "Dipakai 1 kaleng untuk 10 m²."
+    }
+  },
+  {
+    "id": "pm-geometri-pengukuran-004",
+    "subtest": "pm",
+    "topic": "geometri-pengukuran",
+    "difficulty": 3,
+    "type": "true-false",
+    "stimulusId": "pm-lapangan",
+    "prompt": "Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Berlari 3 putaran tepat di tepi lapangan menempuh jarak 390 m.",
+        "correct": true
+      },
+      {
+        "text": "Panjang diagonal lapangan lebih dari 50 m.",
+        "correct": false
+      },
+      {
+        "text": "Luas area rumput kurang dari $\\frac{1}{6}$ luas lapangan.",
+        "correct": true
+      },
+      {
+        "text": "Keliling area rumput 44 m.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. $3 \\times 130 = 390$. Benar.\n2. $\\sqrt{40^2 + 25^2} = \\sqrt{2.225} \\approx 47{,}2$ m. Salah.\n3. $\\frac{1}{6} \\times 1.000 \\approx 166{,}7 \\gt 154$. Benar.\n4. $2 \\times \\frac{22}{7} \\times 7 = 44$. Benar."
+  },
+  {
+    "id": "pm-geometri-pengukuran-005",
+    "subtest": "pm",
+    "topic": "geometri-pengukuran",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-tandon",
+    "prompt": "Volume tandon jika penuh adalah .... liter.",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.540"
+      },
+      {
+        "key": "B",
+        "text": "23.100"
+      },
+      {
+        "key": "C",
+        "text": "2.310"
+      },
+      {
+        "key": "D",
+        "text": "9.240"
+      },
+      {
+        "key": "E",
+        "text": "231"
+      }
+    ],
+    "answer": "C",
+    "explanation": "$V = \\frac{22}{7} \\times 0{,}7^2 \\times 1{,}5 = 2{,}31$ m³ $= 2.310$ liter.",
+    "whyWrong": {
+      "A": "Ini luas alas (1,54 m²) yang dikira volume.",
+      "B": "Satuan m³ dikali 10.000.",
+      "D": "Diameter dipakai sebagai jari-jari.",
+      "E": "Satuan m³ dikali 100."
+    }
+  },
+  {
+    "id": "pm-geometri-pengukuran-006",
+    "subtest": "pm",
+    "topic": "geometri-pengukuran",
+    "difficulty": 2,
+    "type": "short",
+    "stimulusId": "pm-tandon",
+    "prompt": "Tandon yang penuh cukup untuk kebutuhan keluarga Ardi selama .... hari.",
+    "answer": 10,
+    "explanation": "$2.310 : 231 = 10$ hari."
+  },
+  {
+    "id": "pm-geometri-pengukuran-007",
+    "subtest": "pm",
+    "topic": "geometri-pengukuran",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pm-tandon",
+    "prompt": "Tandon diisi penuh, lalu dipakai selama 4 hari tanpa diisi ulang. Tinggi air yang tersisa adalah .... cm.",
+    "options": [
+      {
+        "key": "A",
+        "text": "126"
+      },
+      {
+        "key": "B",
+        "text": "60"
+      },
+      {
+        "key": "C",
+        "text": "100"
+      },
+      {
+        "key": "D",
+        "text": "90"
+      },
+      {
+        "key": "E",
+        "text": "150"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Terpakai $4 \\times 231 = 924$ L $= 0{,}924$ m³.\n2. Luas alas $= \\frac{22}{7} \\times 0{,}49 = 1{,}54$ m². Turunnya air $0{,}924 : 1{,}54 = 0{,}6$ m.\n3. Sisa tinggi: $1{,}5 - 0{,}6 = 0{,}9$ m $= 90$ cm.",
+    "whyWrong": {
+      "A": "Dihitung $1{,}5 \\times (1 - 0{,}16)$.",
+      "B": "Ini tinggi air yang terpakai.",
+      "C": "Dipakai 2 hari pemakaian.",
+      "E": "Ini tinggi tandon; pemakaian belum dikurangkan."
+    }
+  },
+  {
+    "id": "pm-geometri-pengukuran-008",
+    "subtest": "pm",
+    "topic": "geometri-pengukuran",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pm-kebun-segitiga",
+    "prompt": "Panjang sisi miring kebun adalah .... m.",
+    "options": [
+      {
+        "key": "A",
+        "text": "400"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "14"
+      },
+      {
+        "key": "D",
+        "text": "28"
+      },
+      {
+        "key": "E",
+        "text": "20"
+      }
+    ],
+    "answer": "E",
+    "explanation": "$\\sqrt{12^2 + 16^2} = \\sqrt{400} = 20$ m.",
+    "whyWrong": {
+      "A": "Lupa menarik akar.",
+      "B": "Dihitung $16 - 12$.",
+      "C": "Rata-rata kedua sisi.",
+      "D": "Kedua sisi dijumlah."
+    }
+  },
+  {
+    "id": "pm-geometri-pengukuran-009",
+    "subtest": "pm",
+    "topic": "geometri-pengukuran",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pm-kebun-segitiga",
+    "prompt": "Biaya pemagaran seluruh keliling kebun adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp1.200.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp700.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp2.400.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp800.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp4.800.000"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Keliling $= 12 + 16 + 20 = 48$ m. Biaya $= 48 \\times 25.000 = 1.200.000$.",
+    "whyWrong": {
+      "B": "Sisi miring tidak dipagari.",
+      "C": "Dikali $2 \\times 48$.",
+      "D": "Sisi miring dihitung 4 m.",
+      "E": "Dipakai luas kebun (96 m²) dikali Rp50.000."
+    }
+  },
+  {
+    "id": "pm-geometri-pengukuran-010",
+    "subtest": "pm",
+    "topic": "geometri-pengukuran",
+    "difficulty": 3,
+    "type": "short",
+    "stimulusId": "pm-kebun-segitiga",
+    "prompt": "Di dalam kebun akan dibuat kolam berbentuk lingkaran sebesar mungkin yang masih seluruhnya berada di dalam kebun. Jari-jari kolam itu adalah .... m.",
+    "answer": 4,
+    "explanation": "Lingkaran terbesar adalah lingkaran dalam segitiga: $r = \\frac{L}{s}$ dengan $L = \\frac{1}{2} \\times 12 \\times 16 = 96$ dan $s = \\frac{48}{2} = 24$. Jadi $r = 4$ m. (Untuk segitiga siku-siku juga berlaku $r = \\frac{a + b - c}{2} = \\frac{12 + 16 - 20}{2}$.)"
+  }
+]
