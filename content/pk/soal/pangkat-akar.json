@@ -1,0 +1,300 @@
+[
+  {
+    "id": "pk-pangkat-akar-001",
+    "subtest": "pk",
+    "topic": "pangkat-akar",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Hasil dari $2^3 \\times 2^4 : 2^5$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "128"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "4.096"
+      },
+      {
+        "key": "E",
+        "text": "8"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Perkalian bilangan berpangkat dengan basis sama: eksponen dijumlah; pembagian: eksponen dikurangi.\n2. $2^{3+4-5} = 2^2 = 4$.",
+    "whyWrong": {
+      "A": "Eksponen perkalian dikalikan ($3 \\times 4 = 12$), lalu dikurangi 5.",
+      "C": "Yang ditulis eksponennya (2), bukan nilai $2^2$.",
+      "D": "Pembagian diperlakukan sebagai perkalian: $3 + 4 + 5 = 12$.",
+      "E": "Eksponen $3 + 4 - 5$ salah dihitung menjadi 3."
+    }
+  },
+  {
+    "id": "pk-pangkat-akar-002",
+    "subtest": "pk",
+    "topic": "pangkat-akar",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Hasil dari $\\sqrt{48} + \\sqrt{27} - \\sqrt{12}$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$9\\sqrt{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt{63}$"
+      },
+      {
+        "key": "C",
+        "text": "$5\\sqrt{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$7\\sqrt{3}$"
+      },
+      {
+        "key": "E",
+        "text": "$3\\sqrt{3}$"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. $\\sqrt{48} = \\sqrt{16 \\cdot 3} = 4\\sqrt{3}$; $\\sqrt{27} = 3\\sqrt{3}$; $\\sqrt{12} = 2\\sqrt{3}$.\n2. $4\\sqrt{3} + 3\\sqrt{3} - 2\\sqrt{3} = 5\\sqrt{3}$.",
+    "whyWrong": {
+      "A": "$\\sqrt{12}$ ditambahkan, bukan dikurangkan.",
+      "B": "Bilangan di bawah akar dijumlah langsung: $\\sqrt{48 + 27 - 12}$.",
+      "D": "Suku $\\sqrt{12}$ terlewat.",
+      "E": "$\\sqrt{48}$ disederhanakan keliru menjadi $2\\sqrt{3}$."
+    }
+  },
+  {
+    "id": "pk-pangkat-akar-003",
+    "subtest": "pk",
+    "topic": "pangkat-akar",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Hasil dari $(-3)^2 + 3^{-1} \\times 6$ adalah ....",
+    "answer": 11,
+    "explanation": "1. $(-3)^2 = 9$.\n2. $3^{-1} = \\frac{1}{3}$, jadi $\\frac{1}{3} \\times 6 = 2$.\n3. $9 + 2 = 11$."
+  },
+  {
+    "id": "pk-pangkat-akar-004",
+    "subtest": "pk",
+    "topic": "pangkat-akar",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bentuk sederhana dari $\\dfrac{(a^3 b^{-2})^2}{a^2 b^{-5}}$ untuk $a, b \\ne 0$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$a^8 b^{-9}$"
+      },
+      {
+        "key": "B",
+        "text": "$a^4 b^{-9}$"
+      },
+      {
+        "key": "C",
+        "text": "$a^3 b^5$"
+      },
+      {
+        "key": "D",
+        "text": "$a^4 b$"
+      },
+      {
+        "key": "E",
+        "text": "$a^4 b^3$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. $(a^3 b^{-2})^2 = a^6 b^{-4}$ (eksponen dikali 2).\n2. Bagi: $a^{6-2} b^{-4-(-5)} = a^4 b^1$.",
+    "whyWrong": {
+      "A": "Pembagian diperlakukan sebagai perkalian.",
+      "B": "Eksponen $b$ dijumlah: $-4 + (-5)$, padahal pembagian mengurangkan.",
+      "C": "Pangkat 2 di luar kurung ditambahkan ke eksponen, bukan dikalikan.",
+      "E": "$(b^{-2})^2$ dihitung $b^{-2}$, lupa dikali 2."
+    }
+  },
+  {
+    "id": "pk-pangkat-akar-005",
+    "subtest": "pk",
+    "topic": "pangkat-akar",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Nilai dari $27^{\\frac{2}{3}} + 16^{\\frac{3}{4}} - 8^{\\frac{1}{3}}$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "17"
+      },
+      {
+        "key": "B",
+        "text": "19"
+      },
+      {
+        "key": "C",
+        "text": "11"
+      },
+      {
+        "key": "D",
+        "text": "24"
+      },
+      {
+        "key": "E",
+        "text": "15"
+      }
+    ],
+    "answer": "E",
+    "explanation": "1. $27^{\\frac{2}{3}} = (\\sqrt[3]{27})^2 = 3^2 = 9$.\n2. $16^{\\frac{3}{4}} = (\\sqrt[4]{16})^3 = 2^3 = 8$.\n3. $8^{\\frac{1}{3}} = 2$.\n4. $9 + 8 - 2 = 15$.",
+    "whyWrong": {
+      "A": "Suku $8^{\\frac{1}{3}}$ terlewat.",
+      "B": "$8^{\\frac{1}{3}}$ ditambahkan, bukan dikurangkan.",
+      "C": "$16^{\\frac{3}{4}}$ dihitung 4, padahal $(\\sqrt[4]{16})^3 = 8$.",
+      "D": "$27^{\\frac{2}{3}}$ dihitung $27 \\times \\frac{2}{3} = 18$."
+    }
+  },
+  {
+    "id": "pk-pangkat-akar-006",
+    "subtest": "pk",
+    "topic": "pangkat-akar",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Jika $3^{x+1} = 81$, nilai $2^x$ adalah ....",
+    "answer": 8,
+    "explanation": "1. $81 = 3^4$, jadi $x + 1 = 4$ dan $x = 3$.\n2. $2^3 = 8$."
+  },
+  {
+    "id": "pk-pangkat-akar-007",
+    "subtest": "pk",
+    "topic": "pangkat-akar",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bentuk rasional dari $\\dfrac{6}{3 - \\sqrt{3}}$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$3 + \\sqrt{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{3}{2} + \\frac{1}{2}\\sqrt{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$6 + 2\\sqrt{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$3 - \\sqrt{3}$"
+      },
+      {
+        "key": "E",
+        "text": "$18 + 6\\sqrt{3}$"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Kalikan dengan sekawan $\\frac{3 + \\sqrt{3}}{3 + \\sqrt{3}}$.\n2. Penyebut: $3^2 - (\\sqrt{3})^2 = 9 - 3 = 6$.\n3. $\\frac{6(3 + \\sqrt{3})}{6} = 3 + \\sqrt{3}$.",
+    "whyWrong": {
+      "B": "Penyebut dihitung $9 + 3 = 12$.",
+      "C": "Penyebut dihitung $9 - 6 = 3$.",
+      "D": "Dikalikan dengan $3 - \\sqrt{3}$, bukan bentuk sekawannya.",
+      "E": "Lupa membagi dengan penyebut 6."
+    }
+  },
+  {
+    "id": "pk-pangkat-akar-008",
+    "subtest": "pk",
+    "topic": "pangkat-akar",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Manakah yang bernilai 16? Pilih semua yang benar.",
+    "options": [
+      {
+        "key": "A",
+        "text": "$2^4$"
+      },
+      {
+        "key": "B",
+        "text": "$64^{\\frac{2}{3}}$"
+      },
+      {
+        "key": "C",
+        "text": "$(-2)^4$"
+      },
+      {
+        "key": "D",
+        "text": "$-4^2$"
+      },
+      {
+        "key": "E",
+        "text": "$32^{\\frac{1}{2}}$"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "- $2^4 = 16$.\n- $64^{\\frac{2}{3}} = (\\sqrt[3]{64})^2 = 4^2 = 16$.\n- $(-2)^4 = 16$ karena pangkat genap.",
+    "whyWrong": {
+      "D": "$-4^2 = -(4^2) = -16$; tanda minus tidak ikut dipangkatkan.",
+      "E": "$32^{\\frac{1}{2}} = \\sqrt{32} = 4\\sqrt{2} \\approx 5{,}66$."
+    }
+  },
+  {
+    "id": "pk-pangkat-akar-009",
+    "subtest": "pk",
+    "topic": "pangkat-akar",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Jika $2^a = 3$ dan $3^b = 4$, nilai $2^{ab}$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "81"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "12"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      },
+      {
+        "key": "E",
+        "text": "3"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. $2^{ab} = (2^a)^b$.\n2. Ganti $2^a = 3$: $(2^a)^b = 3^b$.\n3. $3^b = 4$, jadi $2^{ab} = 4$.",
+    "whyWrong": {
+      "A": "Dihitung $3^4$.",
+      "C": "Nilai $2^a$ dan $3^b$ dikalikan.",
+      "D": "Nilai $2^a$ dan $3^b$ dijumlah.",
+      "E": "Hanya memakai $2^a = 3$."
+    }
+  },
+  {
+    "id": "pk-pangkat-akar-010",
+    "subtest": "pk",
+    "topic": "pangkat-akar",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Nilai $x$ yang memenuhi $4^x = 8^{x-1}$ adalah ....",
+    "answer": 3,
+    "explanation": "1. Samakan basis: $4^x = 2^{2x}$ dan $8^{x-1} = 2^{3x-3}$.\n2. $2x = 3x - 3$, jadi $x = 3$."
+  }
+]

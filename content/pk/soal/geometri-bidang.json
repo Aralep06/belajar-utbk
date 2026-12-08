@@ -1,0 +1,287 @@
+[
+  {
+    "id": "pk-geometri-bidang-001",
+    "subtest": "pk",
+    "topic": "geometri-bidang",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Sebuah trapesium mempunyai sisi sejajar 8 cm dan 14 cm serta tinggi 6 cm. Luasnya adalah .... cm².",
+    "options": [
+      {
+        "key": "A",
+        "text": "33"
+      },
+      {
+        "key": "B",
+        "text": "84"
+      },
+      {
+        "key": "C",
+        "text": "48"
+      },
+      {
+        "key": "D",
+        "text": "132"
+      },
+      {
+        "key": "E",
+        "text": "66"
+      }
+    ],
+    "answer": "E",
+    "explanation": "$L = \\frac{(a + b)}{2} \\times t = \\frac{8 + 14}{2} \\times 6 = 11 \\times 6 = 66$ cm².",
+    "whyWrong": {
+      "A": "Dipakai $\\frac{8 + 14}{4} \\times 6$.",
+      "B": "Dipakai sisi panjang saja: $14 \\times 6$.",
+      "C": "Dipakai sisi pendek saja: $8 \\times 6$.",
+      "D": "Lupa membagi 2."
+    }
+  },
+  {
+    "id": "pk-geometri-bidang-002",
+    "subtest": "pk",
+    "topic": "geometri-bidang",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Keliling lingkaran yang berjari-jari 14 cm adalah .... cm. (Gunakan $\\pi = \\frac{22}{7}$.)",
+    "answer": 88,
+    "explanation": "$K = 2\\pi r = 2 \\times \\frac{22}{7} \\times 14 = 88$ cm."
+  },
+  {
+    "id": "pk-geometri-bidang-003",
+    "subtest": "pk",
+    "topic": "geometri-bidang",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Sebuah segitiga siku-siku mempunyai sisi tegak 9 cm dan 12 cm. Panjang sisi miringnya adalah .... cm.",
+    "options": [
+      {
+        "key": "A",
+        "text": "15"
+      },
+      {
+        "key": "B",
+        "text": "13"
+      },
+      {
+        "key": "C",
+        "text": "21"
+      },
+      {
+        "key": "D",
+        "text": "17"
+      },
+      {
+        "key": "E",
+        "text": "225"
+      }
+    ],
+    "answer": "A",
+    "explanation": "$c = \\sqrt{9^2 + 12^2} = \\sqrt{81 + 144} = \\sqrt{225} = 15$ cm.",
+    "whyWrong": {
+      "B": "Ditebak dari tripel 5–12–13.",
+      "C": "Kedua sisi dijumlah.",
+      "D": "Ditebak dari tripel 8–15–17.",
+      "E": "Lupa menarik akar."
+    }
+  },
+  {
+    "id": "pk-geometri-bidang-004",
+    "subtest": "pk",
+    "topic": "geometri-bidang",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Besar setiap sudut dalam segi enam beraturan adalah ....°.",
+    "options": [
+      {
+        "key": "A",
+        "text": "720"
+      },
+      {
+        "key": "B",
+        "text": "120"
+      },
+      {
+        "key": "C",
+        "text": "60"
+      },
+      {
+        "key": "D",
+        "text": "108"
+      },
+      {
+        "key": "E",
+        "text": "135"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Jumlah sudut dalam segi-$n$: $(n - 2) \\times 180° = 4 \\times 180° = 720°$.\n2. Setiap sudut: $720° : 6 = 120°$.",
+    "whyWrong": {
+      "A": "Ini jumlah semua sudut dalamnya.",
+      "C": "Ini sudut luarnya.",
+      "D": "Ini sudut dalam segi lima beraturan.",
+      "E": "Ini sudut dalam segi delapan beraturan."
+    }
+  },
+  {
+    "id": "pk-geometri-bidang-005",
+    "subtest": "pk",
+    "topic": "geometri-bidang",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Sebuah lingkaran berada di dalam persegi bersisi 14 cm dan menyinggung keempat sisinya. Luas daerah persegi di luar lingkaran adalah .... cm². (Gunakan $\\pi = \\frac{22}{7}$.)",
+    "answer": 42,
+    "explanation": "1. Jari-jari lingkaran setengah sisi persegi: $r = 7$ cm.\n2. Luas persegi $196$, luas lingkaran $\\frac{22}{7} \\times 49 = 154$.\n3. Selisih: $196 - 154 = 42$ cm²."
+  },
+  {
+    "id": "pk-geometri-bidang-006",
+    "subtest": "pk",
+    "topic": "geometri-bidang",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Segitiga $ABC$ bersisi 6 cm, 8 cm, dan 10 cm sebangun dengan segitiga $PQR$. Sisi terpendek segitiga $PQR$ adalah 9 cm. Keliling segitiga $PQR$ adalah .... cm.",
+    "options": [
+      {
+        "key": "A",
+        "text": "30"
+      },
+      {
+        "key": "B",
+        "text": "48"
+      },
+      {
+        "key": "C",
+        "text": "36"
+      },
+      {
+        "key": "D",
+        "text": "24"
+      },
+      {
+        "key": "E",
+        "text": "27"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Faktor skala: $\\frac{9}{6} = \\frac{3}{2}$.\n2. Keliling $PQR = \\frac{3}{2} \\times (6 + 8 + 10) = \\frac{3}{2} \\times 24 = 36$ cm.",
+    "whyWrong": {
+      "A": "Dipakai faktor skala $\\frac{5}{4}$.",
+      "B": "Dipakai faktor skala 2.",
+      "D": "Ini keliling segitiga $ABC$.",
+      "E": "Setiap sisi ditambah 3, bukan dikali $\\frac{3}{2}$."
+    }
+  },
+  {
+    "id": "pk-geometri-bidang-007",
+    "subtest": "pk",
+    "topic": "geometri-bidang",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Panjang busur lingkaran berjari-jari 21 cm dengan sudut pusat 60° adalah .... cm. (Gunakan $\\pi = \\frac{22}{7}$.)",
+    "options": [
+      {
+        "key": "A",
+        "text": "11"
+      },
+      {
+        "key": "B",
+        "text": "132"
+      },
+      {
+        "key": "C",
+        "text": "231"
+      },
+      {
+        "key": "D",
+        "text": "22"
+      },
+      {
+        "key": "E",
+        "text": "44"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Panjang busur $= \\frac{60°}{360°} \\times 2\\pi r = \\frac{1}{6} \\times 2 \\times \\frac{22}{7} \\times 21 = \\frac{132}{6} = 22$ cm.",
+    "whyWrong": {
+      "A": "Dipakai sudut 30°.",
+      "B": "Ini keliling lingkaran penuh.",
+      "C": "Ini luas juringnya.",
+      "E": "Dipakai sudut 120°."
+    }
+  },
+  {
+    "id": "pk-geometri-bidang-008",
+    "subtest": "pk",
+    "topic": "geometri-bidang",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Sebuah persegi panjang berukuran $12 \\text{ cm} \\times 5 \\text{ cm}$. Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Panjang diagonalnya 13 cm.",
+        "correct": true
+      },
+      {
+        "text": "Luasnya 60 cm².",
+        "correct": true
+      },
+      {
+        "text": "Kelilingnya 30 cm.",
+        "correct": false
+      },
+      {
+        "text": "Jika panjang dan lebarnya dikali 2, luasnya menjadi 2 kali semula.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. $\\sqrt{144 + 25} = 13$. Benar.\n2. $12 \\times 5 = 60$. Benar.\n3. $2(12 + 5) = 34$ cm. Salah.\n4. Luas baru $24 \\times 10 = 240$, yaitu 4 kali semula. Salah."
+  },
+  {
+    "id": "pk-geometri-bidang-009",
+    "subtest": "pk",
+    "topic": "geometri-bidang",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Sebuah segitiga mempunyai sisi 13 cm, 14 cm, dan 15 cm. Luasnya adalah .... cm².",
+    "options": [
+      {
+        "key": "A",
+        "text": "42"
+      },
+      {
+        "key": "B",
+        "text": "168"
+      },
+      {
+        "key": "C",
+        "text": "105"
+      },
+      {
+        "key": "D",
+        "text": "91"
+      },
+      {
+        "key": "E",
+        "text": "84"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Cara 1 (Heron): $s = 21$, $L = \\sqrt{21 \\cdot 8 \\cdot 7 \\cdot 6} = \\sqrt{7056} = 84$.\n\nCara 2: tinggi ke sisi 14 adalah 12 (karena $5^2 + 12^2 = 13^2$ dan $9^2 + 12^2 = 15^2$, dengan $5 + 9 = 14$), jadi $L = \\frac{1}{2} \\times 14 \\times 12 = 84$ cm².",
+    "whyWrong": {
+      "A": "Rumus Heron dihitung benar, lalu dibagi 2 lagi.",
+      "B": "Lupa membagi 2 pada $\\frac{1}{2} \\times 14 \\times 12$.",
+      "C": "Dipakai $\\frac{1}{2} \\times 14 \\times 15$, seolah siku-siku.",
+      "D": "Dipakai $\\frac{1}{2} \\times 13 \\times 14$, seolah siku-siku."
+    }
+  },
+  {
+    "id": "pk-geometri-bidang-010",
+    "subtest": "pk",
+    "topic": "geometri-bidang",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Sebuah taman berbentuk persegi panjang berukuran $20 \\text{ m} \\times 12 \\text{ m}$. Di sekeliling luar taman dibuat jalan selebar 2 m. Luas jalan itu adalah .... m².",
+    "answer": 144,
+    "explanation": "1. Ukuran taman beserta jalan: $(20 + 4) \\times (12 + 4) = 24 \\times 16 = 384$ m².\n2. Luas jalan: $384 - 20 \\times 12 = 384 - 240 = 144$ m²."
+  }
+]

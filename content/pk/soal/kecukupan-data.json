@@ -1,0 +1,382 @@
+[
+  {
+    "id": "pk-kecukupan-data-001",
+    "subtest": "pk",
+    "topic": "kecukupan-data",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Berapakah nilai $x$?\n\n(1) $2x + 3 = 11$\n\n(2) $x^2 = 16$",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+      },
+      {
+        "key": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup."
+      },
+      {
+        "key": "D",
+        "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+      }
+    ],
+    "answer": "A",
+    "explanation": "(1) $2x = 8$, $x = 4$. Cukup.\n\n(2) $x = 4$ atau $x = -4$. Tidak cukup.\n\nJawaban: (1) saja cukup.",
+    "whyWrong": {
+      "B": "Pernyataan (2) memberi dua nilai $x$.",
+      "C": "Pernyataan (1) saja sudah cukup.",
+      "D": "Pernyataan (2) tidak memberi nilai tunggal.",
+      "E": "Pernyataan (1) sudah memberi $x = 4$."
+    }
+  },
+  {
+    "id": "pk-kecukupan-data-002",
+    "subtest": "pk",
+    "topic": "kecukupan-data",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Berapakah harga satu pensil?\n\n(1) Harga 3 pensil dan 2 buku adalah Rp19.000.\n\n(2) Harga satu buku Rp5.000.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+      },
+      {
+        "key": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup."
+      },
+      {
+        "key": "D",
+        "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+      }
+    ],
+    "answer": "C",
+    "explanation": "(1) Satu persamaan dengan dua variabel. Tidak cukup.\n\n(2) Tidak menyebut pensil. Tidak cukup.\n\nBersama: $3p + 10.000 = 19.000$, jadi $p = 3.000$. Cukup.",
+    "whyWrong": {
+      "A": "Satu persamaan dengan dua variabel belum memberi nilai tunggal.",
+      "B": "Pernyataan (2) tidak berkaitan langsung dengan harga pensil.",
+      "D": "Tidak ada pernyataan yang cukup sendirian.",
+      "E": "Gabungan keduanya sudah memberi harga pensil."
+    }
+  },
+  {
+    "id": "pk-kecukupan-data-003",
+    "subtest": "pk",
+    "topic": "kecukupan-data",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Berapakah umur Sinta sekarang?\n\n(1) Tiga tahun lagi umur Sinta 20 tahun.\n\n(2) Sinta 5 tahun lebih tua daripada adiknya yang sekarang berumur 12 tahun.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+      },
+      {
+        "key": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup."
+      },
+      {
+        "key": "D",
+        "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+      }
+    ],
+    "answer": "D",
+    "explanation": "(1) $20 - 3 = 17$ tahun. Cukup.\n\n(2) $12 + 5 = 17$ tahun. Cukup.\n\nMasing-masing cukup.",
+    "whyWrong": {
+      "A": "Pernyataan (2) juga cukup sendirian.",
+      "B": "Pernyataan (1) juga cukup sendirian.",
+      "C": "Tidak perlu digabung; masing-masing sudah cukup.",
+      "E": "Masing-masing pernyataan memberi umur 17 tahun."
+    }
+  },
+  {
+    "id": "pk-kecukupan-data-004",
+    "subtest": "pk",
+    "topic": "kecukupan-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "$n$ adalah bilangan bulat. Apakah $n$ bilangan genap?\n\n(1) $n$ habis dibagi 3.\n\n(2) $3n$ bilangan genap.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+      },
+      {
+        "key": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup."
+      },
+      {
+        "key": "D",
+        "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+      }
+    ],
+    "answer": "B",
+    "explanation": "(1) Contoh $n = 3$ (ganjil) dan $n = 6$ (genap). Tidak cukup.\n\n(2) $3$ ganjil, jadi $3n$ genap hanya jika $n$ genap. Cukup.",
+    "whyWrong": {
+      "A": "Kelipatan 3 bisa genap atau ganjil.",
+      "C": "Pernyataan (2) saja sudah cukup.",
+      "D": "Pernyataan (1) tidak cukup.",
+      "E": "Pernyataan (2) memastikan $n$ genap."
+    }
+  },
+  {
+    "id": "pk-kecukupan-data-005",
+    "subtest": "pk",
+    "topic": "kecukupan-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Berapakah luas sebuah persegi panjang?\n\n(1) Kelilingnya 34 cm.\n\n(2) Panjang diagonalnya 13 cm.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+      },
+      {
+        "key": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup."
+      },
+      {
+        "key": "D",
+        "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+      }
+    ],
+    "answer": "C",
+    "explanation": "(1) $p + l = 17$; banyak pasangan dengan luas berbeda. Tidak cukup.\n\n(2) $p^2 + l^2 = 169$; misalnya $12 \\times 5$ atau $\\sqrt{119} \\times \\sqrt{50}$, luasnya berbeda. Tidak cukup.\n\nBersama: $(p + l)^2 = p^2 + 2pl + l^2$, jadi $289 = 169 + 2pl$, $pl = 60$. Cukup.",
+    "whyWrong": {
+      "A": "Keliling tetap bisa memberi luas berbeda (misalnya $16 \\times 1$ dan $12 \\times 5$).",
+      "B": "Diagonal tetap bisa memberi luas berbeda.",
+      "D": "Tidak ada pernyataan yang cukup sendirian.",
+      "E": "Gabungan memberi $pl = 60$."
+    }
+  },
+  {
+    "id": "pk-kecukupan-data-006",
+    "subtest": "pk",
+    "topic": "kecukupan-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Berapakah rata-rata nilai empat siswa?\n\n(1) Jumlah nilai keempat siswa itu 340.\n\n(2) Nilai tertinggi di antara mereka 95.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+      },
+      {
+        "key": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup."
+      },
+      {
+        "key": "D",
+        "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+      }
+    ],
+    "answer": "A",
+    "explanation": "(1) Rata-rata $= 340 : 4 = 85$. Cukup.\n\n(2) Nilai tertinggi saja tidak menentukan rata-rata. Tidak cukup.",
+    "whyWrong": {
+      "B": "Nilai tertinggi tidak menentukan jumlah nilai.",
+      "C": "Pernyataan (1) saja sudah cukup.",
+      "D": "Pernyataan (2) tidak cukup.",
+      "E": "Pernyataan (1) memberi rata-rata 85."
+    }
+  },
+  {
+    "id": "pk-kecukupan-data-007",
+    "subtest": "pk",
+    "topic": "kecukupan-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Berapakah nilai $a + b$?\n\n(1) $a - b = 4$\n\n(2) $2a - 2b = 8$",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+      },
+      {
+        "key": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup."
+      },
+      {
+        "key": "D",
+        "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+      }
+    ],
+    "answer": "E",
+    "explanation": "(1) Hanya selisih yang diketahui; $a + b$ bisa berapa saja. Tidak cukup.\n\n(2) Sama dengan (1) setelah dibagi 2. Tidak cukup.\n\nBersama, informasinya tetap satu persamaan yang sama. Tidak cukup.",
+    "whyWrong": {
+      "A": "Dari $a - b$ saja, $a + b$ belum tentu.",
+      "B": "Pernyataan (2) setara dengan (1).",
+      "C": "Kedua pernyataan sebenarnya persamaan yang sama, jadi tidak menambah informasi.",
+      "D": "Tidak ada pernyataan yang cukup."
+    }
+  },
+  {
+    "id": "pk-kecukupan-data-008",
+    "subtest": "pk",
+    "topic": "kecukupan-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Pak Budi bersepeda dari rumah ke pasar. Berapakah kecepatan rata-ratanya?\n\n(1) Jarak rumah ke pasar 24 km.\n\n(2) Ia berangkat pukul 07.15 dan tiba pukul 08.45.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+      },
+      {
+        "key": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup."
+      },
+      {
+        "key": "D",
+        "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+      }
+    ],
+    "answer": "C",
+    "explanation": "(1) Jarak saja, tanpa waktu. Tidak cukup.\n\n(2) Waktu 1,5 jam, tanpa jarak. Tidak cukup.\n\nBersama: $24 : 1{,}5 = 16$ km/jam. Cukup.",
+    "whyWrong": {
+      "A": "Kecepatan butuh jarak dan waktu.",
+      "B": "Kecepatan butuh jarak dan waktu.",
+      "D": "Tidak ada pernyataan yang cukup sendirian.",
+      "E": "Gabungan memberi 16 km/jam."
+    }
+  },
+  {
+    "id": "pk-kecukupan-data-009",
+    "subtest": "pk",
+    "topic": "kecukupan-data",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "$x$ dan $y$ bilangan bulat positif. Berapakah nilai $x$?\n\n(1) $xy = 6$\n\n(2) $x + y = 5$",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+      },
+      {
+        "key": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup."
+      },
+      {
+        "key": "D",
+        "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+      }
+    ],
+    "answer": "E",
+    "explanation": "(1) $x \\in \\{1, 2, 3, 6\\}$. Tidak cukup.\n\n(2) Banyak pasangan. Tidak cukup.\n\nBersama: $(x, y) = (2, 3)$ atau $(3, 2)$, jadi $x$ bisa 2 atau 3. Tetap tidak cukup.",
+    "whyWrong": {
+      "A": "$xy = 6$ dipenuhi beberapa pasangan.",
+      "B": "$x + y = 5$ dipenuhi beberapa pasangan.",
+      "C": "Gabungan masih memberi dua kemungkinan: $x = 2$ atau $x = 3$.",
+      "D": "Tidak ada pernyataan yang cukup."
+    }
+  },
+  {
+    "id": "pk-kecukupan-data-010",
+    "subtest": "pk",
+    "topic": "kecukupan-data",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Berapakah nilai $x$?\n\n(1) $3x - 7 = 2$\n\n(2) $x^3 = 27$",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup."
+      },
+      {
+        "key": "B",
+        "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup."
+      },
+      {
+        "key": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup."
+      },
+      {
+        "key": "D",
+        "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup."
+      },
+      {
+        "key": "E",
+        "text": "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+      }
+    ],
+    "answer": "D",
+    "explanation": "(1) $3x = 9$, $x = 3$. Cukup.\n\n(2) Akar pangkat tiga dari 27 hanya satu bilangan real, yaitu 3. Cukup.\n\nMasing-masing cukup.",
+    "whyWrong": {
+      "A": "Pernyataan (2) juga cukup; pangkat tiga tidak memberi dua akar seperti pangkat dua.",
+      "B": "Pernyataan (1) juga cukup.",
+      "C": "Tidak perlu digabung.",
+      "E": "Masing-masing memberi $x = 3$."
+    }
+  }
+]

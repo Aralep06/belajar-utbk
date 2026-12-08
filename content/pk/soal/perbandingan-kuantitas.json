@@ -1,0 +1,332 @@
+[
+  {
+    "id": "pk-perbandingan-kuantitas-001",
+    "subtest": "pk",
+    "topic": "perbandingan-kuantitas",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Diketahui $x = 3$.\n\n| $P$ | $Q$ |\n|---|---|\n| $2x + 1$ | $x^2 - 2$ |\n\nManakah hubungan yang benar antara $P$ dan $Q$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "$P = 2(3) + 1 = 7$ dan $Q = 9 - 2 = 7$. Jadi $P = Q$.",
+    "whyWrong": {
+      "A": "$x^2 - 2$ dihitung $3 \\cdot 2 - 2$.",
+      "B": "$2x + 1$ dihitung $2 + 1 = 3$; $x$ tidak disubstitusi.",
+      "D": "Nilai $x$ diketahui, jadi hubungannya pasti."
+    }
+  },
+  {
+    "id": "pk-perbandingan-kuantitas-002",
+    "subtest": "pk",
+    "topic": "perbandingan-kuantitas",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "| $P$ | $Q$ |\n|---|---|\n| $30\\%$ dari $70$ | $70\\%$ dari $20$ |\n\nManakah hubungan yang benar antara $P$ dan $Q$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "A",
+    "explanation": "$P = 0{,}3 \\times 70 = 21$ dan $Q = 0{,}7 \\times 20 = 14$. Jadi $P > Q$.",
+    "whyWrong": {
+      "B": "Dibandingkan sekilas dari angka 70 di kedua sisi.",
+      "C": "Dianggap $a\\%$ dari $b$ selalu sama dengan $b\\%$ dari $a$; itu hanya berlaku jika bilangannya sama (30 dan 70 ≠ 70 dan 20).",
+      "D": "Kedua nilai dapat dihitung."
+    }
+  },
+  {
+    "id": "pk-perbandingan-kuantitas-003",
+    "subtest": "pk",
+    "topic": "perbandingan-kuantitas",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "| $P$ | $Q$ |\n|---|---|\n| $\\sqrt{45}$ | $7$ |\n\nManakah hubungan yang benar antara $P$ dan $Q$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "$7 = \\sqrt{49}$ dan $45 < 49$, jadi $\\sqrt{45} < 7$. ($\\sqrt{45} \\approx 6{,}7$.)",
+    "whyWrong": {
+      "A": "$\\sqrt{45}$ dikira lebih dari 7.",
+      "C": "Tidak ada bilangan bulat yang kuadratnya 45.",
+      "D": "Keduanya bilangan tertentu."
+    }
+  },
+  {
+    "id": "pk-perbandingan-kuantitas-004",
+    "subtest": "pk",
+    "topic": "perbandingan-kuantitas",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "$x$ adalah bilangan bulat dengan $2 < x < 5$.\n\n| $P$ | $Q$ |\n|---|---|\n| $x^2$ | $3x$ |\n\nManakah hubungan yang benar antara $P$ dan $Q$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Nilai $x$ yang mungkin: 3 dan 4.\n- $x = 3$: $P = 9$, $Q = 9$ (sama).\n- $x = 4$: $P = 16$, $Q = 12$ ($P > Q$).\n\nHubungannya berubah, jadi tidak dapat ditentukan.",
+    "whyWrong": {
+      "A": "Hanya $x = 4$ yang dicoba.",
+      "B": "Tidak ada nilai $x$ yang membuat $P < Q$.",
+      "C": "Hanya $x = 3$ yang dicoba."
+    }
+  },
+  {
+    "id": "pk-perbandingan-kuantitas-005",
+    "subtest": "pk",
+    "topic": "perbandingan-kuantitas",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "$a > 0$.\n\n| $P$ | $Q$ |\n|---|---|\n| $(a + 1)^2$ | $a^2 + 1$ |\n\nManakah hubungan yang benar antara $P$ dan $Q$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "A",
+    "explanation": "$P - Q = (a^2 + 2a + 1) - (a^2 + 1) = 2a$. Karena $a > 0$, $2a > 0$, jadi $P > Q$.",
+    "whyWrong": {
+      "B": "Tanda selisih terbalik.",
+      "C": "$(a + 1)^2$ dianggap $a^2 + 1$; suku $2a$ terlupa.",
+      "D": "Selisihnya selalu positif untuk $a > 0$."
+    }
+  },
+  {
+    "id": "pk-perbandingan-kuantitas-006",
+    "subtest": "pk",
+    "topic": "perbandingan-kuantitas",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Rata-rata tiga bilangan adalah 10, dan bilangan terbesarnya 15.\n\n| $P$ | $Q$ |\n|---|---|\n| Jumlah dua bilangan lainnya | $15$ |\n\nManakah hubungan yang benar antara $P$ dan $Q$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Jumlah tiga bilangan $3 \\times 10 = 30$. Jumlah dua bilangan lainnya $30 - 15 = 15$. Jadi $P = Q$.",
+    "whyWrong": {
+      "A": "Dianggap jumlah tiga bilangan 40.",
+      "B": "Dianggap jumlah dua bilangan sama dengan rata-ratanya, 10.",
+      "D": "Bilangan-bilangannya memang tidak diketahui satu per satu, tetapi jumlahnya pasti."
+    }
+  },
+  {
+    "id": "pk-perbandingan-kuantitas-007",
+    "subtest": "pk",
+    "topic": "perbandingan-kuantitas",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "$x^2 = 16$.\n\n| $P$ | $Q$ |\n|---|---|\n| $x$ | $4$ |\n\nManakah hubungan yang benar antara $P$ dan $Q$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "D",
+    "explanation": "$x^2 = 16$ berarti $x = 4$ atau $x = -4$. Jika $x = 4$, $P = Q$; jika $x = -4$, $P < Q$. Tidak dapat ditentukan.",
+    "whyWrong": {
+      "A": "Tidak ada nilai $x$ yang lebih dari 4.",
+      "B": "Hanya $x = -4$ yang dicoba.",
+      "C": "Akar negatif $x = -4$ terlupa."
+    }
+  },
+  {
+    "id": "pk-perbandingan-kuantitas-008",
+    "subtest": "pk",
+    "topic": "perbandingan-kuantitas",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Sebuah persegi mempunyai keliling 24 cm. Sebuah lingkaran mempunyai jari-jari 3,5 cm. (Gunakan $\\pi = \\frac{22}{7}$.)\n\n| $P$ | $Q$ |\n|---|---|\n| Luas persegi | Luas lingkaran |\n\nManakah hubungan yang benar antara $P$ dan $Q$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Sisi persegi $24 : 4 = 6$, luas $36$ cm².\n2. Luas lingkaran $\\frac{22}{7} \\times 3{,}5^2 = 38{,}5$ cm².\n3. $36 < 38{,}5$, jadi $P < Q$.",
+    "whyWrong": {
+      "A": "Keliling persegi (24) tertukar dengan luasnya, atau jari-jari dibulatkan ke bawah.",
+      "C": "Kedua luas dianggap sama karena angkanya berdekatan.",
+      "D": "Kedua luas dapat dihitung."
+    }
+  },
+  {
+    "id": "pk-perbandingan-kuantitas-009",
+    "subtest": "pk",
+    "topic": "perbandingan-kuantitas",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "$x$ dan $y$ bilangan bulat positif dengan $x + y = 10$ dan $x - y \\ge 3$.\n\n| $P$ | $Q$ |\n|---|---|\n| $xy$ | $24$ |\n\nManakah hubungan yang benar antara $P$ dan $Q$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pasangan yang memenuhi: $(9, 1)$, $(8, 2)$, $(7, 3)$, dengan $xy$ = 9, 16, 21. Semuanya kurang dari 24. ($xy = 24$ hanya untuk $(6, 4)$, tetapi $6 - 4 = 2 < 3$.) Jadi $P < Q$.",
+    "whyWrong": {
+      "A": "Tidak ada pasangan yang hasil kalinya lebih dari 24.",
+      "C": "Pasangan $(6, 4)$ dipakai, padahal $6 - 4 = 2$ tidak memenuhi syarat.",
+      "D": "Semua kemungkinan memberi $P < Q$."
+    }
+  },
+  {
+    "id": "pk-perbandingan-kuantitas-010",
+    "subtest": "pk",
+    "topic": "perbandingan-kuantitas",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "$0 < x < 1$.\n\n| $P$ | $Q$ |\n|---|---|\n| $\\frac{1}{x} - x$ | $0$ |\n\nManakah hubungan yang benar antara $P$ dan $Q$?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$P > Q$"
+      },
+      {
+        "key": "B",
+        "text": "$P < Q$"
+      },
+      {
+        "key": "C",
+        "text": "$P = Q$"
+      },
+      {
+        "key": "D",
+        "text": "Hubungan $P$ dan $Q$ tidak dapat ditentukan"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Untuk $0 < x < 1$: $\\frac{1}{x} > 1$ dan $x < 1$, jadi $\\frac{1}{x} > x$ dan $\\frac{1}{x} - x > 0$. Contoh: $x = \\frac{1}{2}$ memberi $2 - \\frac{1}{2} = \\frac{3}{2}$. Jadi $P > Q$.",
+    "whyWrong": {
+      "B": "Dikira $\\frac{1}{x}$ lebih kecil dari $x$ untuk pecahan.",
+      "C": "Hanya batas $x = 1$ yang dicoba, padahal $x < 1$.",
+      "D": "Untuk semua $x$ di antara 0 dan 1, selisihnya positif."
+    }
+  }
+]

@@ -1,0 +1,287 @@
+[
+  {
+    "id": "pk-operasi-bilangan-001",
+    "subtest": "pk",
+    "topic": "operasi-bilangan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Hasil dari $\\frac{3}{4} + \\frac{2}{3} - \\frac{1}{6}$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{13}{12}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{19}{12}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{4}{13}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{11}{12}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{5}{4}$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "1. Samakan penyebut menjadi KPK(4, 3, 6) = 12.\n2. $\\frac{9}{12} + \\frac{8}{12} - \\frac{2}{12} = \\frac{15}{12}$.\n3. Sederhanakan: $\\frac{15}{12} = \\frac{5}{4}$.",
+    "whyWrong": {
+      "A": "$\\frac{1}{6}$ diubah keliru menjadi $\\frac{4}{12}$.",
+      "B": "$\\frac{1}{6}$ ditambahkan, bukan dikurangkan.",
+      "C": "Pembilang dan penyebut dijumlah langsung: $(3+2-1)/(4+3+6)$.",
+      "D": "$\\frac{2}{3}$ diubah keliru menjadi $\\frac{4}{12}$."
+    }
+  },
+  {
+    "id": "pk-operasi-bilangan-002",
+    "subtest": "pk",
+    "topic": "operasi-bilangan",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Hasil dari $25\\%$ dari $480$ ditambah $0{,}4 \\times 150$ adalah ....",
+    "answer": 180,
+    "explanation": "1. $25\\% \\times 480 = \\frac{1}{4} \\times 480 = 120$.\n2. $0{,}4 \\times 150 = 60$.\n3. $120 + 60 = 180$."
+  },
+  {
+    "id": "pk-operasi-bilangan-003",
+    "subtest": "pk",
+    "topic": "operasi-bilangan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Urutan bilangan $62\\%$, $\\frac{5}{8}$, $0{,}65$, dan $\\frac{2}{3}$ dari yang terkecil adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{5}{8}$; 62%; 0,65; $\\frac{2}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2}{3}$; 0,65; $\\frac{5}{8}$; 62%"
+      },
+      {
+        "key": "C",
+        "text": "62%; 0,65; $\\frac{5}{8}$; $\\frac{2}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "62%; $\\frac{5}{8}$; $\\frac{2}{3}$; 0,65"
+      },
+      {
+        "key": "E",
+        "text": "62%; $\\frac{5}{8}$; 0,65; $\\frac{2}{3}$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Ubah semua ke desimal: $62\\% = 0{,}62$; $\\frac{5}{8} = 0{,}625$; $0{,}65$; $\\frac{2}{3} \\approx 0{,}667$. Urutan naik: $0{,}62 < 0{,}625 < 0{,}65 < 0{,}667$.",
+    "whyWrong": {
+      "A": "$\\frac{5}{8} = 0{,}625$ lebih besar dari $0{,}62$.",
+      "B": "Ini urutan dari yang terbesar.",
+      "C": "$0{,}65$ lebih besar dari $0{,}625$.",
+      "D": "$\\frac{2}{3} \\approx 0{,}667$ lebih besar dari $0{,}65$."
+    }
+  },
+  {
+    "id": "pk-operasi-bilangan-004",
+    "subtest": "pk",
+    "topic": "operasi-bilangan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Harga sebuah sepeda Rp250.000. Harga itu dinaikkan 20%, lalu bulan berikutnya diturunkan 20% dari harga baru. Harga sepeda sekarang adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp260.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp240.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp230.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp200.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp250.000"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Setelah naik: $250.000 \\times 1{,}2 = 300.000$.\n2. Setelah turun: $300.000 \\times 0{,}8 = 240.000$.\n\nPenurunan 20% dihitung dari Rp300.000, jadi nilainya Rp60.000, lebih besar daripada kenaikan Rp50.000.",
+    "whyWrong": {
+      "A": "Kenaikan dan penurunan dihitung dari basis yang tertukar.",
+      "C": "Penurunan dihitung Rp70.000.",
+      "D": "Hanya penurunan 20% dari harga awal yang dihitung.",
+      "E": "Naik 20% lalu turun 20% dianggap saling meniadakan, padahal basis persennya berbeda."
+    }
+  },
+  {
+    "id": "pk-operasi-bilangan-005",
+    "subtest": "pk",
+    "topic": "operasi-bilangan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Hasil dari $-12 + 18 : (-3) \\times 2 - (-5)$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "−29"
+      },
+      {
+        "key": "D",
+        "text": "−19"
+      },
+      {
+        "key": "E",
+        "text": "−10"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Perkalian dan pembagian dulu, dari kiri: $18 : (-3) = -6$, lalu $-6 \\times 2 = -12$.\n2. $-12 + (-12) - (-5) = -24 + 5 = -19$.",
+    "whyWrong": {
+      "A": "Semua operasi dikerjakan dari kiri tanpa mendahulukan perkalian dan pembagian.",
+      "B": "$18 : (-3)$ dihitung $6$.",
+      "C": "$-(-5)$ dihitung $-5$.",
+      "E": "$(-3) \\times 2$ dikerjakan lebih dulu, padahal perkalian dan pembagian dikerjakan dari kiri."
+    }
+  },
+  {
+    "id": "pk-operasi-bilangan-006",
+    "subtest": "pk",
+    "topic": "operasi-bilangan",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Hasil dari $0{,}125 \\times 64 + 1{,}5 : 0{,}25$ adalah ....",
+    "answer": 14,
+    "explanation": "1. $0{,}125 = \\frac{1}{8}$, jadi $\\frac{1}{8} \\times 64 = 8$.\n2. $1{,}5 : 0{,}25 = 6$.\n3. $8 + 6 = 14$."
+  },
+  {
+    "id": "pk-operasi-bilangan-007",
+    "subtest": "pk",
+    "topic": "operasi-bilangan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Hasil dari $2\\frac{1}{2} \\times 1\\frac{3}{5} - \\frac{3}{4} : \\frac{1}{2}$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{13}{4}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{13}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{29}{8}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{4}{5}$"
+      },
+      {
+        "key": "E",
+        "text": "$\\frac{5}{2}$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "1. Ubah ke pecahan biasa: $\\frac{5}{2} \\times \\frac{8}{5} = 4$.\n2. $\\frac{3}{4} : \\frac{1}{2} = \\frac{3}{4} \\times 2 = \\frac{3}{2}$.\n3. $4 - \\frac{3}{2} = \\frac{5}{2}$.",
+    "whyWrong": {
+      "A": "Bagian $: \\frac{1}{2}$ terlewat.",
+      "B": "Pengurangan dikerjakan sebelum pembagian.",
+      "C": "$\\frac{3}{4} : \\frac{1}{2}$ dihitung sebagai perkalian.",
+      "D": "Bilangan bulat dan pecahan dikalikan terpisah: $2 \\times 1 + \\frac{1}{2} \\times \\frac{3}{5}$."
+    }
+  },
+  {
+    "id": "pk-operasi-bilangan-008",
+    "subtest": "pk",
+    "topic": "operasi-bilangan",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Tentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "$0{,}3 \\times 0{,}3 = 0{,}9$",
+        "correct": false
+      },
+      {
+        "text": "$\\frac{2}{5} = 40\\%$",
+        "correct": true
+      },
+      {
+        "text": "$\\frac{1}{3}$ lebih besar daripada $0{,}33$",
+        "correct": true
+      },
+      {
+        "text": "$(-2)^3 = 8$",
+        "correct": false
+      }
+    ],
+    "explanation": "1. $0{,}3 \\times 0{,}3 = 0{,}09$. Salah.\n2. $\\frac{2}{5} = \\frac{40}{100} = 40\\%$. Benar.\n3. $\\frac{1}{3} = 0{,}333\\ldots > 0{,}33$. Benar.\n4. $(-2)^3 = -8$. Salah."
+  },
+  {
+    "id": "pk-operasi-bilangan-009",
+    "subtest": "pk",
+    "topic": "operasi-bilangan",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Sebuah toko memberi diskon 25%. Setelah itu, kasir menambahkan pajak 10% dari harga setelah diskon. Raka membayar Rp165.000. Harga awal barang itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp200.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp181.500"
+      },
+      {
+        "key": "C",
+        "text": "Rp220.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp206.250"
+      },
+      {
+        "key": "E",
+        "text": "Rp150.000"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Misalkan harga awal $x$. Setelah diskon: $0{,}75x$. Setelah pajak: $0{,}75x \\times 1{,}1 = 0{,}825x$.\n2. $0{,}825x = 165.000$, jadi $x = 200.000$.\n\nCek: $200.000 \\to 150.000 \\to 165.000$.",
+    "whyWrong": {
+      "B": "Pajak ditambahkan lagi ke harga bayar.",
+      "C": "Pajak diabaikan; hanya diskon yang dikembalikan.",
+      "D": "Diskon 25% ditambahkan ke harga bayar, padahal harus dibagi 0,75.",
+      "E": "Diskon diabaikan; hanya pajak yang dikeluarkan."
+    }
+  },
+  {
+    "id": "pk-operasi-bilangan-010",
+    "subtest": "pk",
+    "topic": "operasi-bilangan",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Jumlah semua bilangan bulat $n$ yang memenuhi $-4 < n \\le 6$ adalah ....",
+    "answer": 15,
+    "explanation": "1. Bilangan bulatnya: $-3, -2, -1, 0, 1, 2, 3, 4, 5, 6$ ($-4$ tidak ikut karena tandanya $<$).\n2. Pasangan $-3$ dengan $3$, $-2$ dengan $2$, dan $-1$ dengan $1$ saling menghapus; $0$ tidak menambah.\n3. Sisanya $4 + 5 + 6 = 15$."
+  }
+]

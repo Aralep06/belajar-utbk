@@ -1,0 +1,287 @@
+[
+  {
+    "id": "pk-fungsi-garis-001",
+    "subtest": "pk",
+    "topic": "fungsi-garis",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Jika $f(x) = 3x - 5$, nilai $f(4)$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "17"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "7"
+      },
+      {
+        "key": "D",
+        "text": "12"
+      },
+      {
+        "key": "E",
+        "text": "−1"
+      }
+    ],
+    "answer": "C",
+    "explanation": "$f(4) = 3(4) - 5 = 12 - 5 = 7$.",
+    "whyWrong": {
+      "A": "Dihitung $3 \\times 4 + 5$.",
+      "B": "Dihitung $3 - 5 + 4$.",
+      "D": "Hanya $3 \\times 4$.",
+      "E": "Dihitung $4 - 5$."
+    }
+  },
+  {
+    "id": "pk-fungsi-garis-002",
+    "subtest": "pk",
+    "topic": "fungsi-garis",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Gradien garis yang melalui titik $(1, 2)$ dan $(4, 11)$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "−3"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{13}{5}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "3"
+      },
+      {
+        "key": "E",
+        "text": "9"
+      }
+    ],
+    "answer": "D",
+    "explanation": "$m = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{11 - 2}{4 - 1} = \\frac{9}{3} = 3$.",
+    "whyWrong": {
+      "A": "Selisih $y$ dan selisih $x$ diambil dengan urutan berbeda.",
+      "B": "Koordinat dijumlah: $\\frac{2 + 11}{1 + 4}$.",
+      "C": "Rumus terbalik: $\\frac{\\Delta x}{\\Delta y}$.",
+      "E": "Hanya $\\Delta y$."
+    }
+  },
+  {
+    "id": "pk-fungsi-garis-003",
+    "subtest": "pk",
+    "topic": "fungsi-garis",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Gradien garis $4x - 2y + 6 = 0$ adalah ....",
+    "answer": 2,
+    "explanation": "Ubah ke bentuk $y = mx + c$: $2y = 4x + 6$, jadi $y = 2x + 3$. Gradiennya 2. (Cara cepat: $m = -\\frac{a}{b} = -\\frac{4}{-2} = 2$.)"
+  },
+  {
+    "id": "pk-fungsi-garis-004",
+    "subtest": "pk",
+    "topic": "fungsi-garis",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Persamaan garis yang melalui titik $(2, -1)$ dengan gradien 3 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$y = 3x - 1$"
+      },
+      {
+        "key": "B",
+        "text": "$y = 2x - 1$"
+      },
+      {
+        "key": "C",
+        "text": "$y = 3x - 5$"
+      },
+      {
+        "key": "D",
+        "text": "$y = 3x + 7$"
+      },
+      {
+        "key": "E",
+        "text": "$y = 3x - 7$"
+      }
+    ],
+    "answer": "E",
+    "explanation": "1. $y - y_1 = m(x - x_1)$: $y + 1 = 3(x - 2)$.\n2. $y = 3x - 6 - 1 = 3x - 7$.",
+    "whyWrong": {
+      "A": "Konstanta dianggap sama dengan $y_1$.",
+      "B": "Gradien dan titik tertukar.",
+      "C": "Dihitung $y = 3x - 6 + 1$; tanda $-1$ salah dipindah.",
+      "D": "Tanda konstanta terbalik."
+    }
+  },
+  {
+    "id": "pk-fungsi-garis-005",
+    "subtest": "pk",
+    "topic": "fungsi-garis",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Diketahui $f(x) = 2x + 1$ dan $g(x) = x^2 - 3$. Nilai $(g \\circ f)(2)$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "22"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "10"
+      },
+      {
+        "key": "D",
+        "text": "25"
+      },
+      {
+        "key": "E",
+        "text": "3"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. $(g \\circ f)(2) = g(f(2))$. $f(2) = 5$.\n2. $g(5) = 25 - 3 = 22$.",
+    "whyWrong": {
+      "B": "Dihitung $g(2) + 1$.",
+      "C": "Dihitung $f(2) \\times 2$.",
+      "D": "Dihitung $f(2)^2$ tanpa dikurangi 3.",
+      "E": "Ini $(f \\circ g)(2) = f(1)$."
+    }
+  },
+  {
+    "id": "pk-fungsi-garis-006",
+    "subtest": "pk",
+    "topic": "fungsi-garis",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Garis $\\ell$ tegak lurus garis $y = 2x + 1$ dan melalui titik $(4, 3)$. Garis $\\ell$ memotong sumbu-$y$ di titik $(0, k)$. Nilai $k$ adalah ....",
+    "answer": 5,
+    "explanation": "1. Tegak lurus: $m_1 \\cdot m_2 = -1$, jadi $m = -\\frac{1}{2}$.\n2. $y - 3 = -\\frac{1}{2}(x - 4)$, atau $y = -\\frac{1}{2}x + 5$.\n3. Saat $x = 0$, $y = 5$."
+  },
+  {
+    "id": "pk-fungsi-garis-007",
+    "subtest": "pk",
+    "topic": "fungsi-garis",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Fungsi linear $f$ memenuhi $f(1) = 5$ dan $f(3) = 11$. Nilai $f(10)$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "35"
+      },
+      {
+        "key": "B",
+        "text": "32"
+      },
+      {
+        "key": "C",
+        "text": "50"
+      },
+      {
+        "key": "D",
+        "text": "110"
+      },
+      {
+        "key": "E",
+        "text": "30"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Gradien: $m = \\frac{11 - 5}{3 - 1} = 3$.\n2. $f(x) = 3x + c$, $f(1) = 5 \\Rightarrow c = 2$.\n3. $f(10) = 30 + 2 = 32$.",
+    "whyWrong": {
+      "A": "Dipakai $f(x) = 3x + 5$.",
+      "C": "Dipakai $f(10) = 10 \\times f(1)$.",
+      "D": "Dipakai $f(10) = 10 \\times f(3)$.",
+      "E": "Dipakai $f(x) = 3x$ tanpa konstanta."
+    }
+  },
+  {
+    "id": "pk-fungsi-garis-008",
+    "subtest": "pk",
+    "topic": "fungsi-garis",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Diketahui $f(x) = -2x + 6$. Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Grafik $f$ memotong sumbu-$x$ di $(3, 0)$.",
+        "correct": true
+      },
+      {
+        "text": "Gradien grafik $f$ adalah 2.",
+        "correct": false
+      },
+      {
+        "text": "$f(-1) = 8$",
+        "correct": true
+      },
+      {
+        "text": "Grafik $f$ naik dari kiri ke kanan.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. $-2x + 6 = 0 \\Rightarrow x = 3$. Benar.\n2. Gradiennya $-2$. Salah.\n3. $f(-1) = 2 + 6 = 8$. Benar.\n4. Gradien negatif, jadi grafiknya turun. Salah."
+  },
+  {
+    "id": "pk-fungsi-garis-009",
+    "subtest": "pk",
+    "topic": "fungsi-garis",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Garis $2x + y = 8$ dan $x - y = 1$ berpotongan di titik $P$. Jarak titik $P$ ke titik asal $O(0, 0)$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{5}$"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{13}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{17}$"
+      },
+      {
+        "key": "E",
+        "text": "13"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Jumlahkan: $3x = 9$, $x = 3$, lalu $y = 2$. Jadi $P(3, 2)$.\n2. $OP = \\sqrt{3^2 + 2^2} = \\sqrt{13}$.",
+    "whyWrong": {
+      "A": "Dipakai titik $(1, 2)$.",
+      "B": "Koordinat dijumlah: $3 + 2$.",
+      "D": "Dipakai titik $(1, 4)$ karena salah eliminasi.",
+      "E": "Lupa menarik akar."
+    }
+  },
+  {
+    "id": "pk-fungsi-garis-010",
+    "subtest": "pk",
+    "topic": "fungsi-garis",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Diketahui $f(x) = \\dfrac{2x + 4}{x - 1}$ untuk $x \\ne 1$. Nilai $f^{-1}(3)$ adalah ....",
+    "answer": 7,
+    "explanation": "$f^{-1}(3)$ adalah nilai $x$ yang membuat $f(x) = 3$.\n\n$\\frac{2x + 4}{x - 1} = 3 \\Rightarrow 2x + 4 = 3x - 3 \\Rightarrow x = 7$."
+  }
+]

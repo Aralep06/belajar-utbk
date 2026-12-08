@@ -1,0 +1,277 @@
+[
+  {
+    "id": "pk-statistika-001",
+    "subtest": "pk",
+    "topic": "statistika",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Rata-rata dari data $7, 8, 6, 9, 10, 8$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "7,5"
+      },
+      {
+        "key": "B",
+        "text": "8"
+      },
+      {
+        "key": "C",
+        "text": "9"
+      },
+      {
+        "key": "D",
+        "text": "8,5"
+      },
+      {
+        "key": "E",
+        "text": "7"
+      }
+    ],
+    "answer": "B",
+    "explanation": "$\\bar{x} = \\frac{7 + 8 + 6 + 9 + 10 + 8}{6} = \\frac{48}{6} = 8$.",
+    "whyWrong": {
+      "A": "Ini nilai tengah antara 6 dan 9.",
+      "C": "Dibagi 5, lalu dibulatkan.",
+      "D": "Dihitung $(7 + 10) : 2$.",
+      "E": "Dibagi 7, bukan 6... ($48 : 7 \\approx 6{,}9$ dibulatkan)."
+    }
+  },
+  {
+    "id": "pk-statistika-002",
+    "subtest": "pk",
+    "topic": "statistika",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Median dari data $5, 9, 3, 7, 8, 4, 6$ adalah ....",
+    "answer": 6,
+    "explanation": "Urutkan: $3, 4, 5, 6, 7, 8, 9$. Ada 7 data, median adalah data ke-4: **6**."
+  },
+  {
+    "id": "pk-statistika-003",
+    "subtest": "pk",
+    "topic": "statistika",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Modus dari data $4, 5, 5, 6, 7, 7, 7, 8$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "8"
+      },
+      {
+        "key": "B",
+        "text": "6,125"
+      },
+      {
+        "key": "C",
+        "text": "7"
+      },
+      {
+        "key": "D",
+        "text": "6,5"
+      },
+      {
+        "key": "E",
+        "text": "5"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Modus adalah data yang paling sering muncul. Angka 7 muncul tiga kali.",
+    "whyWrong": {
+      "A": "Ini data terbesar.",
+      "B": "Ini rata-ratanya.",
+      "D": "Ini mediannya.",
+      "E": "5 muncul dua kali, kurang dari 7 yang muncul tiga kali."
+    }
+  },
+  {
+    "id": "pk-statistika-004",
+    "subtest": "pk",
+    "topic": "statistika",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Rata-rata nilai 30 siswa adalah 72. Lima siswa baru dengan rata-rata 86 bergabung. Rata-rata nilai seluruh siswa sekarang adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "79"
+      },
+      {
+        "key": "B",
+        "text": "72"
+      },
+      {
+        "key": "C",
+        "text": "86"
+      },
+      {
+        "key": "D",
+        "text": "74"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Jumlah nilai lama: $30 \\times 72 = 2.160$. Jumlah nilai baru: $5 \\times 86 = 430$.\n2. Rata-rata: $\\frac{2.160 + 430}{35} = \\frac{2.590}{35} = 74$.",
+    "whyWrong": {
+      "A": "Dihitung $\\frac{72 + 86}{2}$.",
+      "B": "Siswa baru dianggap tidak mengubah rata-rata.",
+      "C": "Ini rata-rata siswa baru saja."
+    }
+  },
+  {
+    "id": "pk-statistika-005",
+    "subtest": "pk",
+    "topic": "statistika",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Jangkauan dari data $12, 7, 19, 3, 15$ adalah ....",
+    "answer": 16,
+    "explanation": "Jangkauan = data terbesar − data terkecil $= 19 - 3 = 16$."
+  },
+  {
+    "id": "pk-statistika-006",
+    "subtest": "pk",
+    "topic": "statistika",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Rata-rata lima bilangan adalah 12. Jika salah satu bilangan dibuang, rata-rata empat bilangan sisanya 11. Bilangan yang dibuang adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "12"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "44"
+      },
+      {
+        "key": "D",
+        "text": "11"
+      },
+      {
+        "key": "E",
+        "text": "16"
+      }
+    ],
+    "answer": "E",
+    "explanation": "1. Jumlah lima bilangan: $5 \\times 12 = 60$.\n2. Jumlah empat bilangan: $4 \\times 11 = 44$.\n3. Yang dibuang: $60 - 44 = 16$.",
+    "whyWrong": {
+      "A": "Dianggap sama dengan rata-rata lama.",
+      "B": "Dihitung selisih rata-rata $12 - 11$.",
+      "C": "Ini jumlah empat bilangan sisa.",
+      "D": "Dianggap sama dengan rata-rata baru."
+    }
+  },
+  {
+    "id": "pk-statistika-007",
+    "subtest": "pk",
+    "topic": "statistika",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Data nilai ulangan sebuah kelas:\n\n| Nilai | 5 | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|---|\n| Frekuensi | 2 | 4 | 7 | 5 | 2 |\n\nRata-rata nilai kelas itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "7,05"
+      },
+      {
+        "key": "B",
+        "text": "141"
+      },
+      {
+        "key": "C",
+        "text": "28,2"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. $\\sum f x = 5(2) + 6(4) + 7(7) + 8(5) + 9(2) = 10 + 24 + 49 + 40 + 18 = 141$.\n2. $\\sum f = 20$.\n3. Rata-rata: $141 : 20 = 7{,}05$.",
+    "whyWrong": {
+      "B": "Ini jumlah nilai, belum dibagi.",
+      "C": "Dibagi banyak nilai (5), bukan banyak siswa (20).",
+      "D": "Ini median dan modusnya."
+    }
+  },
+  {
+    "id": "pk-statistika-008",
+    "subtest": "pk",
+    "topic": "statistika",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Diketahui data $2, 4, 4, 5, 10$. Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Rata-ratanya 5.",
+        "correct": true
+      },
+      {
+        "text": "Mediannya 4.",
+        "correct": true
+      },
+      {
+        "text": "Modusnya 4.",
+        "correct": true
+      },
+      {
+        "text": "Jika data 10 diganti 5, rata-ratanya tetap.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. $25 : 5 = 5$. Benar.\n2. Data ke-3 setelah diurutkan: 4. Benar.\n3. 4 muncul dua kali. Benar.\n4. Jumlah berkurang 5, rata-rata menjadi 4. Salah."
+  },
+  {
+    "id": "pk-statistika-009",
+    "subtest": "pk",
+    "topic": "statistika",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Empat bilangan bulat positif yang berbeda mempunyai rata-rata 10 dan median 9. Nilai terbesar yang mungkin untuk bilangan terbesar adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "19"
+      },
+      {
+        "key": "B",
+        "text": "21"
+      },
+      {
+        "key": "C",
+        "text": "18"
+      },
+      {
+        "key": "D",
+        "text": "20"
+      },
+      {
+        "key": "E",
+        "text": "22"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Urutkan $a < b < c < d$. Median $\\frac{b + c}{2} = 9$, jadi $b + c = 18$.\n2. Jumlah $40$, jadi $a + d = 22$.\n3. $d$ terbesar jika $a$ sekecil mungkin: $a = 1$, $d = 21$ (misalnya $1, 2, 16, 21$).",
+    "whyWrong": {
+      "A": "Bilangan terkecil dipilih 3.",
+      "C": "Dianggap $b + c = 18$ sebagai bilangan terbesar.",
+      "D": "Bilangan terkecil dipilih 2.",
+      "E": "Bilangan terkecil dianggap boleh 0, padahal harus positif."
+    }
+  },
+  {
+    "id": "pk-statistika-010",
+    "subtest": "pk",
+    "topic": "statistika",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Ragam (variansi) dari data $2, 4, 6, 8, 10$ adalah ....",
+    "answer": 8,
+    "explanation": "1. Rata-rata: 6.\n2. Kuadrat simpangan: $16, 4, 0, 4, 16$, jumlahnya 40.\n3. Ragam: $40 : 5 = 8$."
+  }
+]

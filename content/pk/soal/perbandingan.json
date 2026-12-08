@@ -1,0 +1,287 @@
+[
+  {
+    "id": "pk-perbandingan-001",
+    "subtest": "pk",
+    "topic": "perbandingan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Perbandingan uang Ani dan Budi adalah 3 : 5. Jumlah uang mereka Rp240.000. Uang Budi adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp160.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp144.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp90.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp150.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp120.000"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Jumlah bagian: $3 + 5 = 8$.\n2. Uang Budi: $\\frac{5}{8} \\times 240.000 = 150.000$.",
+    "whyWrong": {
+      "A": "Dihitung $\\frac{2}{3} \\times 240.000$.",
+      "B": "Dihitung $\\frac{3}{5} \\times 240.000$.",
+      "C": "Ini uang Ani.",
+      "E": "Uang dibagi dua sama rata."
+    }
+  },
+  {
+    "id": "pk-perbandingan-002",
+    "subtest": "pk",
+    "topic": "perbandingan",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Harga 4 kg beras Rp56.000. Harga 7 kg beras yang sama adalah Rp ....",
+    "answer": 98000,
+    "explanation": "Perbandingan senilai: harga 1 kg = $56.000 : 4 = 14.000$, jadi 7 kg = $7 \\times 14.000 = 98.000$."
+  },
+  {
+    "id": "pk-perbandingan-003",
+    "subtest": "pk",
+    "topic": "perbandingan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Sebuah pekerjaan dapat diselesaikan 12 pekerja dalam 15 hari. Jika dikerjakan 20 pekerja dengan kemampuan sama, pekerjaan itu selesai dalam .... hari.",
+    "options": [
+      {
+        "key": "A",
+        "text": "7"
+      },
+      {
+        "key": "B",
+        "text": "25"
+      },
+      {
+        "key": "C",
+        "text": "12"
+      },
+      {
+        "key": "D",
+        "text": "6"
+      },
+      {
+        "key": "E",
+        "text": "9"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Makin banyak pekerja, makin sedikit hari: perbandingan berbalik nilai.\n\n$12 \\times 15 = 20 \\times n$, jadi $n = 180 : 20 = 9$ hari.",
+    "whyWrong": {
+      "A": "Hari dikurangi selisih pekerja: $15 - (20 - 12)$.",
+      "B": "Dipakai perbandingan senilai: $\\frac{20}{12} \\times 15$.",
+      "C": "Jumlah pekerja tetap 12 yang dipakai.",
+      "D": "Dihitung $12 \\times 15 : 30$."
+    }
+  },
+  {
+    "id": "pk-perbandingan-004",
+    "subtest": "pk",
+    "topic": "perbandingan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jarak dua kota pada peta berskala 1 : 250.000 adalah 6 cm. Jarak sebenarnya adalah .... km.",
+    "options": [
+      {
+        "key": "A",
+        "text": "15"
+      },
+      {
+        "key": "B",
+        "text": "1,5"
+      },
+      {
+        "key": "C",
+        "text": "1.500"
+      },
+      {
+        "key": "D",
+        "text": "2,5"
+      },
+      {
+        "key": "E",
+        "text": "150"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Jarak sebenarnya: $6 \\times 250.000 = 1.500.000$ cm.\n2. $1 \\text{ km} = 100.000$ cm, jadi $1.500.000 : 100.000 = 15$ km.",
+    "whyWrong": {
+      "B": "Salah konversi: dibagi 1.000.000, bukan 100.000.",
+      "C": "Hasil masih dalam meter.",
+      "D": "Jarak pada peta (6 cm) tidak dipakai.",
+      "E": "Salah konversi: dibagi 10.000, bukan 100.000."
+    }
+  },
+  {
+    "id": "pk-perbandingan-005",
+    "subtest": "pk",
+    "topic": "perbandingan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Dengan kecepatan 60 km/jam, sebuah mobil menempuh perjalanan dalam 3 jam. Jika kecepatannya 90 km/jam, waktu yang dihemat adalah .... menit.",
+    "options": [
+      {
+        "key": "A",
+        "text": "30"
+      },
+      {
+        "key": "B",
+        "text": "60"
+      },
+      {
+        "key": "C",
+        "text": "120"
+      },
+      {
+        "key": "D",
+        "text": "45"
+      },
+      {
+        "key": "E",
+        "text": "90"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. Jarak tetap, jadi kecepatan dan waktu berbalik nilai: $60 \\times 3 = 90 \\times t$, $t = 2$ jam.\n2. Waktu dihemat: $3 - 2 = 1$ jam = 60 menit.",
+    "whyWrong": {
+      "A": "Selisih kecepatan 30 dipakai sebagai jawaban.",
+      "C": "Ini waktu tempuh baru, bukan waktu yang dihemat.",
+      "D": "Waktu baru dihitung 2 jam 15 menit.",
+      "E": "Waktu baru dihitung 1,5 jam."
+    }
+  },
+  {
+    "id": "pk-perbandingan-006",
+    "subtest": "pk",
+    "topic": "perbandingan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Diketahui $a : b = 2 : 3$ dan $b : c = 4 : 5$. Perbandingan $a : b : c$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "8 : 12 : 10"
+      },
+      {
+        "key": "B",
+        "text": "15 : 12 : 8"
+      },
+      {
+        "key": "C",
+        "text": "8 : 12 : 15"
+      },
+      {
+        "key": "D",
+        "text": "2 : 3 : 5"
+      },
+      {
+        "key": "E",
+        "text": "6 : 9 : 15"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Samakan nilai $b$: KPK(3, 4) = 12.\n2. $a : b = 2 : 3 = 8 : 12$ dan $b : c = 4 : 5 = 12 : 15$.\n3. $a : b : c = 8 : 12 : 15$.",
+    "whyWrong": {
+      "A": "$c$ tidak ikut dikali 3.",
+      "B": "Urutannya terbalik ($c : b : a$).",
+      "D": "Nilai $b$ tidak disamakan; 3 dan 4 dianggap sama.",
+      "E": "Kedua perbandingan dikali 3 tanpa menyamakan $b$."
+    }
+  },
+  {
+    "id": "pk-perbandingan-007",
+    "subtest": "pk",
+    "topic": "perbandingan",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Persediaan pakan cukup untuk 40 ekor kambing selama 21 hari. Setelah 6 hari, datang 20 ekor kambing lagi. Sisa pakan akan habis dalam .... hari lagi.",
+    "answer": 10,
+    "explanation": "1. Setelah 6 hari, sisa pakan cukup untuk 40 ekor selama $21 - 6 = 15$ hari.\n2. Sekarang ada 60 ekor (berbalik nilai): $40 \\times 15 = 60 \\times n$, $n = 10$."
+  },
+  {
+    "id": "pk-perbandingan-008",
+    "subtest": "pk",
+    "topic": "perbandingan",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Tentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "Jika harga satuan tetap, banyak barang dan harga total berbanding senilai.",
+        "correct": true
+      },
+      {
+        "text": "Untuk jarak yang sama, kecepatan dan waktu tempuh berbanding senilai.",
+        "correct": false
+      },
+      {
+        "text": "Jika 5 pensil harganya Rp12.500, maka 8 pensil yang sama harganya Rp20.000.",
+        "correct": true
+      },
+      {
+        "text": "Jika 6 orang menyelesaikan pekerjaan dalam 10 hari, maka 12 orang menyelesaikannya dalam 20 hari.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Harga total = harga satuan × banyak barang, jadi naik sebanding. Benar.\n2. Kecepatan naik membuat waktu turun: berbalik nilai. Salah.\n3. $12.500 : 5 = 2.500$, dan $8 \\times 2.500 = 20.000$. Benar.\n4. Berbalik nilai: $6 \\times 10 = 12 \\times n$, $n = 5$ hari. Salah."
+  },
+  {
+    "id": "pk-perbandingan-009",
+    "subtest": "pk",
+    "topic": "perbandingan",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Perbandingan umur kakak dan adik sekarang 5 : 3. Empat tahun lalu, perbandingannya 3 : 1. Umur kakak sekarang adalah .... tahun.",
+    "options": [
+      {
+        "key": "A",
+        "text": "14"
+      },
+      {
+        "key": "B",
+        "text": "20"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "10"
+      },
+      {
+        "key": "E",
+        "text": "15"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Misalkan umur sekarang $5k$ dan $3k$.\n2. Empat tahun lalu: $\\frac{5k - 4}{3k - 4} = \\frac{3}{1}$, jadi $5k - 4 = 9k - 12$, $k = 2$.\n3. Umur kakak: $5 \\times 2 = 10$ tahun. Cek: empat tahun lalu 6 dan 2, perbandingannya 3 : 1.",
+    "whyWrong": {
+      "A": "Empat tahun ditambahkan ke umur kakak yang benar.",
+      "B": "Dipakai $k = 4$ tanpa memeriksa syarat empat tahun lalu.",
+      "C": "Ini umur adik.",
+      "E": "Dipakai $k = 3$ tanpa memeriksa syarat empat tahun lalu."
+    }
+  },
+  {
+    "id": "pk-perbandingan-010",
+    "subtest": "pk",
+    "topic": "perbandingan",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Andi dapat menyelesaikan sebuah pekerjaan dalam 12 hari, sedangkan Beni dalam 18 hari. Mereka bekerja bersama selama 4 hari, lalu Andi berhenti. Beni menyelesaikan sisanya dalam .... hari.",
+    "answer": 8,
+    "explanation": "1. Dalam sehari bersama: $\\frac{1}{12} + \\frac{1}{18} = \\frac{5}{36}$ pekerjaan.\n2. Empat hari: $\\frac{20}{36} = \\frac{5}{9}$. Sisa: $\\frac{4}{9}$.\n3. Beni: $\\frac{4}{9} \\times 18 = 8$ hari."
+  }
+]

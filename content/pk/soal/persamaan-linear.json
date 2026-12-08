@@ -1,0 +1,287 @@
+[
+  {
+    "id": "pk-persamaan-linear-001",
+    "subtest": "pk",
+    "topic": "persamaan-linear",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Nilai $x$ yang memenuhi $3x - 7 = 2x + 5$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "12"
+      },
+      {
+        "key": "B",
+        "text": "−2"
+      },
+      {
+        "key": "C",
+        "text": "−12"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{12}{5}$"
+      },
+      {
+        "key": "E",
+        "text": "2"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Kumpulkan suku $x$ di kiri dan konstanta di kanan: $3x - 2x = 5 + 7$.\n2. $x = 12$.",
+    "whyWrong": {
+      "B": "$-7$ dipindah ke ruas kanan tanpa mengganti tanda: $x = 5 - 7$.",
+      "C": "Tanda hasil terbalik.",
+      "D": "Kedua suku $x$ dijumlah: $5x = 12$.",
+      "E": "Dihitung $7 - 5$."
+    }
+  },
+  {
+    "id": "pk-persamaan-linear-002",
+    "subtest": "pk",
+    "topic": "persamaan-linear",
+    "difficulty": 1,
+    "type": "short",
+    "prompt": "Harga 2 buku dan 3 pensil Rp21.000. Harga 1 buku dan 3 pensil Rp15.000. Harga 1 buku adalah Rp ....",
+    "answer": 6000,
+    "explanation": "1. Kurangkan persamaan kedua dari yang pertama: $(2b + 3p) - (b + 3p) = 21.000 - 15.000$.\n2. $b = 6.000$."
+  },
+  {
+    "id": "pk-persamaan-linear-003",
+    "subtest": "pk",
+    "topic": "persamaan-linear",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Bilangan bulat terbesar yang memenuhi $5 - 2x > -9$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "5"
+      },
+      {
+        "key": "B",
+        "text": "6"
+      },
+      {
+        "key": "C",
+        "text": "8"
+      },
+      {
+        "key": "D",
+        "text": "−7"
+      },
+      {
+        "key": "E",
+        "text": "7"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1. $-2x > -14$.\n2. Bagi $-2$ dan balik tanda: $x < 7$.\n3. Bilangan bulat terbesar: 6.",
+    "whyWrong": {
+      "A": "Dianggap $x < 6$.",
+      "C": "Dianggap $x \\le 8$.",
+      "D": "Tanda pertidaksamaan tidak dibalik saat dibagi bilangan negatif.",
+      "E": "Batas $x < 7$ ikut dihitung, padahal tandanya $<$."
+    }
+  },
+  {
+    "id": "pk-persamaan-linear-004",
+    "subtest": "pk",
+    "topic": "persamaan-linear",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jika $2x + y = 7$ dan $x - y = 2$, nilai $3x - 2y$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "9"
+      },
+      {
+        "key": "B",
+        "text": "5"
+      },
+      {
+        "key": "C",
+        "text": "7"
+      },
+      {
+        "key": "D",
+        "text": "11"
+      },
+      {
+        "key": "E",
+        "text": "−3"
+      }
+    ],
+    "answer": "C",
+    "explanation": "1. Jumlahkan kedua persamaan: $3x = 9$, $x = 3$.\n2. $y = x - 2 = 1$.\n3. $3x - 2y = 9 - 2 = 7$.",
+    "whyWrong": {
+      "A": "Dihitung $3x$ saja.",
+      "B": "Salah substitusi: $y$ dihitung 2.",
+      "D": "Dihitung $3x + 2y$.",
+      "E": "Nilai $x$ dan $y$ tertukar: $3(1) - 2(3)$."
+    }
+  },
+  {
+    "id": "pk-persamaan-linear-005",
+    "subtest": "pk",
+    "topic": "persamaan-linear",
+    "difficulty": 2,
+    "type": "short",
+    "prompt": "Harga tiket bioskop Rp50.000 untuk dewasa dan Rp30.000 untuk anak. Pada suatu pertunjukan terjual 120 tiket dengan pendapatan Rp4.800.000. Banyak tiket anak yang terjual adalah ....",
+    "answer": 60,
+    "explanation": "1. Misalkan $d$ dewasa dan $a$ anak: $d + a = 120$ dan $50.000d + 30.000a = 4.800.000$, atau $5d + 3a = 480$.\n2. Substitusi $d = 120 - a$: $600 - 5a + 3a = 480$, jadi $a = 60$."
+  },
+  {
+    "id": "pk-persamaan-linear-006",
+    "subtest": "pk",
+    "topic": "persamaan-linear",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Penyelesaian dari $-3 \\le 2x - 1 < 7$ adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "$-1 < x \\le 4$"
+      },
+      {
+        "key": "B",
+        "text": "$-2 \\le x < 8$"
+      },
+      {
+        "key": "C",
+        "text": "$-1 \\le x < 3$"
+      },
+      {
+        "key": "D",
+        "text": "$-1 \\le x < 4$"
+      },
+      {
+        "key": "E",
+        "text": "$-2 \\le x < 3$"
+      }
+    ],
+    "answer": "D",
+    "explanation": "1. Tambahkan 1 ke semua ruas: $-2 \\le 2x < 8$.\n2. Bagi 2: $-1 \\le x < 4$.",
+    "whyWrong": {
+      "A": "Tanda $\\le$ dan $<$ tertukar.",
+      "B": "Lupa membagi 2.",
+      "C": "Batas kanan dihitung $6 : 2$.",
+      "E": "Konstanta 1 dikurangkan, bukan ditambahkan."
+    }
+  },
+  {
+    "id": "pk-persamaan-linear-007",
+    "subtest": "pk",
+    "topic": "persamaan-linear",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Umur ayah sekarang 3 kali umur anaknya. Sepuluh tahun lagi, umur ayah 2 kali umur anaknya. Jumlah umur mereka sekarang adalah .... tahun.",
+    "options": [
+      {
+        "key": "A",
+        "text": "30"
+      },
+      {
+        "key": "B",
+        "text": "20"
+      },
+      {
+        "key": "C",
+        "text": "60"
+      },
+      {
+        "key": "D",
+        "text": "50"
+      },
+      {
+        "key": "E",
+        "text": "40"
+      }
+    ],
+    "answer": "E",
+    "explanation": "1. Misalkan umur anak $k$, ayah $3k$.\n2. $3k + 10 = 2(k + 10)$, jadi $k = 10$.\n3. Jumlah: $10 + 30 = 40$ tahun.",
+    "whyWrong": {
+      "A": "Ini umur ayah.",
+      "B": "Ini selisih umur mereka.",
+      "C": "Ini jumlah umur sepuluh tahun lagi.",
+      "D": "Dihitung jumlah umur sepuluh tahun lagi, kurang 10."
+    }
+  },
+  {
+    "id": "pk-persamaan-linear-008",
+    "subtest": "pk",
+    "topic": "persamaan-linear",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Diketahui sistem persamaan $2x + 3y = 12$ dan $x - y = 1$. Tentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "$x = 3$",
+        "correct": true
+      },
+      {
+        "text": "$x + y = 5$",
+        "correct": true
+      },
+      {
+        "text": "$y > x$",
+        "correct": false
+      },
+      {
+        "text": "Titik $(0, 4)$ memenuhi persamaan $2x + 3y = 12$",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Dari $x = y + 1$: $2(y + 1) + 3y = 12$, $y = 2$, $x = 3$. Benar.\n2. $3 + 2 = 5$. Benar.\n3. $2 < 3$. Salah.\n4. $2(0) + 3(4) = 12$. Benar."
+  },
+  {
+    "id": "pk-persamaan-linear-009",
+    "subtest": "pk",
+    "topic": "persamaan-linear",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Sebuah celengan berisi 40 koin pecahan Rp500 dan Rp1.000 dengan total Rp27.500. Selisih banyak koin Rp500 dan koin Rp1.000 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "10"
+      },
+      {
+        "key": "B",
+        "text": "25"
+      },
+      {
+        "key": "C",
+        "text": "15"
+      },
+      {
+        "key": "D",
+        "text": "40"
+      },
+      {
+        "key": "E",
+        "text": "55"
+      }
+    ],
+    "answer": "A",
+    "explanation": "1. Misalkan $a$ koin Rp500 dan $b$ koin Rp1.000: $a + b = 40$ dan $500a + 1.000b = 27.500$, atau $a + 2b = 55$.\n2. Kurangkan: $b = 15$, $a = 25$.\n3. Selisih: $25 - 15 = 10$.",
+    "whyWrong": {
+      "B": "Ini banyak koin Rp500.",
+      "C": "Ini banyak koin Rp1.000.",
+      "D": "Ini banyak seluruh koin.",
+      "E": "Ini nilai $a + 2b$."
+    }
+  },
+  {
+    "id": "pk-persamaan-linear-010",
+    "subtest": "pk",
+    "topic": "persamaan-linear",
+    "difficulty": 3,
+    "type": "short",
+    "prompt": "Tiga bilangan $x$, $y$, dan $z$ memenuhi $x + y = 13$, $y + z = 17$, dan $x + z = 16$. Nilai $x \\cdot z$ adalah ....",
+    "answer": 60,
+    "explanation": "1. Jumlahkan ketiganya: $2(x + y + z) = 46$, jadi $x + y + z = 23$.\n2. $x = 23 - 17 = 6$, $z = 23 - 13 = 10$.\n3. $x \\cdot z = 60$."
+  }
+]
