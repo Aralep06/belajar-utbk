@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Markdown } from "@/components/Markdown";
+import { RichText } from "@/components/RichText";
 import { QuestionInput, TYPE_LABEL, emptyResponse } from "@/components/soal/QuestionInput";
 import { StimulusBox } from "@/components/soal/TopicPractice";
 import { hasResponse } from "@/lib/grading";
@@ -142,7 +142,7 @@ export function ExamRunner({ title, state, onChange, questions, stimuli, allowSt
             </header>
             {q ? (
               <>
-                <Markdown className="mb-4 text-[1.05rem] leading-relaxed">{q.prompt}</Markdown>
+                <RichText className="mb-4 text-[1.05rem] leading-relaxed" html={q.prompt} />
                 <QuestionInput
                   key={q.id}
                   question={q}

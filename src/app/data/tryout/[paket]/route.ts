@@ -1,4 +1,4 @@
-import { getTryout, getTryouts, stimuliFor } from "@/lib/content/load";
+import { clientTryout, getTryout, getTryouts } from "@/lib/content/load";
 
 /** Paket tryout sebagai JSON statis beserta stimulusnya. */
 export const dynamic = "force-static";
@@ -12,5 +12,5 @@ export async function GET(_req: Request, { params }: { params: Promise<{ paket: 
   const { paket } = await params;
   const t = getTryout(paket);
   if (!t) return new Response("Tidak ditemukan", { status: 404 });
-  return Response.json({ tryout: t, stimuli: stimuliFor(t.subtests.flatMap((s) => s.questions)) });
+  return Response.json(clientTryout(t));
 }

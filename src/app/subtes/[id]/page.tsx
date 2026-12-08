@@ -42,7 +42,7 @@ export default async function SubtestPage({ params }: { params: Promise<{ id: st
   return (
     <div className="space-y-10">
       <header className="space-y-4">
-        <p className="text-sm font-semibold text-accent">
+        <p className="text-sm font-semibold text-accent-ink">
           {s.group === "TPS" ? "Tes Potensi Skolastik" : "Literasi"} · {s.shortName}
         </p>
         <h1 className="text-3xl font-bold sm:text-4xl">{s.name}</h1>

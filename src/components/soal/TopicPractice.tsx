@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Markdown } from "@/components/Markdown";
+import { RichText } from "@/components/RichText";
 import { Explanation } from "@/components/soal/Explanation";
 import { QuestionInput, TYPE_LABEL, emptyResponse } from "@/components/soal/QuestionInput";
 import { gradeQuestion, hasResponse, type GradeResult, type Response } from "@/lib/grading";
@@ -64,7 +64,7 @@ export function PracticeQuestion({
           <BookmarkButton id={q.id} />
         </span>
       </header>
-      <Markdown className="mb-4 text-[1.05rem] leading-relaxed">{q.prompt}</Markdown>
+      <RichText className="mb-4 text-[1.05rem] leading-relaxed" html={q.prompt} />
       <div onFocusCapture={() => setStartedAt((s) => s ?? Date.now())}>
         <QuestionInput
           question={q}
@@ -118,10 +118,10 @@ export function PracticeQuestion({
 
 export function StimulusBox({ stimulus }: { stimulus: Stimulus }) {
   return (
-    <section className="rounded-xl border-l-4 border-accent bg-accent-soft/50 p-4 sm:p-5" aria-label="Teks atau data soal">
+    <div role="group" className="rounded-xl border-l-4 border-accent bg-accent-soft/50 p-4 sm:p-5" aria-label="Teks atau data soal">
       {stimulus.title && <h3 className="mb-2 font-bold">{stimulus.title}</h3>}
-      <Markdown className="prose-baca">{stimulus.body}</Markdown>
-    </section>
+      <RichText className="prose-baca" html={stimulus.body} />
+    </div>
   );
 }
 

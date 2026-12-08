@@ -15,6 +15,7 @@ import {
   type Tryout,
 } from "@/lib/schema";
 import type { QuestionRef } from "@/lib/progress/stats";
+import { renderQuestion, renderStimulus } from "./render";
 
 const CONTENT = path.join(process.cwd(), "content");
 
@@ -90,4 +91,19 @@ export function getTryout(id: string): Tryout | undefined {
 export interface QuestionBundle {
   questions: Question[];
   stimuli: Record<string, Stimulus>;
+}
+
+/** Bundel siap kirim ke klien: teks Markdown soal dan stimulus sudah dirender menjadi HTML. */
+export function clientBundle(questions: Question[]): QuestionBundle {
+  const stimuli = stimuliFor(questions);
+  return {
+    questions: questions.map(renderQuestion),
+    stimuli: Object.fromEntries(Object.entries(stimuli).map(([id, s]) => [id, renderStimulus(s)])),
+  };
+}
+
+/** Paket tryout siap kirim ke klien, dengan HTML hasil render seperti `clientBundle`. */
+export function clientTryout(t: Tryout): { tryout: Tryout; stimuli: Record<string, Stimulus> } {
+  const { stimuli } = clientBundle(t.subtests.flatMap((s) => s.questions));
+  return { tryout: { ...t, subtests: t.subtests.map((s) => ({ ...s, questions: s.questions.map(renderQuestion) })) }, stimuli };
 }

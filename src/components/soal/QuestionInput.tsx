@@ -1,6 +1,6 @@
 "use client";
 
-import { Markdown } from "@/components/Markdown";
+import { RichText } from "@/components/RichText";
 import type { Response } from "@/lib/grading";
 import type { Question } from "@/lib/schema";
 
@@ -79,9 +79,7 @@ export function QuestionInput({ question: q, response, onChange, reveal = false,
                 className="mt-1.5 size-4 accent-[var(--brand)]"
               />
               <span className="font-semibold">{o.key}.</span>
-              <Markdown inline className="flex-1">
-                {o.text}
-              </Markdown>
+              <RichText inline className="flex-1" html={o.text} />
               {reveal && isKey && <span className="text-sm font-semibold text-ok">Benar</span>}
               {reveal && isPicked && !isKey && <span className="text-sm font-semibold text-bad">Pilihanmu</span>}
             </label>
@@ -116,7 +114,7 @@ export function QuestionInput({ question: q, response, onChange, reveal = false,
               return (
                 <tr key={i} className={`border-b border-line ${tone}`}>
                   <td className="py-2.5 pr-3">
-                    <Markdown inline>{s.text}</Markdown>
+                    <RichText inline html={s.text} />
                     {reveal && (
                       <span className="ml-2 text-sm font-semibold text-muted">
                         (kunci: {s.correct ? "Benar" : "Salah"})

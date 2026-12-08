@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { Markdown } from "@/components/Markdown";
+import { RichText } from "@/components/RichText";
 import { Explanation } from "@/components/soal/Explanation";
 import { QuestionInput, emptyResponse } from "@/components/soal/QuestionInput";
 import { BookmarkButton } from "@/components/soal/TopicPractice";
@@ -37,7 +37,7 @@ export function SummaryCards({ summary }: { summary: Summary }) {
       <div className="rounded-xl border border-line bg-surface p-4">
         <p className="text-sm text-muted">Skor berbobot kesulitan</p>
         <p className="text-3xl font-bold tabular-nums">{summary.weighted.toLocaleString("id-ID")}</p>
-        <p className="text-sm font-semibold text-accent">{ESTIMATE_LABEL}</p>
+        <p className="text-sm font-semibold text-accent-ink">{ESTIMATE_LABEL}</p>
       </div>
       <div className="rounded-xl border border-line bg-surface p-4">
         <p className="text-sm text-muted">Benar · Salah · Kosong</p>
@@ -205,7 +205,7 @@ export function ExamResults({ outcomes, questions, stimuli, responses, doubtful,
                       {status}
                       {o.answered && o.partsTotal > 1 ? ` (${o.partsCorrect} dari ${o.partsTotal} bagian benar)` : ""}
                     </span>
-                    {doubtful.includes(o.id) && <span className="font-semibold text-accent">ragu-ragu</span>}
+                    {doubtful.includes(o.id) && <span className="font-semibold text-accent-ink">ragu-ragu</span>}
                     <span>{topicTitle(o.subtest, o.topic)}</span>
                     <span>waktu {formatDuration(o.timeMs)}</span>
                     <span className="ml-auto">
@@ -216,11 +216,11 @@ export function ExamResults({ outcomes, questions, stimuli, responses, doubtful,
                     <details className="rounded-lg border border-line">
                       <summary className="cursor-pointer px-3 py-2 font-semibold">Tampilkan {st.title ? `"${st.title}"` : "teks/data soal"}</summary>
                       <div className="p-3">
-                        <Markdown className="prose-baca">{st.body}</Markdown>
+                        <RichText className="prose-baca" html={st.body} />
                       </div>
                     </details>
                   )}
-                  <Markdown className="text-[1.05rem] leading-relaxed">{q.prompt}</Markdown>
+                  <RichText className="text-[1.05rem] leading-relaxed" html={q.prompt} />
                   <QuestionInput question={q} response={responses[q.id] ?? emptyResponse(q)} onChange={() => {}} reveal disabled />
                   <Explanation question={q} />
                 </article>
