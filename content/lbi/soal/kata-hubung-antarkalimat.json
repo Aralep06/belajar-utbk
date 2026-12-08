@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbi-kata-hubung-antarkalimat-001",
+    "subtest": "lbi",
+    "topic": "kata-hubung-antarkalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-lumut-kerak",
+    "prompt": "Kata hubung *Akibatnya* pada awal kalimat ketiga paragraf 2 menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "pertentangan"
+      },
+      {
+        "key": "B",
+        "text": "penyimpulan"
+      },
+      {
+        "key": "C",
+        "text": "penambahan informasi"
+      },
+      {
+        "key": "D",
+        "text": "sebab-akibat"
+      },
+      {
+        "key": "E",
+        "text": "pemberian contoh"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kalimat sebelumnya menyebut sebab (lumut kerak mengambil air langsung dari udara). Kalimat yang diawali *Akibatnya* menyebut hasilnya (pencemar ikut terserap). Hubungannya sebab-akibat.",
+    "whyWrong": {
+      "A": "Tidak ada hal yang dipertentangkan.",
+      "B": "Kalimat itu bukan simpulan paragraf.",
+      "C": "Kalimat itu bukan sekadar informasi tambahan, melainkan akibat.",
+      "E": "Penanda contoh adalah *misalnya*."
+    }
+  },
+  {
+    "id": "lbi-kata-hubung-antarkalimat-002",
+    "subtest": "lbi",
+    "topic": "kata-hubung-antarkalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bank-sampah",
+    "prompt": "Kata hubung *Selain itu* pada awal kalimat ketiga paragraf 2 menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sebab-akibat"
+      },
+      {
+        "key": "B",
+        "text": "pemberian contoh"
+      },
+      {
+        "key": "C",
+        "text": "urutan waktu"
+      },
+      {
+        "key": "D",
+        "text": "pertentangan"
+      },
+      {
+        "key": "E",
+        "text": "penambahan informasi"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kalimat kedua menyebut satu kelebihan bank sampah (nilai jual lebih tinggi). Kalimat yang diawali *Selain itu* menambahkan kelebihan lain (sampah tidak berakhir di tempat pembuangan akhir).",
+    "whyWrong": {
+      "A": "Kalimat ketiga bukan akibat dari kalimat kedua.",
+      "B": "Kalimat ketiga bukan contoh dari kalimat kedua.",
+      "C": "Tidak ada urutan kejadian.",
+      "D": "Kedua kalimat sama-sama menyebut kelebihan; tidak ada pertentangan."
+    }
+  },
+  {
+    "id": "lbi-kata-hubung-antarkalimat-003",
+    "subtest": "lbi",
+    "topic": "kata-hubung-antarkalimat",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-bayar-kode-qr",
+    "prompt": "Kata hubung *Akan tetapi* pada awal paragraf 3 menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "pertentangan"
+      },
+      {
+        "key": "B",
+        "text": "penambahan informasi"
+      },
+      {
+        "key": "C",
+        "text": "syarat"
+      },
+      {
+        "key": "D",
+        "text": "sebab-akibat"
+      },
+      {
+        "key": "E",
+        "text": "pemberian contoh"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 1–2 berisi manfaat pembayaran kode QR, sedangkan paragraf 3 berisi kendalanya. *Akan tetapi* menandai pertentangan.",
+    "whyWrong": {
+      "B": "Isinya berlawanan arah, bukan tambahan yang searah.",
+      "C": "Tidak ada hubungan syarat.",
+      "D": "Kendala di paragraf 3 bukan akibat dari manfaat di paragraf 2.",
+      "E": "Paragraf 3 bukan contoh dari paragraf 2."
+    }
+  },
+  {
+    "id": "lbi-kata-hubung-antarkalimat-004",
+    "subtest": "lbi",
+    "topic": "kata-hubung-antarkalimat",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-tenun-ikat",
+    "prompt": "Kata hubung *Karena itu* pada awal kalimat ketiga paragraf 2 menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "pemberian contoh"
+      },
+      {
+        "key": "B",
+        "text": "sebab-akibat"
+      },
+      {
+        "key": "C",
+        "text": "urutan waktu"
+      },
+      {
+        "key": "D",
+        "text": "pertentangan"
+      },
+      {
+        "key": "E",
+        "text": "penambahan informasi"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat sebelumnya menjelaskan pentingnya motif dalam adat (sebab). Kalimat yang diawali *Karena itu* menyebut akibatnya: pengetahuan motif diwariskan dengan sungguh-sungguh dari ibu kepada anak.",
+    "whyWrong": {
+      "A": "Kalimat ketiga bukan contoh.",
+      "C": "Tidak ada urutan kejadian.",
+      "D": "Tidak ada hal yang dipertentangkan.",
+      "E": "Kalimat ketiga adalah akibat, bukan informasi setara."
+    }
+  },
+  {
+    "id": "lbi-kata-hubung-antarkalimat-005",
+    "subtest": "lbi",
+    "topic": "kata-hubung-antarkalimat",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-mendongeng",
+    "prompt": "Kata hubung *Lagi pula* pada awal kalimat terakhir paragraf 3 menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sebab-akibat"
+      },
+      {
+        "key": "B",
+        "text": "penyimpulan"
+      },
+      {
+        "key": "C",
+        "text": "penambahan informasi"
+      },
+      {
+        "key": "D",
+        "text": "syarat"
+      },
+      {
+        "key": "E",
+        "text": "pertentangan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kalimat sebelumnya menyebut satu kekurangan video (anak tidak perlu banyak membayangkan). *Lagi pula* menambahkan kekurangan lain (tidak ada kesempatan bercakap).",
+    "whyWrong": {
+      "A": "Kalimat terakhir bukan akibat dari kalimat sebelumnya.",
+      "B": "Kalimat itu bukan simpulan paragraf.",
+      "D": "Tidak ada hubungan syarat.",
+      "E": "Kedua kalimat searah, sama-sama menyebut kekurangan."
+    }
+  },
+  {
+    "id": "lbi-kata-hubung-antarkalimat-006",
+    "subtest": "lbi",
+    "topic": "kata-hubung-antarkalimat",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-gula-minuman",
+    "prompt": "Kata hubung *Namun* pada awal kalimat kedua paragraf 1 menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sebab-akibat"
+      },
+      {
+        "key": "B",
+        "text": "pemberian contoh"
+      },
+      {
+        "key": "C",
+        "text": "penyimpulan"
+      },
+      {
+        "key": "D",
+        "text": "pertentangan"
+      },
+      {
+        "key": "E",
+        "text": "penambahan informasi"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kalimat pertama menggambarkan teh manis yang menyegarkan (kesan positif). Kalimat kedua, diawali *Namun*, menyebut kandungan gulanya yang tinggi (sisi negatif). Hubungannya pertentangan.",
+    "whyWrong": {
+      "A": "Kandungan gula bukan akibat dari rasa segar.",
+      "B": "Kalimat kedua bukan contoh.",
+      "C": "Kalimat kedua bukan simpulan.",
+      "E": "Kalimat kedua berlawanan arah, bukan tambahan searah."
+    }
+  },
+  {
+    "id": "lbi-kata-hubung-antarkalimat-007",
+    "subtest": "lbi",
+    "topic": "kata-hubung-antarkalimat",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-sisa-makanan",
+    "prompt": "Kata hubung *Contohnya* pada awal kalimat keempat paragraf 3 menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sebab-akibat"
+      },
+      {
+        "key": "B",
+        "text": "urutan waktu"
+      },
+      {
+        "key": "C",
+        "text": "penyimpulan"
+      },
+      {
+        "key": "D",
+        "text": "pertentangan"
+      },
+      {
+        "key": "E",
+        "text": "pemberian contoh"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kalimat ketiga menyebut penyebab dari rantai penjualan. Kalimat yang diawali *Contohnya* memberi contoh konkret: pedagang membuang buah dan sayur yang bentuknya kurang menarik.",
+    "whyWrong": {
+      "A": "Kalimat keempat bukan akibat dari kalimat ketiga.",
+      "B": "Tidak ada urutan kejadian.",
+      "C": "Kalimat keempat bukan simpulan.",
+      "D": "Kalimat keempat tidak bertentangan dengan kalimat ketiga."
+    }
+  },
+  {
+    "id": "lbi-kata-hubung-antarkalimat-008",
+    "subtest": "lbi",
+    "topic": "kata-hubung-antarkalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-jejak-digital",
+    "prompt": "Ungkapan *Dengan kata lain* pada awal kalimat terakhir paragraf 4 menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "penegasan, yaitu menyatakan ulang gagasan sebelumnya dengan cara lain"
+      },
+      {
+        "key": "B",
+        "text": "syarat"
+      },
+      {
+        "key": "C",
+        "text": "sebab-akibat"
+      },
+      {
+        "key": "D",
+        "text": "urutan waktu"
+      },
+      {
+        "key": "E",
+        "text": "pertentangan"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat kedua menyebut jejak digital bisa menjadi bukti kemampuan. *Dengan kata lain* menegaskan gagasan yang sama melalui perumpamaan rapor yang ditulis sendiri.",
+    "whyWrong": {
+      "B": "Tidak ada hubungan syarat.",
+      "C": "Kalimat terakhir bukan akibat.",
+      "D": "Tidak ada urutan kejadian.",
+      "E": "Kalimat terakhir searah dengan kalimat sebelumnya."
+    }
+  },
+  {
+    "id": "lbi-kata-hubung-antarkalimat-009",
+    "subtest": "lbi",
+    "topic": "kata-hubung-antarkalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-jalur-rempah",
+    "prompt": "Kata hubung *Padahal* pada awal kalimat kedua paragraf 4 menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "penambahan informasi"
+      },
+      {
+        "key": "B",
+        "text": "pertentangan"
+      },
+      {
+        "key": "C",
+        "text": "urutan waktu"
+      },
+      {
+        "key": "D",
+        "text": "pemberian contoh"
+      },
+      {
+        "key": "E",
+        "text": "sebab-akibat"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat pertama menyebut cara mengajar sejarah yang umum (daftar tahun dan nama). Kalimat kedua, diawali *Padahal*, menyatakan keadaan yang berlawanan dengan anggapan itu.",
+    "whyWrong": {
+      "A": "Kalimat kedua berlawanan arah, bukan menambah.",
+      "C": "Tidak ada urutan kejadian.",
+      "D": "Kalimat kedua bukan contoh.",
+      "E": "Kalimat kedua bukan akibat kalimat pertama."
+    }
+  },
+  {
+    "id": "lbi-kata-hubung-antarkalimat-010",
+    "subtest": "lbi",
+    "topic": "kata-hubung-antarkalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bahasa-daerah",
+    "prompt": "Kata hubung *misalnya* pada kalimat ketiga paragraf 3 menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "penyimpulan"
+      },
+      {
+        "key": "B",
+        "text": "sebab-akibat"
+      },
+      {
+        "key": "C",
+        "text": "pemberian contoh"
+      },
+      {
+        "key": "D",
+        "text": "syarat"
+      },
+      {
+        "key": "E",
+        "text": "pertentangan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kalimat kedua menyatakan bahasa menyimpan cara pandang yang khas. Kalimat ketiga dengan kata *misalnya* memberi contoh: kosakata rinci untuk ikan, tanaman obat, dan tanda cuaca.",
+    "whyWrong": {
+      "A": "Kalimat ketiga bukan simpulan.",
+      "B": "Kalimat ketiga bukan akibat kalimat kedua.",
+      "D": "Tidak ada hubungan syarat.",
+      "E": "Tidak ada pertentangan."
+    }
+  }
+]

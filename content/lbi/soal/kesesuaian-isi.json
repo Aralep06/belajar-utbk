@@ -1,0 +1,337 @@
+[
+  {
+    "id": "lbi-kesesuaian-isi-001",
+    "subtest": "lbi",
+    "topic": "kesesuaian-isi",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "lbi-lumut-kerak",
+    "prompt": "Berdasarkan teks, tentukan apakah setiap pernyataan berikut sesuai (Benar) atau tidak sesuai (Salah) dengan isi teks.",
+    "statements": [
+      {
+        "text": "Lumut kerak terdiri atas jamur dan ganggang yang hidup bersama.",
+        "correct": true
+      },
+      {
+        "text": "Semua jenis lumut kerak akan mati jika udara tercemar.",
+        "correct": false
+      },
+      {
+        "text": "Penulis menganggap pengamatan lumut kerak dapat menggantikan alat pengukur kualitas udara.",
+        "correct": false
+      },
+      {
+        "text": "Pengamatan lumut kerak dapat dilakukan dengan biaya murah.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Paragraf 1 menyebutnya secara langsung. Benar.\n2. Paragraf 2: hanya beberapa jenis yang peka; jenis lain lebih tahan. Salah.\n3. Paragraf 4: \"tidak dapat menggantikan alat pengukur kualitas udara\". Salah.\n4. Paragraf 4: \"cara ini murah, mudah\". Benar."
+  },
+  {
+    "id": "lbi-kesesuaian-isi-002",
+    "subtest": "lbi",
+    "topic": "kesesuaian-isi",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-bank-sampah",
+    "prompt": "Pernyataan yang TIDAK sesuai dengan isi teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Penurunan harga barang bekas dapat membuat bank sampah berhenti beroperasi."
+      },
+      {
+        "key": "B",
+        "text": "Bank sampah bergantung pada kepercayaan antarwarga."
+      },
+      {
+        "key": "C",
+        "text": "Sampah yang disetorkan warga sudah dipilah dari rumah."
+      },
+      {
+        "key": "D",
+        "text": "Penimbangan sampah di balai warga dilakukan setiap hari."
+      },
+      {
+        "key": "E",
+        "text": "Saldo bank sampah dapat ditukar dengan kebutuhan pokok."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 1 menyebut penimbangan dilakukan *setiap Minggu pagi*, bukan setiap hari.",
+    "whyWrong": {
+      "A": "Sesuai dengan paragraf 3.",
+      "B": "Sesuai dengan paragraf 4.",
+      "C": "Sesuai dengan paragraf 1.",
+      "E": "Sesuai dengan paragraf 1."
+    }
+  },
+  {
+    "id": "lbi-kesesuaian-isi-003",
+    "subtest": "lbi",
+    "topic": "kesesuaian-isi",
+    "difficulty": 3,
+    "type": "true-false",
+    "stimulusId": "lbi-bayar-kode-qr",
+    "prompt": "Berdasarkan teks, tentukan apakah setiap pernyataan berikut sesuai (Benar) atau tidak sesuai (Salah) dengan isi teks.",
+    "statements": [
+      {
+        "text": "Pembayaran kode QR membantu pedagang yang repot menyediakan uang kembalian.",
+        "correct": true
+      },
+      {
+        "text": "Catatan transaksi nontunai dapat dilihat lembaga keuangan saat pedagang mengajukan pinjaman.",
+        "correct": true
+      },
+      {
+        "text": "Penulis mengusulkan agar pasar tradisional berhenti menerima uang tunai.",
+        "correct": false
+      },
+      {
+        "text": "Semua pedagang lanjut usia menolak pembayaran kode QR.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Paragraf 1, kalimat terakhir. Benar.\n2. Paragraf 2, kalimat kedua. Benar.\n3. Paragraf 4: uang tunai belum saatnya ditinggalkan. Salah.\n4. Paragraf 3 hanya menyebut *sebagian* pedagang lanjut usia *kesulitan memeriksa* uang masuk, bukan menolak. Salah."
+  },
+  {
+    "id": "lbi-kesesuaian-isi-004",
+    "subtest": "lbi",
+    "topic": "kesesuaian-isi",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-tenun-ikat",
+    "prompt": "Pernyataan yang sesuai dengan isi teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Selembar kain tenun ikat selalu selesai dalam satu minggu."
+      },
+      {
+        "key": "B",
+        "text": "Kain pabrik dijual lebih mahal daripada tenun tangan."
+      },
+      {
+        "key": "C",
+        "text": "Kelompok penenun menolak menjual kain melalui media sosial."
+      },
+      {
+        "key": "D",
+        "text": "Remaja diajak belajar menenun setiap hari sekolah."
+      },
+      {
+        "key": "E",
+        "text": "Pengetahuan tentang motif biasanya diwariskan dari ibu kepada anak perempuannya."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 2, kalimat terakhir, menyatakannya secara langsung.",
+    "whyWrong": {
+      "A": "Paragraf 1: berminggu-minggu, bahkan berbulan-bulan.",
+      "B": "Kebalikannya: kain pabrik jauh lebih murah.",
+      "C": "Kebalikannya: mereka menjual melalui media sosial.",
+      "D": "Paragraf 4: pada akhir pekan."
+    }
+  },
+  {
+    "id": "lbi-kesesuaian-isi-005",
+    "subtest": "lbi",
+    "topic": "kesesuaian-isi",
+    "difficulty": 1,
+    "type": "true-false",
+    "stimulusId": "lbi-mendongeng",
+    "prompt": "Berdasarkan teks, tentukan apakah setiap pernyataan berikut sesuai (Benar) atau tidak sesuai (Salah) dengan isi teks.",
+    "statements": [
+      {
+        "text": "Dongeng memperkenalkan anak pada kata-kata yang jarang dipakai dalam percakapan sehari-hari.",
+        "correct": true
+      },
+      {
+        "text": "Menurut penulis, mendongeng harus dilakukan paling sedikit satu jam.",
+        "correct": false
+      },
+      {
+        "text": "Video kartun membuat anak tidak perlu banyak membayangkan karena gambar dan suaranya sudah tersedia.",
+        "correct": true
+      },
+      {
+        "text": "Penulis menyebut kisah kancil sebagai contoh dongeng yang melatih daya bayang.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Paragraf 1, kalimat kedua. Benar.\n2. Paragraf 4: \"Mendongeng tidak harus lama\"; sepuluh menit dapat dipakai. Salah.\n3. Paragraf 3, kalimat ketiga. Benar.\n4. Paragraf 2 memakai kisah kancil sebagai contoh. Benar."
+  },
+  {
+    "id": "lbi-kesesuaian-isi-006",
+    "subtest": "lbi",
+    "topic": "kesesuaian-isi",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-gula-minuman",
+    "prompt": "Pernyataan yang TIDAK sesuai dengan isi teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Survei siswa SMA di Bandung menemukan bahwa sebagian besar responden rutin membaca label gizi."
+      },
+      {
+        "key": "B",
+        "text": "Minuman tidak menimbulkan rasa kenyang seperti nasi."
+      },
+      {
+        "key": "C",
+        "text": "Sebagian besar responden membeli minuman manis kemasan setidaknya sekali sehari."
+      },
+      {
+        "key": "D",
+        "text": "Kebiasaan minum minuman manis selama bertahun-tahun dapat meningkatkan risiko diabetes tipe 2."
+      },
+      {
+        "key": "E",
+        "text": "Kadar gula pada label perlu dikalikan jumlah sajian jika satu kemasan berisi lebih dari satu sajian."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 3: *hanya sedikit* responden yang pernah membaca label. Jadi, pernyataan bahwa sebagian besar rutin membaca label tidak sesuai.",
+    "whyWrong": {
+      "B": "Sesuai dengan paragraf 2.",
+      "C": "Sesuai dengan paragraf 3.",
+      "D": "Sesuai dengan paragraf 2.",
+      "E": "Sesuai dengan paragraf 4."
+    }
+  },
+  {
+    "id": "lbi-kesesuaian-isi-007",
+    "subtest": "lbi",
+    "topic": "kesesuaian-isi",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "lbi-sisa-makanan",
+    "prompt": "Berdasarkan teks, tentukan apakah setiap pernyataan berikut sesuai (Benar) atau tidak sesuai (Salah) dengan isi teks.",
+    "statements": [
+      {
+        "text": "Sisa makanan yang membusuk di tempat pembuangan menghasilkan metana.",
+        "correct": true
+      },
+      {
+        "text": "Buah yang bentuknya kurang menarik rasanya lebih buruk.",
+        "correct": false
+      },
+      {
+        "text": "Penulis menyarankan mengolah kulit atau batang sayur menjadi kompos.",
+        "correct": true
+      },
+      {
+        "text": "Menurut teks, sisa makanan hanya terjadi di pesta pernikahan.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Paragraf 2. Benar.\n2. Paragraf 3: \"rasanya tidak berbeda\". Salah.\n3. Paragraf 4. Benar.\n4. Paragraf 1 menyebut kantin, rumah makan, dan rumah juga. Salah."
+  },
+  {
+    "id": "lbi-kesesuaian-isi-008",
+    "subtest": "lbi",
+    "topic": "kesesuaian-isi",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-jejak-digital",
+    "prompt": "Pernyataan yang sesuai dengan isi teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Penulis menyarankan remaja berhenti mengunggah karya."
+      },
+      {
+        "key": "B",
+        "text": "Unggahan lokasi secara langsung dapat memudahkan orang asing mengetahui keberadaan seseorang."
+      },
+      {
+        "key": "C",
+        "text": "Semua perguruan tinggi memeriksa akun media sosial calon mahasiswa."
+      },
+      {
+        "key": "D",
+        "text": "Komentar yang ditulis bertahun-tahun lalu tidak lagi berpengaruh."
+      },
+      {
+        "key": "E",
+        "text": "Jejak digital hilang dengan sendirinya setelah beberapa bulan."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 3, kalimat kedua, menyatakannya secara langsung.",
+    "whyWrong": {
+      "A": "Paragraf 4 justru menyebut karya bisa menjadi bukti kemampuan.",
+      "C": "Teks menyebut \"beberapa\".",
+      "D": "Paragraf 2 menyatakan sebaliknya.",
+      "E": "Paragraf 1: dapat bertahan bertahun-tahun."
+    }
+  },
+  {
+    "id": "lbi-kesesuaian-isi-009",
+    "subtest": "lbi",
+    "topic": "kesesuaian-isi",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "lbi-jalur-rempah",
+    "prompt": "Berdasarkan teks, tentukan apakah setiap pernyataan berikut sesuai (Benar) atau tidak sesuai (Salah) dengan isi teks.",
+    "statements": [
+      {
+        "text": "Cengkih dan pala berasal dari Kepulauan Maluku.",
+        "correct": true
+      },
+      {
+        "text": "Pelayaran dagang dapat dilakukan kapan saja tanpa memperhatikan angin.",
+        "correct": false
+      },
+      {
+        "text": "Bahasa Melayu dipakai sebagai bahasa perdagangan antarpulau.",
+        "correct": true
+      },
+      {
+        "text": "Rempah dari Maluku hanya diperdagangkan di dalam Nusantara.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Paragraf 2. Benar.\n2. Paragraf 1: pelaut harus menunggu angin yang tepat. Salah.\n3. Paragraf 3. Benar.\n4. Paragraf 2: diteruskan ke India, Timur Tengah, hingga Eropa. Salah."
+  },
+  {
+    "id": "lbi-kesesuaian-isi-010",
+    "subtest": "lbi",
+    "topic": "kesesuaian-isi",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bahasa-daerah",
+    "prompt": "Pernyataan yang TIDAK sesuai dengan isi teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelajaran muatan lokal sebaiknya tidak sekadar menghafal kosakata."
+      },
+      {
+        "key": "B",
+        "text": "Anak-anak di banyak daerah masih memahami bahasa daerah orang tuanya."
+      },
+      {
+        "key": "C",
+        "text": "Menurut penulis, anak sebaiknya hanya menguasai satu bahasa agar tidak bingung."
+      },
+      {
+        "key": "D",
+        "text": "Bahasa daerah dapat dipakai dalam lagu dan media sosial."
+      },
+      {
+        "key": "E",
+        "text": "Sebagian bahasa daerah di Indonesia kini hanya memiliki sedikit penutur."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 4: \"Anak dapat tumbuh dengan beberapa bahasa sekaligus.\" Jadi, pernyataan bahwa anak sebaiknya hanya menguasai satu bahasa tidak sesuai.",
+    "whyWrong": {
+      "A": "Sesuai dengan paragraf 4.",
+      "B": "Sesuai dengan paragraf 1.",
+      "D": "Sesuai dengan paragraf 4.",
+      "E": "Sesuai dengan paragraf 3."
+    }
+  }
+]

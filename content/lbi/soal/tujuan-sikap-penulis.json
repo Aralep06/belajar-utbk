@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbi-tujuan-sikap-penulis-001",
+    "subtest": "lbi",
+    "topic": "tujuan-sikap-penulis",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-lumut-kerak",
+    "prompt": "Tujuan penulis menulis teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menjelaskan pemanfaatan lumut kerak sebagai petunjuk kualitas udara dan mendorong sekolah memanfaatkannya"
+      },
+      {
+        "key": "B",
+        "text": "menjelaskan cara membasmi lumut kerak dari batang pohon"
+      },
+      {
+        "key": "C",
+        "text": "mengkritik pemerintah yang tidak menyediakan alat pengukur kualitas udara"
+      },
+      {
+        "key": "D",
+        "text": "membandingkan ukuran jamur dan ganggang"
+      },
+      {
+        "key": "E",
+        "text": "membuktikan bahwa udara di semua kota sudah tercemar berat"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 1–3 bersifat menjelaskan (apa lumut kerak, mengapa peka, bagaimana dipakai). Paragraf 4 menambahkan dorongan agar sekolah menjadikannya kegiatan rutin.",
+    "whyWrong": {
+      "B": "Lumut kerak justru dimanfaatkan, bukan dibasmi.",
+      "C": "Pemerintah tidak disebut.",
+      "D": "Ukuran tidak dibahas.",
+      "E": "Teks tidak membahas keadaan udara semua kota."
+    }
+  },
+  {
+    "id": "lbi-tujuan-sikap-penulis-002",
+    "subtest": "lbi",
+    "topic": "tujuan-sikap-penulis",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bank-sampah",
+    "prompt": "Sikap penulis terhadap bank sampah adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menolak karena bank sampah selalu gagal"
+      },
+      {
+        "key": "B",
+        "text": "mendukung, tetapi mengingatkan pentingnya pengelolaan dan kepercayaan warga"
+      },
+      {
+        "key": "C",
+        "text": "pesimistis karena harga barang bekas terus turun"
+      },
+      {
+        "key": "D",
+        "text": "memuji tanpa melihat kelemahannya"
+      },
+      {
+        "key": "E",
+        "text": "acuh tak acuh terhadap masalah sampah"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Penulis menjelaskan manfaat bank sampah (paragraf 2), lalu mengingatkan bahwa keberhasilannya bergantung pada pengelolaan dan kepercayaan (paragraf 3–4). Sikapnya mendukung secara kritis.",
+    "whyWrong": {
+      "A": "Penulis menyebut ada bank sampah yang bertahan.",
+      "C": "Teks tidak menyebut harga terus turun.",
+      "D": "Paragraf 3–4 membahas kelemahan dan penyebab kegagalan.",
+      "E": "Penulis membahasnya dengan sungguh-sungguh."
+    }
+  },
+  {
+    "id": "lbi-tujuan-sikap-penulis-003",
+    "subtest": "lbi",
+    "topic": "tujuan-sikap-penulis",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bayar-kode-qr",
+    "prompt": "Tujuan penulis pada paragraf 4 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menjelaskan cara mengajukan pinjaman usaha"
+      },
+      {
+        "key": "B",
+        "text": "mengajak pembeli berhenti memakai uang tunai"
+      },
+      {
+        "key": "C",
+        "text": "menyarankan agar pasar melayani kedua cara pembayaran dan mendampingi pedagang"
+      },
+      {
+        "key": "D",
+        "text": "menceritakan pengalaman penulis tertipu bukti transfer palsu"
+      },
+      {
+        "key": "E",
+        "text": "membuktikan bahwa pembayaran kode QR merugikan pedagang"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 4 berisi saran: uang tunai tetap dilayani, pembeli diberi pilihan, dan pedagang didampingi.",
+    "whyWrong": {
+      "A": "Pinjaman dibahas di paragraf 2, bukan tujuan paragraf 4.",
+      "B": "Berlawanan: uang tunai belum saatnya ditinggalkan.",
+      "D": "Tidak ada kisah pribadi penulis.",
+      "E": "Penulis tetap mengakui manfaatnya."
+    }
+  },
+  {
+    "id": "lbi-tujuan-sikap-penulis-004",
+    "subtest": "lbi",
+    "topic": "tujuan-sikap-penulis",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-tenun-ikat",
+    "prompt": "Sikap penulis terhadap upaya kelompok penenun pada paragraf 4 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menentang karena tenun seharusnya tidak dijual"
+      },
+      {
+        "key": "B",
+        "text": "tidak peduli karena tenun akan tetap bertahan"
+      },
+      {
+        "key": "C",
+        "text": "meragukan karena media sosial tidak cocok untuk menjual kain"
+      },
+      {
+        "key": "D",
+        "text": "menghargai karena upaya itu ikut menjaga ingatan bersama masyarakat"
+      },
+      {
+        "key": "E",
+        "text": "mengejek karena remaja hanya belajar pada akhir pekan"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kalimat terakhir: \"Upaya ini patut dihargai karena ...\". Sikap penulis adalah menghargai.",
+    "whyWrong": {
+      "A": "Tidak ada pernyataan menentang.",
+      "B": "Penulis jelas peduli dan menyebut ancaman di paragraf 3.",
+      "C": "Penulis tidak meragukan penjualan melalui media sosial.",
+      "E": "Tidak ada nada mengejek."
+    }
+  },
+  {
+    "id": "lbi-tujuan-sikap-penulis-005",
+    "subtest": "lbi",
+    "topic": "tujuan-sikap-penulis",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-mendongeng",
+    "prompt": "Tujuan penulis menulis teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menjelaskan cara membuat video kartun yang mendidik"
+      },
+      {
+        "key": "B",
+        "text": "melarang anak menonton video kartun"
+      },
+      {
+        "key": "C",
+        "text": "menceritakan kembali kisah kancil menyeberangi sungai"
+      },
+      {
+        "key": "D",
+        "text": "membandingkan novel dan cerita pendek"
+      },
+      {
+        "key": "E",
+        "text": "mengajak orang tua menghidupkan kembali kebiasaan mendongeng dengan menunjukkan manfaatnya"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Penulis menguraikan manfaat dongeng, menyebut kebiasaan itu memudar, lalu menutup dengan ajakan meluangkan sepuluh menit. Tujuannya mengajak.",
+    "whyWrong": {
+      "A": "Tidak dibahas.",
+      "B": "Penulis tidak melarang; video bahkan diakui menghibur.",
+      "C": "Kisah kancil hanya contoh.",
+      "D": "Tidak ada perbandingan itu."
+    }
+  },
+  {
+    "id": "lbi-tujuan-sikap-penulis-006",
+    "subtest": "lbi",
+    "topic": "tujuan-sikap-penulis",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-gula-minuman",
+    "prompt": "Tujuan penulis mencantumkan hasil survei pada paragraf 3 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menunjukkan bahwa konsumsi minuman manis di kalangan siswa tinggi, sedangkan kebiasaan membaca label masih rendah"
+      },
+      {
+        "key": "B",
+        "text": "menjelaskan cara melakukan survei"
+      },
+      {
+        "key": "C",
+        "text": "mempromosikan merek minuman tertentu"
+      },
+      {
+        "key": "D",
+        "text": "membuktikan bahwa siswa di Bandung lebih sehat daripada siswa di kota lain"
+      },
+      {
+        "key": "E",
+        "text": "menunjukkan bahwa label gizi tidak berguna"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Survei memberi bukti nyata masalah yang dibahas: banyak siswa minum minuman manis setiap hari, tetapi sedikit yang membaca label. Data ini menjadi dasar saran di paragraf 4.",
+    "whyWrong": {
+      "B": "Metode survei tidak dibahas.",
+      "C": "Tidak ada merek yang disebut.",
+      "D": "Tidak ada perbandingan antarkota.",
+      "E": "Penulis justru mendorong membaca label."
+    }
+  },
+  {
+    "id": "lbi-tujuan-sikap-penulis-007",
+    "subtest": "lbi",
+    "topic": "tujuan-sikap-penulis",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-sisa-makanan",
+    "prompt": "Tujuan penulis pada paragraf 4 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menjelaskan cara metana terbentuk"
+      },
+      {
+        "key": "B",
+        "text": "memberikan langkah praktis untuk mengurangi sisa makanan"
+      },
+      {
+        "key": "C",
+        "text": "menceritakan pengalaman di pesta pernikahan"
+      },
+      {
+        "key": "D",
+        "text": "mengkritik pedagang buah dan sayur"
+      },
+      {
+        "key": "E",
+        "text": "membuktikan jumlah sisa makanan di seluruh negeri"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 4 berisi daftar langkah: mengambil secukupnya, menyimpan sisa lauk dengan benar, dan membuat kompos.",
+    "whyWrong": {
+      "A": "Dibahas di paragraf 2.",
+      "C": "Itu pembuka paragraf 1.",
+      "D": "Pedagang dibahas di paragraf 3, dan paragraf 4 tidak berisi kritik.",
+      "E": "Tidak ada data jumlah di paragraf 4."
+    }
+  },
+  {
+    "id": "lbi-tujuan-sikap-penulis-008",
+    "subtest": "lbi",
+    "topic": "tujuan-sikap-penulis",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-jejak-digital",
+    "prompt": "Sikap penulis terhadap jejak digital adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menganggapnya tidak penting"
+      },
+      {
+        "key": "B",
+        "text": "memuji tanpa melihat bahayanya"
+      },
+      {
+        "key": "C",
+        "text": "waspada, tetapi juga melihat manfaatnya"
+      },
+      {
+        "key": "D",
+        "text": "takut sehingga menyarankan menghapus semua akun"
+      },
+      {
+        "key": "E",
+        "text": "menolak semua penggunaan media sosial"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Penulis memperingatkan risiko (paragraf 2–3), lalu menyatakan jejak digital tidak selalu merugikan (paragraf 4). Sikapnya waspada sekaligus seimbang.",
+    "whyWrong": {
+      "A": "Penulis membahasnya dengan serius.",
+      "B": "Paragraf 2–3 membahas bahayanya.",
+      "D": "Saran penulis adalah memeriksa privasi, bukan menghapus akun.",
+      "E": "Penulis tidak menolak; paragraf 4 menyebut manfaatnya."
+    }
+  },
+  {
+    "id": "lbi-tujuan-sikap-penulis-009",
+    "subtest": "lbi",
+    "topic": "tujuan-sikap-penulis",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-jalur-rempah",
+    "prompt": "Tujuan penulis pada paragraf 4 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menjelaskan cara kerja angin musim"
+      },
+      {
+        "key": "B",
+        "text": "menyebutkan negara tujuan ekspor rempah"
+      },
+      {
+        "key": "C",
+        "text": "menyusun daftar tahun dan nama penjelajah"
+      },
+      {
+        "key": "D",
+        "text": "mengajak pembaca memandang sejarah jalur rempah dari kehidupan orang-orang biasa"
+      },
+      {
+        "key": "E",
+        "text": "menghitung keuntungan pedagang perantara"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 4 mengontraskan cara mengajar sejarah yang umum (daftar tahun) dengan sudut pandang yang dianggap penulis lebih menarik (orang-orang biasa).",
+    "whyWrong": {
+      "A": "Dibahas di paragraf 1.",
+      "B": "Dibahas di paragraf 2.",
+      "C": "Penulis justru mengkritik cara itu.",
+      "E": "Tidak ada perhitungan."
+    }
+  },
+  {
+    "id": "lbi-tujuan-sikap-penulis-010",
+    "subtest": "lbi",
+    "topic": "tujuan-sikap-penulis",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bahasa-daerah",
+    "prompt": "Tujuan penulis menulis teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menceritakan kehidupan keluarga di Kupang"
+      },
+      {
+        "key": "B",
+        "text": "membuktikan bahwa bahasa Indonesia merusak bahasa daerah"
+      },
+      {
+        "key": "C",
+        "text": "melarang anak belajar bahasa asing"
+      },
+      {
+        "key": "D",
+        "text": "menyusun kamus kata-kata jenis ikan"
+      },
+      {
+        "key": "E",
+        "text": "menjelaskan ancaman pergeseran bahasa daerah dan menyarankan cara memberi ruang pemakaiannya"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 1–3 menjelaskan gejala dan ancaman pergeseran bahasa; paragraf 4 menyarankan ruang pemakaian bahasa daerah.",
+    "whyWrong": {
+      "A": "Keluarga di Kupang hanya contoh pembuka.",
+      "B": "Tidak ada tuduhan seperti itu.",
+      "C": "Paragraf 4 justru menyebut pelestarian tidak bertentangan dengan bahasa asing.",
+      "D": "Kata jenis ikan hanya contoh di paragraf 3."
+    }
+  }
+]

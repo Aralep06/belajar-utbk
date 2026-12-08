@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbi-hubungan-antarparagraf-001",
+    "subtest": "lbi",
+    "topic": "hubungan-antarparagraf",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-lumut-kerak",
+    "prompt": "Hubungan isi paragraf 3 dengan paragraf 2 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Paragraf 3 menjelaskan penyebab lumut kerak tidak memiliki akar."
+      },
+      {
+        "key": "B",
+        "text": "Paragraf 3 mengulang isi paragraf 2 dengan kata-kata lain."
+      },
+      {
+        "key": "C",
+        "text": "Paragraf 3 membantah penjelasan paragraf 2 tentang cara lumut kerak memperoleh air."
+      },
+      {
+        "key": "D",
+        "text": "Paragraf 3 menjelaskan pemanfaatan sifat lumut kerak yang diuraikan pada paragraf 2."
+      },
+      {
+        "key": "E",
+        "text": "Paragraf 3 berisi pendapat penulis, sedangkan paragraf 2 berisi simpulan teks."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 2 menguraikan kepekaan lumut kerak terhadap pencemar. Paragraf 3 dibuka dengan \"Kepekaan inilah yang membuat lumut kerak dapat dipakai sebagai bioindikator\", yaitu pemanfaatan sifat tersebut.",
+    "whyWrong": {
+      "A": "Penyebab itu tidak dibahas.",
+      "B": "Isinya berbeda: paragraf 2 tentang sifat, paragraf 3 tentang pemanfaatan.",
+      "C": "Tidak ada bantahan; paragraf 3 justru bertolak dari paragraf 2.",
+      "E": "Pendapat penulis ada di paragraf 4."
+    }
+  },
+  {
+    "id": "lbi-hubungan-antarparagraf-002",
+    "subtest": "lbi",
+    "topic": "hubungan-antarparagraf",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-bank-sampah",
+    "prompt": "Frasa *Meskipun begitu* di awal paragraf 3 menunjukkan hubungan paragraf 2 dan paragraf 3, yaitu ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "paragraf 2 merupakan simpulan dari paragraf 3"
+      },
+      {
+        "key": "B",
+        "text": "paragraf 3 mengulang gagasan paragraf 2 dengan kata lain"
+      },
+      {
+        "key": "C",
+        "text": "paragraf 3 menjelaskan penyebab keadaan pada paragraf 2"
+      },
+      {
+        "key": "D",
+        "text": "paragraf 3 memberi contoh kelebihan yang disebut pada paragraf 2"
+      },
+      {
+        "key": "E",
+        "text": "paragraf 2 menjelaskan kelebihan bank sampah, sedangkan paragraf 3 mengemukakan kendalanya"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 2 menyebut gagasan bank sampah sederhana dan bermanfaat. *Meskipun begitu* menandai pertentangan: paragraf 3 membahas banyaknya bank sampah yang tidak bertahan.",
+    "whyWrong": {
+      "A": "Simpulan teks ada di paragraf 4.",
+      "B": "Isinya berbeda dan berlawanan arah.",
+      "C": "Paragraf 3 bukan penyebab kelebihan bank sampah.",
+      "D": "Paragraf 3 berisi kendala, bukan contoh kelebihan."
+    }
+  },
+  {
+    "id": "lbi-hubungan-antarparagraf-003",
+    "subtest": "lbi",
+    "topic": "hubungan-antarparagraf",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-bayar-kode-qr",
+    "prompt": "Hubungan paragraf 4 dengan paragraf 3 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "paragraf 4 berisi saran yang didasarkan pada kendala yang diuraikan di paragraf 3"
+      },
+      {
+        "key": "B",
+        "text": "paragraf 4 tidak berhubungan dengan paragraf 3"
+      },
+      {
+        "key": "C",
+        "text": "paragraf 4 menjelaskan penyebab kendala pada paragraf 3"
+      },
+      {
+        "key": "D",
+        "text": "paragraf 4 membantah kendala pada paragraf 3"
+      },
+      {
+        "key": "E",
+        "text": "paragraf 4 memberi contoh tambahan kendala pada paragraf 3"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 4 dibuka dengan *Oleh karena itu*: karena ada kendala di paragraf 3, penulis menyarankan uang tunai tetap dilayani dan pedagang didampingi.",
+    "whyWrong": {
+      "B": "Frasa *Oleh karena itu* menghubungkan keduanya.",
+      "C": "Penyebab kendala tidak dibahas di paragraf 4.",
+      "D": "Paragraf 4 justru menerima kendala itu sebagai dasar saran.",
+      "E": "Paragraf 4 berisi saran, bukan kendala."
+    }
+  },
+  {
+    "id": "lbi-hubungan-antarparagraf-004",
+    "subtest": "lbi",
+    "topic": "hubungan-antarparagraf",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-tenun-ikat",
+    "prompt": "Hubungan paragraf 3 dan paragraf 4 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "paragraf 4 memaparkan penyebab tantangan pada paragraf 3"
+      },
+      {
+        "key": "B",
+        "text": "paragraf 3 memaparkan tantangan, sedangkan paragraf 4 memaparkan upaya menghadapinya"
+      },
+      {
+        "key": "C",
+        "text": "keduanya menjelaskan proses pembuatan tenun"
+      },
+      {
+        "key": "D",
+        "text": "paragraf 3 merupakan contoh dari paragraf 4"
+      },
+      {
+        "key": "E",
+        "text": "paragraf 4 membantah bahwa jumlah penenun muda berkurang"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 3 menyebut masalah (penenun muda berkurang, kalah bersaing harga). Paragraf 4 menyebut cara bertahan: mencatat makna motif, menjual langsung, dan mengajak remaja belajar.",
+    "whyWrong": {
+      "A": "Penyebab sudah ada di paragraf 3; paragraf 4 berisi upaya.",
+      "C": "Proses pembuatan ada di paragraf 1.",
+      "D": "Paragraf 3 bukan contoh upaya.",
+      "E": "Paragraf 4 tidak membantah; justru berupaya menarik remaja."
+    }
+  },
+  {
+    "id": "lbi-hubungan-antarparagraf-005",
+    "subtest": "lbi",
+    "topic": "hubungan-antarparagraf",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-mendongeng",
+    "prompt": "Hubungan paragraf 2 dan paragraf 3 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "paragraf 3 memberi contoh manfaat yang disebut pada paragraf 2"
+      },
+      {
+        "key": "B",
+        "text": "paragraf 2 merupakan simpulan dari paragraf 3"
+      },
+      {
+        "key": "C",
+        "text": "paragraf 2 menjelaskan manfaat mendongeng, sedangkan paragraf 3 menjelaskan bahwa kebiasaan itu makin jarang dan apa yang hilang karenanya"
+      },
+      {
+        "key": "D",
+        "text": "paragraf 3 menjelaskan penyebab anak dapat membayangkan"
+      },
+      {
+        "key": "E",
+        "text": "paragraf 2 dan 3 sama-sama berisi pendapat pribadi penulis"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 2 menyebut manfaat (melatih daya bayang). Paragraf 3 beralih ke keadaan sekarang: mendongeng makin jarang, diganti video yang tidak melatih daya bayang dan tidak mengajak bercakap.",
+    "whyWrong": {
+      "A": "Paragraf 3 berisi kemunduran kebiasaan, bukan contoh manfaat.",
+      "B": "Simpulan dan ajakan ada di paragraf 4.",
+      "D": "Paragraf 3 justru menjelaskan mengapa video kurang melatih daya bayang.",
+      "E": "Pendapat pribadi (*bagi saya*) ada di paragraf 4."
+    }
+  },
+  {
+    "id": "lbi-hubungan-antarparagraf-006",
+    "subtest": "lbi",
+    "topic": "hubungan-antarparagraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-gula-minuman",
+    "prompt": "Hubungan paragraf 4 dengan paragraf 3 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "paragraf 4 membantah hasil survei pada paragraf 3"
+      },
+      {
+        "key": "B",
+        "text": "paragraf 4 mengulang isi paragraf 3 dengan kata lain"
+      },
+      {
+        "key": "C",
+        "text": "paragraf 4 memberi data survei tambahan"
+      },
+      {
+        "key": "D",
+        "text": "paragraf 4 menanggapi kendala pada paragraf 3 dengan menjelaskan cara membaca label"
+      },
+      {
+        "key": "E",
+        "text": "paragraf 4 menjelaskan penyebab siswa menyukai minuman manis"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 3 menyebut responden tidak membaca label karena dianggap sulit. Paragraf 4 dibuka dengan \"Membaca label sebenarnya tidak sulit\" lalu menjelaskan caranya.",
+    "whyWrong": {
+      "A": "Hasil survei tidak dibantah.",
+      "B": "Isinya berbeda: kendala lawan cara mengatasinya.",
+      "C": "Paragraf 4 tidak berisi data survei.",
+      "E": "Penyebab kesukaan tidak dibahas."
+    }
+  },
+  {
+    "id": "lbi-hubungan-antarparagraf-007",
+    "subtest": "lbi",
+    "topic": "hubungan-antarparagraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-sisa-makanan",
+    "prompt": "Hubungan paragraf 2 dan paragraf 3 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "paragraf 2 merupakan contoh dari paragraf 3"
+      },
+      {
+        "key": "B",
+        "text": "paragraf 3 membantah kerugian yang disebut paragraf 2"
+      },
+      {
+        "key": "C",
+        "text": "keduanya sama-sama berisi langkah praktis"
+      },
+      {
+        "key": "D",
+        "text": "paragraf 3 berisi langkah mengatasi kerugian di paragraf 2"
+      },
+      {
+        "key": "E",
+        "text": "paragraf 2 menjelaskan kerugian akibat sisa makanan, sedangkan paragraf 3 menjelaskan penyebab munculnya sisa makanan"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 2 membahas apa yang hilang dan gas yang dihasilkan (kerugian). Paragraf 3 dibuka dengan \"Sebagian penyebabnya adalah kebiasaan\" (penyebab).",
+    "whyWrong": {
+      "A": "Paragraf 2 bukan contoh penyebab.",
+      "B": "Tidak ada bantahan.",
+      "C": "Keduanya tidak berisi langkah praktis.",
+      "D": "Langkah mengatasi ada di paragraf 4."
+    }
+  },
+  {
+    "id": "lbi-hubungan-antarparagraf-008",
+    "subtest": "lbi",
+    "topic": "hubungan-antarparagraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-jejak-digital",
+    "prompt": "Fungsi paragraf 4 dalam teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menyajikan sisi lain jejak digital setelah paragraf 2 dan 3 membahas kerugiannya"
+      },
+      {
+        "key": "B",
+        "text": "menceritakan pengalaman pribadi penulis"
+      },
+      {
+        "key": "C",
+        "text": "menjelaskan cara mengatur privasi akun"
+      },
+      {
+        "key": "D",
+        "text": "membantah definisi jejak digital di paragraf 1"
+      },
+      {
+        "key": "E",
+        "text": "memberikan contoh tambahan bahaya jejak digital"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 4 dibuka dengan *Meski begitu*, lalu menyebut jejak digital tidak selalu merugikan. Paragraf ini menyeimbangkan pembahasan kerugian sebelumnya.",
+    "whyWrong": {
+      "B": "Tidak ada kisah pribadi.",
+      "C": "Pengaturan privasi disebut di paragraf 3.",
+      "D": "Definisi tidak dibantah.",
+      "E": "Paragraf 4 membahas manfaat, bukan bahaya."
+    }
+  },
+  {
+    "id": "lbi-hubungan-antarparagraf-009",
+    "subtest": "lbi",
+    "topic": "hubungan-antarparagraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-jalur-rempah",
+    "prompt": "Hubungan paragraf 1 dan paragraf 3 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "keduanya membahas kenaikan harga rempah"
+      },
+      {
+        "key": "B",
+        "text": "ketergantungan pada angin musim di paragraf 1 menjadi sebab berkembangnya kota pelabuhan di paragraf 3"
+      },
+      {
+        "key": "C",
+        "text": "paragraf 3 membantah penjelasan angin musim di paragraf 1"
+      },
+      {
+        "key": "D",
+        "text": "paragraf 3 mengulang paragraf 1 dengan kata lain"
+      },
+      {
+        "key": "E",
+        "text": "paragraf 1 merupakan contoh dari paragraf 3"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 1 menyebut pelaut menunggu angin yang tepat. Paragraf 3 dibuka dengan \"Karena pedagang harus tinggal lama sambil menunggu angin berbalik arah ...\". Hubungannya sebab-akibat.",
+    "whyWrong": {
+      "A": "Harga rempah dibahas di paragraf 2.",
+      "C": "Paragraf 3 justru memakai penjelasan itu.",
+      "D": "Isinya berbeda.",
+      "E": "Paragraf 1 bukan contoh."
+    }
+  },
+  {
+    "id": "lbi-hubungan-antarparagraf-010",
+    "subtest": "lbi",
+    "topic": "hubungan-antarparagraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bahasa-daerah",
+    "prompt": "Hubungan paragraf 3 dengan paragraf 2 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "paragraf 2 merupakan simpulan dari paragraf 3"
+      },
+      {
+        "key": "B",
+        "text": "paragraf 3 berisi saran pelestarian"
+      },
+      {
+        "key": "C",
+        "text": "paragraf 2 menjelaskan bagaimana bahasa terancam, sedangkan paragraf 3 menjelaskan apa yang hilang jika bahasa itu punah"
+      },
+      {
+        "key": "D",
+        "text": "paragraf 3 membantah bahwa bahasa dapat terancam"
+      },
+      {
+        "key": "E",
+        "text": "paragraf 3 berisi contoh percakapan keluarga"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 2 membahas proses pergeseran dan ancaman. Paragraf 3 menjelaskan akibatnya: hilangnya cara pandang dan pengetahuan lokal yang tersimpan dalam bahasa.",
+    "whyWrong": {
+      "A": "Paragraf 2 tidak menyimpulkan paragraf 3.",
+      "B": "Saran ada di paragraf 4.",
+      "D": "Tidak ada bantahan.",
+      "E": "Contoh percakapan ada di paragraf 1."
+    }
+  }
+]

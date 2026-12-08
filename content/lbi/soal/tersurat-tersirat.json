@@ -1,0 +1,396 @@
+[
+  {
+    "id": "lbi-tersurat-tersirat-001",
+    "subtest": "lbi",
+    "topic": "tersurat-tersirat",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-lumut-kerak",
+    "prompt": "Berdasarkan paragraf 2, lumut kerak menyerap zat pencemar udara karena ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "ganggang di dalamnya menghasilkan sulfur dioksida"
+      },
+      {
+        "key": "B",
+        "text": "akarnya menembus tanah yang tercemar"
+      },
+      {
+        "key": "C",
+        "text": "ia memperoleh air dan zat hara langsung dari udara dan air hujan"
+      },
+      {
+        "key": "D",
+        "text": "ia hanya tumbuh di tepi jalan raya"
+      },
+      {
+        "key": "E",
+        "text": "jamur di dalamnya tidak dapat menyerap air"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kalimat kedua dan ketiga paragraf 2: lumut kerak memperoleh air dan zat hara langsung dari udara dan hujan; *akibatnya*, pencemar yang terbawa udara ikut terserap.",
+    "whyWrong": {
+      "A": "Ganggang membuat makanan melalui fotosintesis, bukan menghasilkan pencemar.",
+      "B": "Paragraf 2 menyatakan lumut kerak tidak memiliki akar.",
+      "D": "Lumut kerak juga dibahas tumbuh di halaman sekolah dan taman kota.",
+      "E": "Paragraf 1 justru menyebut jamur menyerap air."
+    }
+  },
+  {
+    "id": "lbi-tersurat-tersirat-002",
+    "subtest": "lbi",
+    "topic": "tersurat-tersirat",
+    "difficulty": 1,
+    "type": "multi",
+    "stimulusId": "lbi-bank-sampah",
+    "prompt": "Berdasarkan paragraf 3, ciri bank sampah yang dapat bertahan adalah .... (Pilih semua jawaban yang benar.)",
+    "options": [
+      {
+        "key": "A",
+        "text": "rutin mengumumkan hasil tabungan warga"
+      },
+      {
+        "key": "B",
+        "text": "pengurusnya bergantian"
+      },
+      {
+        "key": "C",
+        "text": "pengurusnya tidak menerima upah"
+      },
+      {
+        "key": "D",
+        "text": "bekerja sama dengan pengepul tetap"
+      },
+      {
+        "key": "E",
+        "text": "hanya menerima sampah kardus"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Kalimat terakhir paragraf 3 menyebut tiga ciri: pengurus yang bergantian, kerja sama dengan pengepul tetap, dan pengumuman rutin hasil tabungan warga.",
+    "whyWrong": {
+      "C": "Bekerja tanpa upah justru disebut sebagai penyebab bank sampah berhenti.",
+      "E": "Tidak disebutkan; bank sampah di paragraf 1 menerima botol, kardus, dan kaleng."
+    }
+  },
+  {
+    "id": "lbi-tersurat-tersirat-003",
+    "subtest": "lbi",
+    "topic": "tersurat-tersirat",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bayar-kode-qr",
+    "prompt": "Berdasarkan paragraf 2, hal yang tersirat tentang pedagang kecil sebelum memakai pembayaran nontunai adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "mereka tidak pernah berjualan dengan uang tunai"
+      },
+      {
+        "key": "B",
+        "text": "mereka menolak bekerja sama dengan lembaga keuangan"
+      },
+      {
+        "key": "C",
+        "text": "mereka tidak membutuhkan modal tambahan"
+      },
+      {
+        "key": "D",
+        "text": "mereka sulit membuktikan riwayat penjualan saat mengajukan pinjaman"
+      },
+      {
+        "key": "E",
+        "text": "mereka selalu mendapat pinjaman tanpa syarat"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Frasa \"riwayat penjualan yang selama ini sulit dibuktikan\" menyiratkan bahwa sebelum ada catatan nontunai, pedagang kecil kesulitan menunjukkan bukti penjualan kepada lembaga keuangan.",
+    "whyWrong": {
+      "A": "Bertentangan: justru uang tunai yang dipakai sebelumnya.",
+      "B": "Tidak ada informasi tentang penolakan.",
+      "C": "Teks menyiratkan mereka membutuhkan modal.",
+      "E": "Tidak ada dasar; teks menyiratkan pinjaman sulit didapat."
+    }
+  },
+  {
+    "id": "lbi-tersurat-tersirat-004",
+    "subtest": "lbi",
+    "topic": "tersurat-tersirat",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-tenun-ikat",
+    "prompt": "Berdasarkan paragraf 1, motif pada tenun ikat muncul karena ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "benang dicelup satu kali untuk semua warna"
+      },
+      {
+        "key": "B",
+        "text": "benang dilukis setelah kain selesai ditenun"
+      },
+      {
+        "key": "C",
+        "text": "pewarna hanya dioleskan pada bagian yang diikat"
+      },
+      {
+        "key": "D",
+        "text": "kain dicetak dengan mesin"
+      },
+      {
+        "key": "E",
+        "text": "bagian benang yang diikat tidak terkena pewarna"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 1: \"Bagian yang terikat tidak terkena warna sehingga muncul motif ketika ikatan dibuka.\"",
+    "whyWrong": {
+      "A": "Proses diulang untuk setiap warna.",
+      "B": "Teks tidak menyebut proses melukis.",
+      "C": "Kebalikannya: bagian yang diikat justru tidak terkena warna.",
+      "D": "Itu cara kain pabrik, bukan tenun ikat."
+    }
+  },
+  {
+    "id": "lbi-tersurat-tersirat-005",
+    "subtest": "lbi",
+    "topic": "tersurat-tersirat",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-mendongeng",
+    "prompt": "Hal yang tersirat dari kalimat terakhir paragraf 3 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Percakapan antara anak dan orang dewasa saat bercerita ikut mendukung perkembangan anak."
+      },
+      {
+        "key": "B",
+        "text": "Video kartun tidak memiliki suara."
+      },
+      {
+        "key": "C",
+        "text": "Semua orang tua tidak pernah mendongeng lagi."
+      },
+      {
+        "key": "D",
+        "text": "Anak tidak menyukai video kartun."
+      },
+      {
+        "key": "E",
+        "text": "Gawai hanya dapat dipakai untuk menonton video kartun."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Penulis menganggap anak yang menonton sendirian *kehilangan* kesempatan bertanya dan bercakap. Artinya, percakapan itu dianggap bernilai bagi perkembangan anak, meskipun tidak dinyatakan langsung.",
+    "whyWrong": {
+      "B": "Bertentangan: paragraf 3 menyebut gambar dan suaranya sudah tersedia.",
+      "C": "Teks menyebut \"makin jarang\", bukan tidak pernah.",
+      "D": "Tidak ada dasar; video justru disebut menghibur.",
+      "E": "Tidak ada dasar dalam teks."
+    }
+  },
+  {
+    "id": "lbi-tersurat-tersirat-006",
+    "subtest": "lbi",
+    "topic": "tersurat-tersirat",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-gula-minuman",
+    "prompt": "Menurut paragraf 3, alasan yang paling sering disebut responden tidak membaca label gizi adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "label tidak tersedia pada botol"
+      },
+      {
+        "key": "B",
+        "text": "tulisannya kecil dan angkanya sulit dipahami"
+      },
+      {
+        "key": "C",
+        "text": "guru melarang membaca label"
+      },
+      {
+        "key": "D",
+        "text": "mereka sudah hafal kadar gulanya"
+      },
+      {
+        "key": "E",
+        "text": "mereka tidak membeli minuman kemasan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 3, kalimat terakhir, menyebut alasan itu secara langsung.",
+    "whyWrong": {
+      "A": "Tidak disebutkan.",
+      "C": "Tidak disebutkan.",
+      "D": "Tidak disebutkan.",
+      "E": "Sebagian besar justru membeli setiap hari."
+    }
+  },
+  {
+    "id": "lbi-tersurat-tersirat-007",
+    "subtest": "lbi",
+    "topic": "tersurat-tersirat",
+    "difficulty": 2,
+    "type": "multi",
+    "stimulusId": "lbi-sisa-makanan",
+    "prompt": "Berdasarkan paragraf 2, hal yang ikut terbuang ketika makanan dibuang adalah .... (Pilih semua jawaban yang benar.)",
+    "options": [
+      {
+        "key": "A",
+        "text": "pupuk"
+      },
+      {
+        "key": "B",
+        "text": "air"
+      },
+      {
+        "key": "C",
+        "text": "bahan bakar untuk mengangkut bahan pangan"
+      },
+      {
+        "key": "D",
+        "text": "kemasan plastik"
+      },
+      {
+        "key": "E",
+        "text": "metana"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Paragraf 2: \"Air, pupuk, tenaga petani, dan bahan bakar untuk mengangkut bahan pangan ikut terbuang.\"",
+    "whyWrong": {
+      "D": "Tidak disebut dalam paragraf 2.",
+      "E": "Metana tidak terbuang; metana justru dihasilkan oleh sisa makanan yang membusuk."
+    }
+  },
+  {
+    "id": "lbi-tersurat-tersirat-008",
+    "subtest": "lbi",
+    "topic": "tersurat-tersirat",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-jejak-digital",
+    "prompt": "Menurut paragraf 1, unggahan yang sudah dihapus belum tentu hilang karena ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "unggahan hanya dapat dihapus oleh perusahaan"
+      },
+      {
+        "key": "B",
+        "text": "perguruan tinggi menyimpan semua unggahan"
+      },
+      {
+        "key": "C",
+        "text": "unggahan itu mungkin telah disimpan atau ditangkap layar oleh orang lain"
+      },
+      {
+        "key": "D",
+        "text": "jejak digital hilang disapu ombak"
+      },
+      {
+        "key": "E",
+        "text": "media sosial tidak menyediakan fitur hapus"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 1, kalimat ketiga, menyatakannya secara langsung.",
+    "whyWrong": {
+      "A": "Tidak disebutkan.",
+      "B": "Tidak disebutkan.",
+      "D": "Itu perumpamaan untuk jejak kaki di pasir.",
+      "E": "Tidak disebutkan; teks justru menyebut unggahan bisa dihapus."
+    }
+  },
+  {
+    "id": "lbi-tersurat-tersirat-009",
+    "subtest": "lbi",
+    "topic": "tersurat-tersirat",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-jalur-rempah",
+    "prompt": "Menurut paragraf 2, harga rempah naik di setiap pelabuhan karena ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "rempah hanya dijual di Eropa"
+      },
+      {
+        "key": "B",
+        "text": "rempah membusuk selama pelayaran"
+      },
+      {
+        "key": "C",
+        "text": "angin musim bertiup dari barat"
+      },
+      {
+        "key": "D",
+        "text": "ada biaya angkut, pajak, dan keuntungan pedagang perantara"
+      },
+      {
+        "key": "E",
+        "text": "jumlah rempah bertambah di setiap pelabuhan"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 2, kalimat ketiga, menyebut ketiga penyebab itu secara langsung.",
+    "whyWrong": {
+      "A": "Rempah dijual di banyak pelabuhan.",
+      "B": "Tidak disebutkan.",
+      "C": "Angin musim tidak dikaitkan langsung dengan harga.",
+      "E": "Tidak disebutkan."
+    }
+  },
+  {
+    "id": "lbi-tersurat-tersirat-010",
+    "subtest": "lbi",
+    "topic": "tersurat-tersirat",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-bahasa-daerah",
+    "prompt": "Hal yang tersirat dari percakapan kakek dan cucu pada paragraf 1 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bahasa daerah di Kupang sudah punah."
+      },
+      {
+        "key": "B",
+        "text": "Sang cucu tidak memahami bahasa daerah."
+      },
+      {
+        "key": "C",
+        "text": "Sang kakek tidak memahami bahasa Indonesia."
+      },
+      {
+        "key": "D",
+        "text": "Keluarga itu baru pindah ke Kupang."
+      },
+      {
+        "key": "E",
+        "text": "Bahasa daerah dalam keluarga itu tidak lagi dipakai secara aktif oleh generasi muda."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Cucu memahami ucapan kakek, tetapi menjawab dalam bahasa Indonesia. Ini menyiratkan bahasa daerah hanya dipahami secara pasif, tidak lagi dipakai aktif oleh generasi muda.",
+    "whyWrong": {
+      "A": "Kakek masih memakainya.",
+      "B": "Paragraf 1 menyebut anak-anak masih memahaminya.",
+      "C": "Tidak ada dasar; percakapan tetap berjalan.",
+      "D": "Tidak ada dasar."
+    }
+  }
+]

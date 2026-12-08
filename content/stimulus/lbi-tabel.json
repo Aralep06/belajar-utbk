@@ -1,0 +1,32 @@
+[
+  {
+    "id": "lbi-tabel-tidur",
+    "subtest": "lbi",
+    "title": "Survei lama tidur siswa kelas 12",
+    "body": "Tim OSIS SMA Nusa Bakti menyurvei 300 siswa kelas 12 tentang lama tidur malam pada hari sekolah. Para ahli kesehatan menganjurkan remaja tidur 8–10 jam setiap malam. Hasil survei disajikan pada tabel berikut.\n\n| Lama tidur malam | Persentase siswa |\n|---|---|\n| kurang dari 5 jam | 18% |\n| 5 sampai kurang dari 6 jam | 41% |\n| 6 sampai kurang dari 7 jam | 27% |\n| 7 sampai kurang dari 8 jam | 11% |\n| 8 jam atau lebih | 3% |\n\nSebagian besar responden menyebut les sore dan tugas sekolah sebagai alasan tidur larut. Tim OSIS berencana menyampaikan hasil ini kepada sekolah sebagai bahan pertimbangan jadwal kegiatan."
+  },
+  {
+    "id": "lbi-tabel-bank-sampah",
+    "subtest": "lbi",
+    "title": "Setoran bank sampah Kampung Sukamaju",
+    "body": "Bank sampah Kampung Sukamaju mencatat setoran warga selama enam bulan pertama tahun ini dalam kilogram. Pada April, pengepul plastik langganan bank sampah berhenti membeli selama tiga minggu karena gudangnya penuh sehingga sebagian warga menyimpan dulu sampah plastiknya di rumah.\n\n| Bulan | Plastik (kg) | Kertas (kg) | Logam (kg) |\n|---|---|---|---|\n| Januari | 120 | 90 | 30 |\n| Februari | 135 | 85 | 28 |\n| Maret | 150 | 95 | 35 |\n| April | 110 | 100 | 32 |\n| Mei | 160 | 98 | 30 |\n| Juni | 170 | 105 | 33 |"
+  },
+  {
+    "id": "lbi-tabel-cabai",
+    "subtest": "lbi",
+    "title": "Harga cabai rawit dan curah hujan",
+    "body": "Pedagang di Pasar Kembang mencatat harga cabai rawit selama enam minggu, bersamaan dengan catatan curah hujan dari stasiun cuaca setempat. Hujan lebat dapat merusak bunga dan buah cabai di kebun sehingga pasokan ke pasar berkurang.\n\n| Minggu | Harga (Rp/kg) | Curah hujan (mm) |\n|---|---|---|\n| 1 | 40.000 | 20 |\n| 2 | 42.000 | 35 |\n| 3 | 55.000 | 90 |\n| 4 | 70.000 | 110 |\n| 5 | 60.000 | 60 |\n| 6 | 48.000 | 25 |"
+  },
+  {
+    "id": "lbi-tabel-perpustakaan",
+    "subtest": "lbi",
+    "title": "Peminjaman buku perpustakaan sekolah",
+    "body": "Perpustakaan SMA Tunas Harapan membandingkan jumlah peminjaman buku pada 2024 dan 2025. Pada awal 2025, perpustakaan menambah satu rak buku sains populer dan membentuk klub baca sains yang bertemu setiap dua minggu.\n\n| Kategori | 2024 | 2025 |\n|---|---|---|\n| Novel | 820 | 760 |\n| Komik | 540 | 610 |\n| Sains populer | 210 | 330 |\n| Sejarah | 150 | 140 |\n| Buku pelajaran | 400 | 380 |"
+  },
+  {
+    "id": "lbi-tabel-bus-sekolah",
+    "subtest": "lbi",
+    "title": "Cara siswa berangkat ke sekolah",
+    "body": "Mulai Juli, pemerintah kota mengoperasikan bus sekolah gratis yang melewati SMA Cendana. Sekolah mendata cara siswa berangkat ke sekolah pada Juni (sebelum bus beroperasi) dan pada Oktober.\n\n| Cara berangkat | Juni | Oktober |\n|---|---|---|\n| Jalan kaki | 15% | 14% |\n| Sepeda | 8% | 9% |\n| Diantar dengan motor | 40% | 28% |\n| Mengendarai motor sendiri | 22% | 17% |\n| Angkot | 15% | 10% |\n| Bus sekolah | 0% | 22% |"
+  }
+]

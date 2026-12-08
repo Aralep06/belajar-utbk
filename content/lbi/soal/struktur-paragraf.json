@@ -1,0 +1,382 @@
+[
+  {
+    "id": "lbi-struktur-paragraf-001",
+    "subtest": "lbi",
+    "topic": "struktur-paragraf",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat yang berisi gagasan pokok sebuah paragraf disebut ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "kalimat langsung"
+      },
+      {
+        "key": "B",
+        "text": "kalimat tanya"
+      },
+      {
+        "key": "C",
+        "text": "kalimat penjelas"
+      },
+      {
+        "key": "D",
+        "text": "kalimat utama"
+      },
+      {
+        "key": "E",
+        "text": "kalimat sumbang"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kalimat utama memuat gagasan pokok; kalimat lain dalam paragraf menjelaskannya.",
+    "whyWrong": {
+      "A": "Kalimat langsung adalah kalimat yang mengutip ujaran.",
+      "B": "Kalimat tanya adalah jenis kalimat berdasarkan fungsi.",
+      "C": "Kalimat penjelas mendukung gagasan pokok.",
+      "E": "Kalimat sumbang tidak sesuai dengan gagasan pokok."
+    }
+  },
+  {
+    "id": "lbi-struktur-paragraf-002",
+    "subtest": "lbi",
+    "topic": "struktur-paragraf",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Paragraf yang kalimat utamanya terletak di awal paragraf disebut paragraf ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "induktif"
+      },
+      {
+        "key": "B",
+        "text": "ineratif"
+      },
+      {
+        "key": "C",
+        "text": "campuran"
+      },
+      {
+        "key": "D",
+        "text": "naratif"
+      },
+      {
+        "key": "E",
+        "text": "deduktif"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Deduktif bergerak dari umum ke khusus: gagasan pokok dahulu, lalu penjelasnya.",
+    "whyWrong": {
+      "A": "Kalimat utama paragraf induktif ada di akhir.",
+      "B": "Kalimat utama paragraf ineratif ada di tengah.",
+      "C": "Kalimat utama paragraf campuran ada di awal dan diulang di akhir.",
+      "D": "Naratif adalah sifat isi (bercerita), bukan letak kalimat utama."
+    }
+  },
+  {
+    "id": "lbi-struktur-paragraf-003",
+    "subtest": "lbi",
+    "topic": "struktur-paragraf",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Paragraf yang gagasan pokoknya dinyatakan di awal lalu ditegaskan kembali di akhir disebut paragraf ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "campuran"
+      },
+      {
+        "key": "B",
+        "text": "induktif"
+      },
+      {
+        "key": "C",
+        "text": "ineratif"
+      },
+      {
+        "key": "D",
+        "text": "deskriptif"
+      },
+      {
+        "key": "E",
+        "text": "deduktif"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf campuran (deduktif-induktif) membuka dan menutup dengan gagasan pokok yang sama.",
+    "whyWrong": {
+      "B": "Induktif hanya meletakkan kalimat utama di akhir.",
+      "C": "Ineratif meletakkan kalimat utama di tengah.",
+      "D": "Deskriptif adalah sifat isi, bukan letak kalimat utama.",
+      "E": "Deduktif hanya meletakkan kalimat utama di awal."
+    }
+  },
+  {
+    "id": "lbi-struktur-paragraf-004",
+    "subtest": "lbi",
+    "topic": "struktur-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah paragraf berikut.\n\n(1) Kekurangan air bersih menjadi masalah utama warga sebuah desa di Gunungkidul setiap musim kemarau. (2) Sumur-sumur warga mulai mengering pada bulan Juli. (3) Warga terpaksa membeli air dari truk tangki dengan harga mahal. (4) Sebagian lainnya berjalan lebih dari satu kilometer ke sumber mata air di lembah.\n\nKalimat utama paragraf tersebut adalah kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(2) dan (3)"
+      },
+      {
+        "key": "B",
+        "text": "(1)"
+      },
+      {
+        "key": "C",
+        "text": "(4)"
+      },
+      {
+        "key": "D",
+        "text": "(3)"
+      },
+      {
+        "key": "E",
+        "text": "(2)"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat (1) memuat gagasan pokok (kekurangan air bersih). Kalimat (2)–(4) merinci wujud dan akibatnya.",
+    "whyWrong": {
+      "A": "Keduanya kalimat penjelas.",
+      "C": "Kalimat (4) adalah rincian cara lain warga memperoleh air.",
+      "D": "Kalimat (3) adalah rincian cara warga memperoleh air.",
+      "E": "Kalimat (2) adalah rincian tentang sumur yang mengering."
+    }
+  },
+  {
+    "id": "lbi-struktur-paragraf-005",
+    "subtest": "lbi",
+    "topic": "struktur-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah paragraf berikut.\n\n(1) Harga sewa kamar kos di sekitar kampus naik hampir setiap tahun. (2) Biaya makan di warung sekitar kampus juga terus meningkat. (3) Ongkos pulang kampung pun bertambah. (4) Dengan demikian, biaya hidup mahasiswa perantau makin berat.\n\nBerdasarkan letak kalimat utamanya, paragraf tersebut termasuk paragraf ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "persuasif"
+      },
+      {
+        "key": "B",
+        "text": "campuran"
+      },
+      {
+        "key": "C",
+        "text": "induktif"
+      },
+      {
+        "key": "D",
+        "text": "ineratif"
+      },
+      {
+        "key": "E",
+        "text": "deduktif"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kalimat (1)–(3) berisi rincian, dan kalimat (4) yang diawali *Dengan demikian* menyimpulkannya. Kalimat utama di akhir berarti paragraf induktif.",
+    "whyWrong": {
+      "A": "Persuasif adalah sifat isi (mengajak), bukan letak kalimat utama.",
+      "B": "Gagasan pokok tidak muncul di awal.",
+      "D": "Gagasan pokok tidak berada di tengah.",
+      "E": "Kalimat (1) hanya satu rincian biaya, bukan gagasan pokok."
+    }
+  },
+  {
+    "id": "lbi-struktur-paragraf-006",
+    "subtest": "lbi",
+    "topic": "struktur-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah paragraf berikut.\n\n(1) Bersepeda ke sekolah memberi banyak manfaat bagi siswa. (2) Tubuh menjadi lebih bugar karena otot dan jantung terlatih setiap hari. (3) Siswa juga dapat menghemat ongkos transportasi. (4) Sepeda pertama kali dibuat di Eropa pada abad ke-19. (5) Selain itu, bersepeda tidak menghasilkan asap kendaraan.\n\nKalimat yang tidak padu (sumbang) dalam paragraf tersebut adalah kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(3)"
+      },
+      {
+        "key": "B",
+        "text": "(2)"
+      },
+      {
+        "key": "C",
+        "text": "(5)"
+      },
+      {
+        "key": "D",
+        "text": "(4)"
+      },
+      {
+        "key": "E",
+        "text": "(1)"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Gagasan pokoknya adalah manfaat bersepeda ke sekolah. Kalimat (4) membahas sejarah sepeda sehingga tidak mendukung gagasan pokok.",
+    "whyWrong": {
+      "A": "Kalimat (3) menjelaskan manfaat ekonomi.",
+      "B": "Kalimat (2) menjelaskan manfaat kesehatan.",
+      "C": "Kalimat (5) menjelaskan manfaat lingkungan.",
+      "E": "Kalimat (1) adalah kalimat utama."
+    }
+  },
+  {
+    "id": "lbi-struktur-paragraf-007",
+    "subtest": "lbi",
+    "topic": "struktur-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah kalimat-kalimat berikut.\n\n(1) Bola-bola itu kemudian direbus dalam air mendidih hingga mengapung.\n\n(2) Pertama, tepung ketan dicampur air hangat sedikit demi sedikit sampai kalis.\n\n(3) Terakhir, bola-bola ketan ditiriskan lalu digulingkan di atas kelapa parut.\n\n(4) Setelah kalis, adonan diambil sedikit, diisi potongan gula merah, lalu dibulatkan.\n\nUrutan kalimat yang membentuk paragraf padu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(2)–(4)–(3)–(1)"
+      },
+      {
+        "key": "B",
+        "text": "(4)–(2)–(1)–(3)"
+      },
+      {
+        "key": "C",
+        "text": "(2)–(1)–(4)–(3)"
+      },
+      {
+        "key": "D",
+        "text": "(1)–(2)–(4)–(3)"
+      },
+      {
+        "key": "E",
+        "text": "(2)–(4)–(1)–(3)"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Penanda urutan menentukan susunan: *Pertama* (2) → *Setelah kalis* (4) → *kemudian direbus* (1) → *Terakhir* (3).",
+    "whyWrong": {
+      "A": "Kalimat (3) bertanda *terakhir*, jadi harus di akhir.",
+      "B": "Kalimat (4) menyebut *setelah kalis*, jadi harus setelah kalimat (2).",
+      "C": "Adonan harus dibulatkan dahulu sebelum *bola-bola itu* direbus.",
+      "D": "Frasa *bola-bola itu* di kalimat (1) merujuk sesuatu yang belum disebut."
+    }
+  },
+  {
+    "id": "lbi-struktur-paragraf-008",
+    "subtest": "lbi",
+    "topic": "struktur-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Dalam paragraf deduktif, kalimat-kalimat setelah kalimat utama umumnya berfungsi ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menjelaskan, memberi contoh, atau memberi alasan yang mendukung kalimat utama"
+      },
+      {
+        "key": "B",
+        "text": "menyatakan judul teks"
+      },
+      {
+        "key": "C",
+        "text": "memulai topik baru yang berbeda"
+      },
+      {
+        "key": "D",
+        "text": "membantah kalimat utama"
+      },
+      {
+        "key": "E",
+        "text": "mengulang kalimat utama dengan kata yang sama persis"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat penjelas mengembangkan gagasan pokok melalui rincian, contoh, alasan, atau data.",
+    "whyWrong": {
+      "B": "Judul bukan bagian dari paragraf.",
+      "C": "Topik baru membuat paragraf tidak padu.",
+      "D": "Kalimat penjelas mendukung, bukan membantah.",
+      "E": "Pengulangan persis tidak menambah penjelasan."
+    }
+  },
+  {
+    "id": "lbi-struktur-paragraf-009",
+    "subtest": "lbi",
+    "topic": "struktur-paragraf",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Bacalah paragraf berikut.\n\n(1) Perpustakaan sekolah kini tidak hanya menjadi tempat meminjam buku. (2) Banyak perpustakaan menyediakan ruang diskusi yang dapat dipakai siswa untuk kerja kelompok. (3) Sebagian lagi mengadakan kelas menulis dan bedah buku setiap bulan. (4) Membaca buku di rumah sebelum tidur dapat membantu seseorang lebih cepat terlelap. (5) Dengan berbagai kegiatan itu, perpustakaan berkembang menjadi pusat kegiatan belajar siswa.\n\nKalimat yang merusak kepaduan paragraf tersebut adalah kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(3)"
+      },
+      {
+        "key": "B",
+        "text": "(4)"
+      },
+      {
+        "key": "C",
+        "text": "(2)"
+      },
+      {
+        "key": "D",
+        "text": "(5)"
+      },
+      {
+        "key": "E",
+        "text": "(1)"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf membahas fungsi perpustakaan sekolah yang makin beragam. Kalimat (4) sama-sama menyinggung membaca, tetapi membahas kebiasaan membaca di rumah, bukan fungsi perpustakaan. Kemiripan kata tidak cukup untuk membuat kalimat padu.",
+    "whyWrong": {
+      "A": "Kalimat (3) menyebut kegiatan perpustakaan lainnya.",
+      "C": "Kalimat (2) menyebut fungsi baru perpustakaan (ruang diskusi).",
+      "D": "Kalimat (5) menyimpulkan perkembangan fungsi perpustakaan.",
+      "E": "Kalimat (1) adalah kalimat utama."
+    }
+  },
+  {
+    "id": "lbi-struktur-paragraf-010",
+    "subtest": "lbi",
+    "topic": "struktur-paragraf",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Bacalah kalimat-kalimat berikut.\n\n(1) Akibatnya, air hujan langsung mengalir ke selokan dan sungai.\n\n(2) Banyak lahan terbuka di kota kini tertutup beton dan aspal.\n\n(3) Ketika hujan deras turun, sungai pun meluap dan menggenangi permukiman.\n\n(4) Permukaan seperti itu tidak dapat menyerap air.\n\n(5) Oleh karena itu, kota memerlukan lebih banyak ruang terbuka hijau dan sumur resapan.\n\nUrutan kalimat yang membentuk paragraf padu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(2)–(4)–(3)–(1)–(5)"
+      },
+      {
+        "key": "B",
+        "text": "(4)–(2)–(1)–(3)–(5)"
+      },
+      {
+        "key": "C",
+        "text": "(2)–(4)–(1)–(3)–(5)"
+      },
+      {
+        "key": "D",
+        "text": "(2)–(1)–(4)–(3)–(5)"
+      },
+      {
+        "key": "E",
+        "text": "(5)–(2)–(4)–(1)–(3)"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Rantai sebab-akibat: lahan tertutup beton (2) → permukaan itu tidak menyerap air (4) → *akibatnya* air langsung ke sungai (1) → sungai meluap saat hujan deras (3) → *oleh karena itu* perlu ruang hijau dan sumur resapan (5).",
+    "whyWrong": {
+      "A": "Sungai meluap (3) adalah kelanjutan dari air yang mengalir ke sungai (1).",
+      "B": "*Permukaan seperti itu* di kalimat (4) merujuk beton dan aspal di kalimat (2), jadi (2) harus lebih dahulu.",
+      "D": "*Akibatnya* di kalimat (1) harus didahului penyebabnya, yaitu kalimat (4).",
+      "E": "*Oleh karena itu* di kalimat (5) menandai simpulan, jadi harus di akhir."
+    }
+  }
+]

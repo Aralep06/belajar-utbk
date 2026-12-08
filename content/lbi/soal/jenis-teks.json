@@ -1,0 +1,382 @@
+[
+  {
+    "id": "lbi-jenis-teks-001",
+    "subtest": "lbi",
+    "topic": "jenis-teks",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Teks yang menceritakan rangkaian peristiwa yang dialami tokoh secara berurutan disebut teks ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "deskripsi"
+      },
+      {
+        "key": "B",
+        "text": "persuasi"
+      },
+      {
+        "key": "C",
+        "text": "prosedur"
+      },
+      {
+        "key": "D",
+        "text": "narasi"
+      },
+      {
+        "key": "E",
+        "text": "eksposisi"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Ciri narasi: ada tokoh, peristiwa, dan urutan waktu.",
+    "whyWrong": {
+      "A": "Deskripsi melukiskan objek, bukan menceritakan rangkaian peristiwa.",
+      "B": "Persuasi berisi ajakan.",
+      "C": "Prosedur berisi langkah melakukan sesuatu.",
+      "E": "Eksposisi memaparkan gagasan dengan argumen."
+    }
+  },
+  {
+    "id": "lbi-jenis-teks-002",
+    "subtest": "lbi",
+    "topic": "jenis-teks",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Bacalah teks berikut.\n\nPertama, siapkan wadah berlubang dan alasi dengan daun kering. Kedua, masukkan sisa sayur dan kulit buah yang sudah dipotong kecil. Ketiga, tutup dengan selapis tanah, lalu siram sedikit air. Aduk campuran itu seminggu sekali.\n\nTeks tersebut termasuk teks ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "eksplanasi"
+      },
+      {
+        "key": "B",
+        "text": "deskripsi"
+      },
+      {
+        "key": "C",
+        "text": "persuasi"
+      },
+      {
+        "key": "D",
+        "text": "narasi"
+      },
+      {
+        "key": "E",
+        "text": "prosedur"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Penanda urutan (*pertama, kedua, ketiga*) dan kalimat perintah (*siapkan, masukkan, tutup*) adalah ciri teks prosedur.",
+    "whyWrong": {
+      "A": "Teks tidak menjelaskan proses terjadinya fenomena.",
+      "B": "Teks tidak melukiskan ciri suatu objek.",
+      "C": "Teks tidak membujuk pembaca dengan alasan.",
+      "D": "Tidak ada tokoh dan alur cerita."
+    }
+  },
+  {
+    "id": "lbi-jenis-teks-003",
+    "subtest": "lbi",
+    "topic": "jenis-teks",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Ciri utama teks persuasi adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "berisi ajakan atau bujukan kepada pembaca untuk melakukan sesuatu"
+      },
+      {
+        "key": "B",
+        "text": "menjelaskan proses terjadinya fenomena alam"
+      },
+      {
+        "key": "C",
+        "text": "berisi langkah-langkah membuat sesuatu"
+      },
+      {
+        "key": "D",
+        "text": "menceritakan pengalaman tokoh secara kronologis"
+      },
+      {
+        "key": "E",
+        "text": "melukiskan objek sehingga pembaca seolah-olah melihatnya"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Persuasi bertujuan memengaruhi pembaca agar bertindak, ditandai kata ajakan seperti *mari*, *ayo*, atau *sebaiknya*.",
+    "whyWrong": {
+      "B": "Itu ciri teks eksplanasi.",
+      "C": "Itu ciri teks prosedur.",
+      "D": "Itu ciri teks narasi.",
+      "E": "Itu ciri teks deskripsi."
+    }
+  },
+  {
+    "id": "lbi-jenis-teks-004",
+    "subtest": "lbi",
+    "topic": "jenis-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah teks berikut.\n\nPagi itu Pasar Lok Baintan dipenuhi perahu kecil yang bergoyang pelan di atas sungai kecokelatan. Tumpukan jeruk dan pisang berwarna cerah memenuhi lambung perahu. Para pedagang bercaping lebar saling berseru menawarkan dagangan, sementara aroma kue basah tercium dari perahu di ujung dermaga.\n\nTeks tersebut termasuk teks ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "persuasi"
+      },
+      {
+        "key": "B",
+        "text": "deskripsi"
+      },
+      {
+        "key": "C",
+        "text": "prosedur"
+      },
+      {
+        "key": "D",
+        "text": "eksplanasi"
+      },
+      {
+        "key": "E",
+        "text": "eksposisi"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Teks melukiskan suasana pasar melalui penglihatan (warna, perahu), pendengaran (seruan), dan penciuman (aroma). Ini ciri teks deskripsi.",
+    "whyWrong": {
+      "A": "Tidak ada ajakan.",
+      "C": "Tidak ada langkah-langkah.",
+      "D": "Tidak ada penjelasan proses terjadinya fenomena.",
+      "E": "Tidak ada gagasan yang dipertahankan dengan argumen."
+    }
+  },
+  {
+    "id": "lbi-jenis-teks-005",
+    "subtest": "lbi",
+    "topic": "jenis-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah teks berikut.\n\nPanas matahari menguapkan air dari laut, danau, dan sungai. Uap air naik dan mendingin di udara yang lebih tinggi sehingga mengembun menjadi titik-titik air yang membentuk awan. Ketika titik-titik air itu bergabung dan menjadi terlalu berat, air jatuh ke bumi sebagai hujan.\n\nTeks tersebut termasuk teks ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "prosedur"
+      },
+      {
+        "key": "B",
+        "text": "persuasi"
+      },
+      {
+        "key": "C",
+        "text": "eksplanasi"
+      },
+      {
+        "key": "D",
+        "text": "narasi"
+      },
+      {
+        "key": "E",
+        "text": "deskripsi"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Teks eksplanasi menjelaskan proses terjadinya fenomena (hujan) secara bertahap dengan hubungan sebab-akibat.",
+    "whyWrong": {
+      "A": "Teks tidak berisi perintah untuk dilakukan pembaca.",
+      "B": "Tidak ada ajakan.",
+      "D": "Tidak ada tokoh dan peristiwa yang dialami tokoh.",
+      "E": "Teks tidak melukiskan ciri satu objek, tetapi menjelaskan proses."
+    }
+  },
+  {
+    "id": "lbi-jenis-teks-006",
+    "subtest": "lbi",
+    "topic": "jenis-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah teks berikut.\n\nJam masuk sekolah pukul 06.30 perlu ditinjau ulang. Penelitian tentang tidur remaja menunjukkan bahwa tubuh remaja cenderung baru mengantuk larut malam. Siswa yang harus bangun pukul 04.30 akhirnya kurang tidur, dan kurang tidur berkaitan dengan menurunnya konsentrasi. Dengan demikian, jam masuk yang terlalu pagi dapat merugikan proses belajar.\n\nTeks tersebut termasuk teks ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "narasi"
+      },
+      {
+        "key": "B",
+        "text": "prosedur"
+      },
+      {
+        "key": "C",
+        "text": "deskripsi"
+      },
+      {
+        "key": "D",
+        "text": "argumentasi"
+      },
+      {
+        "key": "E",
+        "text": "eksplanasi"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Teks dibuka dengan pendapat, didukung alasan dan bukti, lalu ditutup simpulan. Tidak ada ajakan langsung, jadi teks ini argumentasi.",
+    "whyWrong": {
+      "A": "Tidak ada tokoh dan alur cerita.",
+      "B": "Tidak ada langkah-langkah.",
+      "C": "Teks tidak melukiskan objek.",
+      "E": "Teks tidak menjelaskan proses fenomena, tetapi mempertahankan pendapat dengan alasan."
+    }
+  },
+  {
+    "id": "lbi-jenis-teks-007",
+    "subtest": "lbi",
+    "topic": "jenis-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Struktur teks eksposisi yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "tujuan – bahan – langkah-langkah"
+      },
+      {
+        "key": "B",
+        "text": "orientasi – komplikasi – resolusi"
+      },
+      {
+        "key": "C",
+        "text": "identifikasi – deskripsi bagian"
+      },
+      {
+        "key": "D",
+        "text": "pernyataan umum – deretan penjelas – interpretasi"
+      },
+      {
+        "key": "E",
+        "text": "tesis – argumentasi – penegasan ulang"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Teks eksposisi diawali pendapat (tesis), diikuti alasan dan bukti (argumentasi), lalu ditutup penegasan ulang pendapat.",
+    "whyWrong": {
+      "A": "Itu struktur teks prosedur.",
+      "B": "Itu struktur teks narasi atau cerpen.",
+      "C": "Itu struktur teks deskripsi.",
+      "D": "Itu struktur teks eksplanasi."
+    }
+  },
+  {
+    "id": "lbi-jenis-teks-008",
+    "subtest": "lbi",
+    "topic": "jenis-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah teks berikut.\n\nBurung merupakan hewan bertulang belakang yang tubuhnya ditutupi bulu. Semua burung berkembang biak dengan bertelur. Berdasarkan kemampuan terbangnya, burung dapat dikelompokkan menjadi burung yang dapat terbang, seperti elang dan pipit, serta burung yang tidak dapat terbang, seperti kasuari.\n\nTeks tersebut termasuk teks ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "laporan hasil observasi"
+      },
+      {
+        "key": "B",
+        "text": "anekdot"
+      },
+      {
+        "key": "C",
+        "text": "narasi"
+      },
+      {
+        "key": "D",
+        "text": "prosedur"
+      },
+      {
+        "key": "E",
+        "text": "persuasi"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Teks memuat definisi umum dan klasifikasi (pengelompokan) suatu jenis benda atau hewan. Ini ciri teks laporan hasil observasi.",
+    "whyWrong": {
+      "B": "Tidak ada humor atau sindiran.",
+      "C": "Tidak ada tokoh dan alur.",
+      "D": "Tidak ada langkah-langkah.",
+      "E": "Tidak ada ajakan."
+    }
+  },
+  {
+    "id": "lbi-jenis-teks-009",
+    "subtest": "lbi",
+    "topic": "jenis-teks",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Bacalah teks berikut.\n\nSetiap tahun, ribuan ton sampah plastik terbawa sungai ke laut. Penyu dan ikan sering mengira kantong plastik sebagai makanan. Satu kantong belanja kain dapat dipakai ratusan kali. Mari biasakan membawa tas belanja sendiri mulai minggu ini.\n\nJenis teks tersebut dan alasannya yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "narasi, karena menceritakan perjalanan sampah plastik"
+      },
+      {
+        "key": "B",
+        "text": "persuasi, karena alasan-alasan yang dikemukakan diarahkan pada ajakan kepada pembaca untuk bertindak"
+      },
+      {
+        "key": "C",
+        "text": "deskripsi, karena melukiskan keadaan laut"
+      },
+      {
+        "key": "D",
+        "text": "prosedur, karena berisi langkah membawa tas belanja"
+      },
+      {
+        "key": "E",
+        "text": "argumentasi, karena teks berisi data dan alasan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Persuasi dan argumentasi sama-sama memakai alasan. Bedanya, persuasi berujung ajakan untuk bertindak. Kalimat \"Mari biasakan ...\" menunjukkan teks ini persuasi.",
+    "whyWrong": {
+      "A": "Tidak ada tokoh dan alur cerita.",
+      "C": "Keadaan laut tidak dilukiskan secara rinci.",
+      "D": "Tidak ada langkah-langkah berurutan.",
+      "E": "Teks memang berisi alasan, tetapi diakhiri ajakan bertindak (*mari*), ciri khas persuasi."
+    }
+  },
+  {
+    "id": "lbi-jenis-teks-010",
+    "subtest": "lbi",
+    "topic": "jenis-teks",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Unsur yang membedakan teks anekdot dari teks narasi biasa adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "adanya urutan peristiwa"
+      },
+      {
+        "key": "B",
+        "text": "adanya latar tempat"
+      },
+      {
+        "key": "C",
+        "text": "adanya humor yang menyindir atau mengkritik sesuatu"
+      },
+      {
+        "key": "D",
+        "text": "adanya tokoh"
+      },
+      {
+        "key": "E",
+        "text": "adanya dialog"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Anekdot adalah cerita singkat yang lucu sekaligus mengandung sindiran atau kritik, misalnya terhadap layanan publik.",
+    "whyWrong": {
+      "A": "Narasi biasa juga memiliki urutan peristiwa.",
+      "B": "Narasi biasa juga memiliki latar.",
+      "D": "Narasi biasa juga memiliki tokoh.",
+      "E": "Dialog bisa muncul dalam narasi biasa."
+    }
+  }
+]
