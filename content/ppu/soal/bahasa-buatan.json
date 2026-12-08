@@ -1,0 +1,382 @@
+[
+  {
+    "id": "ppu-bahasa-buatan-001",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Dalam sebuah bahasa buatan:\n\n- *kima lotu* berarti *rumah besar*\n- *kima seni* berarti *rumah kecil*\n- *poru lotu* berarti *pohon besar*\n\nKata *poru* berarti ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "pohon"
+      },
+      {
+        "key": "B",
+        "text": "besar"
+      },
+      {
+        "key": "C",
+        "text": "tinggi"
+      },
+      {
+        "key": "D",
+        "text": "kecil"
+      },
+      {
+        "key": "E",
+        "text": "rumah"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Kima* muncul di frasa 1 dan 2 yang sama-sama berarti *rumah*. *Lotu* muncul di frasa 1 dan 3 yang sama-sama berarti *besar*. Sisanya, *poru* = *pohon*.",
+    "whyWrong": {
+      "B": "*Besar* adalah *lotu*, yang muncul di frasa 1 dan 3.",
+      "C": "Tidak ada dalam data.",
+      "D": "*Kecil* adalah *seni*.",
+      "E": "*Rumah* adalah *kima*, yang muncul di dua frasa pertama."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-002",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Dalam sebuah bahasa buatan:\n\n- *lumo pata* berarti *kucing hitam*\n- *lumo reka* berarti *anjing hitam*\n- *siva pata* berarti *kucing putih*\n\nTerjemahan *anjing putih* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "reka lumo"
+      },
+      {
+        "key": "B",
+        "text": "siva reka"
+      },
+      {
+        "key": "C",
+        "text": "lumo reka"
+      },
+      {
+        "key": "D",
+        "text": "pata siva"
+      },
+      {
+        "key": "E",
+        "text": "reka siva"
+      }
+    ],
+    "answer": "B",
+    "explanation": "*Lumo* (frasa 1 dan 2) = hitam, *pata* (frasa 1 dan 3) = kucing, jadi *reka* = anjing dan *siva* = putih. Kata sifat diletakkan di depan, sehingga *anjing putih* = *siva reka*.",
+    "whyWrong": {
+      "A": "Kata sifat salah dan urutannya terbalik.",
+      "C": "*Lumo* berarti hitam.",
+      "D": "*Pata* berarti kucing.",
+      "E": "Urutan terbalik: dalam bahasa ini kata sifat di depan."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-003",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Dalam sebuah bahasa buatan:\n\n- *tira sema* berarti *kaki meja*\n- *tira palo* berarti *kaki gunung*\n- *kepu palo* berarti *puncak gunung*\n\nKata yang berarti *meja* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "tira"
+      },
+      {
+        "key": "B",
+        "text": "tirasema"
+      },
+      {
+        "key": "C",
+        "text": "sema"
+      },
+      {
+        "key": "D",
+        "text": "kepu"
+      },
+      {
+        "key": "E",
+        "text": "palo"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Tira* = kaki (frasa 1 dan 2), *palo* = gunung (frasa 2 dan 3). Jadi, *sema* = meja dan *kepu* = puncak.",
+    "whyWrong": {
+      "A": "*Tira* berarti kaki.",
+      "B": "Ini gabungan *kaki meja*.",
+      "D": "*Kepu* berarti puncak.",
+      "E": "*Palo* berarti gunung."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-004",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Dalam sebuah bahasa buatan:\n\n- *taku nomi* berarti *saya makan*\n- *takura nomi* berarti *kami makan*\n- *beni lesu* berarti *kamu minum*\n\nTerjemahan *kalian minum* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "beni lesura"
+      },
+      {
+        "key": "B",
+        "text": "takura lesu"
+      },
+      {
+        "key": "C",
+        "text": "lesu benira"
+      },
+      {
+        "key": "D",
+        "text": "benira lesu"
+      },
+      {
+        "key": "E",
+        "text": "rabeni lesu"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Dari *taku* (saya) → *takura* (kami), akhiran *-ra* menjamakkan kata ganti. Jadi, *beni* (kamu) → *benira* (kalian). Kata ganti diletakkan di depan kata kerja.",
+    "whyWrong": {
+      "A": "Penanda jamak *-ra* melekat pada kata ganti, bukan kata kerja.",
+      "B": "*Takura* berarti kami.",
+      "C": "Urutan terbalik; kata ganti di depan.",
+      "E": "Penanda jamak berupa akhiran, bukan awalan."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-005",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Dalam sebuah bahasa buatan:\n\n- *ka sira* berarti *dia datang*\n- *ka no sira* berarti *dia tidak datang*\n- *mi lono* berarti *saya pergi*\n\nTerjemahan *saya tidak pergi* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "mi lono no"
+      },
+      {
+        "key": "B",
+        "text": "no mi lono"
+      },
+      {
+        "key": "C",
+        "text": "mi no sira"
+      },
+      {
+        "key": "D",
+        "text": "ka no lono"
+      },
+      {
+        "key": "E",
+        "text": "mi no lono"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Perbandingan frasa 1 dan 2 menunjukkan *no* = tidak, diletakkan di antara kata ganti dan kata kerja.",
+    "whyWrong": {
+      "A": "*No* diletakkan sebelum kata kerja.",
+      "B": "*No* diletakkan setelah kata ganti, bukan di awal.",
+      "C": "*Sira* berarti datang.",
+      "D": "*Ka* berarti dia."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-006",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Dalam sebuah bahasa buatan:\n\n- *riko tan* berarti *dua buku*\n- *riko melu* berarti *dua pensil*\n- *sasi tan* berarti *tiga buku*\n\nTerjemahan *tiga pensil* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sasi melu"
+      },
+      {
+        "key": "B",
+        "text": "melu sasi"
+      },
+      {
+        "key": "C",
+        "text": "sasi tan"
+      },
+      {
+        "key": "D",
+        "text": "riko melu"
+      },
+      {
+        "key": "E",
+        "text": "tan melu"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Riko* = dua, *tan* = buku, *melu* = pensil, *sasi* = tiga. Bilangan di depan benda.",
+    "whyWrong": {
+      "B": "Urutan terbalik; bilangan di depan.",
+      "C": "*Tan* berarti buku.",
+      "D": "*Riko* berarti dua.",
+      "E": "Tidak ada bilangan."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-007",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Dalam sebuah bahasa buatan:\n\n- *dome* berarti *rumah*\n- *domeki* berarti *rumahku*\n- *lapuki* berarti *bajuku*\n- *domesa* berarti *rumahmu*\n\nTerjemahan *bajumu* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "salapu"
+      },
+      {
+        "key": "B",
+        "text": "lapusa"
+      },
+      {
+        "key": "C",
+        "text": "lapu"
+      },
+      {
+        "key": "D",
+        "text": "domesa"
+      },
+      {
+        "key": "E",
+        "text": "lapuki"
+      }
+    ],
+    "answer": "B",
+    "explanation": "*-ki* = -ku dan *-sa* = -mu. *Lapuki* (bajuku) menunjukkan *lapu* = baju, jadi *bajumu* = *lapusa*.",
+    "whyWrong": {
+      "A": "Penanda milik berupa akhiran, bukan awalan.",
+      "C": "Berarti baju, tanpa penanda milik.",
+      "D": "Berarti rumahmu.",
+      "E": "Berarti bajuku."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-008",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Sebuah bahasa buatan memiliki aturan berikut:\n\n- kata benda jamak dibentuk dengan menambahkan awalan *ma-*;\n- kata sifat diletakkan sebelum kata benda.\n\nJika *kuno* berarti *bunga* dan *rai* berarti *merah*, terjemahan *bunga-bunga merah* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "rai kuno"
+      },
+      {
+        "key": "B",
+        "text": "marai kuno"
+      },
+      {
+        "key": "C",
+        "text": "rai makuno"
+      },
+      {
+        "key": "D",
+        "text": "makuno rai"
+      },
+      {
+        "key": "E",
+        "text": "kuno rai ma"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Jamakkan *kuno* menjadi *makuno*, lalu letakkan kata sifat *rai* di depan: *rai makuno*.",
+    "whyWrong": {
+      "A": "Belum dijamakkan.",
+      "B": "Awalan jamak dipasang pada kata benda, bukan kata sifat.",
+      "D": "Kata sifat harus di depan.",
+      "E": "Urutan dan bentuk jamak salah."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-009",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Dalam sebuah bahasa buatan:\n\n- *lima soto pera* berarti *ayah membeli ikan*\n- *lima tuva pera* berarti *ayah menjual ikan*\n- *nesa soto kalu* berarti *ibu membeli sayur*\n- *lima tuva kalu* berarti *ayah menjual sayur*\n\nTerjemahan *ibu menjual ikan* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "nesa tuva kalu"
+      },
+      {
+        "key": "B",
+        "text": "pera tuva nesa"
+      },
+      {
+        "key": "C",
+        "text": "lima tuva pera"
+      },
+      {
+        "key": "D",
+        "text": "nesa tuva pera"
+      },
+      {
+        "key": "E",
+        "text": "nesa soto pera"
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Lima* muncul di kalimat 1, 2, 4 (semuanya *ayah*). *Soto* di kalimat 1 dan 3 (*membeli*). *Tuva* di kalimat 2 dan 4 (*menjual*). *Pera* di kalimat 1 dan 2 (*ikan*). *Kalu* di kalimat 3 dan 4 (*sayur*). Sisanya *nesa* = ibu. Urutannya pelaku–kerja–objek: *nesa tuva pera*.",
+    "whyWrong": {
+      "A": "*Kalu* berarti sayur.",
+      "B": "Urutannya subjek–predikat–objek, jadi pelaku di depan.",
+      "C": "*Lima* berarti ayah.",
+      "E": "*Soto* berarti membeli."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-010",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Dalam sebuah bahasa buatan:\n\n- *mi nora* berarti *saya makan*\n- *mi tanora* berarti *saya sudah makan*\n- *su vilu* berarti *kamu membaca*\n- *su ne vilu* berarti *kamu tidak membaca*\n\nTerjemahan *kamu sudah membaca* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "mi tavilu"
+      },
+      {
+        "key": "B",
+        "text": "su ne tavilu"
+      },
+      {
+        "key": "C",
+        "text": "su vilu ta"
+      },
+      {
+        "key": "D",
+        "text": "tavilu su"
+      },
+      {
+        "key": "E",
+        "text": "su tavilu"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Dari *nora* → *tanora*, awalan *ta-* bermakna *sudah*. *Su* = kamu, *vilu* = membaca. Jadi, *kamu sudah membaca* = *su tavilu*.",
+    "whyWrong": {
+      "A": "*Mi* berarti saya.",
+      "B": "*Ne* berarti tidak.",
+      "C": "*Ta-* adalah awalan, bukan kata terpisah di akhir.",
+      "D": "Kata ganti diletakkan di depan."
+    }
+  }
+]

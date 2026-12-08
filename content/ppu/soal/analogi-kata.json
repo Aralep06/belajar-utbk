@@ -1,0 +1,382 @@
+[
+  {
+    "id": "ppu-analogi-kata-001",
+    "subtest": "ppu",
+    "topic": "analogi-kata",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "DOKTER : STETOSKOP = PETANI : ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "cangkul"
+      },
+      {
+        "key": "B",
+        "text": "sawah"
+      },
+      {
+        "key": "C",
+        "text": "desa"
+      },
+      {
+        "key": "D",
+        "text": "pupuk"
+      },
+      {
+        "key": "E",
+        "text": "padi"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Hubungannya pekerja dan alat kerjanya. Dokter memakai stetoskop; petani memakai cangkul.",
+    "whyWrong": {
+      "B": "Tempat kerja, bukan alat.",
+      "C": "Tempat tinggal, bukan alat.",
+      "D": "Bahan, bukan alat kerja seperti stetoskop.",
+      "E": "Hasil kerja, bukan alat."
+    }
+  },
+  {
+    "id": "ppu-analogi-kata-002",
+    "subtest": "ppu",
+    "topic": "analogi-kata",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "PANAS : DINGIN = TINGGI : ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "lebar"
+      },
+      {
+        "key": "B",
+        "text": "rendah"
+      },
+      {
+        "key": "C",
+        "text": "jauh"
+      },
+      {
+        "key": "D",
+        "text": "besar"
+      },
+      {
+        "key": "E",
+        "text": "pendek"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Hubungannya antonim. Lawan *tinggi* adalah *rendah*.",
+    "whyWrong": {
+      "A": "Tidak berlawanan dengan tinggi.",
+      "C": "Tidak berlawanan dengan tinggi.",
+      "D": "Tidak berlawanan dengan tinggi.",
+      "E": "Lawan *tinggi* untuk ukuran badan bisa *pendek*, tetapi pasangan umum untuk posisi atau nilai adalah *rendah*; pilihan *rendah* lebih tepat karena tidak ada pilihan lain yang setara."
+    }
+  },
+  {
+    "id": "ppu-analogi-kata-003",
+    "subtest": "ppu",
+    "topic": "analogi-kata",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "PENA : MENULIS = GUNTING : ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "tajam"
+      },
+      {
+        "key": "B",
+        "text": "besi"
+      },
+      {
+        "key": "C",
+        "text": "memotong"
+      },
+      {
+        "key": "D",
+        "text": "menjahit"
+      },
+      {
+        "key": "E",
+        "text": "kertas"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Hubungannya alat dan fungsinya.",
+    "whyWrong": {
+      "A": "Sifat, bukan fungsi.",
+      "B": "Bahan, bukan fungsi.",
+      "D": "Fungsi jarum, bukan gunting.",
+      "E": "Benda yang dipotong, bukan fungsi."
+    }
+  },
+  {
+    "id": "ppu-analogi-kata-004",
+    "subtest": "ppu",
+    "topic": "analogi-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "KAYU : KURSI = KAIN : ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "gunting"
+      },
+      {
+        "key": "B",
+        "text": "benang"
+      },
+      {
+        "key": "C",
+        "text": "jarum"
+      },
+      {
+        "key": "D",
+        "text": "baju"
+      },
+      {
+        "key": "E",
+        "text": "penjahit"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Hubungannya bahan dan barang yang dibuat darinya.",
+    "whyWrong": {
+      "A": "Alat, bukan hasil.",
+      "B": "Benang adalah bahan kain, arahnya terbalik.",
+      "C": "Alat, bukan hasil.",
+      "E": "Pembuat, bukan hasil."
+    }
+  },
+  {
+    "id": "ppu-analogi-kata-005",
+    "subtest": "ppu",
+    "topic": "analogi-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "AIR : HAUS = ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "hujan : payung"
+      },
+      {
+        "key": "B",
+        "text": "tidur : malam"
+      },
+      {
+        "key": "C",
+        "text": "istirahat : kantor"
+      },
+      {
+        "key": "D",
+        "text": "obat : dokter"
+      },
+      {
+        "key": "E",
+        "text": "makanan : lapar"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Air menghilangkan haus; makanan menghilangkan lapar. Hubungannya pemenuh dan kebutuhan yang dipenuhinya.",
+    "whyWrong": {
+      "A": "Hubungannya keadaan dan alat pelindung.",
+      "B": "Hubungannya kegiatan dan waktu.",
+      "C": "Tidak ada hubungan pemenuh kebutuhan.",
+      "D": "Hubungannya benda dan pemberinya."
+    }
+  },
+  {
+    "id": "ppu-analogi-kata-006",
+    "subtest": "ppu",
+    "topic": "analogi-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "GURU : SEKOLAH = ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "dokter : rumah sakit"
+      },
+      {
+        "key": "B",
+        "text": "koki : masakan"
+      },
+      {
+        "key": "C",
+        "text": "murid : buku"
+      },
+      {
+        "key": "D",
+        "text": "petani : padi"
+      },
+      {
+        "key": "E",
+        "text": "hakim : keadilan"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Hubungannya pekerja dan tempat kerjanya.",
+    "whyWrong": {
+      "B": "Hubungannya pekerja dan hasil.",
+      "C": "Hubungannya pengguna dan benda.",
+      "D": "Hubungannya pekerja dan hasil.",
+      "E": "Hubungannya pekerja dan nilai yang ditegakkan."
+    }
+  },
+  {
+    "id": "ppu-analogi-kata-007",
+    "subtest": "ppu",
+    "topic": "analogi-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "LEBAH : MADU = ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "kuda : pelana"
+      },
+      {
+        "key": "B",
+        "text": "sapi : susu"
+      },
+      {
+        "key": "C",
+        "text": "burung : sarang"
+      },
+      {
+        "key": "D",
+        "text": "ayam : kandang"
+      },
+      {
+        "key": "E",
+        "text": "ikan : air"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Hubungannya hewan dan hasil yang diambil manusia darinya.",
+    "whyWrong": {
+      "A": "Hubungannya hewan dan perlengkapan.",
+      "C": "Hubungannya hewan dan tempat tinggal.",
+      "D": "Hubungannya hewan dan tempat tinggal.",
+      "E": "Hubungannya hewan dan habitat."
+    }
+  },
+  {
+    "id": "ppu-analogi-kata-008",
+    "subtest": "ppu",
+    "topic": "analogi-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "HANGAT : PANAS = ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "musim : hujan"
+      },
+      {
+        "key": "B",
+        "text": "panas : dingin"
+      },
+      {
+        "key": "C",
+        "text": "sejuk : dingin"
+      },
+      {
+        "key": "D",
+        "text": "es : dingin"
+      },
+      {
+        "key": "E",
+        "text": "api : panas"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Hangat* adalah tingkat yang lebih rendah dari *panas*; *sejuk* adalah tingkat yang lebih rendah dari *dingin*.",
+    "whyWrong": {
+      "A": "Hubungannya kategori dan anggota.",
+      "B": "Hubungannya berlawanan, bukan tingkat.",
+      "D": "Hubungannya benda dan sifatnya.",
+      "E": "Hubungannya benda dan sifatnya."
+    }
+  },
+  {
+    "id": "ppu-analogi-kata-009",
+    "subtest": "ppu",
+    "topic": "analogi-kata",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "TERMOMETER : SUHU = BAROMETER : ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "kelembapan udara"
+      },
+      {
+        "key": "B",
+        "text": "kuat arus listrik"
+      },
+      {
+        "key": "C",
+        "text": "curah hujan"
+      },
+      {
+        "key": "D",
+        "text": "tekanan udara"
+      },
+      {
+        "key": "E",
+        "text": "kecepatan angin"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Hubungannya alat ukur dan besaran yang diukurnya. Barometer mengukur tekanan udara.",
+    "whyWrong": {
+      "A": "Diukur dengan higrometer.",
+      "B": "Diukur dengan amperemeter.",
+      "C": "Diukur dengan penakar hujan.",
+      "E": "Diukur dengan anemometer."
+    }
+  },
+  {
+    "id": "ppu-analogi-kata-010",
+    "subtest": "ppu",
+    "topic": "analogi-kata",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "PENULIS : NASKAH = ARSITEK : ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "bangunan"
+      },
+      {
+        "key": "B",
+        "text": "kontraktor"
+      },
+      {
+        "key": "C",
+        "text": "penggaris"
+      },
+      {
+        "key": "D",
+        "text": "semen"
+      },
+      {
+        "key": "E",
+        "text": "rancangan bangunan"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Penulis menghasilkan naskah, yaitu karya tulis yang kemudian dapat diterbitkan. Arsitek menghasilkan rancangan bangunan yang kemudian dibangun. Hubungannya pekerja dan hasil karya langsungnya.",
+    "whyWrong": {
+      "A": "Bangunan didirikan oleh pekerja konstruksi berdasarkan rancangan; arsitek menghasilkan rancangannya.",
+      "B": "Pihak lain dalam pembangunan.",
+      "C": "Alat, bukan hasil kerja.",
+      "D": "Bahan bangunan."
+    }
+  }
+]

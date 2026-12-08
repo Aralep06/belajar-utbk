@@ -1,0 +1,384 @@
+[
+  {
+    "id": "ppu-kata-baku-001",
+    "subtest": "ppu",
+    "topic": "kata-baku",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kata baku terdapat pada pilihan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sistem"
+      },
+      {
+        "key": "B",
+        "text": "jaman"
+      },
+      {
+        "key": "C",
+        "text": "ijin"
+      },
+      {
+        "key": "D",
+        "text": "nasehat"
+      },
+      {
+        "key": "E",
+        "text": "karir"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Menurut KBBI, *sistem* adalah bentuk baku.",
+    "whyWrong": {
+      "B": "Bentuk baku: *zaman*.",
+      "C": "Bentuk baku: *izin*.",
+      "D": "Bentuk baku: *nasihat*.",
+      "E": "Bentuk baku: *karier*."
+    }
+  },
+  {
+    "id": "ppu-kata-baku-002",
+    "subtest": "ppu",
+    "topic": "kata-baku",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kata tidak baku terdapat pada pilihan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "kuitansi"
+      },
+      {
+        "key": "B",
+        "text": "kwitansi"
+      },
+      {
+        "key": "C",
+        "text": "kualitas"
+      },
+      {
+        "key": "D",
+        "text": "kuota"
+      },
+      {
+        "key": "E",
+        "text": "kuantitas"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Bentuk bakunya *kuitansi*.",
+    "whyWrong": {
+      "A": "Baku.",
+      "C": "Baku.",
+      "D": "Baku.",
+      "E": "Baku."
+    }
+  },
+  {
+    "id": "ppu-kata-baku-003",
+    "subtest": "ppu",
+    "topic": "kata-baku",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Bentuk baku kata *nafas* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "nafas"
+      },
+      {
+        "key": "B",
+        "text": "nahfas"
+      },
+      {
+        "key": "C",
+        "text": "napas"
+      },
+      {
+        "key": "D",
+        "text": "napass"
+      },
+      {
+        "key": "E",
+        "text": "nafass"
+      }
+    ],
+    "answer": "C",
+    "explanation": "KBBI mencatat *napas* sebagai bentuk baku.",
+    "whyWrong": {
+      "A": "Tidak baku.",
+      "B": "Salah eja.",
+      "D": "Salah eja.",
+      "E": "Salah eja."
+    }
+  },
+  {
+    "id": "ppu-kata-baku-004",
+    "subtest": "ppu",
+    "topic": "kata-baku",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang semua katanya baku adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ia membeli coklat di apotik dekat terminal."
+      },
+      {
+        "key": "B",
+        "text": "Ia membeli coklat di apotek dekat terminal."
+      },
+      {
+        "key": "C",
+        "text": "Ia membeli cokelat di apotik dekat terminal."
+      },
+      {
+        "key": "D",
+        "text": "Ia membeli cokelat di apotek dekat terminal."
+      },
+      {
+        "key": "E",
+        "text": "Ia membeli cokelat di apotek dekat terminil."
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Cokelat*, *apotek*, dan *terminal* adalah bentuk baku.",
+    "whyWrong": {
+      "A": "Ada dua kata tidak baku.",
+      "B": "Bentuk baku: *cokelat*.",
+      "C": "Bentuk baku: *apotek*.",
+      "E": "Bentuk baku: *terminal*."
+    }
+  },
+  {
+    "id": "ppu-kata-baku-005",
+    "subtest": "ppu",
+    "topic": "kata-baku",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Pilih semua kata yang baku.",
+    "options": [
+      {
+        "key": "A",
+        "text": "kwalitas"
+      },
+      {
+        "key": "B",
+        "text": "subjek"
+      },
+      {
+        "key": "C",
+        "text": "obyek"
+      },
+      {
+        "key": "D",
+        "text": "konkret"
+      },
+      {
+        "key": "E",
+        "text": "jadwal"
+      }
+    ],
+    "answer": [
+      "B",
+      "D",
+      "E"
+    ],
+    "explanation": "*Konkret*, *subjek*, dan *jadwal* baku. *Obyek* dan *kwalitas* tidak baku.",
+    "whyWrong": {
+      "A": "Bentuk baku: *kualitas*.",
+      "C": "Bentuk baku: *objek*."
+    }
+  },
+  {
+    "id": "ppu-kata-baku-006",
+    "subtest": "ppu",
+    "topic": "kata-baku",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang memakai bentuk baku adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Panitia merubah jadwal lomba."
+      },
+      {
+        "key": "B",
+        "text": "Panitia mengrubah jadwal lomba."
+      },
+      {
+        "key": "C",
+        "text": "Panitia rubah jadwal lomba."
+      },
+      {
+        "key": "D",
+        "text": "Panitia merobah jadwal lomba."
+      },
+      {
+        "key": "E",
+        "text": "Panitia mengubah jadwal lomba."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kata dasar *ubah* + *me-* menjadi *mengubah*.",
+    "whyWrong": {
+      "A": "Kata dasarnya *ubah*, jadi *mengubah*.",
+      "B": "Salah bentuk.",
+      "C": "Tidak baku dan tidak berimbuhan.",
+      "D": "Tidak baku."
+    }
+  },
+  {
+    "id": "ppu-kata-baku-007",
+    "subtest": "ppu",
+    "topic": "kata-baku",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Penulisan kata serapan yang baku adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "aktivitas"
+      },
+      {
+        "key": "B",
+        "text": "aktipitas"
+      },
+      {
+        "key": "C",
+        "text": "activitas"
+      },
+      {
+        "key": "D",
+        "text": "aktiviti"
+      },
+      {
+        "key": "E",
+        "text": "aktifitas"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pola *aktif* → *aktivitas*, *kreatif* → *kreativitas*, *produktif* → *produktivitas*.",
+    "whyWrong": {
+      "B": "Salah eja.",
+      "C": "Huruf *c* tidak dipakai di sini.",
+      "D": "Bentuk asing.",
+      "E": "Kata berakhiran *-if* + *-itas* menjadi *-ivitas*."
+    }
+  },
+  {
+    "id": "ppu-kata-baku-008",
+    "subtest": "ppu",
+    "topic": "kata-baku",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bentuk baku dari kata *antri* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "antrian"
+      },
+      {
+        "key": "B",
+        "text": "antre"
+      },
+      {
+        "key": "C",
+        "text": "ngantri"
+      },
+      {
+        "key": "D",
+        "text": "antry"
+      },
+      {
+        "key": "E",
+        "text": "anteri"
+      }
+    ],
+    "answer": "B",
+    "explanation": "KBBI mencatat *antre* (verba) dan *antrean* (nomina) sebagai bentuk baku.",
+    "whyWrong": {
+      "A": "Bentuk baku nominanya *antrean*.",
+      "C": "Tidak baku.",
+      "D": "Salah eja.",
+      "E": "Salah eja."
+    }
+  },
+  {
+    "id": "ppu-kata-baku-009",
+    "subtest": "ppu",
+    "topic": "kata-baku",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat yang mengandung kata tidak baku adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Siswa mengurus izin kegiatan ke kantor kelurahan."
+      },
+      {
+        "key": "B",
+        "text": "Kepala sekolah memberi nasihat kepada siswa."
+      },
+      {
+        "key": "C",
+        "text": "Pihak sekolah mengeluarkan himbauan agar siswa membawa bekal."
+      },
+      {
+        "key": "D",
+        "text": "Guru menjelaskan hakikat demokrasi."
+      },
+      {
+        "key": "E",
+        "text": "Pengumuman itu dibaca dengan saksama."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kata dasarnya *imbau*, jadi bentuk bakunya *imbauan*.",
+    "whyWrong": {
+      "A": "Semua baku.",
+      "B": "Semua baku.",
+      "D": "Semua baku.",
+      "E": "Semua baku."
+    }
+  },
+  {
+    "id": "ppu-kata-baku-010",
+    "subtest": "ppu",
+    "topic": "kata-baku",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Pasangan *baku – tidak baku* yang urutannya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "ijin – izin"
+      },
+      {
+        "key": "B",
+        "text": "nasehat – nasihat"
+      },
+      {
+        "key": "C",
+        "text": "silahkan – silakan"
+      },
+      {
+        "key": "D",
+        "text": "hakikat – hakekat"
+      },
+      {
+        "key": "E",
+        "text": "praktek – praktik"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Hanya pasangan *hakikat – hakekat* yang menempatkan bentuk baku di depan.",
+    "whyWrong": {
+      "A": "Terbalik: *izin* yang baku.",
+      "B": "Terbalik: *nasihat* yang baku.",
+      "C": "Terbalik: *silakan* yang baku.",
+      "E": "Terbalik: *praktik* yang baku."
+    }
+  }
+]

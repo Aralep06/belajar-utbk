@@ -1,0 +1,382 @@
+[
+  {
+    "id": "ppu-kelas-kata-001",
+    "subtest": "ppu",
+    "topic": "kelas-kata",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kata *indah* termasuk kelas kata ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "adverbia"
+      },
+      {
+        "key": "B",
+        "text": "pronomina"
+      },
+      {
+        "key": "C",
+        "text": "nomina"
+      },
+      {
+        "key": "D",
+        "text": "adjektiva"
+      },
+      {
+        "key": "E",
+        "text": "verba"
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Indah* menyatakan sifat dan dapat diberi *sangat* atau *paling* (*sangat indah*), ciri adjektiva.",
+    "whyWrong": {
+      "A": "Tidak menerangkan kata kerja atau sifat lain.",
+      "B": "Bukan kata ganti.",
+      "C": "Bukan nama benda.",
+      "E": "Bukan kata kerja."
+    }
+  },
+  {
+    "id": "ppu-kelas-kata-002",
+    "subtest": "ppu",
+    "topic": "kelas-kata",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kata *mereka* termasuk kelas kata ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "adjektiva"
+      },
+      {
+        "key": "B",
+        "text": "numeralia"
+      },
+      {
+        "key": "C",
+        "text": "nomina"
+      },
+      {
+        "key": "D",
+        "text": "konjungsi"
+      },
+      {
+        "key": "E",
+        "text": "pronomina"
+      }
+    ],
+    "answer": "E",
+    "explanation": "*Mereka* adalah kata ganti orang ketiga jamak (pronomina persona).",
+    "whyWrong": {
+      "A": "Bukan kata sifat.",
+      "B": "Bukan kata bilangan.",
+      "C": "*Mereka* menggantikan nama orang, bukan nama itu sendiri.",
+      "D": "Bukan kata hubung."
+    }
+  },
+  {
+    "id": "ppu-kelas-kata-003",
+    "subtest": "ppu",
+    "topic": "kelas-kata",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kata kerja (verba) dalam kalimat *Adik menggambar pemandangan di buku* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menggambar"
+      },
+      {
+        "key": "B",
+        "text": "adik"
+      },
+      {
+        "key": "C",
+        "text": "buku"
+      },
+      {
+        "key": "D",
+        "text": "di"
+      },
+      {
+        "key": "E",
+        "text": "pemandangan"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Menggambar* menyatakan perbuatan dan menjadi predikat kalimat.",
+    "whyWrong": {
+      "B": "Nomina.",
+      "C": "Nomina.",
+      "D": "Preposisi.",
+      "E": "Nomina."
+    }
+  },
+  {
+    "id": "ppu-kelas-kata-004",
+    "subtest": "ppu",
+    "topic": "kelas-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata *sangat* termasuk kelas kata ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "adjektiva"
+      },
+      {
+        "key": "B",
+        "text": "adverbia"
+      },
+      {
+        "key": "C",
+        "text": "konjungsi"
+      },
+      {
+        "key": "D",
+        "text": "verba"
+      },
+      {
+        "key": "E",
+        "text": "preposisi"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Adverbia menerangkan kata kerja, kata sifat, atau adverbia lain. *Sangat* menerangkan kata sifat (*sangat indah*).",
+    "whyWrong": {
+      "A": "*Sangat* tidak menyatakan sifat, tetapi menerangkan tingkat sifat.",
+      "C": "Bukan kata hubung.",
+      "D": "Bukan kata kerja.",
+      "E": "Bukan kata depan."
+    }
+  },
+  {
+    "id": "ppu-kelas-kata-005",
+    "subtest": "ppu",
+    "topic": "kelas-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata yang termasuk numeralia adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "kami"
+      },
+      {
+        "key": "B",
+        "text": "tetapi"
+      },
+      {
+        "key": "C",
+        "text": "kedua"
+      },
+      {
+        "key": "D",
+        "text": "jauh"
+      },
+      {
+        "key": "E",
+        "text": "di"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Kedua* adalah numeralia tingkat (urutan ke-2) atau numeralia kolektif, tergantung konteks; keduanya termasuk numeralia.",
+    "whyWrong": {
+      "A": "Pronomina.",
+      "B": "Konjungsi.",
+      "D": "Adjektiva.",
+      "E": "Preposisi."
+    }
+  },
+  {
+    "id": "ppu-kelas-kata-006",
+    "subtest": "ppu",
+    "topic": "kelas-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata *dari* dalam kalimat *Surat dari Ibu tiba kemarin* termasuk kelas kata ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "verba"
+      },
+      {
+        "key": "B",
+        "text": "adverbia"
+      },
+      {
+        "key": "C",
+        "text": "konjungsi"
+      },
+      {
+        "key": "D",
+        "text": "preposisi"
+      },
+      {
+        "key": "E",
+        "text": "nomina"
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Dari* adalah kata depan yang menandai asal, membentuk frasa preposisional *dari Ibu*.",
+    "whyWrong": {
+      "A": "Bukan kata kerja.",
+      "B": "Tidak menerangkan kata kerja atau sifat.",
+      "C": "*Dari* di sini tidak menghubungkan dua klausa.",
+      "E": "Bukan nama benda."
+    }
+  },
+  {
+    "id": "ppu-kelas-kata-007",
+    "subtest": "ppu",
+    "topic": "kelas-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata *penanaman* termasuk kelas kata ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "adjektiva"
+      },
+      {
+        "key": "B",
+        "text": "verba"
+      },
+      {
+        "key": "C",
+        "text": "numeralia"
+      },
+      {
+        "key": "D",
+        "text": "adverbia"
+      },
+      {
+        "key": "E",
+        "text": "nomina"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Konfiks *pe-an* membentuk kata benda yang menyatakan proses atau hal: *penanaman* = proses menanam.",
+    "whyWrong": {
+      "A": "Tidak menyatakan sifat.",
+      "B": "Bentuk verbanya *menanam*.",
+      "C": "Bukan kata bilangan.",
+      "D": "Tidak menerangkan kata lain."
+    }
+  },
+  {
+    "id": "ppu-kelas-kata-008",
+    "subtest": "ppu",
+    "topic": "kelas-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata *tetapi* termasuk kelas kata ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "konjungsi"
+      },
+      {
+        "key": "B",
+        "text": "pronomina"
+      },
+      {
+        "key": "C",
+        "text": "interjeksi"
+      },
+      {
+        "key": "D",
+        "text": "adverbia"
+      },
+      {
+        "key": "E",
+        "text": "preposisi"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Tetapi* menghubungkan dua klausa yang bertentangan, jadi konjungsi.",
+    "whyWrong": {
+      "B": "Bukan kata ganti.",
+      "C": "Bukan kata seru.",
+      "D": "Tidak menerangkan kata kerja atau sifat.",
+      "E": "*Tetapi* tidak diikuti nomina sebagai kata depan."
+    }
+  },
+  {
+    "id": "ppu-kelas-kata-009",
+    "subtest": "ppu",
+    "topic": "kelas-kata",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kata *memerah* dalam kalimat *Wajahnya memerah karena malu* termasuk kelas kata ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "adjektiva"
+      },
+      {
+        "key": "B",
+        "text": "verba"
+      },
+      {
+        "key": "C",
+        "text": "numeralia"
+      },
+      {
+        "key": "D",
+        "text": "adverbia"
+      },
+      {
+        "key": "E",
+        "text": "nomina"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Imbuhan *me-* pada kata sifat warna membentuk verba yang bermakna *menjadi*: *memerah* = menjadi merah. Kelas kata ditentukan oleh bentuk jadinya, bukan kata dasarnya.",
+    "whyWrong": {
+      "A": "Kata dasarnya adjektiva (*merah*), tetapi imbuhan *me-* membentuk verba yang berarti menjadi merah.",
+      "C": "Bukan kata bilangan.",
+      "D": "Tidak menerangkan kata lain.",
+      "E": "Bukan nama benda."
+    }
+  },
+  {
+    "id": "ppu-kelas-kata-010",
+    "subtest": "ppu",
+    "topic": "kelas-kata",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kata yang BUKAN nomina adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "tulisan"
+      },
+      {
+        "key": "B",
+        "text": "ketua"
+      },
+      {
+        "key": "C",
+        "text": "bersih"
+      },
+      {
+        "key": "D",
+        "text": "pembaca"
+      },
+      {
+        "key": "E",
+        "text": "kebersihan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Bersih* adalah adjektiva. Keempat kata lain adalah nomina, termasuk *kebersihan* yang dibentuk dari adjektiva dengan *ke-an*.",
+    "whyWrong": {
+      "A": "Nomina (hasil menulis).",
+      "B": "Nomina (orang yang mengetuai).",
+      "D": "Nomina (*pe-*, orang yang membaca).",
+      "E": "Nomina (*ke-an*)."
+    }
+  }
+]

@@ -134,7 +134,7 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - **Fase 1 (selesai):** layout, navigasi, dashboard, halaman subtes dan topik, komponen keempat tipe soal,
   MDX + KaTeX, penyimpanan progres, pengaturan.
 - **Fase 2 (selesai):** konten lengkap PU (standar kualitas).
-- **Fase 3:** konten subtes lain, satu per satu: LBE (selesai) → PK (selesai) → PM (selesai) → LBI (selesai) → PBM (selesai, menunggu review) → PPU.
+- **Fase 3:** konten subtes lain, satu per satu: LBE (selesai) → PK (selesai) → PM (selesai) → LBI (selesai) → PBM (selesai) → PPU (selesai, menunggu review).
 - **Fase 4:** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
 - **Fase 5:** dark mode, aksesibilitas, performa, PWA opsional, panduan deploy Vercel di README.
 
@@ -219,6 +219,15 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
   di dalamnya harus bebas kesalahan agar kunci tunggal. Topik lain berisi soal mandiri.
 - Kaidah mengacu pada EYD Edisi V dan KBBI. Hindari soal yang kaidahnya masih diperdebatkan (misalnya status kalimat
   dengan klausa relatif *yang*, atau *bertujuan untuk*).
+
+## Catatan Fase 3 (PPU)
+
+- 10 topik, 100 soal (98 mcq, 2 multi); kunci mcq tersebar rata A–E.
+- 5 teks pendek (koperasi sekolah, pemutihan karang, ronda malam, drone di sawah, bersepeda ke sekolah) (`content/stimulus/ppu-teks.json`); tiap teks punya satu soal untuk
+  makna kata, relasi makna, kata hubung, dan frasa. Sisanya soal mandiri, termasuk seluruh soal fundamental,
+  analogi kata, dan bahasa buatan.
+- Soal bahasa buatan harus terpecahkan tunggal dari data yang diberikan (cek silang semua data).
+- Soal kata baku dan imbuhan mengacu pada KBBI dan EYD Edisi V; hindari kata yang punya dua bentuk baku.
 
 ## Halaman (target)
 

@@ -1,0 +1,384 @@
+[
+  {
+    "id": "ppu-kata-dasar-001",
+    "subtest": "ppu",
+    "topic": "kata-dasar",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kata dasar *pemberian* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "berian"
+      },
+      {
+        "key": "B",
+        "text": "pember"
+      },
+      {
+        "key": "C",
+        "text": "memberi"
+      },
+      {
+        "key": "D",
+        "text": "pemberi"
+      },
+      {
+        "key": "E",
+        "text": "beri"
+      }
+    ],
+    "answer": "E",
+    "explanation": "*Pemberian* = *pe-an* + *beri*.",
+    "whyWrong": {
+      "A": "Bukan kata dasar.",
+      "B": "Bukan kata.",
+      "C": "Masih berimbuhan *me-*.",
+      "D": "Masih berimbuhan *pe-*."
+    }
+  },
+  {
+    "id": "ppu-kata-dasar-002",
+    "subtest": "ppu",
+    "topic": "kata-dasar",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kata dasar *menyapu* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sapu"
+      },
+      {
+        "key": "B",
+        "text": "menyap"
+      },
+      {
+        "key": "C",
+        "text": "sapuan"
+      },
+      {
+        "key": "D",
+        "text": "apu"
+      },
+      {
+        "key": "E",
+        "text": "nyapu"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Me-* + *sapu* menjadi *menyapu*; fonem awal *s* luluh menjadi *ny*.",
+    "whyWrong": {
+      "B": "Bukan kata.",
+      "C": "Masih berimbuhan *-an*.",
+      "D": "Bukan kata dasar yang tepat.",
+      "E": "Bentuk tidak baku."
+    }
+  },
+  {
+    "id": "ppu-kata-dasar-003",
+    "subtest": "ppu",
+    "topic": "kata-dasar",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kata dasar *ketinggian* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "tinggian"
+      },
+      {
+        "key": "B",
+        "text": "tinggi"
+      },
+      {
+        "key": "C",
+        "text": "ketinggi"
+      },
+      {
+        "key": "D",
+        "text": "ting"
+      },
+      {
+        "key": "E",
+        "text": "meninggi"
+      }
+    ],
+    "answer": "B",
+    "explanation": "*Ketinggian* = *ke-an* + *tinggi*.",
+    "whyWrong": {
+      "A": "Masih berimbuhan.",
+      "C": "Bukan kata.",
+      "D": "Bukan kata dasar yang tepat.",
+      "E": "Masih berimbuhan."
+    }
+  },
+  {
+    "id": "ppu-kata-dasar-004",
+    "subtest": "ppu",
+    "topic": "kata-dasar",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata dasar *memperhatikan* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "hatikan"
+      },
+      {
+        "key": "B",
+        "text": "perhati"
+      },
+      {
+        "key": "C",
+        "text": "hati"
+      },
+      {
+        "key": "D",
+        "text": "atikan"
+      },
+      {
+        "key": "E",
+        "text": "perhatikan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Memperhatikan* = *memper-kan* + *hati*.",
+    "whyWrong": {
+      "A": "Masih berimbuhan *-kan*.",
+      "B": "*Per-* adalah bagian imbuhan *memper-kan*.",
+      "D": "Bukan kata.",
+      "E": "Masih berimbuhan."
+    }
+  },
+  {
+    "id": "ppu-kata-dasar-005",
+    "subtest": "ppu",
+    "topic": "kata-dasar",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata dasar *menyukseskan* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "ukses"
+      },
+      {
+        "key": "B",
+        "text": "nyukses"
+      },
+      {
+        "key": "C",
+        "text": "kesuksesan"
+      },
+      {
+        "key": "D",
+        "text": "sukses"
+      },
+      {
+        "key": "E",
+        "text": "sukseskan"
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Me-kan* + *sukses* menjadi *menyukseskan*; *s* luluh menjadi *ny*.",
+    "whyWrong": {
+      "A": "Fonem *s* luluh menjadi *ny*, jadi kata dasarnya tetap diawali *s*.",
+      "B": "Bentuk tidak baku.",
+      "C": "Bentuk berimbuhan lain.",
+      "E": "Masih berimbuhan *-kan*."
+    }
+  },
+  {
+    "id": "ppu-kata-dasar-006",
+    "subtest": "ppu",
+    "topic": "kata-dasar",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata dasar *pengajar* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "gajar"
+      },
+      {
+        "key": "B",
+        "text": "ngajar"
+      },
+      {
+        "key": "C",
+        "text": "kajar"
+      },
+      {
+        "key": "D",
+        "text": "pengaja"
+      },
+      {
+        "key": "E",
+        "text": "ajar"
+      }
+    ],
+    "answer": "E",
+    "explanation": "*Pe-* + *ajar* menjadi *pengajar*; *pe-* berubah menjadi *peng-* di depan vokal.",
+    "whyWrong": {
+      "A": "Bukan kata.",
+      "B": "Bentuk tidak baku.",
+      "C": "Bukan kata.",
+      "D": "Bukan kata."
+    }
+  },
+  {
+    "id": "ppu-kata-dasar-007",
+    "subtest": "ppu",
+    "topic": "kata-dasar",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata dasar *menaati* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "taat"
+      },
+      {
+        "key": "B",
+        "text": "ati"
+      },
+      {
+        "key": "C",
+        "text": "naat"
+      },
+      {
+        "key": "D",
+        "text": "taati"
+      },
+      {
+        "key": "E",
+        "text": "menaat"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Me-i* + *taat* menjadi *menaati*; *t* luluh menjadi *n*.",
+    "whyWrong": {
+      "B": "Bukan kata dasar yang tepat.",
+      "C": "Fonem *t* luluh, jadi kata dasarnya diawali *t*.",
+      "D": "Masih berimbuhan *-i*.",
+      "E": "Masih berimbuhan."
+    }
+  },
+  {
+    "id": "ppu-kata-dasar-008",
+    "subtest": "ppu",
+    "topic": "kata-dasar",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata dasar *penerjemah* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "nerjemah"
+      },
+      {
+        "key": "B",
+        "text": "terjemah"
+      },
+      {
+        "key": "C",
+        "text": "erjemah"
+      },
+      {
+        "key": "D",
+        "text": "jemah"
+      },
+      {
+        "key": "E",
+        "text": "terjemahan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "*Pe-* + *terjemah* menjadi *penerjemah*; *t* luluh menjadi *n*.",
+    "whyWrong": {
+      "A": "Fonem *t* luluh, jadi kata dasarnya diawali *t*.",
+      "C": "Bukan kata.",
+      "D": "Bukan kata.",
+      "E": "Masih berimbuhan *-an*."
+    }
+  },
+  {
+    "id": "ppu-kata-dasar-009",
+    "subtest": "ppu",
+    "topic": "kata-dasar",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kata dasar *mempertanggungjawabkan* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "jawab"
+      },
+      {
+        "key": "B",
+        "text": "pertanggung"
+      },
+      {
+        "key": "C",
+        "text": "tanggung jawab"
+      },
+      {
+        "key": "D",
+        "text": "tanggung"
+      },
+      {
+        "key": "E",
+        "text": "tanggungjawabkan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Gabungan kata *tanggung jawab* mendapat konfiks *memper-kan* sehingga ditulis serangkai: *mempertanggungjawabkan*. Kata dasarnya tetap *tanggung jawab*.",
+    "whyWrong": {
+      "A": "Kata dasarnya gabungan kata *tanggung jawab*.",
+      "B": "Masih berimbuhan.",
+      "D": "Kata dasarnya gabungan kata *tanggung jawab*.",
+      "E": "Masih berimbuhan *-kan*."
+    }
+  },
+  {
+    "id": "ppu-kata-dasar-010",
+    "subtest": "ppu",
+    "topic": "kata-dasar",
+    "difficulty": 3,
+    "type": "multi",
+    "prompt": "Pilih semua kata yang kata dasarnya *ajar*.",
+    "options": [
+      {
+        "key": "A",
+        "text": "pelajaran"
+      },
+      {
+        "key": "B",
+        "text": "pengajar"
+      },
+      {
+        "key": "C",
+        "text": "ajakan"
+      },
+      {
+        "key": "D",
+        "text": "pengajian"
+      },
+      {
+        "key": "E",
+        "text": "mengajarkan"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "E"
+    ],
+    "explanation": "*Pelajaran*, *pengajar*, dan *mengajarkan* berasal dari *ajar*. *Ajakan* dari *ajak*, dan *pengajian* dari *kaji*.",
+    "whyWrong": {
+      "C": "Kata dasarnya *ajak*.",
+      "D": "Kata dasarnya *kaji*."
+    }
+  }
+]

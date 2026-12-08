@@ -1,0 +1,387 @@
+[
+  {
+    "id": "ppu-makna-kata-001",
+    "subtest": "ppu",
+    "topic": "makna-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "ppu-koperasi-sekolah",
+    "prompt": "Kata *disisihkan* pada kalimat (4) bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "disembunyikan dari pengurus"
+      },
+      {
+        "key": "B",
+        "text": "dibagikan kepada semua anggota"
+      },
+      {
+        "key": "C",
+        "text": "dipinjamkan kepada siswa"
+      },
+      {
+        "key": "D",
+        "text": "dipisahkan untuk keperluan tertentu"
+      },
+      {
+        "key": "E",
+        "text": "dibuang karena tidak berguna"
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Menyisihkan* berarti memisahkan sebagian untuk keperluan tertentu. Dalam kalimat (4), sebagian keuntungan dipisahkan untuk beasiswa.",
+    "whyWrong": {
+      "A": "Tidak sesuai konteks keterbukaan dalam teks.",
+      "B": "Hanya sebagian yang dipisahkan untuk beasiswa.",
+      "C": "Beasiswa tidak sama dengan pinjaman.",
+      "E": "Keuntungan itu dipakai untuk beasiswa, bukan dibuang."
+    }
+  },
+  {
+    "id": "ppu-makna-kata-002",
+    "subtest": "ppu",
+    "topic": "makna-kata",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "ppu-pemutihan-karang",
+    "prompt": "Kata *biota* pada kalimat (1) bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "air laut"
+      },
+      {
+        "key": "B",
+        "text": "pasir pantai"
+      },
+      {
+        "key": "C",
+        "text": "batu karang"
+      },
+      {
+        "key": "D",
+        "text": "perahu nelayan"
+      },
+      {
+        "key": "E",
+        "text": "makhluk hidup"
+      }
+    ],
+    "answer": "E",
+    "explanation": "*Biota* adalah makhluk hidup di suatu wilayah. *Biota laut* berarti makhluk hidup di laut, termasuk ikan.",
+    "whyWrong": {
+      "A": "Air bukan makhluk hidup.",
+      "B": "Pasir bukan makhluk hidup.",
+      "C": "Karang adalah salah satu biota, tetapi biota tidak berarti batu karang.",
+      "D": "Tidak sesuai konteks."
+    }
+  },
+  {
+    "id": "ppu-makna-kata-003",
+    "subtest": "ppu",
+    "topic": "makna-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "ppu-ronda-malam",
+    "prompt": "Kata *lentur* pada kalimat (6) bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "mudah disesuaikan dengan keadaan"
+      },
+      {
+        "key": "B",
+        "text": "lebih panjang waktunya"
+      },
+      {
+        "key": "C",
+        "text": "mudah dibengkokkan tanpa patah"
+      },
+      {
+        "key": "D",
+        "text": "sangat ketat"
+      },
+      {
+        "key": "E",
+        "text": "dibuat oleh semua warga"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Untuk benda, *lentur* berarti mudah dibengkokkan. Dalam konteks jadwal, maknanya mudah disesuaikan sehingga warga muda tetap dapat ikut.",
+    "whyWrong": {
+      "B": "Lentur tidak berarti lebih lama.",
+      "C": "Ini makna harfiah untuk benda, tidak sesuai untuk jadwal.",
+      "D": "Berlawanan makna.",
+      "E": "Tidak sesuai makna kata."
+    }
+  },
+  {
+    "id": "ppu-makna-kata-004",
+    "subtest": "ppu",
+    "topic": "makna-kata",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "ppu-drone-sawah",
+    "prompt": "Kata *manual* pada kalimat (3) bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "buku petunjuk"
+      },
+      {
+        "key": "B",
+        "text": "dikerjakan dengan tangan, tanpa mesin"
+      },
+      {
+        "key": "C",
+        "text": "dilakukan pada malam hari"
+      },
+      {
+        "key": "D",
+        "text": "menggunakan mesin otomatis"
+      },
+      {
+        "key": "E",
+        "text": "menggunakan pupuk organik"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Penyemprotan *manual* dibandingkan dengan penyemprotan memakai drone, jadi maknanya dikerjakan dengan tangan.",
+    "whyWrong": {
+      "A": "Makna lain kata *manual* yang tidak sesuai konteks.",
+      "C": "Tidak sesuai makna kata.",
+      "D": "Berlawanan makna.",
+      "E": "Tidak sesuai makna kata."
+    }
+  },
+  {
+    "id": "ppu-makna-kata-005",
+    "subtest": "ppu",
+    "topic": "makna-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "ppu-bersepeda-sekolah",
+    "prompt": "Kata *drastis* pada kalimat (4) bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sesuai rencana"
+      },
+      {
+        "key": "B",
+        "text": "secara diam-diam"
+      },
+      {
+        "key": "C",
+        "text": "sangat besar dan terjadi dengan cepat"
+      },
+      {
+        "key": "D",
+        "text": "tidak berubah"
+      },
+      {
+        "key": "E",
+        "text": "sedikit demi sedikit"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pengurangan yang *drastis* adalah pengurangan yang besar dan tajam.",
+    "whyWrong": {
+      "A": "Tidak sesuai makna kata.",
+      "B": "Tidak sesuai makna kata.",
+      "D": "Kalimat menyatakan ada perubahan.",
+      "E": "Berlawanan makna."
+    }
+  },
+  {
+    "id": "ppu-makna-kata-006",
+    "subtest": "ppu",
+    "topic": "makna-kata",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kata *kursi* dalam kalimat *Partai itu memperoleh dua belas kursi di DPRD* bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "suara pemilih"
+      },
+      {
+        "key": "B",
+        "text": "perabot rumah tangga"
+      },
+      {
+        "key": "C",
+        "text": "ruang rapat"
+      },
+      {
+        "key": "D",
+        "text": "kedudukan atau jabatan"
+      },
+      {
+        "key": "E",
+        "text": "tempat duduk"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Dalam konteks politik, *kursi* bermakna kiasan: kedudukan atau jabatan di lembaga perwakilan.",
+    "whyWrong": {
+      "A": "Suara pemilih menghasilkan kursi, tetapi tidak sama dengan kursi.",
+      "B": "Makna harfiah.",
+      "C": "Tidak sesuai makna kata.",
+      "E": "Makna harfiah ini tidak sesuai konteks."
+    }
+  },
+  {
+    "id": "ppu-makna-kata-007",
+    "subtest": "ppu",
+    "topic": "makna-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata *berat* dalam kalimat *Keputusan itu terasa berat bagi keluarganya* bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "mahal harganya"
+      },
+      {
+        "key": "B",
+        "text": "tidak sah"
+      },
+      {
+        "key": "C",
+        "text": "bermassa besar"
+      },
+      {
+        "key": "D",
+        "text": "lama prosesnya"
+      },
+      {
+        "key": "E",
+        "text": "sulit diterima atau dijalani"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Keputusan tidak memiliki massa. Dalam konteks ini, *berat* berarti sulit atau membebani perasaan.",
+    "whyWrong": {
+      "A": "Tidak sesuai konteks.",
+      "B": "Tidak sesuai makna kata.",
+      "C": "Makna harfiah yang tidak sesuai.",
+      "D": "Tidak sesuai konteks."
+    }
+  },
+  {
+    "id": "ppu-makna-kata-008",
+    "subtest": "ppu",
+    "topic": "makna-kata",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kata *kaki* dalam frasa *kaki gunung* bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "bagian bawah"
+      },
+      {
+        "key": "B",
+        "text": "anggota tubuh untuk berjalan"
+      },
+      {
+        "key": "C",
+        "text": "puncak"
+      },
+      {
+        "key": "D",
+        "text": "lereng tengah"
+      },
+      {
+        "key": "E",
+        "text": "jalur pendakian"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Kaki* dipakai secara kiasan untuk bagian bawah suatu benda: *kaki gunung*, *kaki meja*, *kaki langit*.",
+    "whyWrong": {
+      "B": "Makna harfiah; gunung tidak memiliki anggota tubuh.",
+      "C": "Berlawanan makna.",
+      "D": "Kaki gunung adalah bagian paling bawah.",
+      "E": "Tidak sesuai makna kata."
+    }
+  },
+  {
+    "id": "ppu-makna-kata-009",
+    "subtest": "ppu",
+    "topic": "makna-kata",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Ungkapan *naik daun* dalam kalimat *Penyanyi muda itu sedang naik daun* bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sedang memanjat pohon"
+      },
+      {
+        "key": "B",
+        "text": "sedang terkenal atau populer"
+      },
+      {
+        "key": "C",
+        "text": "sedang sakit"
+      },
+      {
+        "key": "D",
+        "text": "sedang bangkrut"
+      },
+      {
+        "key": "E",
+        "text": "sedang sombong"
+      }
+    ],
+    "answer": "B",
+    "explanation": "*Naik daun* adalah ungkapan yang berarti sedang mendapat keberuntungan atau ketenaran.",
+    "whyWrong": {
+      "A": "Makna harfiah yang tidak sesuai.",
+      "C": "Tidak sesuai makna ungkapan.",
+      "D": "Berlawanan makna.",
+      "E": "Ungkapan untuk sombong adalah *besar kepala*."
+    }
+  },
+  {
+    "id": "ppu-makna-kata-010",
+    "subtest": "ppu",
+    "topic": "makna-kata",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Bentuk ulang *berlari-lari* dalam kalimat *Anak-anak berlari-lari di halaman* bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "berlari menuju satu tempat"
+      },
+      {
+        "key": "B",
+        "text": "berlari sangat cepat"
+      },
+      {
+        "key": "C",
+        "text": "berlari berulang-ulang atau dengan santai tanpa tujuan tertentu"
+      },
+      {
+        "key": "D",
+        "text": "banyak anak yang berlari"
+      },
+      {
+        "key": "E",
+        "text": "hampir berlari"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pengulangan kata kerja (*berlari-lari*, *berjalan-jalan*) umumnya menyatakan perbuatan yang dilakukan berulang-ulang atau dengan santai.",
+    "whyWrong": {
+      "A": "Pengulangan menyatakan kegiatan yang berulang atau santai, bukan arah.",
+      "B": "Pengulangan di sini tidak menyatakan kecepatan.",
+      "D": "Kejamakan pelaku sudah dinyatakan oleh *anak-anak*.",
+      "E": "Tidak sesuai makna bentuk ulang ini."
+    }
+  }
+]

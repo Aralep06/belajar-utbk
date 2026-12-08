@@ -1,0 +1,387 @@
+[
+  {
+    "id": "ppu-kata-hubung-001",
+    "subtest": "ppu",
+    "topic": "kata-hubung",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "ppu-koperasi-sekolah",
+    "prompt": "Kata *sehingga* pada kalimat (5) menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "pertentangan"
+      },
+      {
+        "key": "B",
+        "text": "syarat"
+      },
+      {
+        "key": "C",
+        "text": "waktu"
+      },
+      {
+        "key": "D",
+        "text": "akibat"
+      },
+      {
+        "key": "E",
+        "text": "tujuan"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Bagian setelah *sehingga* (laporan dapat diperiksa bersama) adalah akibat dari rapat anggota setiap semester.",
+    "whyWrong": {
+      "A": "Penanda pertentangan adalah *tetapi* atau *namun*.",
+      "B": "Penanda syarat adalah *jika* atau *apabila*.",
+      "C": "Penanda waktu adalah *ketika* atau *setelah*.",
+      "E": "Penanda tujuan adalah *agar* atau *supaya*."
+    }
+  },
+  {
+    "id": "ppu-kata-hubung-002",
+    "subtest": "ppu",
+    "topic": "kata-hubung",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "ppu-pemutihan-karang",
+    "prompt": "Kata *apabila* pada kalimat (6) menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "tujuan"
+      },
+      {
+        "key": "B",
+        "text": "pertentangan"
+      },
+      {
+        "key": "C",
+        "text": "akibat"
+      },
+      {
+        "key": "D",
+        "text": "perbandingan"
+      },
+      {
+        "key": "E",
+        "text": "syarat"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Karang pulih **dengan syarat** suhu laut kembali normal sebelum karang mati.",
+    "whyWrong": {
+      "A": "Penanda tujuan adalah *agar*.",
+      "B": "Penanda pertentangan adalah *tetapi*.",
+      "C": "Penanda akibat adalah *sehingga*.",
+      "D": "Penanda perbandingan adalah *seperti* atau *daripada*."
+    }
+  },
+  {
+    "id": "ppu-kata-hubung-003",
+    "subtest": "ppu",
+    "topic": "kata-hubung",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "ppu-ronda-malam",
+    "prompt": "Ungkapan *Meskipun demikian* pada kalimat (5) menyatakan hubungan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "pertentangan"
+      },
+      {
+        "key": "B",
+        "text": "sebab-akibat"
+      },
+      {
+        "key": "C",
+        "text": "syarat"
+      },
+      {
+        "key": "D",
+        "text": "penambahan"
+      },
+      {
+        "key": "E",
+        "text": "contoh"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat (3)–(4) menggambarkan manfaat dan keakraban ronda, sedangkan kalimat (5) menyebut warga muda yang enggan ikut. Hubungannya pertentangan.",
+    "whyWrong": {
+      "B": "Kalimat (5) bukan akibat kalimat sebelumnya.",
+      "C": "Tidak ada syarat.",
+      "D": "Kalimat (5) berlawanan arah dengan suasana akrab di kalimat (3)–(4).",
+      "E": "Kalimat (5) bukan contoh."
+    }
+  },
+  {
+    "id": "ppu-kata-hubung-004",
+    "subtest": "ppu",
+    "topic": "kata-hubung",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "ppu-drone-sawah",
+    "prompt": "Ungkapan yang dapat menggantikan *Di samping itu* pada kalimat (4) tanpa mengubah makna adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Misalnya"
+      },
+      {
+        "key": "B",
+        "text": "Selain itu"
+      },
+      {
+        "key": "C",
+        "text": "Oleh karena itu"
+      },
+      {
+        "key": "D",
+        "text": "Dengan kata lain"
+      },
+      {
+        "key": "E",
+        "text": "Akan tetapi"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat (4) menambahkan keuntungan lain setelah kalimat (3). *Di samping itu* dan *Selain itu* sama-sama menyatakan penambahan.",
+    "whyWrong": {
+      "A": "Menyatakan contoh.",
+      "C": "Menyatakan akibat, bukan tambahan.",
+      "D": "Menyatakan penegasan ulang.",
+      "E": "Menyatakan pertentangan."
+    }
+  },
+  {
+    "id": "ppu-kata-hubung-005",
+    "subtest": "ppu",
+    "topic": "kata-hubung",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "ppu-bersepeda-sekolah",
+    "prompt": "Ungkapan yang dapat menggantikan *Kendati demikian* pada kalimat (5) tanpa mengubah makna adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bahkan"
+      },
+      {
+        "key": "B",
+        "text": "Dengan demikian"
+      },
+      {
+        "key": "C",
+        "text": "Meskipun begitu"
+      },
+      {
+        "key": "D",
+        "text": "Selain itu"
+      },
+      {
+        "key": "E",
+        "text": "Oleh karena itu"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Kendati* bersinonim dengan *meskipun*. Kalimat (5) menyatakan bahwa walaupun berhasil, masih ada kekurangan, jadi hubungannya pertentangan.",
+    "whyWrong": {
+      "A": "Menyatakan penguatan.",
+      "B": "Menyatakan akibat atau simpulan.",
+      "D": "Menyatakan penambahan.",
+      "E": "Menyatakan akibat."
+    }
+  },
+  {
+    "id": "ppu-kata-hubung-006",
+    "subtest": "ppu",
+    "topic": "kata-hubung",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "*Ia tetap berangkat ke sekolah .... hujan turun deras.* Kata hubung yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "apabila"
+      },
+      {
+        "key": "B",
+        "text": "karena"
+      },
+      {
+        "key": "C",
+        "text": "sehingga"
+      },
+      {
+        "key": "D",
+        "text": "meskipun"
+      },
+      {
+        "key": "E",
+        "text": "agar"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Berangkat di tengah hujan deras adalah keadaan yang berlawanan dengan harapan. Penghubung konsesif yang tepat: *meskipun*.",
+    "whyWrong": {
+      "A": "Kalimat menyatakan kejadian nyata, bukan syarat.",
+      "B": "Hujan bukan alasan untuk berangkat.",
+      "C": "Hujan bukan akibat dari berangkat.",
+      "E": "Hujan bukan tujuan."
+    }
+  },
+  {
+    "id": "ppu-kata-hubung-007",
+    "subtest": "ppu",
+    "topic": "kata-hubung",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "*Jalan itu sangat licin .... banyak motor tergelincir.* Kata hubung yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "agar"
+      },
+      {
+        "key": "B",
+        "text": "karena"
+      },
+      {
+        "key": "C",
+        "text": "sedangkan"
+      },
+      {
+        "key": "D",
+        "text": "meskipun"
+      },
+      {
+        "key": "E",
+        "text": "sehingga"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Bagian kedua adalah akibat dari bagian pertama, jadi penghubungnya *sehingga*.",
+    "whyWrong": {
+      "A": "Tergelincir bukan tujuan.",
+      "B": "Tergelincir bukan sebab jalan licin; urutannya terbalik.",
+      "C": "Tidak membandingkan dua hal.",
+      "D": "Tidak ada pertentangan."
+    }
+  },
+  {
+    "id": "ppu-kata-hubung-008",
+    "subtest": "ppu",
+    "topic": "kata-hubung",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "*.... guru maupun siswa diminta hadir dalam upacara itu.* Kata yang tepat untuk melengkapi kalimat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Baik"
+      },
+      {
+        "key": "B",
+        "text": "Tidak hanya"
+      },
+      {
+        "key": "C",
+        "text": "Jika"
+      },
+      {
+        "key": "D",
+        "text": "Bukan"
+      },
+      {
+        "key": "E",
+        "text": "Entah"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Baik ... maupun ...* adalah kata hubung berpasangan (korelatif) yang menyatakan kedua hal sama-sama berlaku.",
+    "whyWrong": {
+      "B": "Pasangan *tidak hanya* adalah *tetapi juga*.",
+      "C": "Bukan kata hubung berpasangan dengan *maupun*.",
+      "D": "Pasangan *bukan* adalah *melainkan*.",
+      "E": "Pasangan *entah* adalah *entah*."
+    }
+  },
+  {
+    "id": "ppu-kata-hubung-009",
+    "subtest": "ppu",
+    "topic": "kata-hubung",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "*Ia bukan malas, .... sedang sakit.* Kata hubung yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sedangkan"
+      },
+      {
+        "key": "B",
+        "text": "melainkan"
+      },
+      {
+        "key": "C",
+        "text": "padahal"
+      },
+      {
+        "key": "D",
+        "text": "serta"
+      },
+      {
+        "key": "E",
+        "text": "sehingga"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Setelah penyangkalan dengan *bukan*, keadaan yang benar diperkenalkan dengan *melainkan*.",
+    "whyWrong": {
+      "A": "*Sedangkan* membandingkan dua subjek atau keadaan, bukan meralat penyangkalan.",
+      "C": "*Padahal* menyatakan keadaan yang bertentangan dengan pernyataan sebelumnya, tidak cocok setelah *bukan*.",
+      "D": "*Serta* menyatakan penambahan.",
+      "E": "Sakit bukan akibat dari tidak malas."
+    }
+  },
+  {
+    "id": "ppu-kata-hubung-010",
+    "subtest": "ppu",
+    "topic": "kata-hubung",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat yang penggunaan kata hubungnya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Agar supaya lulus, ia belajar setiap malam."
+      },
+      {
+        "key": "B",
+        "text": "Meskipun ia sakit, tetapi ia tetap masuk sekolah."
+      },
+      {
+        "key": "C",
+        "text": "Meskipun sakit, ia tetap masuk sekolah."
+      },
+      {
+        "key": "D",
+        "text": "Walaupun lelah, namun ia terus belajar."
+      },
+      {
+        "key": "E",
+        "text": "Karena hujan, maka acara ditunda."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Satu kalimat majemuk cukup memakai satu kata hubung untuk satu hubungan. Pasangan seperti *meskipun ... tetapi* dan *karena ... maka* tidak baku.",
+    "whyWrong": {
+      "A": "*Agar* dan *supaya* bermakna sama sehingga mubazir.",
+      "B": "*Meskipun* dan *tetapi* tidak dipakai bersamaan dalam satu kalimat.",
+      "D": "*Walaupun* dan *namun* tidak dipakai bersamaan.",
+      "E": "*Karena* dan *maka* tidak dipakai bersamaan."
+    }
+  }
+]
