@@ -1,0 +1,128 @@
+[
+  {
+    "id": "to01-pu-piket",
+    "subtest": "pu",
+    "title": "Jadwal piket perpustakaan",
+    "body": "Enam siswa, yaitu Fajar, Gita, Hana, Irfan, Joko, dan Kirana, mendapat giliran piket perpustakaan dari Senin sampai Sabtu. Setiap hari hanya ada satu siswa yang piket, dan setiap siswa piket tepat satu kali. Ketentuannya:\n\n1. Hana piket tepat satu hari setelah Gita.\n2. Irfan piket pada hari Rabu atau Kamis.\n3. Joko tidak piket pada hari Senin maupun Sabtu.\n4. Fajar piket lebih awal daripada Kirana."
+  },
+  {
+    "id": "to01-pu-kantin",
+    "subtest": "pu",
+    "title": "Penjualan minuman kantin",
+    "body": "Tabel berikut menunjukkan banyak gelas minuman yang terjual di kantin SMA Nusantara selama satu pekan. Harga per gelas: es teh Rp3.000, jus jeruk Rp7.000, dan air mineral Rp4.000.\n\n| Hari | Es teh | Jus jeruk | Air mineral |\n|---|---:|---:|---:|\n| Senin | 120 | 45 | 80 |\n| Selasa | 95 | 60 | 85 |\n| Rabu | 110 | 50 | 90 |\n| Kamis | 130 | 40 | 70 |\n| Jumat | 85 | 55 | 100 |"
+  },
+  {
+    "id": "to01-ppu-warung",
+    "subtest": "ppu",
+    "title": "Warung Pak Darto",
+    "body": "(1) Setiap pagi, warung kopi milik Pak Darto di pinggir pasar Wonosobo sudah ramai sebelum matahari terbit. (2) Para pedagang sayur singgah sebentar untuk menghangatkan badan sebelum membuka lapak. (3) Warung itu sederhana; dindingnya dari papan dan atapnya seng yang mulai berkarat. (4) Namun, warung kecil itu menjadi tempat bertukar kabar, mulai dari harga kentang sampai rencana hajatan tetangga. (5) Bagi banyak warga, warung Pak Darto adalah jantung pasar. (6) Belakangan, beberapa kedai kopi modern berdiri di sekitar pasar. (7) Meskipun demikian, pelanggan setia Pak Darto tidak berkurang karena mereka datang bukan hanya untuk kopi, melainkan juga untuk mengobrol."
+  },
+  {
+    "id": "to01-pbm-bank-sampah",
+    "subtest": "pbm",
+    "title": "Bank sampah sekolah",
+    "body": "(1) Sejak awal tahun ajaran baru, SMA Negeri 2 Kupang memiliki bank sampah yang dikelola siswa. (2) Setiap Jumat, siswa membawa sampah plastik, kertas, dan kaleng dari rumah masing-masing. (3) Jika sampah sudah terkumpul petugas menimbangnya dan mencatat nilainya di buku tabungan. (4) Bagi siswa yang rajin menabung sampah mendapat potongan iuran kegiatan. (5) Hasil penjualan sampah dipakai untuk membeli bibit pohon dan tempat sampah terpilah sesuai jadual kegiatan sekolah. (6) Kepala sekolah, ibu Maria Lende, mengatakan bahwa program ini mengubah kebiasaan warga sekolah. (7) Kini sampah plastik jarang di temukan di halaman sekolah. (8) Kantin sekolah juga mulai menjual makanan dengan wadah daun pisang untuk mengurangi kemasan plastik. (9) Para siswa-siswa juga diajak memilah sampah di rumah. (10) Harga sepatu olahraga di toko dekat sekolah naik pada bulan Juli. (11) Pihak sekolah berharap program serupa dapat diterapkan di sekolah lain."
+  },
+  {
+    "id": "to01-pbm-keuangan",
+    "subtest": "pbm",
+    "title": "Literasi keuangan remaja",
+    "body": "(1) Banyak remaja kini memiliki rekening digital sejak duduk di bangku SMA. (2) Kemudahan membuka rekening lewat ponsel tentu bermanfaat karena transaksi menjadi praktis dan aman. (3) ...., kemudahan itu dapat menjadi bumerang ketika remaja berbelanja tanpa perencanaan. (4) Survei OSIS sebuah SMA di Bandung menemukan bahwa sebagian besar responden belum pernah merangkai anggaran bulanan. (5) Para ahli menyarankan remaja untuk mencatat pengeluaran, menyisihkan tabungan, dan penghindaran utang. (6) .... (7) Dengan begitu, uang saku tidak habis sebelum akhir bulan."
+  },
+  {
+    "id": "to01-lbi-kelulut",
+    "subtest": "lbi",
+    "title": "Lebah kelulut",
+    "body": "(1) Di sejumlah desa di Kalimantan Barat, warga mulai memelihara lebah kelulut, sejenis lebah tanpa sengat. Lebah ini menghasilkan madu yang rasanya sedikit asam dan disukai pembeli di kota. Karena tidak menyengat, kelulut dapat dipelihara di dekat rumah, bahkan di pekarangan sekolah.\n\n(2) Manfaat kelulut tidak berhenti pada madu. Saat mencari nektar, lebah ini membantu penyerbukan tanaman di sekitarnya. Petani rambutan di sebuah desa di Kabupaten Kubu Raya, misalnya, melaporkan bahwa pohon yang dekat dengan kotak kelulut berbuah lebih lebat daripada pohon yang jauh. Laporan seperti ini belum diuji dengan penelitian terkendali, tetapi sejalan dengan peran lebah sebagai penyerbuk.\n\n(3) Meskipun demikian, beternak kelulut menuntut kesabaran. Satu koloni hanya menghasilkan sekitar satu kilogram madu dalam setahun, jauh lebih sedikit daripada lebah madu biasa. Peternak juga harus menjaga agar hutan di sekitar desa tetap memiliki pohon berbunga sepanjang tahun.\n\n(4) Menurut saya, pemerintah daerah sebaiknya memasukkan budi daya kelulut ke dalam program desa wisata. Pengunjung bisa belajar tentang lebah, mencicipi madu, sekaligus memahami pentingnya menjaga hutan. Dengan cara itu, kelulut memberi keuntungan bagi warga sekaligus alasan kuat untuk melestarikan lingkungan."
+  },
+  {
+    "id": "to01-lbi-pedagang-daring",
+    "subtest": "lbi",
+    "title": "Pedagang kecil berjualan daring",
+    "body": "(1) Dalam lima tahun terakhir, banyak pedagang kecil di Solo mulai berjualan lewat aplikasi pesan dan lokapasar. Bu Narti, penjual serabi di dekat Pasar Gede, kini menerima pesanan dari kantor-kantor sejak pagi buta. Penjualannya pada hari kerja naik hampir dua kali lipat.\n\n(2) Kenaikan itu tidak datang tanpa biaya. Lokapasar mengenakan potongan sekitar 15–20 persen dari setiap transaksi. Pedagang juga harus meluangkan waktu untuk membalas pesan, memotret dagangan, dan mengatur jadwal kurir. Bagi pedagang yang bekerja seorang diri, pekerjaan tambahan ini cukup melelahkan.\n\n(3) Sebagian pedagang menyiasatinya dengan berbagi tugas. Di satu kampung, sekelompok anggota karang taruna membantu belasan pedagang mengelola akun daring dengan imbalan kecil. Pedagang tetap fokus memasak, sementara anak-anak muda itu mendapat penghasilan tambahan dan pengalaman berwirausaha.\n\n(4) Cerita-cerita ini menunjukkan bahwa teknologi bukan jalan pintas menuju sukses. Teknologi memberi manfaat besar ketika disertai kerja sama dan perhitungan biaya yang cermat."
+  },
+  {
+    "id": "to01-lbi-tenun",
+    "subtest": "lbi",
+    "title": "Tenun ikat Sumba",
+    "body": "(1) Selembar kain tenun ikat Sumba dapat memakan waktu berbulan-bulan untuk diselesaikan. Benang lebih dulu diikat membentuk pola, lalu dicelup ke pewarna alami dari akar mengkudu dan daun nila. Proses ikat dan celup ini diulang beberapa kali sampai warna yang diinginkan muncul.\n\n(2) Motif pada kain tidak dipilih sembarangan. Gambar kuda, misalnya, melambangkan kehormatan dan kepahlawanan, sedangkan motif udang dikaitkan dengan kehidupan yang terus berlanjut. Karena itu, kain tenun kerap dipakai dalam upacara adat, seperti pernikahan dan pemakaman.\n\n(3) Belakangan, permintaan kain tenun dari luar daerah meningkat. Sebagian penenun beralih ke pewarna sintetis agar kain lebih cepat selesai. Akibatnya, harga kain menjadi lebih terjangkau, tetapi para tetua adat khawatir pengetahuan meracik pewarna alami perlahan hilang.\n\n(4) Beberapa sanggar tenun kemudian membuka kelas bagi remaja. Mereka belajar mengikat benang, mengenali tanaman pewarna, dan memahami makna motif. Upaya ini diharapkan menjaga agar tenun ikat tetap hidup, bukan hanya sebagai barang dagangan, melainkan juga sebagai pengetahuan."
+  },
+  {
+    "id": "to01-lbi-peron",
+    "subtest": "lbi",
+    "title": "Penggalan cerita: Peron",
+    "body": "(1) Hujan belum juga reda ketika Laras tiba di Stasiun Purwokerto. Kereta terakhir ke Jakarta baru saja berangkat; lampu merah gerbong paling belakang mengecil, lalu hilang di tikungan. Laras berdiri lama di peron, memeluk map berisi berkas pendaftaran kuliah yang harus ia serahkan besok pagi.\n\n(2) Seorang penjual pecel menutup lapaknya di ujung peron. \"Ketinggalan, Nduk?\" tanya perempuan itu. Laras hanya mengangguk. Ia tidak sanggup menjelaskan bahwa tiket itu dibeli dengan uang tabungan ibunya selama tiga bulan.\n\n(3) Perempuan itu menyodorkan bungkusan nasi pecel dan secangkir teh hangat. \"Bus malam ke Jakarta lewat jam sebelas di depan pasar,\" katanya. \"Anakku dulu juga begitu. Ketinggalan sekali, tapi ndak ketinggalan selamanya.\"\n\n(4) Laras menatap jam dinding stasiun. Masih ada dua jam. Ia membuka map, memeriksa berkasnya satu per satu, lalu tersenyum untuk pertama kalinya malam itu."
+  },
+  {
+    "id": "to01-lbi-waktu-layar",
+    "subtest": "lbi",
+    "title": "Waktu layar siswa",
+    "body": "OSIS sebuah SMA di Malang menyurvei 200 siswa tentang rata-rata waktu yang mereka habiskan di depan layar setiap hari. Hasilnya dirangkum dalam tabel berikut.\n\n| Kegiatan | Hari sekolah (jam/hari) | Akhir pekan (jam/hari) |\n|---|---:|---:|\n| Media sosial | 2,5 | 4,0 |\n| Belajar daring | 1,5 | 0,5 |\n| Gim | 1,0 | 2,0 |\n| Menonton video | 1,5 | 2,5 |\n\nKetua OSIS menilai bahwa sekolah perlu mengajak siswa menyeimbangkan waktu layar, terutama pada akhir pekan."
+  },
+  {
+    "id": "to01-lbi-pr",
+    "subtest": "lbi",
+    "title": "Dua pendapat tentang PR",
+    "body": "**Teks 1**\n\nDi banyak sekolah, siswa kelas XII pulang sore, lalu masih harus mengerjakan PR hingga malam. Waktu istirahat dan tidur pun berkurang. Menurut saya, PR sebaiknya dikurangi secara drastis agar siswa punya waktu untuk beristirahat, berolahraga, dan mengembangkan minat lain. Belajar tidak harus selalu berbentuk tugas tertulis.\n\n**Teks 2**\n\nPR sering dianggap beban, padahal latihan mandiri membantu siswa mengingat materi lebih lama. Masalahnya bukan pada PR itu sendiri, melainkan pada jumlah dan rancangannya. PR yang singkat, terarah, dan dibahas pada pertemuan berikutnya justru membuat siswa lebih siap menghadapi ujian."
+  },
+  {
+    "id": "to01-lbe-heat-island",
+    "subtest": "lbe",
+    "title": "Cities that trap heat",
+    "body": "(1) On a hot afternoon, the centre of a large city can be several degrees warmer than the villages around it. Scientists call this an \"urban heat island.\" Asphalt roads, concrete buildings, and dark rooftops absorb sunlight during the day and slowly release the heat at night.\n\n(2) The effect is more than an inconvenience. Higher night-time temperatures disturb sleep, and they also increase the use of fans and air conditioners. This, in turn, raises electricity demand and the emissions that come with it.\n\n(3) Several cities have begun to respond. Some paint rooftops white to reflect sunlight, while others plant trees along streets and create small parks between buildings. Trees cool the air in two ways: they provide shade, and they release water vapour through their leaves.\n\n(4) None of these solutions works alone, however. A single park cannot cool an entire district. Planners therefore combine many small measures, hoping that together they will make city life more comfortable as summers grow hotter."
+  },
+  {
+    "id": "to01-lbe-spaced-practice",
+    "subtest": "lbe",
+    "title": "Study smarter, not longer",
+    "body": "(1) Many students prepare for exams by reading their notes again and again the night before. This feels productive, but research on memory suggests that it is not the most efficient strategy. Information studied in one long session is often forgotten within days.\n\n(2) A more effective approach is known as spaced practice. Instead of studying a topic for three hours at once, a student reviews it for one hour on three different days. Each time the student returns to the material, the brain has to work a little harder to recall it, and this effort strengthens the memory.\n\n(3) Spaced practice works even better when it is combined with self-testing. Answering questions without looking at the notes shows students what they truly know, rather than what merely looks familiar on the page.\n\n(4) Admittedly, spaced practice requires planning. Students must start earlier and keep a simple schedule. Yet for those preparing for a major exam months away, the small cost of planning is worth the long-term gain."
+  },
+  {
+    "id": "to01-lbe-mangrove",
+    "subtest": "lbe",
+    "title": "Bringing back the coast",
+    "body": "(1) Along the northern coast of Java, mangrove forests once stretched for kilometres. Over the past few decades, many were cleared to make room for fish and shrimp ponds. At first, the ponds brought good income. Later, however, coastal villages began to face a problem they had not expected: the sea started to swallow their land.\n\n(2) Mangroves protect coastlines by trapping mud with their tangled roots and by slowing down waves. Without them, waves hit the shore with full force and carry soil away. In some coastal villages, the shoreline has moved hundreds of metres inland, and some homes have been abandoned.\n\n(3) Local communities and researchers have tried replanting mangroves, but the young trees are often washed away before their roots can hold. A newer method uses permeable fences made of bamboo and brushwood placed in the water. These fences calm the waves and allow mud to settle behind them, creating a stable base where mangroves can grow naturally.\n\n(4) Restoring a coastline is slow work, and results may take years to appear. Still, villagers who have joined the programme say they are hopeful, because for the first time in a long while, the land behind the fences is growing instead of shrinking."
+  },
+  {
+    "id": "to01-lbe-library",
+    "subtest": "lbe",
+    "title": "A library that keeps up",
+    "body": "(1) When a small town in Central Java opened its first public library in 1985, the building held only a few hundred books. Today, the library lends not only books but also laptops, and it runs free classes on topics ranging from basic coding to small-business accounting.\n\n(2) Some people argue that libraries have become unnecessary now that so much information is available online. The librarians in the town disagree. They point out that many residents do not have a reliable internet connection at home, and that finding trustworthy information online is a skill that has to be learned.\n\n(3) The library has therefore redefined its role. Rather than simply storing books, it aims to be a place where people can learn how to find, evaluate, and use information. Its most popular programme teaches older residents how to recognise false news on social media.\n\n(4) The number of visitors has risen steadily over the past five years. For the librarians, this growth suggests that a library's value depends less on how many books it owns than on how well it serves the needs of its community."
+  },
+  {
+    "id": "to01-pm-paket-internet",
+    "subtest": "pm",
+    "title": "Memilih paket internet",
+    "body": "Dita membandingkan dua paket internet bulanan:\n\n- **Paket A**: Rp65.000 untuk kuota 30 GB. Pelajar mendapat diskon 10%.\n- **Paket B**: Rp40.000 untuk kuota 15 GB. Setiap tambahan 1 GB dikenai Rp3.000.\n\nDiskon pelajar hanya berlaku untuk Paket A, dan Dita berhak atas diskon itu."
+  },
+  {
+    "id": "to01-pm-tabungan-raka",
+    "subtest": "pm",
+    "title": "Tabungan Raka",
+    "body": "Raka menabung untuk membeli laptop. Pada minggu pertama ia menabung Rp20.000. Setiap minggu berikutnya, ia menabung Rp5.000 lebih banyak daripada minggu sebelumnya."
+  },
+  {
+    "id": "to01-pm-kebun-sekolah",
+    "subtest": "pm",
+    "title": "Denah kebun sekolah",
+    "body": "Denah kebun sekolah dibuat dengan skala 1 : 200. Pada denah, kebun berbentuk persegi panjang berukuran 9 cm × 6 cm. Di tengah kebun terdapat kolam berbentuk lingkaran dengan diameter 2 cm pada denah. Gunakan $\\pi = 3{,}14$."
+  },
+  {
+    "id": "to01-pm-nilai-kelas",
+    "subtest": "pm",
+    "title": "Nilai ujian kelas XII-3",
+    "body": "Tabel berikut menunjukkan sebaran nilai ujian matematika 25 siswa kelas XII-3.\n\n| Nilai | 60 | 70 | 80 | 90 | 100 |\n|---|---:|---:|---:|---:|---:|\n| Banyak siswa | 3 | 7 | 10 | 4 | 1 |"
+  },
+  {
+    "id": "to01-pm-kode-loker",
+    "subtest": "pm",
+    "title": "Kode loker siswa",
+    "body": "Loker siswa di perpustakaan dikunci dengan kode 4 digit. Setiap digit dipilih dari angka 0 sampai 9, dan kode boleh diawali angka 0."
+  },
+  {
+    "id": "to01-pm-taksi-daring",
+    "subtest": "pm",
+    "title": "Tarif taksi daring",
+    "body": "Sebuah layanan taksi daring menetapkan tarif sebagai berikut:\n\n- biaya awal Rp8.000 untuk setiap perjalanan;\n- Rp4.500 per km untuk 10 km pertama;\n- Rp3.000 per km untuk setiap km setelah km ke-10.\n\nJarak perjalanan selalu dibulatkan ke km penuh."
+  }
+]

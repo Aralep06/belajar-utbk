@@ -12,6 +12,12 @@ export function pickers(subtest: string) {
   if (fs.existsSync(dir))
     for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".json")))
       for (const q of JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"))) if (q.options) options[q.id] = q.options;
+  // soal paket tryout juga bisa dicek dengan alat yang sama
+  const tryoutDir = path.resolve("content/tryout");
+  if (fs.existsSync(tryoutDir))
+    for (const f of fs.readdirSync(tryoutDir).filter((f) => f.endsWith(".json")))
+      for (const b of JSON.parse(fs.readFileSync(path.join(tryoutDir, f), "utf8")).subtests)
+        for (const q of b.questions) if (q.options && q.subtest === subtest) options[q.id] = q.options;
   /** Huruf opsi bernilai `value`; harus tepat satu. */
   const pick = (id: string, value: number): string => {
     const hits = (options[id] ?? []).filter((o) => Math.abs(parseOption(o.text) - value) < 1e-6);
@@ -24,13 +30,19 @@ export function pickers(subtest: string) {
     if (hits.length !== 1) throw new Error(`teks "${text}" cocok dengan ${hits.length} opsi`);
     return hits[0].key;
   };
+  /** Teks opsi berhuruf `key`. */
+  const textOf = (id: string, key: string): string => {
+    const o = (options[id] ?? []).find((x) => x.key === key);
+    if (!o) throw new Error(`opsi ${key} tidak ada`);
+    return o.text;
+  };
   const PQ = { ">": "$P > Q$", "<": "$P < Q$", "=": "$P = Q$", "?": "Hubungan $P$ dan $Q$ tidak dapat ditentukan" };
   /** Bandingkan P dan Q pada semua kasus yang mungkin. */
   const compare = (id: string, cases: [number, number][]): string => {
     const rel = new Set(cases.map(([p, q]) => (Math.abs(p - q) < 1e-9 ? "=" : p > q ? ">" : "<")));
     return pickText(id, PQ[rel.size === 1 ? ([...rel][0] as "=") : "?"]);
   };
-  return { pick, pickText, compare };
+  return { pick, pickText, compare, textOf };
 }
 /**
  * Kecukupan data dengan brute force: `domain` semua kemungkinan, `s1`/`s2` pernyataan,

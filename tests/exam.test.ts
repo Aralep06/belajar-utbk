@@ -49,6 +49,7 @@ describe("sesi ujian", () => {
     expect(s1.partIndex).toBe(1);
     expect(s1.partStartedAt[1]).toBe(60_000);
     expect(remainingMs(s1, 61_000)).toBe(29_000);
+    expect(remainingMs(s1, 59_000)).toBe(30_000);
   });
 
   it("menutup beberapa bagian sekaligus kalau halaman lama tertutup", () => {

@@ -62,7 +62,8 @@ export function remainingMs(s: ExamState, now: number): number | null {
   const part = currentPart(s);
   const start = s.partStartedAt[s.partIndex];
   if (part.durationMs === null || start === null) return part.durationMs;
-  return Math.max(0, part.durationMs - (now - start));
+  // dibatasi ke durasi bagian supaya jam yang sedikit tertinggal tidak menampilkan waktu lebih
+  return Math.min(part.durationMs, Math.max(0, part.durationMs - (now - start)));
 }
 
 /** Tambahkan waktu sejak `activeSince` ke soal aktif. */
