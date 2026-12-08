@@ -1,0 +1,371 @@
+[
+  {
+    "id": "pbm-eyd-tanda-baca-001",
+    "subtest": "pbm",
+    "topic": "eyd-tanda-baca",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat yang penggunaan tanda komanya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ibu membeli beras, telur, dan sayur di pasar."
+      },
+      {
+        "key": "B",
+        "text": "Ibu membeli beras, telur, dan, sayur di pasar."
+      },
+      {
+        "key": "C",
+        "text": "Ibu membeli, beras, telur, dan sayur di pasar."
+      },
+      {
+        "key": "D",
+        "text": "Ibu, membeli beras, telur, dan sayur di pasar."
+      },
+      {
+        "key": "E",
+        "text": "Ibu membeli beras telur dan sayur di pasar."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Koma dipakai di antara unsur-unsur dalam rincian, termasuk sebelum *dan* pada rincian tiga unsur atau lebih.",
+    "whyWrong": {
+      "B": "Tidak ada koma setelah *dan*.",
+      "C": "Tidak ada koma antara predikat dan objek.",
+      "D": "Tidak ada koma antara subjek dan predikat.",
+      "E": "Unsur rincian harus dipisahkan dengan koma."
+    }
+  },
+  {
+    "id": "pbm-eyd-tanda-baca-002",
+    "subtest": "pbm",
+    "topic": "eyd-tanda-baca",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat yang penggunaan tanda komanya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jika, hujan turun, pertandingan ditunda sampai besok."
+      },
+      {
+        "key": "B",
+        "text": "Jika hujan turun, pertandingan ditunda sampai besok."
+      },
+      {
+        "key": "C",
+        "text": "Jika hujan turun pertandingan ditunda sampai besok."
+      },
+      {
+        "key": "D",
+        "text": "Jika hujan turun, pertandingan, ditunda sampai besok."
+      },
+      {
+        "key": "E",
+        "text": "Pertandingan ditunda sampai besok, jika hujan turun."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Koma dipakai untuk memisahkan anak kalimat yang **mendahului** induk kalimat. Jika induk kalimat di depan, koma tidak dipakai.",
+    "whyWrong": {
+      "A": "Tidak ada koma setelah *jika*.",
+      "C": "Anak kalimat yang mendahului induk kalimat diikuti koma.",
+      "D": "Tidak ada koma antara subjek dan predikat.",
+      "E": "Jika anak kalimat mengikuti induk kalimat, tidak dipakai koma."
+    }
+  },
+  {
+    "id": "pbm-eyd-tanda-baca-003",
+    "subtest": "pbm",
+    "topic": "eyd-tanda-baca",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat yang penggunaan tanda komanya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dimas ingin ikut lomba itu tetapi ia belum mendaftar."
+      },
+      {
+        "key": "B",
+        "text": "Dimas, ingin ikut lomba itu tetapi ia belum mendaftar."
+      },
+      {
+        "key": "C",
+        "text": "Dimas ingin ikut lomba itu, tetapi ia belum mendaftar."
+      },
+      {
+        "key": "D",
+        "text": "Dimas ingin ikut lomba itu, tetapi, ia belum mendaftar."
+      },
+      {
+        "key": "E",
+        "text": "Dimas ingin ikut lomba itu. Tetapi ia belum mendaftar."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Koma dipakai sebelum kata hubung *tetapi*, *melainkan*, dan *sedangkan* dalam kalimat majemuk setara.",
+    "whyWrong": {
+      "A": "Koma dipakai sebelum *tetapi*.",
+      "B": "Tidak ada koma antara subjek dan predikat.",
+      "D": "Tidak ada koma setelah *tetapi*.",
+      "E": "*Tetapi* adalah penghubung intrakalimat, tidak membuka kalimat baru."
+    }
+  },
+  {
+    "id": "pbm-eyd-tanda-baca-004",
+    "subtest": "pbm",
+    "topic": "eyd-tanda-baca",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang penggunaan tanda bacanya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Harga bahan pokok naik; oleh karena itu kita harus berhemat."
+      },
+      {
+        "key": "B",
+        "text": "Harga bahan pokok naik, oleh karena itu, kita harus berhemat."
+      },
+      {
+        "key": "C",
+        "text": "Harga bahan pokok naik. Oleh karena itu kita harus berhemat."
+      },
+      {
+        "key": "D",
+        "text": "Harga bahan pokok naik. Oleh karena itu, kita harus berhemat."
+      },
+      {
+        "key": "E",
+        "text": "Harga bahan pokok naik. Oleh, karena itu kita harus berhemat."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kata atau ungkapan penghubung antarkalimat (*oleh karena itu*, *jadi*, *akan tetapi*) ditulis di awal kalimat dan diikuti koma.",
+    "whyWrong": {
+      "A": "Tanpa koma setelah ungkapan penghubung.",
+      "B": "*Oleh karena itu* adalah penghubung antarkalimat, jadi kalimat sebelumnya diakhiri titik.",
+      "C": "Ungkapan penghubung antarkalimat diikuti koma.",
+      "E": "Koma diletakkan setelah ungkapan utuh."
+    }
+  },
+  {
+    "id": "pbm-eyd-tanda-baca-005",
+    "subtest": "pbm",
+    "topic": "eyd-tanda-baca",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang penggunaan tanda titik duanya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kita memerlukan perabot berikut; kursi, meja, dan lemari."
+      },
+      {
+        "key": "B",
+        "text": "Kita: memerlukan kursi, meja, dan lemari."
+      },
+      {
+        "key": "C",
+        "text": "Kita memerlukan perabot berikut, kursi, meja, dan lemari."
+      },
+      {
+        "key": "D",
+        "text": "Kita memerlukan: kursi, meja, dan lemari."
+      },
+      {
+        "key": "E",
+        "text": "Kita memerlukan perabot berikut: kursi, meja, dan lemari."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Titik dua dipakai pada akhir pernyataan lengkap yang diikuti rincian (*perabot berikut: ...*). Jika rincian adalah pelengkap kalimat (*memerlukan kursi, meja, ...*), titik dua tidak dipakai.",
+    "whyWrong": {
+      "A": "Titik koma tidak dipakai di sini.",
+      "B": "Titik dua tidak memisahkan subjek dan predikat.",
+      "C": "Setelah pernyataan lengkap yang diikuti rincian, dipakai titik dua.",
+      "D": "Titik dua tidak dipakai jika rincian merupakan pelengkap yang mengakhiri pernyataan."
+    }
+  },
+  {
+    "id": "pbm-eyd-tanda-baca-006",
+    "subtest": "pbm",
+    "topic": "eyd-tanda-baca",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Penulisan lambang mata uang yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Harga buku itu Rp45.000,00."
+      },
+      {
+        "key": "B",
+        "text": "Harga buku itu Rp 45.000,-"
+      },
+      {
+        "key": "C",
+        "text": "Harga buku itu Rp45,000.00."
+      },
+      {
+        "key": "D",
+        "text": "Harga buku itu RP45.000,00."
+      },
+      {
+        "key": "E",
+        "text": "Harga buku itu Rp. 45.000,00."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Lambang rupiah ditulis *Rp* tanpa titik dan tanpa spasi. Titik memisahkan ribuan, dan koma memisahkan desimal: *Rp45.000,00*.",
+    "whyWrong": {
+      "B": "Tidak ada spasi setelah *Rp*, dan *,-* tidak dipakai.",
+      "C": "Dalam bahasa Indonesia, titik memisahkan ribuan dan koma memisahkan desimal.",
+      "D": "Lambangnya *Rp*, bukan *RP*.",
+      "E": "Lambang *Rp* tidak diikuti titik."
+    }
+  },
+  {
+    "id": "pbm-eyd-tanda-baca-007",
+    "subtest": "pbm",
+    "topic": "eyd-tanda-baca",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Penulisan judul puisi yang tepat dalam kalimat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dina membacakan puisi (Doa untuk Ibu) di depan kelas."
+      },
+      {
+        "key": "B",
+        "text": "Dina membacakan puisi \"Doa untuk Ibu\" di depan kelas."
+      },
+      {
+        "key": "C",
+        "text": "Dina membacakan puisi 'Doa untuk Ibu' di depan kelas."
+      },
+      {
+        "key": "D",
+        "text": "Dina membacakan puisi \"Doa Untuk Ibu\" di depan kelas."
+      },
+      {
+        "key": "E",
+        "text": "Dina membacakan puisi Doa untuk Ibu di depan kelas."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Tanda petik dipakai untuk mengapit judul puisi, lagu, artikel, atau bab buku dalam kalimat. Judul buku ditulis miring.",
+    "whyWrong": {
+      "A": "Tanda kurung tidak dipakai untuk judul.",
+      "C": "Petik tunggal dipakai untuk petikan dalam petikan atau makna kata, bukan judul puisi.",
+      "D": "Kata tugas *untuk* di tengah judul ditulis huruf kecil.",
+      "E": "Judul puisi diapit tanda petik."
+    }
+  },
+  {
+    "id": "pbm-eyd-tanda-baca-008",
+    "subtest": "pbm",
+    "topic": "eyd-tanda-baca",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang penggunaan tanda hubungnya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ia meraih juara ke2 dalam lomba seJawa Barat."
+      },
+      {
+        "key": "B",
+        "text": "Ia meraih juara ke-2 dalam lomba se-jawa barat."
+      },
+      {
+        "key": "C",
+        "text": "Ia meraih juara ke-2 dalam lomba se-Jawa Barat."
+      },
+      {
+        "key": "D",
+        "text": "Ia meraih juara ke-2 dalam lomba se Jawa Barat."
+      },
+      {
+        "key": "E",
+        "text": "Ia meraih juara ke 2 dalam lomba se-Jawa Barat."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Tanda hubung dipakai untuk merangkai *ke-* dengan angka (*ke-2*) dan *se-* dengan kata berhuruf awal kapital (*se-Jawa Barat*).",
+    "whyWrong": {
+      "A": "Keduanya memerlukan tanda hubung.",
+      "B": "Nama provinsi tetap ditulis kapital.",
+      "D": "*se-* yang diikuti huruf kapital dirangkai dengan tanda hubung.",
+      "E": "*ke-* yang diikuti angka dirangkai dengan tanda hubung."
+    }
+  },
+  {
+    "id": "pbm-eyd-tanda-baca-009",
+    "subtest": "pbm",
+    "topic": "eyd-tanda-baca",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat yang penggunaan tanda komanya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bu Rina, wali kelas kami sedang mengikuti pelatihan di Bandung."
+      },
+      {
+        "key": "B",
+        "text": "Bu Rina, wali kelas kami, sedang mengikuti, pelatihan di Bandung."
+      },
+      {
+        "key": "C",
+        "text": "Bu Rina wali kelas kami sedang mengikuti pelatihan, di Bandung."
+      },
+      {
+        "key": "D",
+        "text": "Bu Rina, wali kelas kami, sedang mengikuti pelatihan di Bandung."
+      },
+      {
+        "key": "E",
+        "text": "Bu Rina wali kelas kami, sedang mengikuti pelatihan di Bandung."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Keterangan tambahan (aposisi) yang menjelaskan unsur sebelumnya diapit tanda koma: *Bu Rina, wali kelas kami, ...*.",
+    "whyWrong": {
+      "A": "Koma penutup aposisi hilang.",
+      "B": "Tidak ada koma antara predikat dan objeknya.",
+      "C": "Aposisi tidak diapit koma, dan koma sebelum keterangan tempat tidak perlu.",
+      "E": "Keterangan aposisi diapit koma di kedua sisinya."
+    }
+  },
+  {
+    "id": "pbm-eyd-tanda-baca-010",
+    "subtest": "pbm",
+    "topic": "eyd-tanda-baca",
+    "difficulty": 3,
+    "type": "true-false",
+    "prompt": "Tentukan apakah penggunaan tanda koma pada setiap kalimat berikut tepat (Benar) atau tidak tepat (Salah).",
+    "statements": [
+      {
+        "text": "Saya tidak datang karena sedang sakit.",
+        "correct": true
+      },
+      {
+        "text": "Karena sedang sakit, saya tidak datang.",
+        "correct": true
+      },
+      {
+        "text": "Saya tidak datang, karena sedang sakit.",
+        "correct": false
+      },
+      {
+        "text": "Rumahnya besar, sedangkan halamannya sempit.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Induk kalimat di depan anak kalimat: tanpa koma. Benar.\n2. Anak kalimat di depan: diikuti koma. Benar.\n3. Koma tidak dipakai sebelum *karena* jika induk kalimat di depan. Salah.\n4. Koma dipakai sebelum *sedangkan*. Benar."
+  }
+]

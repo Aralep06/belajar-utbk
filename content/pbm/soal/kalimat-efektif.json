@@ -1,0 +1,376 @@
+[
+  {
+    "id": "pbm-kalimat-efektif-001",
+    "subtest": "pbm",
+    "topic": "kalimat-efektif",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pbm-pojok-baca",
+    "prompt": "Kalimat (5) tidak efektif. Perbaikan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Program ini bertujuan menumbuhkan minat baca, memperluas wawasan, dan supaya berdiskusi."
+      },
+      {
+        "key": "B",
+        "text": "Program ini bertujuan untuk agar menumbuhkan minat baca, memperluas wawasan, dan siswa terbiasa berdiskusi."
+      },
+      {
+        "key": "C",
+        "text": "Program ini bertujuan penumbuhan minat baca, memperluas wawasan, dan agar siswa terbiasa berdiskusi."
+      },
+      {
+        "key": "D",
+        "text": "Program ini bertujuan menumbuhkan minat baca, perluasan wawasan, dan agar siswa terbiasa berdiskusi."
+      },
+      {
+        "key": "E",
+        "text": "Program ini bertujuan menumbuhkan minat baca, memperluas wawasan, dan membiasakan siswa berdiskusi."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kalimat efektif menuntut **kesejajaran**: unsur dalam rincian harus berbentuk sama. *Menumbuhkan* dan *memperluas* adalah kata kerja ber-*me-*, jadi unsur ketiga juga harus kata kerja ber-*me-*: *membiasakan siswa berdiskusi*.",
+    "whyWrong": {
+      "A": "Unsur ketiga masih klausa dengan *supaya* dan maknanya tidak lengkap.",
+      "B": "*Untuk agar* mubazir dan rinciannya tidak sejajar.",
+      "C": "Rincian bercampur bentuk benda, kerja, dan klausa.",
+      "D": "Rinciannya masih tidak sejajar: kata kerja, kata benda, dan klausa."
+    }
+  },
+  {
+    "id": "pbm-kalimat-efektif-002",
+    "subtest": "pbm",
+    "topic": "kalimat-efektif",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "pbm-pelatihan-batik",
+    "prompt": "Kalimat (2) tidak efektif. Perbaikan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelatihan dilaksanakan di sanggar komunitas, tempat peserta belajar mencanting, mewarnai, dan melorot lilin dari kain."
+      },
+      {
+        "key": "B",
+        "text": "Di sanggar komunitas dilaksanakan pelatihan, di mana peserta belajar mencanting, mewarnai, dan melorot lilin dari kain."
+      },
+      {
+        "key": "C",
+        "text": "Pelatihan dilaksanakan di sanggar komunitas, di mana peserta belajar mencanting, pewarnaan, dan melorot lilin dari kain."
+      },
+      {
+        "key": "D",
+        "text": "Pelatihan dilaksanakan di sanggar komunitas, yang mana peserta belajar mencanting, mewarnai, dan melorot lilin dari kain."
+      },
+      {
+        "key": "E",
+        "text": "Pelatihan dilaksanakan di sanggar komunitas, dimana peserta belajar mencanting, mewarnai, dan melorot lilin dari kain."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Dalam kalimat berita, *di mana* adalah kata tanya dan tidak tepat dipakai sebagai penghubung anak kalimat. Gantilah dengan *tempat* atau *yang*: *di sanggar komunitas, tempat peserta belajar ...*.",
+    "whyWrong": {
+      "B": "Susunannya berubah, tetapi *di mana* masih dipakai sebagai penghubung.",
+      "C": "*Di mana* masih dipakai dan rinciannya menjadi tidak sejajar.",
+      "D": "*Yang mana* juga bukan penghubung yang tepat dalam kalimat berita.",
+      "E": "*Dimana* tetap dipakai sebagai penghubung, dan penulisannya pun salah."
+    }
+  },
+  {
+    "id": "pbm-kalimat-efektif-003",
+    "subtest": "pbm",
+    "topic": "kalimat-efektif",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pbm-sumur-resapan",
+    "prompt": "Perbaikan kalimat (7) yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Karena dengan adanya sumur resapan membuat sekolah tidak perlu lagi menyedot genangan dengan pompa."
+      },
+      {
+        "key": "B",
+        "text": "Adanya sumur resapan membuat sekolah tidak perlu lagi menyedot genangan dengan pompa."
+      },
+      {
+        "key": "C",
+        "text": "Dengan adanya sumur resapan sehingga membuat sekolah tidak perlu lagi menyedot genangan dengan pompa."
+      },
+      {
+        "key": "D",
+        "text": "Dengan adanya sumur resapan membuat sekolah tidak perlu lagi menyedot genangan dengan menggunakan pompa."
+      },
+      {
+        "key": "E",
+        "text": "Dengan adanya sumur resapan, membuat sekolah tidak perlu lagi menyedot genangan dengan pompa."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat (7) tidak bersubjek karena *Dengan adanya sumur resapan* adalah keterangan, sedangkan predikat *membuat* membutuhkan subjek. Hapus *Dengan* sehingga *Adanya sumur resapan* menjadi subjek. Alternatif lain: *Dengan adanya sumur resapan, sekolah tidak perlu lagi ...*.",
+    "whyWrong": {
+      "A": "Kalimat menjadi anak kalimat tanpa induk kalimat.",
+      "C": "Makin rancu: ada *dengan* dan *sehingga* sekaligus tanpa subjek.",
+      "D": "Kalimat tetap tanpa subjek dan malah menambah kata mubazir.",
+      "E": "Penambahan koma tidak memunculkan subjek; *Dengan adanya ...* tetap keterangan."
+    }
+  },
+  {
+    "id": "pbm-kalimat-efektif-004",
+    "subtest": "pbm",
+    "topic": "kalimat-efektif",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pbm-kantin-sehat",
+    "prompt": "Kalimat (7) tidak efektif karena ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "predikatnya tidak ada"
+      },
+      {
+        "key": "B",
+        "text": "terlalu banyak tanda koma"
+      },
+      {
+        "key": "C",
+        "text": "tidak memiliki subjek akibat diawali kata *kepada*"
+      },
+      {
+        "key": "D",
+        "text": "rinciannya tidak sejajar"
+      },
+      {
+        "key": "E",
+        "text": "memakai kata tidak baku"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Frasa yang diawali kata depan *kepada* berfungsi sebagai keterangan, bukan subjek. Perbaikannya: *Pedagang yang tetap menjual makanan berpewarna tekstil akan diberi teguran tertulis.*",
+    "whyWrong": {
+      "A": "Predikatnya ada, yaitu *akan diberi*.",
+      "B": "Kalimat itu tidak memakai koma.",
+      "D": "Kalimat itu tidak berisi rincian.",
+      "E": "Semua katanya baku."
+    }
+  },
+  {
+    "id": "pbm-kalimat-efektif-005",
+    "subtest": "pbm",
+    "topic": "kalimat-efektif",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pbm-tabungan-pelajar",
+    "prompt": "Kalimat (5) bermakna ganda. Perbaikan yang membuat maknanya jelas bahwa siswa yang rajin menabung yang mendapat hadiah adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Orang tua dari siswa yang rajin menabung akan mendapat hadiah dari bank."
+      },
+      {
+        "key": "B",
+        "text": "Orang tua siswa, yang rajin menabung, akan mendapat hadiah dari bank."
+      },
+      {
+        "key": "C",
+        "text": "Orang tua siswa yang rajin menabung akan mendapatkan hadiah dari bank."
+      },
+      {
+        "key": "D",
+        "text": "Siswa yang rajin menabung akan mendapat hadiah dari bank."
+      },
+      {
+        "key": "E",
+        "text": "Hadiah dari bank akan didapat orang tua siswa yang rajin menabung."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pada kalimat (5), frasa *yang rajin menabung* dapat menerangkan *orang tua* atau *siswa*. Karena yang dimaksud adalah siswa, kalimat paling jelas adalah *Siswa yang rajin menabung akan mendapat hadiah dari bank.*",
+    "whyWrong": {
+      "A": "Yang mendapat hadiah justru orang tua.",
+      "B": "Koma justru menegaskan bahwa yang rajin menabung adalah orang tua.",
+      "C": "Hanya mengganti *mendapat* dengan *mendapatkan*; makna gandanya tetap.",
+      "E": "Makna gandanya tetap: tidak jelas siapa yang rajin menabung."
+    }
+  },
+  {
+    "id": "pbm-kalimat-efektif-006",
+    "subtest": "pbm",
+    "topic": "kalimat-efektif",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat efektif terdapat pada pilihan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Untuk peserta yang terlambat harus melapor kepada panitia."
+      },
+      {
+        "key": "B",
+        "text": "Kepada peserta yang terlambat harus melapor kepada panitia."
+      },
+      {
+        "key": "C",
+        "text": "Peserta yang terlambat harus melapor kepada panitia-panitia."
+      },
+      {
+        "key": "D",
+        "text": "Bagi peserta yang terlambat harus melapor kepada panitia."
+      },
+      {
+        "key": "E",
+        "text": "Peserta yang terlambat harus melapor kepada panitia."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Subjek kalimat tidak boleh didahului kata depan seperti *bagi*, *untuk*, atau *kepada*. Kalimat efektif: *Peserta yang terlambat harus melapor kepada panitia.*",
+    "whyWrong": {
+      "A": "*Untuk* membuat kalimat kehilangan subjek.",
+      "B": "*Kepada* di awal membuat kalimat tidak bersubjek.",
+      "C": "Bentuk ulang tidak perlu dan mengubah makna.",
+      "D": "*Bagi* membuat kalimat kehilangan subjek."
+    }
+  },
+  {
+    "id": "pbm-kalimat-efektif-007",
+    "subtest": "pbm",
+    "topic": "kalimat-efektif",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat yang tidak efektif adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Di dalam kotak itu berisi perlengkapan P3K."
+      },
+      {
+        "key": "B",
+        "text": "Kotak itu menyimpan perlengkapan P3K."
+      },
+      {
+        "key": "C",
+        "text": "Perlengkapan P3K disimpan di dalam kotak itu."
+      },
+      {
+        "key": "D",
+        "text": "Kotak itu berisi perlengkapan P3K."
+      },
+      {
+        "key": "E",
+        "text": "Di dalam kotak itu terdapat perlengkapan P3K."
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Di dalam kotak itu* adalah keterangan tempat, sedangkan *berisi* memerlukan subjek berupa wadah. Akibatnya kalimat tidak bersubjek. Perbaikannya: *Kotak itu berisi ...* atau *Di dalam kotak itu terdapat ...*.",
+    "whyWrong": {
+      "B": "Subjek dan predikat jelas.",
+      "C": "Subjek dan predikat jelas.",
+      "D": "Subjek *kotak itu* jelas.",
+      "E": "Subjeknya *perlengkapan P3K* (inversi), efektif."
+    }
+  },
+  {
+    "id": "pbm-kalimat-efektif-008",
+    "subtest": "pbm",
+    "topic": "kalimat-efektif",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang memenuhi kesejajaran bentuk adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kegiatan itu meliputi mengecat dinding, perbaikan atap, dan memasang lampu."
+      },
+      {
+        "key": "B",
+        "text": "Kegiatan itu meliputi pengecatan dinding, perbaikan atap, dan pemasangan lampu."
+      },
+      {
+        "key": "C",
+        "text": "Kegiatan itu meliputi dinding dicat, atap diperbaiki, dan pemasangan lampu."
+      },
+      {
+        "key": "D",
+        "text": "Kegiatan itu meliputi pengecatan dinding, memperbaiki atap, dan pemasangan lampu."
+      },
+      {
+        "key": "E",
+        "text": "Kegiatan itu meliputi pengecatan dinding, perbaikan atap, dan lampu dipasang."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Unsur-unsur yang dirinci harus berbentuk sama. Ketiganya berupa kata benda ber-*pe-an*: *pengecatan*, *perbaikan*, *pemasangan*.",
+    "whyWrong": {
+      "A": "Bentuk kata kerja dan kata benda bercampur.",
+      "C": "Unsur ketiga tidak sejajar dengan dua klausa sebelumnya.",
+      "D": "*Memperbaiki* tidak sejajar dengan *pengecatan* dan *pemasangan*.",
+      "E": "Unsur ketiga berbentuk klausa."
+    }
+  },
+  {
+    "id": "pbm-kalimat-efektif-009",
+    "subtest": "pbm",
+    "topic": "kalimat-efektif",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat pembawa acara berikut tidak logis: *Waktu dan tempat kami persilakan kepada Bapak Kepala Sekolah.* Perbaikan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Waktu dan tempat kami persilakan untuk Bapak Kepala Sekolah."
+      },
+      {
+        "key": "B",
+        "text": "Waktu dan tempat dipersilakan kepada Bapak Kepala Sekolah."
+      },
+      {
+        "key": "C",
+        "text": "Bapak Kepala Sekolah kami persilakan untuk memberikan sambutan."
+      },
+      {
+        "key": "D",
+        "text": "Kami persilakan waktu dan tempat untuk Bapak Kepala Sekolah."
+      },
+      {
+        "key": "E",
+        "text": "Kepada waktu dan tempat kami persilakan Bapak Kepala Sekolah."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Yang dipersilakan seharusnya orang, bukan *waktu dan tempat*. Kalimat logis: *Bapak Kepala Sekolah kami persilakan untuk memberikan sambutan.*",
+    "whyWrong": {
+      "A": "Yang dipersilakan tetap *waktu dan tempat*.",
+      "B": "Logikanya tetap salah.",
+      "D": "Yang dipersilakan tetap *waktu dan tempat*.",
+      "E": "Susunannya makin rancu."
+    }
+  },
+  {
+    "id": "pbm-kalimat-efektif-010",
+    "subtest": "pbm",
+    "topic": "kalimat-efektif",
+    "difficulty": 3,
+    "type": "true-false",
+    "prompt": "Tentukan apakah setiap kalimat berikut efektif (Benar) atau tidak efektif (Salah).",
+    "statements": [
+      {
+        "text": "Menurut penelitian itu menunjukkan bahwa remaja kurang tidur.",
+        "correct": false
+      },
+      {
+        "text": "Penelitian itu menunjukkan bahwa remaja kurang tidur.",
+        "correct": true
+      },
+      {
+        "text": "Tujuan daripada kegiatan ini adalah menanam pohon.",
+        "correct": false
+      },
+      {
+        "text": "Masalah itu akan kami bicarakan dalam rapat besok.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. *Menurut penelitian itu* adalah keterangan, sehingga predikat *menunjukkan* tidak bersubjek. Salah.\n2. Subjek *penelitian itu* jelas. Benar.\n3. *Daripada* dipakai untuk membandingkan, bukan menyatakan kepemilikan; tulis *Tujuan kegiatan ini ...*. Salah.\n4. Pasif persona dengan urutan *akan* + *kami* + kata kerja dasar sudah tepat. Benar."
+  }
+]

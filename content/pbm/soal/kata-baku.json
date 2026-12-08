@@ -1,0 +1,389 @@
+[
+  {
+    "id": "pbm-kata-baku-001",
+    "subtest": "pbm",
+    "topic": "kata-baku",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pbm-pojok-baca",
+    "prompt": "Kata tidak baku dalam teks tersebut terdapat pada kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(7)"
+      },
+      {
+        "key": "B",
+        "text": "(4)"
+      },
+      {
+        "key": "C",
+        "text": "(3)"
+      },
+      {
+        "key": "D",
+        "text": "(1)"
+      },
+      {
+        "key": "E",
+        "text": "(2)"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kalimat (1) memuat *aktifitas*. Bentuk bakunya *aktivitas* (dari *aktif* + *-itas* menjadi *aktivitas*, seperti *kreativitas* dan *produktivitas*).",
+    "whyWrong": {
+      "A": "Kalimat (7) bermasalah karena kata mubazir, bukan kata tidak baku.",
+      "B": "Semua kata pada kalimat (4) baku.",
+      "C": "Semua kata pada kalimat (3) baku.",
+      "E": "Semua kata pada kalimat (2) baku."
+    }
+  },
+  {
+    "id": "pbm-kata-baku-002",
+    "subtest": "pbm",
+    "topic": "kata-baku",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pbm-pelatihan-batik",
+    "prompt": "Perbaikan kata tidak baku dalam teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "*melorot* pada kalimat (2) menjadi *merorot*"
+      },
+      {
+        "key": "B",
+        "text": "*sanggar* pada kalimat (2) menjadi *sangar*"
+      },
+      {
+        "key": "C",
+        "text": "*perajin* pada kalimat (3) menjadi *pengrajin*"
+      },
+      {
+        "key": "D",
+        "text": "*komunitas* pada kalimat (1) menjadi *komuniti*"
+      },
+      {
+        "key": "E",
+        "text": "*jadual* pada kalimat (7) menjadi *jadwal*"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Bentuk baku menurut KBBI adalah *jadwal*. *Jadual* tidak baku.",
+    "whyWrong": {
+      "A": "*Melorot* sudah tepat.",
+      "B": "*Sanggar* (tempat berkegiatan seni) sudah tepat; *sangar* bermakna lain.",
+      "C": "*Perajin* sudah baku; *pengrajin* justru tidak baku.",
+      "D": "*Komunitas* sudah baku."
+    }
+  },
+  {
+    "id": "pbm-kata-baku-003",
+    "subtest": "pbm",
+    "topic": "kata-baku",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pbm-sumur-resapan",
+    "prompt": "Kata tidak baku dalam teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "*lobang* pada kalimat (3)"
+      },
+      {
+        "key": "B",
+        "text": "*meresap* pada kalimat (4)"
+      },
+      {
+        "key": "C",
+        "text": "*menyedot* pada kalimat (7)"
+      },
+      {
+        "key": "D",
+        "text": "*genangan* pada kalimat (5)"
+      },
+      {
+        "key": "E",
+        "text": "*ijuk* pada kalimat (3)"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Bentuk baku kata itu adalah *lubang*. *Lobang* tidak baku.",
+    "whyWrong": {
+      "B": "*Meresap* adalah kata baku.",
+      "C": "*Menyedot* adalah kata baku.",
+      "D": "*Genangan* adalah kata baku.",
+      "E": "*Ijuk* (serat pohon aren) adalah kata baku."
+    }
+  },
+  {
+    "id": "pbm-kata-baku-004",
+    "subtest": "pbm",
+    "topic": "kata-baku",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pbm-kantin-sehat",
+    "prompt": "Kata tidak baku dalam teks tersebut dan perbaikannya adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "*pewarna* pada kalimat (2) menjadi *perwarna*"
+      },
+      {
+        "key": "B",
+        "text": "*dihimbau* pada kalimat (3) menjadi *diimbau*"
+      },
+      {
+        "key": "C",
+        "text": "*Februari* pada kalimat (1) menjadi *Pebruari*"
+      },
+      {
+        "key": "D",
+        "text": "*pengawet* pada kalimat (2) menjadi *pengawetan*"
+      },
+      {
+        "key": "E",
+        "text": "*didorong* pada kalimat (4) menjadi *di dorong*"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kata dasarnya *imbau* (bukan *himbau*), sehingga bentuk pasifnya *diimbau* dan bentuk aktifnya *mengimbau*.",
+    "whyWrong": {
+      "A": "*Pewarna* (dari *warna* + *pe-*) sudah baku; *perwarna* salah bentuk.",
+      "C": "Justru *Februari* yang baku.",
+      "D": "*Pengawet* (bahan) sudah tepat dalam konteks ini.",
+      "E": "*Di-* pada kata kerja pasif ditulis serangkai; *didorong* sudah benar."
+    }
+  },
+  {
+    "id": "pbm-kata-baku-005",
+    "subtest": "pbm",
+    "topic": "kata-baku",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "pbm-tabungan-pelajar",
+    "prompt": "Kata tidak baku dalam teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "*antusias*"
+      },
+      {
+        "key": "B",
+        "text": "*setoran*"
+      },
+      {
+        "key": "C",
+        "text": "*resiko*"
+      },
+      {
+        "key": "D",
+        "text": "*rekening*"
+      },
+      {
+        "key": "E",
+        "text": "*berutang*"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Bentuk baku menurut KBBI adalah *risiko*. Perhatikan juga *berutang*: bentuk bakunya dari *utang*, bukan *hutang*.",
+    "whyWrong": {
+      "A": "*Antusias* adalah kata baku.",
+      "B": "*Setoran* adalah kata baku.",
+      "D": "*Rekening* adalah kata baku.",
+      "E": "*Berutang* (dari *utang*) adalah bentuk baku."
+    }
+  },
+  {
+    "id": "pbm-kata-baku-006",
+    "subtest": "pbm",
+    "topic": "kata-baku",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kata baku terdapat pada pilihan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "tehnik"
+      },
+      {
+        "key": "B",
+        "text": "apotik"
+      },
+      {
+        "key": "C",
+        "text": "sistim"
+      },
+      {
+        "key": "D",
+        "text": "praktik"
+      },
+      {
+        "key": "E",
+        "text": "nasehat"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Menurut KBBI, bentuk baku adalah *praktik*, *sistem*, *apotek*, *nasihat*, dan *teknik*.",
+    "whyWrong": {
+      "A": "Bentuk baku: *teknik*.",
+      "B": "Bentuk baku: *apotek*.",
+      "C": "Bentuk baku: *sistem*.",
+      "E": "Bentuk baku: *nasihat*."
+    }
+  },
+  {
+    "id": "pbm-kata-baku-007",
+    "subtest": "pbm",
+    "topic": "kata-baku",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang semua katanya baku adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Resiko kegiatan itu sudah diperhitungkan."
+      },
+      {
+        "key": "B",
+        "text": "Analisa data itu dikerjakan dengan teliti."
+      },
+      {
+        "key": "C",
+        "text": "Ia menunggu antrian di apotek."
+      },
+      {
+        "key": "D",
+        "text": "Kita harus mentaati peraturan sekolah."
+      },
+      {
+        "key": "E",
+        "text": "Kami mengurus izin kegiatan di kantor kelurahan."
+      }
+    ],
+    "answer": "E",
+    "explanation": "*Izin*, *kegiatan*, *kantor*, dan *kelurahan* semuanya baku.",
+    "whyWrong": {
+      "A": "Bentuk baku: *risiko*.",
+      "B": "Bentuk baku: *analisis*.",
+      "C": "Bentuk baku: *antrean*.",
+      "D": "Bentuk baku: *menaati* (*t* luluh)."
+    }
+  },
+  {
+    "id": "pbm-kata-baku-008",
+    "subtest": "pbm",
+    "topic": "kata-baku",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Pilihlah semua kata yang baku.",
+    "options": [
+      {
+        "key": "A",
+        "text": "kreativitas"
+      },
+      {
+        "key": "B",
+        "text": "ekstrim"
+      },
+      {
+        "key": "C",
+        "text": "frekuensi"
+      },
+      {
+        "key": "D",
+        "text": "hakekat"
+      },
+      {
+        "key": "E",
+        "text": "kuitansi"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "E"
+    ],
+    "explanation": "*Kreativitas*, *frekuensi*, dan *kuitansi* baku. *Ekstrim* dan *hakekat* tidak baku.",
+    "whyWrong": {
+      "B": "Bentuk baku: *ekstrem*.",
+      "D": "Bentuk baku: *hakikat*."
+    }
+  },
+  {
+    "id": "pbm-kata-baku-009",
+    "subtest": "pbm",
+    "topic": "kata-baku",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang memakai bentuk berimbuhan baku adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Musik dapat memengaruhi suasana hati seseorang."
+      },
+      {
+        "key": "B",
+        "text": "Tugasnya menterjemahkan dokumen itu."
+      },
+      {
+        "key": "C",
+        "text": "Ia ingin merubah kebiasaan buruknya."
+      },
+      {
+        "key": "D",
+        "text": "Kita wajib mentaati aturan lalu lintas."
+      },
+      {
+        "key": "E",
+        "text": "Tim kami siap mensukseskan acara itu."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Fonem awal *k, p, t, s* pada kata dasar luluh jika mendapat awalan *me-* (*pengaruh* → *memengaruhi*, *sukses* → *menyukseskan*, *taat* → *menaati*, *terjemah* → *menerjemahkan*). Kata dasar *ubah* menghasilkan *mengubah*.",
+    "whyWrong": {
+      "B": "Fonem *t* luluh: *menerjemahkan*.",
+      "C": "Kata dasarnya *ubah*: *mengubah*.",
+      "D": "Fonem *t* luluh: *menaati*.",
+      "E": "Fonem *s* luluh: *menyukseskan*."
+    }
+  },
+  {
+    "id": "pbm-kata-baku-010",
+    "subtest": "pbm",
+    "topic": "kata-baku",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat yang mengandung kata tidak baku adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pengumuman hasil seleksi dibagikan pada hari Jumat."
+      },
+      {
+        "key": "B",
+        "text": "Peneliti itu memaparkan hasil kajiannya secara teoritis."
+      },
+      {
+        "key": "C",
+        "text": "Fotokopi ijazah itu harus dilegalisasi."
+      },
+      {
+        "key": "D",
+        "text": "Kakak memilih karier sebagai teknisi pesawat."
+      },
+      {
+        "key": "E",
+        "text": "Atlet itu menjalani latihan fisik dengan saksama."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Bentuk baku dari *teori* + *-is* adalah *teoretis*, bukan *teoritis*. Bandingkan dengan *praktis* dan *politis*.",
+    "whyWrong": {
+      "A": "Semua kata baku.",
+      "C": "*Fotokopi*, *ijazah*, dan *dilegalisasi* baku.",
+      "D": "*Karier* dan *teknisi* baku.",
+      "E": "*Atlet* dan *saksama* baku."
+    }
+  }
+]

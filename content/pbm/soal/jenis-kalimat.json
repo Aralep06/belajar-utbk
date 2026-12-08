@@ -1,0 +1,382 @@
+[
+  {
+    "id": "pbm-jenis-kalimat-001",
+    "subtest": "pbm",
+    "topic": "jenis-kalimat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat tunggal terdapat pada pilihan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ayah membaca koran karena ingin tahu berita terbaru."
+      },
+      {
+        "key": "B",
+        "text": "Ayah membaca koran dan Ibu menyiram bunga."
+      },
+      {
+        "key": "C",
+        "text": "Ayah membaca koran, sedangkan Ibu menyiram bunga."
+      },
+      {
+        "key": "D",
+        "text": "Ketika Ayah membaca koran, Ibu menyiram bunga."
+      },
+      {
+        "key": "E",
+        "text": "Ayah membaca koran di teras setiap pagi."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kalimat tunggal hanya memiliki satu klausa (satu pasang subjek-predikat).",
+    "whyWrong": {
+      "A": "Ada anak kalimat sebab (*karena ...*), jadi majemuk bertingkat.",
+      "B": "Dua klausa: majemuk setara.",
+      "C": "Ada dua klausa: majemuk setara.",
+      "D": "Ada anak kalimat: majemuk bertingkat."
+    }
+  },
+  {
+    "id": "pbm-jenis-kalimat-002",
+    "subtest": "pbm",
+    "topic": "jenis-kalimat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat perintah terdapat pada pilihan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tolong tutup pintu itu!"
+      },
+      {
+        "key": "B",
+        "text": "Wah, pintunya tertutup rapat!"
+      },
+      {
+        "key": "C",
+        "text": "Pintu itu ditutup oleh Rudi."
+      },
+      {
+        "key": "D",
+        "text": "Apakah pintu itu sudah ditutup?"
+      },
+      {
+        "key": "E",
+        "text": "Pintu itu sudah ditutup."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat perintah meminta lawan bicara melakukan sesuatu, sering ditandai *tolong*, *mohon*, *silakan*, atau kata kerja dasar.",
+    "whyWrong": {
+      "B": "Kalimat seru.",
+      "C": "Kalimat berita.",
+      "D": "Kalimat tanya.",
+      "E": "Kalimat berita."
+    }
+  },
+  {
+    "id": "pbm-jenis-kalimat-003",
+    "subtest": "pbm",
+    "topic": "jenis-kalimat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat pasif terdapat pada pilihan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Warga bergotong royong."
+      },
+      {
+        "key": "B",
+        "text": "Rumah itu dicat oleh warga."
+      },
+      {
+        "key": "C",
+        "text": "Rumah itu sangat besar."
+      },
+      {
+        "key": "D",
+        "text": "Warga mengecat rumah itu."
+      },
+      {
+        "key": "E",
+        "text": "Warga sedang mengecat."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Dalam kalimat pasif, subjek dikenai tindakan, ditandai predikat berawalan *di-* atau *ter-*, atau bentuk *kata ganti + kata kerja dasar*.",
+    "whyWrong": {
+      "A": "Kalimat aktif intransitif.",
+      "C": "Predikat kata sifat, bukan pasif.",
+      "D": "Kalimat aktif (*me-*).",
+      "E": "Kalimat aktif."
+    }
+  },
+  {
+    "id": "pbm-jenis-kalimat-004",
+    "subtest": "pbm",
+    "topic": "jenis-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat *Ia rajin belajar, tetapi nilainya belum memuaskan* termasuk kalimat majemuk ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "bertingkat hubungan syarat"
+      },
+      {
+        "key": "B",
+        "text": "setara pemilihan"
+      },
+      {
+        "key": "C",
+        "text": "setara pertentangan"
+      },
+      {
+        "key": "D",
+        "text": "bertingkat hubungan sebab"
+      },
+      {
+        "key": "E",
+        "text": "setara penjumlahan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Tetapi* menghubungkan dua klausa yang setara dan berlawanan isinya: majemuk setara pertentangan.",
+    "whyWrong": {
+      "A": "Tidak ada anak kalimat syarat.",
+      "B": "Penanda pemilihan adalah *atau*.",
+      "D": "*Tetapi* tidak menyatakan sebab.",
+      "E": "Penanda penjumlahan adalah *dan*."
+    }
+  },
+  {
+    "id": "pbm-jenis-kalimat-005",
+    "subtest": "pbm",
+    "topic": "jenis-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat majemuk bertingkat terdapat pada pilihan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kami berteduh di halte."
+      },
+      {
+        "key": "B",
+        "text": "Hujan turun, tetapi kami tetap berjalan."
+      },
+      {
+        "key": "C",
+        "text": "Hujan turun atau kami pulang lebih awal."
+      },
+      {
+        "key": "D",
+        "text": "Ketika hujan turun, kami berteduh di halte."
+      },
+      {
+        "key": "E",
+        "text": "Hujan turun dan kami berteduh di halte."
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Ketika hujan turun* adalah anak kalimat (keterangan waktu) yang bergantung pada induk kalimat *kami berteduh di halte*.",
+    "whyWrong": {
+      "A": "Kalimat tunggal.",
+      "B": "Majemuk setara pertentangan.",
+      "C": "Majemuk setara pemilihan.",
+      "E": "Majemuk setara penjumlahan."
+    }
+  },
+  {
+    "id": "pbm-jenis-kalimat-006",
+    "subtest": "pbm",
+    "topic": "jenis-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat tidak langsung dari *Guru berkata, \"Kumpulkan tugas kalian besok.\"* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Guru meminta bahwa kalian kumpulkan tugas besok."
+      },
+      {
+        "key": "B",
+        "text": "Guru meminta kalian mengumpulkan tugas kemarin."
+      },
+      {
+        "key": "C",
+        "text": "Guru berkata bahwa kumpulkan tugas kalian besok."
+      },
+      {
+        "key": "D",
+        "text": "Guru berkata, kumpulkan tugas kalian besok."
+      },
+      {
+        "key": "E",
+        "text": "Guru meminta kami mengumpulkan tugas besok."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kalimat perintah dalam petikan langsung diubah dengan kata kerja *meminta* atau *menyuruh*, dan kata ganti disesuaikan dengan sudut pandang pelapor.",
+    "whyWrong": {
+      "A": "Susunannya tidak berterima.",
+      "B": "Keterangan waktu berubah makna.",
+      "C": "Kalimat perintah tidak dipindahkan apa adanya dengan *bahwa*.",
+      "D": "Masih berbentuk langsung tanpa tanda petik."
+    }
+  },
+  {
+    "id": "pbm-jenis-kalimat-007",
+    "subtest": "pbm",
+    "topic": "jenis-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bentuk pasif dari *Siswa kelas 12 menanam pohon mangga di halaman* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pohon mangga ditanam oleh siswa kelas 12 di halaman."
+      },
+      {
+        "key": "B",
+        "text": "Pohon mangga menanam siswa kelas 12 di halaman."
+      },
+      {
+        "key": "C",
+        "text": "Pohon mangga tertanam siswa kelas 12 di halaman."
+      },
+      {
+        "key": "D",
+        "text": "Siswa kelas 12 ditanam pohon mangga di halaman."
+      },
+      {
+        "key": "E",
+        "text": "Di halaman menanam pohon mangga siswa kelas 12."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Objek kalimat aktif (*pohon mangga*) menjadi subjek kalimat pasif, predikat berubah menjadi *ditanam*, dan pelaku diletakkan setelah *oleh*.",
+    "whyWrong": {
+      "B": "Tetap aktif dan maknanya terbalik.",
+      "C": "*Tertanam* bermakna keadaan, dan pelaku tidak dapat mengikuti langsung tanpa *oleh*.",
+      "D": "Yang dikenai tindakan adalah *pohon mangga*.",
+      "E": "Tidak berterima."
+    }
+  },
+  {
+    "id": "pbm-jenis-kalimat-008",
+    "subtest": "pbm",
+    "topic": "jenis-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Anak kalimat pada *Saya tidak tahu bahwa ia sudah pindah ke Medan* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "saya tidak tahu"
+      },
+      {
+        "key": "B",
+        "text": "bahwa ia sudah pindah ke Medan"
+      },
+      {
+        "key": "C",
+        "text": "tidak tahu bahwa"
+      },
+      {
+        "key": "D",
+        "text": "ia sudah pindah"
+      },
+      {
+        "key": "E",
+        "text": "ke Medan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Anak kalimat diawali penghubung subordinatif (*bahwa*) dan berfungsi sebagai objek induk kalimat *saya tidak tahu*.",
+    "whyWrong": {
+      "A": "Itu induk kalimat.",
+      "C": "Bukan satuan klausa.",
+      "D": "Belum lengkap; penanda *bahwa* dan keterangan *ke Medan* termasuk anak kalimat.",
+      "E": "Itu hanya keterangan tempat di dalam anak kalimat."
+    }
+  },
+  {
+    "id": "pbm-jenis-kalimat-009",
+    "subtest": "pbm",
+    "topic": "jenis-kalimat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat *Ketika Ibu memasak, Ayah menyapu halaman dan Adik menyiram tanaman* termasuk kalimat majemuk ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "rapatan"
+      },
+      {
+        "key": "B",
+        "text": "setara"
+      },
+      {
+        "key": "C",
+        "text": "campuran"
+      },
+      {
+        "key": "D",
+        "text": "tunggal"
+      },
+      {
+        "key": "E",
+        "text": "bertingkat"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kalimat ini memuat hubungan bertingkat (anak kalimat waktu) dan hubungan setara (*Ayah menyapu ... dan Adik menyiram ...*). Gabungan keduanya disebut majemuk campuran.",
+    "whyWrong": {
+      "A": "Tidak ada unsur yang dirapatkan.",
+      "B": "Ada anak kalimat *Ketika Ibu memasak*, jadi bukan hanya setara.",
+      "D": "Ada tiga klausa.",
+      "E": "Induk kalimatnya terdiri atas dua klausa setara yang dihubungkan *dan*."
+    }
+  },
+  {
+    "id": "pbm-jenis-kalimat-010",
+    "subtest": "pbm",
+    "topic": "jenis-kalimat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat pasif yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Masalah itu akan kita membicarakannya dalam rapat besok."
+      },
+      {
+        "key": "B",
+        "text": "Masalah itu kami akan bicarakan dalam rapat besok."
+      },
+      {
+        "key": "C",
+        "text": "Masalah itu akan dibicarakan kami dalam rapat besok."
+      },
+      {
+        "key": "D",
+        "text": "Masalah itu akan kami bicarakan dalam rapat besok."
+      },
+      {
+        "key": "E",
+        "text": "Masalah itu akan kami membicarakan dalam rapat besok."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pasif persona: *[aspek] + kata ganti + kata kerja dasar*, ditulis tanpa sisipan lain di antaranya: *akan kami bicarakan*.",
+    "whyWrong": {
+      "A": "Bentuk aktif dan pasif bercampur.",
+      "B": "Aspek *akan* diletakkan sebelum kata ganti: *akan kami bicarakan*.",
+      "C": "Kata ganti orang pertama dan kedua tidak dipakai dengan bentuk *di-* seperti ini.",
+      "E": "Kata kerja pasif persona memakai bentuk dasar tanpa *me-*."
+    }
+  }
+]

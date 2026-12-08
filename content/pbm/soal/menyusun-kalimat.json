@@ -1,0 +1,387 @@
+[
+  {
+    "id": "pbm-menyusun-kalimat-001",
+    "subtest": "pbm",
+    "topic": "menyusun-kalimat",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "pbm-pojok-baca",
+    "prompt": "Kalimat yang paling tepat untuk mengisi bagian rumpang (6) adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oleh karena itu, siswa dilarang membawa makanan ke kantin."
+      },
+      {
+        "key": "B",
+        "text": "Buku catatan itu dibeli di toko alat tulis."
+      },
+      {
+        "key": "C",
+        "text": "Dalam dua bulan pertama, buku di pojok baca sudah dipinjam lebih dari 300 kali."
+      },
+      {
+        "key": "D",
+        "text": "Perpustakaan kota buka setiap hari Minggu."
+      },
+      {
+        "key": "E",
+        "text": "Namun, tidak ada siswa yang pernah membaca buku."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kalimat (5) menyebut tujuan program dan kalimat (7) harapan kepala sekolah. Kalimat (6) yang padu adalah capaian awal program, yang menjadi dasar harapan berikutnya.",
+    "whyWrong": {
+      "A": "Tidak berkaitan dengan kalimat (5) dan bertentangan dengan logika kalimat (7).",
+      "B": "Detail tidak penting yang memutus alur dari tujuan ke harapan.",
+      "D": "Tidak berhubungan dengan pojok baca sekolah.",
+      "E": "Bertentangan dengan harapan pada kalimat (7) tanpa penjelasan."
+    }
+  },
+  {
+    "id": "pbm-menyusun-kalimat-002",
+    "subtest": "pbm",
+    "topic": "menyusun-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pbm-pelatihan-batik",
+    "prompt": "Kalimat *Dua alumni pelatihan bahkan sudah menjual batik tulis buatan mereka secara daring.* paling tepat disisipkan setelah kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(2)"
+      },
+      {
+        "key": "B",
+        "text": "(1)"
+      },
+      {
+        "key": "C",
+        "text": "(3)"
+      },
+      {
+        "key": "D",
+        "text": "(5)"
+      },
+      {
+        "key": "E",
+        "text": "(7)"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kalimat (5) menyebut peserta ingin membuka usaha. Kalimat sisipan memberi bukti yang lebih kuat (*bahkan*): ada alumni yang sudah berjualan. Jadi, sisipan tepat setelah (5).",
+    "whyWrong": {
+      "A": "Kalimat (2) membahas materi pelatihan, bukan hasilnya.",
+      "B": "Setelah (1), pelatihan baru diperkenalkan; belum ada pembahasan alumni dan usaha.",
+      "C": "Kalimat (3) membahas biaya.",
+      "E": "Kalimat (7) berisi rencana tahun depan; sisipan tentang hasil lebih tepat sebelum harapan dan rencana."
+    }
+  },
+  {
+    "id": "pbm-menyusun-kalimat-003",
+    "subtest": "pbm",
+    "topic": "menyusun-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pbm-sumur-resapan",
+    "prompt": "Kalimat *Akibatnya, kegiatan olahraga di halaman sering dibatalkan.* paling tepat disisipkan setelah kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(2)"
+      },
+      {
+        "key": "B",
+        "text": "(6)"
+      },
+      {
+        "key": "C",
+        "text": "(5)"
+      },
+      {
+        "key": "D",
+        "text": "(4)"
+      },
+      {
+        "key": "E",
+        "text": "(1)"
+      }
+    ],
+    "answer": "E",
+    "explanation": "*Akibatnya* menandai akibat dari genangan yang disebut di kalimat (1). Setelah akibat itu, kalimat (2) masuk sebagai tindakan mengatasinya.",
+    "whyWrong": {
+      "A": "Setelah (2), pembahasan sudah beralih ke solusi.",
+      "B": "Kalimat (6) membahas pelajaran bagi siswa.",
+      "C": "Kalimat (5) menyebut genangan sudah surut, jadi tidak logis diikuti kegiatan yang dibatalkan.",
+      "D": "Kalimat (4) menjelaskan cara kerja sumur."
+    }
+  },
+  {
+    "id": "pbm-menyusun-kalimat-004",
+    "subtest": "pbm",
+    "topic": "menyusun-kalimat",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pbm-kantin-sehat",
+    "prompt": "Kalimat (7) lebih padu jika diletakkan setelah kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(2)"
+      },
+      {
+        "key": "B",
+        "text": "(5)"
+      },
+      {
+        "key": "C",
+        "text": "(4)"
+      },
+      {
+        "key": "D",
+        "text": "(1)"
+      },
+      {
+        "key": "E",
+        "text": "(3)"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat (7) berisi sanksi bagi pedagang yang memakai pewarna tekstil. Sanksi itu berkaitan langsung dengan larangan di kalimat (2), jadi paling padu diletakkan sesudahnya.",
+    "whyWrong": {
+      "B": "Kalimat (5) membahas keluhan pedagang.",
+      "C": "Kalimat (4) membahas makanan pengganti.",
+      "D": "Setelah (1), larangannya belum disebut.",
+      "E": "Kalimat (3) membahas imbauan, sedangkan sanksi kalimat (7) terkait larangan pewarna tekstil."
+    }
+  },
+  {
+    "id": "pbm-menyusun-kalimat-005",
+    "subtest": "pbm",
+    "topic": "menyusun-kalimat",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "pbm-tabungan-pelajar",
+    "prompt": "Kalimat *Dengan catatan itu, mereka dapat mengetahui ke mana saja uang saku mereka terpakai.* paling tepat disisipkan setelah kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(1)"
+      },
+      {
+        "key": "B",
+        "text": "(4)"
+      },
+      {
+        "key": "C",
+        "text": "(3)"
+      },
+      {
+        "key": "D",
+        "text": "(2)"
+      },
+      {
+        "key": "E",
+        "text": "(6)"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Frasa *catatan itu* merujuk pada kegiatan mencatat pemasukan dan pengeluaran di kalimat (4). Sisipan harus diletakkan langsung sesudahnya.",
+    "whyWrong": {
+      "A": "Setelah (1), belum ada catatan yang dirujuk *catatan itu*.",
+      "C": "Kalimat (3) membahas tujuan program, belum menyebut catatan.",
+      "D": "Kalimat (2) membahas cara menabung, bukan mencatat.",
+      "E": "Kalimat (6) membahas data bank, bukan catatan siswa."
+    }
+  },
+  {
+    "id": "pbm-menyusun-kalimat-006",
+    "subtest": "pbm",
+    "topic": "menyusun-kalimat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Bacalah kalimat-kalimat berikut.\n\n(1) Setelah itu, masukkan telur dan aduk hingga rata.\n\n(2) Pertama, panaskan sedikit minyak di wajan.\n\n(3) Terakhir, tambahkan nasi dan kecap, lalu aduk sampai matang.\n\n(4) Tumis bawang merah dan bawang putih hingga harum.\n\nUrutan kalimat yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(2)–(4)–(3)–(1)"
+      },
+      {
+        "key": "B",
+        "text": "(4)–(2)–(1)–(3)"
+      },
+      {
+        "key": "C",
+        "text": "(2)–(4)–(1)–(3)"
+      },
+      {
+        "key": "D",
+        "text": "(1)–(2)–(4)–(3)"
+      },
+      {
+        "key": "E",
+        "text": "(2)–(1)–(4)–(3)"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Penanda urutan: *Pertama* (2) → menumis bawang (4) → *Setelah itu* telur (1) → *Terakhir* nasi dan kecap (3).",
+    "whyWrong": {
+      "A": "*Terakhir* harus di akhir.",
+      "B": "Minyak dipanaskan lebih dahulu (*Pertama*).",
+      "D": "*Setelah itu* tidak dapat membuka paragraf.",
+      "E": "Bawang ditumis sebelum telur dimasukkan; *Setelah itu* merujuk pada menumis."
+    }
+  },
+  {
+    "id": "pbm-menyusun-kalimat-007",
+    "subtest": "pbm",
+    "topic": "menyusun-kalimat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "*Agar tanaman cabai di pot tumbuh subur, ....* Bagian yang paling tepat untuk melengkapi kalimat tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sehingga daun cabai menguning"
+      },
+      {
+        "key": "B",
+        "text": "karena pot itu berwarna hitam"
+      },
+      {
+        "key": "C",
+        "text": "tanaman cabai berasal dari Amerika Selatan"
+      },
+      {
+        "key": "D",
+        "text": "letakkan pot di tempat yang terkena sinar matahari pagi"
+      },
+      {
+        "key": "E",
+        "text": "walaupun harga cabai sedang mahal"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Anak kalimat *Agar ...* menyatakan tujuan, sehingga induk kalimatnya harus berupa tindakan untuk mencapai tujuan itu.",
+    "whyWrong": {
+      "A": "Tidak logis dan tidak melengkapi syarat *agar*.",
+      "B": "Tidak menjelaskan tindakan untuk mencapai tujuan.",
+      "C": "Tidak menyatakan cara agar tanaman subur.",
+      "E": "Tidak berhubungan dengan tujuan."
+    }
+  },
+  {
+    "id": "pbm-menyusun-kalimat-008",
+    "subtest": "pbm",
+    "topic": "menyusun-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah paragraf berikut.\n\n(1) Membaca label gizi membantu kita memilih makanan dengan lebih bijak. (2) Label memuat informasi kalori, lemak, gula, dan garam dalam setiap sajian. (3) Dengan informasi itu, kita dapat membandingkan dua produk sejenis sebelum membeli. (4) ....\n\nKalimat penutup yang paling tepat untuk mengisi bagian (4) adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gula diperoleh dari tebu dan bit."
+      },
+      {
+        "key": "B",
+        "text": "Akan tetapi, banyak toko menjual produk impor."
+      },
+      {
+        "key": "C",
+        "text": "Label gizi biasanya dicetak di bagian belakang kemasan."
+      },
+      {
+        "key": "D",
+        "text": "Misalnya, kalori diukur dalam satuan kilokalori."
+      },
+      {
+        "key": "E",
+        "text": "Jadi, kebiasaan membaca label gizi perlu dibangun sejak remaja."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kalimat penutup menegaskan kembali gagasan pokok (manfaat membaca label) dan biasanya diawali penanda simpulan seperti *jadi*.",
+    "whyWrong": {
+      "A": "Menyimpang dari gagasan pokok.",
+      "B": "Tidak berhubungan dengan gagasan pokok.",
+      "C": "Detail baru, bukan penutup.",
+      "D": "Contoh rinci, tidak menutup paragraf."
+    }
+  },
+  {
+    "id": "pbm-menyusun-kalimat-009",
+    "subtest": "pbm",
+    "topic": "menyusun-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah paragraf berikut.\n\n(1) Pasar terapung di Banjarmasin sudah ada sejak lama. (2) Pedagang menjual sayur, buah, dan kue dari atas perahu. (3) Pembeli pun bertransaksi tanpa turun dari perahunya. (4) Kini pasar itu menjadi tujuan wisata yang ramai dikunjungi.\n\nKalimat *Transaksi biasanya berlangsung sejak subuh hingga matahari mulai tinggi.* paling tepat disisipkan setelah kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(3)"
+      },
+      {
+        "key": "B",
+        "text": "(1)"
+      },
+      {
+        "key": "C",
+        "text": "(2)"
+      },
+      {
+        "key": "D",
+        "text": "(4)"
+      },
+      {
+        "key": "E",
+        "text": "sebelum (1)"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat sisipan menjelaskan waktu transaksi. Kata *transaksi* berkaitan langsung dengan kalimat (3) (*bertransaksi*), dan sesudahnya paragraf beralih ke pariwisata.",
+    "whyWrong": {
+      "B": "Setelah (1), transaksi belum dibahas.",
+      "C": "Kalimat (2) baru membahas penjual; cara bertransaksi baru dijelaskan di (3).",
+      "D": "Kalimat (4) sudah beralih ke pariwisata, sehingga sisipan tentang waktu transaksi tidak tepat di akhir.",
+      "E": "Kalimat sisipan merujuk pada transaksi yang belum diperkenalkan."
+    }
+  },
+  {
+    "id": "pbm-menyusun-kalimat-010",
+    "subtest": "pbm",
+    "topic": "menyusun-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah kalimat-kalimat berikut.\n\n(1) Akibatnya, banyak siswa sulit berkonsentrasi pada jam pertama.\n\n(2) Jam masuk sekolah di kota itu pukul 06.30.\n\n(3) Oleh karena itu, dinas pendidikan berencana mengundurkan jam masuk menjadi pukul 07.15.\n\n(4) Siswa yang rumahnya jauh harus berangkat sebelum subuh.\n\nUrutan kalimat yang padu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(3)–(2)–(4)–(1)"
+      },
+      {
+        "key": "B",
+        "text": "(2)–(4)–(1)–(3)"
+      },
+      {
+        "key": "C",
+        "text": "(2)–(4)–(3)–(1)"
+      },
+      {
+        "key": "D",
+        "text": "(4)–(2)–(1)–(3)"
+      },
+      {
+        "key": "E",
+        "text": "(2)–(1)–(4)–(3)"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Rantai: jam masuk pagi (2) → siswa berangkat sebelum subuh (4) → *akibatnya* sulit berkonsentrasi (1) → *oleh karena itu* jam masuk diundur (3).",
+    "whyWrong": {
+      "A": "*Oleh karena itu* tidak dapat membuka paragraf.",
+      "C": "*Oleh karena itu* (3) adalah tanggapan atas akibat di (1), jadi (1) lebih dahulu.",
+      "D": "Jam masuk (2) adalah konteks yang menjelaskan mengapa siswa berangkat sebelum subuh.",
+      "E": "*Akibatnya* di (1) harus didahului penyebabnya, yaitu (4)."
+    }
+  }
+]

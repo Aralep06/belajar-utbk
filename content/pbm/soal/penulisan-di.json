@@ -1,0 +1,384 @@
+[
+  {
+    "id": "pbm-penulisan-di-001",
+    "subtest": "pbm",
+    "topic": "penulisan-di",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisan *di*-nya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Buku itu di letakkan diatas meja."
+      },
+      {
+        "key": "B",
+        "text": "Buku itu diletakkan diatas meja."
+      },
+      {
+        "key": "C",
+        "text": "Buku itu diletakkan di atas meja."
+      },
+      {
+        "key": "D",
+        "text": "Buku itu diletakan di atas meja."
+      },
+      {
+        "key": "E",
+        "text": "Buku itu di letakkan di atas meja."
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Di-* sebagai awalan pembentuk kata kerja pasif ditulis serangkai (*diletakkan*). *Di* sebagai kata depan yang menunjukkan tempat ditulis terpisah (*di atas*).",
+    "whyWrong": {
+      "A": "Keduanya keliru.",
+      "B": "*Di* sebagai kata depan sebelum tempat ditulis terpisah.",
+      "D": "Kata dasarnya *letak* + *-kan*, jadi *diletakkan*.",
+      "E": "*Di-* pada kata kerja pasif ditulis serangkai."
+    }
+  },
+  {
+    "id": "pbm-penulisan-di-002",
+    "subtest": "pbm",
+    "topic": "penulisan-di",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisannya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Surat itu di-tulis oleh ketua kelas."
+      },
+      {
+        "key": "B",
+        "text": "Surat itu ditulis olehketua kelas."
+      },
+      {
+        "key": "C",
+        "text": "Surat itu di tulis oleh ketua kelas."
+      },
+      {
+        "key": "D",
+        "text": "Surat itu ditulis oleh ketua kelas."
+      },
+      {
+        "key": "E",
+        "text": "Surat itu ditulis oleh Ketua Kelas."
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Ditulis* adalah kata kerja pasif; awalan *di-* ditulis serangkai.",
+    "whyWrong": {
+      "A": "Tidak memakai tanda hubung.",
+      "B": "*Oleh* ditulis terpisah.",
+      "C": "Awalan *di-* ditulis serangkai.",
+      "E": "Jabatan tanpa nama orang ditulis huruf kecil."
+    }
+  },
+  {
+    "id": "pbm-penulisan-di-003",
+    "subtest": "pbm",
+    "topic": "penulisan-di",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisan kata depannya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mereka pergi ke-pasar setelah pulang dari sekolah."
+      },
+      {
+        "key": "B",
+        "text": "Mereka pergi ke pasar setelah pulang darisekolah."
+      },
+      {
+        "key": "C",
+        "text": "Mereka pergi kepasar setelah pulang dari sekolah."
+      },
+      {
+        "key": "D",
+        "text": "Mereka pergi kepasar setelah pulang darisekolah."
+      },
+      {
+        "key": "E",
+        "text": "Mereka pergi ke pasar setelah pulang dari sekolah."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kata depan *di*, *ke*, dan *dari* ditulis terpisah dari kata yang mengikutinya.",
+    "whyWrong": {
+      "A": "Tidak memakai tanda hubung.",
+      "B": "*Dari* ditulis terpisah.",
+      "C": "*Ke* sebagai kata depan ditulis terpisah.",
+      "D": "Keduanya keliru."
+    }
+  },
+  {
+    "id": "pbm-penulisan-di-004",
+    "subtest": "pbm",
+    "topic": "penulisan-di",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat tanya yang penulisannya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Di mana kamu menyimpan kunci motor?"
+      },
+      {
+        "key": "B",
+        "text": "Di mana kamu di simpan kunci motor?"
+      },
+      {
+        "key": "C",
+        "text": "Di mana kamu meyimpan kunci motor?"
+      },
+      {
+        "key": "D",
+        "text": "Dimana kamu menyimpan kunci motor?"
+      },
+      {
+        "key": "E",
+        "text": "Dimanakah kamu menyimpan kunci motor?"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Di mana* terdiri atas kata depan *di* dan kata tanya *mana*, jadi ditulis terpisah.",
+    "whyWrong": {
+      "B": "Susunan dan bentuk kata kerjanya salah.",
+      "C": "Kata kerjanya salah eja: *menyimpan*.",
+      "D": "*Di mana* ditulis terpisah.",
+      "E": "Seharusnya *Di manakah*."
+    }
+  },
+  {
+    "id": "pbm-penulisan-di-005",
+    "subtest": "pbm",
+    "topic": "penulisan-di",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisannya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kakak akan pergi ke-luar negeri untuk melanjutkan kuliah."
+      },
+      {
+        "key": "B",
+        "text": "Kakak akan pergi ke luar negeri untuk melanjutkan kuliah."
+      },
+      {
+        "key": "C",
+        "text": "Kakak akan pergi ke luar negri untuk melanjutkan kuliah."
+      },
+      {
+        "key": "D",
+        "text": "Kakak akan pergi keluar negeri untuk melanjutkan kuliah."
+      },
+      {
+        "key": "E",
+        "text": "Kakak akan pergi kluar negeri untuk melanjutkan kuliah."
+      }
+    ],
+    "answer": "B",
+    "explanation": "*Luar negeri* adalah tempat, sehingga kata depan *ke* ditulis terpisah: *ke luar negeri*. Bandingkan dengan kata kerja *keluar* (lawan *masuk*) yang ditulis serangkai: *Siswa keluar dari kelas*.",
+    "whyWrong": {
+      "A": "Tidak memakai tanda hubung.",
+      "C": "Bentuk baku: *negeri*.",
+      "D": "*Ke* menunjukkan arah ke tempat (*luar negeri*), jadi ditulis terpisah.",
+      "E": "Salah eja."
+    }
+  },
+  {
+    "id": "pbm-penulisan-di-006",
+    "subtest": "pbm",
+    "topic": "penulisan-di",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisan kata depannya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nilai Rudi lebih tinggi dari-pada nilai kakaknya."
+      },
+      {
+        "key": "B",
+        "text": "Nilai Rudi lebih tinggi dari padanya nilai kakaknya."
+      },
+      {
+        "key": "C",
+        "text": "Nilai Rudi lebih tinggi daripada nilai kakaknya."
+      },
+      {
+        "key": "D",
+        "text": "Nilai Rudi lebih tinggi daripada nilai Kakaknya."
+      },
+      {
+        "key": "E",
+        "text": "Nilai Rudi lebih tinggi dari pada nilai kakaknya."
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Daripada*, *kepada*, dan *kemari* adalah gabungan yang sudah padu sehingga ditulis serangkai.",
+    "whyWrong": {
+      "A": "Tidak memakai tanda hubung.",
+      "B": "Bentuknya tidak tepat.",
+      "D": "*Kakaknya* bukan sapaan, jadi huruf kecil.",
+      "E": "*Daripada* ditulis serangkai."
+    }
+  },
+  {
+    "id": "pbm-penulisan-di-007",
+    "subtest": "pbm",
+    "topic": "penulisan-di",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisannya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Disamping belajar, Rina juga membantu orang tuanya berjualan."
+      },
+      {
+        "key": "B",
+        "text": "Di-samping belajar, Rina juga membantu orang tuanya berjualan."
+      },
+      {
+        "key": "C",
+        "text": "Di samping belajar, Rina juga membantu orangtuanya berjualan."
+      },
+      {
+        "key": "D",
+        "text": "Di samping belajar, Rina juga membantu orang tuanya berjualan."
+      },
+      {
+        "key": "E",
+        "text": "Disamping belajar, Rina juga membantu orangtuanya berjualan."
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Di samping* (bermakna *selain*) tetap ditulis terpisah karena tersusun dari kata depan *di* dan kata *samping*. *Orang tua* juga ditulis terpisah.",
+    "whyWrong": {
+      "A": "*Di samping* ditulis terpisah.",
+      "B": "Tidak memakai tanda hubung.",
+      "C": "*Orang tua* ditulis terpisah.",
+      "E": "Keduanya keliru."
+    }
+  },
+  {
+    "id": "pbm-penulisan-di-008",
+    "subtest": "pbm",
+    "topic": "penulisan-di",
+    "difficulty": 2,
+    "type": "multi",
+    "prompt": "Pilihlah semua bentuk yang penulisannya tepat.",
+    "options": [
+      {
+        "key": "A",
+        "text": "dikesampingkan"
+      },
+      {
+        "key": "B",
+        "text": "diatas meja"
+      },
+      {
+        "key": "C",
+        "text": "di kirim"
+      },
+      {
+        "key": "D",
+        "text": "di antara"
+      },
+      {
+        "key": "E",
+        "text": "ditemukan"
+      }
+    ],
+    "answer": [
+      "A",
+      "D",
+      "E"
+    ],
+    "explanation": "*Dikesampingkan* dan *ditemukan* adalah kata kerja pasif (serangkai). *Di antara* terdiri atas kata depan dan kata *antara* (terpisah).",
+    "whyWrong": {
+      "B": "Kata depan *di* sebelum tempat ditulis terpisah: *di atas meja*.",
+      "C": "Awalan *di-* pada kata kerja pasif ditulis serangkai: *dikirim*."
+    }
+  },
+  {
+    "id": "pbm-penulisan-di-009",
+    "subtest": "pbm",
+    "topic": "penulisan-di",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat yang seluruh penulisan *di*-nya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rumah yang di jual di ujung jalan itu sudah ditempati pemilik baru."
+      },
+      {
+        "key": "B",
+        "text": "Rumah yang di jual diujung jalan itu sudah di tempati pemilik baru."
+      },
+      {
+        "key": "C",
+        "text": "Rumah yang dijual diujung jalan itu sudah ditempati pemilik baru."
+      },
+      {
+        "key": "D",
+        "text": "Rumah yang dijual di ujung jalan itu sudah di tempati pemilik baru."
+      },
+      {
+        "key": "E",
+        "text": "Rumah yang dijual di ujung jalan itu sudah ditempati pemilik baru."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Cara cepat: jika kata sesudahnya kata kerja (bisa diubah menjadi bentuk *me-*: *menjual*, *menempati*), *di-* ditulis serangkai. Jika kata sesudahnya tempat atau arah (*ujung*, *atas*, *sana*), *di* ditulis terpisah.",
+    "whyWrong": {
+      "A": "*Dijual* ditulis serangkai.",
+      "B": "Ketiganya keliru.",
+      "C": "*Di ujung* ditulis terpisah.",
+      "D": "*Ditempati* ditulis serangkai."
+    }
+  },
+  {
+    "id": "pbm-penulisan-di-010",
+    "subtest": "pbm",
+    "topic": "penulisan-di",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisannya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kami kehujanan ketika berjalan ke sana."
+      },
+      {
+        "key": "B",
+        "text": "Kami ke hujanan ketika berjalan kesana."
+      },
+      {
+        "key": "C",
+        "text": "Kami ke hujanan ketika berjalan ke sana."
+      },
+      {
+        "key": "D",
+        "text": "Kami kehujanan ketika berjalan ke-sana."
+      },
+      {
+        "key": "E",
+        "text": "Kami kehujanan ketika berjalan kesana."
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Ke-* sebagai bagian imbuhan *ke-an* ditulis serangkai (*kehujanan*, *ketahuan*). *Ke* sebagai kata depan penunjuk arah ditulis terpisah (*ke sana*).",
+    "whyWrong": {
+      "B": "Keduanya terbalik.",
+      "C": "*Ke-an* adalah imbuhan, jadi *kehujanan* ditulis serangkai.",
+      "D": "Tidak memakai tanda hubung.",
+      "E": "*Ke sana* menunjukkan arah, jadi terpisah."
+    }
+  }
+]

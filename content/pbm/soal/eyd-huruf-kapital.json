@@ -1,0 +1,382 @@
+[
+  {
+    "id": "pbm-eyd-huruf-kapital-001",
+    "subtest": "pbm",
+    "topic": "eyd-huruf-kapital",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisan huruf kapitalnya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kami berlibur ke Danau Toba pada bulan Juli."
+      },
+      {
+        "key": "B",
+        "text": "Kami berlibur ke Danau toba pada bulan Juli."
+      },
+      {
+        "key": "C",
+        "text": "Kami berlibur ke danau Toba pada bulan Juli."
+      },
+      {
+        "key": "D",
+        "text": "kami berlibur ke Danau Toba pada bulan juli."
+      },
+      {
+        "key": "E",
+        "text": "Kami berlibur ke Danau Toba pada Bulan Juli."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Huruf kapital dipakai pada unsur nama geografi (*Danau Toba*) dan nama bulan (*Juli*), tetapi tidak pada kata *bulan* yang mendahuluinya.",
+    "whyWrong": {
+      "B": "*Toba* adalah nama diri, jadi kapital.",
+      "C": "*Danau* adalah bagian nama geografi, jadi ditulis kapital.",
+      "D": "Awal kalimat dan nama bulan harus kapital.",
+      "E": "*Bulan* bukan bagian nama, jadi huruf kecil."
+    }
+  },
+  {
+    "id": "pbm-eyd-huruf-kapital-002",
+    "subtest": "pbm",
+    "topic": "eyd-huruf-kapital",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Penulisan nama hari, bulan, dan hari raya yang tepat terdapat pada kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Libur Idulfitri tahun ini jatuh pada hari Senin, 9 maret."
+      },
+      {
+        "key": "B",
+        "text": "Libur Idulfitri tahun ini jatuh pada hari Senin, 9 Maret."
+      },
+      {
+        "key": "C",
+        "text": "Libur Idul Fitri tahun ini jatuh pada Hari Senin, 9 Maret."
+      },
+      {
+        "key": "D",
+        "text": "Libur Idulfitri tahun ini jatuh pada hari senin, 9 Maret."
+      },
+      {
+        "key": "E",
+        "text": "Libur idulfitri tahun ini jatuh pada hari Senin, 9 Maret."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Nama hari, bulan, dan hari raya diawali huruf kapital. Kata *hari* yang mendahului nama hari tetap huruf kecil. Bentuk baku *Idulfitri* ditulis serangkai.",
+    "whyWrong": {
+      "A": "Nama bulan ditulis kapital: *Maret*.",
+      "C": "*Idulfitri* ditulis serangkai, dan *hari* sebelum nama hari ditulis huruf kecil.",
+      "D": "Nama hari ditulis kapital: *Senin*.",
+      "E": "Nama hari raya ditulis kapital: *Idulfitri*."
+    }
+  },
+  {
+    "id": "pbm-eyd-huruf-kapital-003",
+    "subtest": "pbm",
+    "topic": "eyd-huruf-kapital",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisan huruf kapitalnya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rani fasih Berbahasa Jawa dan sedang belajar bahasa Korea."
+      },
+      {
+        "key": "B",
+        "text": "Rani fasih berbahasa Jawa dan sedang belajar bahasa korea."
+      },
+      {
+        "key": "C",
+        "text": "Rani fasih berbahasa Jawa dan sedang belajar bahasa Korea."
+      },
+      {
+        "key": "D",
+        "text": "Rani fasih berbahasa jawa dan sedang belajar bahasa Korea."
+      },
+      {
+        "key": "E",
+        "text": "Rani fasih berbahasa Jawa dan sedang belajar Bahasa Korea."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Huruf kapital dipakai untuk nama bangsa, suku, dan bahasa (*Jawa*, *Korea*), sedangkan kata *bahasa* yang mendahuluinya ditulis huruf kecil.",
+    "whyWrong": {
+      "A": "*Berbahasa* bukan nama diri.",
+      "B": "Nama bahasa ditulis kapital: *Korea*.",
+      "D": "Nama bahasa ditulis kapital: *Jawa*.",
+      "E": "Kata *bahasa* sebelum nama bahasa ditulis huruf kecil di tengah kalimat."
+    }
+  },
+  {
+    "id": "pbm-eyd-huruf-kapital-004",
+    "subtest": "pbm",
+    "topic": "eyd-huruf-kapital",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisan huruf kapital pada nama jabatannya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rapat itu dipimpin oleh Ketua."
+      },
+      {
+        "key": "B",
+        "text": "Setiap Camat wajib hadir dalam rapat itu."
+      },
+      {
+        "key": "C",
+        "text": "gubernur Jawa Tengah meresmikan jembatan baru itu."
+      },
+      {
+        "key": "D",
+        "text": "Gubernur Jawa Tengah meresmikan jembatan baru itu."
+      },
+      {
+        "key": "E",
+        "text": "Adik bercita-cita menjadi Gubernur."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Nama jabatan ditulis kapital jika diikuti nama orang, instansi, atau tempat (*Gubernur Jawa Tengah*), atau dipakai sebagai sapaan. Jika berdiri sendiri sebagai jabatan umum, ditulis huruf kecil.",
+    "whyWrong": {
+      "A": "*Ketua* tidak diikuti nama orang atau lembaga, jadi huruf kecil.",
+      "B": "*Camat* di sini tidak diikuti nama, jadi huruf kecil.",
+      "C": "Awal kalimat dan jabatan yang diikuti nama tempat harus kapital.",
+      "E": "Jabatan yang tidak diikuti nama orang, instansi, atau tempat ditulis huruf kecil."
+    }
+  },
+  {
+    "id": "pbm-eyd-huruf-kapital-005",
+    "subtest": "pbm",
+    "topic": "eyd-huruf-kapital",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisan kata penunjuk kekerabatannya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "\"Kapan ibu pulang dari pasar?\" tanya Dinda."
+      },
+      {
+        "key": "B",
+        "text": "Kita harus menghormati Ayah dan Ibu kita."
+      },
+      {
+        "key": "C",
+        "text": "Dinda membelikan Adiknya sepatu baru."
+      },
+      {
+        "key": "D",
+        "text": "Semua Bapak dan Ibu di kampung itu ikut kerja bakti."
+      },
+      {
+        "key": "E",
+        "text": "\"Kapan Ibu pulang dari pasar?\" tanya Dinda."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kata kekerabatan (*ibu*, *bapak*, *adik*) ditulis kapital jika dipakai sebagai sapaan atau pengacuan langsung kepada lawan bicara.",
+    "whyWrong": {
+      "A": "*Ibu* dipakai sebagai sapaan, jadi ditulis kapital.",
+      "B": "Tidak dipakai sebagai sapaan; ditulis *ayah dan ibu kita*.",
+      "C": "*Adiknya* bukan sapaan, jadi huruf kecil.",
+      "D": "Tidak dipakai sebagai sapaan, jadi huruf kecil."
+    }
+  },
+  {
+    "id": "pbm-eyd-huruf-kapital-006",
+    "subtest": "pbm",
+    "topic": "eyd-huruf-kapital",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Penulisan judul buku yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ia meminjam buku *Rumah untuk Ibu dan Ayah* di perpustakaan."
+      },
+      {
+        "key": "B",
+        "text": "Ia meminjam buku *Rumah Untuk Ibu Dan Ayah* di perpustakaan."
+      },
+      {
+        "key": "C",
+        "text": "Ia meminjam buku *Rumah untuk ibu dan ayah* di perpustakaan."
+      },
+      {
+        "key": "D",
+        "text": "Ia meminjam buku *Rumah Untuk Ibu dan Ayah* di perpustakaan."
+      },
+      {
+        "key": "E",
+        "text": "Ia meminjam buku *rumah untuk ibu dan ayah* di perpustakaan."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Setiap kata dalam judul buku diawali huruf kapital, kecuali kata tugas seperti *di*, *ke*, *dari*, *dan*, *yang*, dan *untuk* yang tidak terletak di awal judul.",
+    "whyWrong": {
+      "B": "Kata tugas *untuk* dan *dan* di tengah judul ditulis huruf kecil.",
+      "C": "*Ibu* dan *Ayah* bukan kata tugas, jadi kapital.",
+      "D": "*Untuk* adalah kata tugas, jadi huruf kecil.",
+      "E": "Setiap kata dalam judul, kecuali kata tugas, diawali kapital."
+    }
+  },
+  {
+    "id": "pbm-eyd-huruf-kapital-007",
+    "subtest": "pbm",
+    "topic": "eyd-huruf-kapital",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisan huruf kapitalnya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rumah kami terletak di jalan Merdeka nomor 5."
+      },
+      {
+        "key": "B",
+        "text": "Nenek memasak kolak dengan gula jawa dan pisang ambon."
+      },
+      {
+        "key": "C",
+        "text": "Ibu membeli Jeruk Bali di pasar."
+      },
+      {
+        "key": "D",
+        "text": "Kami menyeberangi sungai Kapuas dengan perahu motor."
+      },
+      {
+        "key": "E",
+        "text": "Mereka mendaki gunung Rinjani saat libur sekolah."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Unsur nama geografi (*Sungai*, *Gunung*, *Jalan*) yang menjadi bagian nama diri ditulis kapital. Sebaliknya, nama geografi yang menjadi penjelas nama jenis (*gula jawa*, *pisang ambon*, *jeruk bali*) ditulis huruf kecil.",
+    "whyWrong": {
+      "A": "Seharusnya *Jalan Merdeka*.",
+      "C": "Nama geografi yang dipakai sebagai penjelas nama jenis ditulis huruf kecil: *jeruk bali*.",
+      "D": "*Sungai* adalah bagian nama geografi: *Sungai Kapuas*.",
+      "E": "Seharusnya *Gunung Rinjani*."
+    }
+  },
+  {
+    "id": "pbm-eyd-huruf-kapital-008",
+    "subtest": "pbm",
+    "topic": "eyd-huruf-kapital",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisan huruf kapitalnya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semoga Tuhan Melimpahkan rahmat-Nya kepada kita semua."
+      },
+      {
+        "key": "B",
+        "text": "Semoga Tuhan melimpahkan rahmatnya kepada kita semua."
+      },
+      {
+        "key": "C",
+        "text": "Semoga Tuhan melimpahkan rahmat-Nya kepada kita semua."
+      },
+      {
+        "key": "D",
+        "text": "Semoga Tuhan melimpahkan rahmatNya kepada kita semua."
+      },
+      {
+        "key": "E",
+        "text": "Semoga tuhan melimpahkan rahmat-Nya kepada kita semua."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Huruf kapital dipakai pada nama Tuhan dan kata ganti untuk Tuhan. Kata ganti itu dirangkai dengan tanda hubung: *rahmat-Nya*.",
+    "whyWrong": {
+      "A": "*Melimpahkan* bukan nama diri.",
+      "B": "Kata ganti untuk Tuhan ditulis kapital dan dirangkai dengan tanda hubung: *rahmat-Nya*.",
+      "D": "Harus memakai tanda hubung: *rahmat-Nya*.",
+      "E": "*Tuhan* ditulis kapital."
+    }
+  },
+  {
+    "id": "pbm-eyd-huruf-kapital-009",
+    "subtest": "pbm",
+    "topic": "eyd-huruf-kapital",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisannya sesuai dengan EYD V adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Para siswa diminta Mengindonesiakan istilah asing dalam laporan itu."
+      },
+      {
+        "key": "B",
+        "text": "Para siswa diminta meng-Indonesiakan istilah asing dalam laporan itu."
+      },
+      {
+        "key": "C",
+        "text": "Para Siswa diminta mengindonesiakan istilah asing dalam laporan itu."
+      },
+      {
+        "key": "D",
+        "text": "Para siswa diminta mengindonesiakan istilah asing dalam laporan itu."
+      },
+      {
+        "key": "E",
+        "text": "Para siswa diminta mengIndonesiakan istilah asing dalam laporan itu."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Nama bangsa atau bahasa yang mendapat imbuhan gabungan dan dipakai sebagai kata turunan, seperti *mengindonesiakan* dan *keinggris-inggrisan*, ditulis dengan huruf kecil.",
+    "whyWrong": {
+      "A": "Kata kerja di tengah kalimat tidak diawali kapital.",
+      "B": "Bentuk ini tidak tepat; kata turunan seperti ini ditulis serangkai dengan huruf kecil.",
+      "C": "*Siswa* bukan nama diri.",
+      "E": "Kata turunan dari nama bahasa ditulis huruf kecil seluruhnya."
+    }
+  },
+  {
+    "id": "pbm-eyd-huruf-kapital-010",
+    "subtest": "pbm",
+    "topic": "eyd-huruf-kapital",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat petikan langsung yang penulisan huruf kapitalnya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ayah bertanya, \"kapan kamu berangkat ke Malang?\""
+      },
+      {
+        "key": "B",
+        "text": "Ayah bertanya, \"Kapan kamu berangkat ke malang?\""
+      },
+      {
+        "key": "C",
+        "text": "ayah bertanya, \"Kapan kamu berangkat ke Malang?\""
+      },
+      {
+        "key": "D",
+        "text": "Ayah Bertanya, \"Kapan kamu berangkat ke Malang?\""
+      },
+      {
+        "key": "E",
+        "text": "Ayah bertanya, \"Kapan kamu berangkat ke Malang?\""
+      }
+    ],
+    "answer": "E",
+    "explanation": "Huruf pertama petikan langsung ditulis kapital, begitu juga awal kalimat dan nama kota.",
+    "whyWrong": {
+      "A": "Huruf pertama petikan langsung ditulis kapital.",
+      "B": "*Malang* adalah nama kota.",
+      "C": "Awal kalimat ditulis kapital.",
+      "D": "*Bertanya* bukan nama diri."
+    }
+  }
+]

@@ -1,0 +1,387 @@
+[
+  {
+    "id": "pbm-diksi-mubazir-001",
+    "subtest": "pbm",
+    "topic": "diksi-mubazir",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pbm-pojok-baca",
+    "prompt": "Kata yang mubazir dalam teks terdapat pada kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(7), yaitu *agar supaya*"
+      },
+      {
+        "key": "B",
+        "text": "(2), yaitu *rak-rak*"
+      },
+      {
+        "key": "C",
+        "text": "(3), yaitu *cukup*"
+      },
+      {
+        "key": "D",
+        "text": "(4), yaitu *setiap hari Jumat*"
+      },
+      {
+        "key": "E",
+        "text": "(1), yaitu *setiap*"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Agar* dan *supaya* bermakna sama. Pakai salah satunya: *Kepala sekolah berharap agar pojok baca ...* atau *berharap pojok baca ...*.",
+    "whyWrong": {
+      "B": "Bentuk ulang *rak-rak* tidak didahului penanda jamak lain.",
+      "C": "*Cukup* memberi makna bahwa syaratnya sederhana.",
+      "D": "Keterangan waktu itu diperlukan.",
+      "E": "*Setiap* tidak mubazir."
+    }
+  },
+  {
+    "id": "pbm-diksi-mubazir-002",
+    "subtest": "pbm",
+    "topic": "diksi-mubazir",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pbm-pelatihan-batik",
+    "prompt": "Kata yang penggunaannya tidak tepat dalam teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "*menyusun* pada kalimat (7), seharusnya *mengarang*"
+      },
+      {
+        "key": "B",
+        "text": "*acuh* pada kalimat (5), seharusnya *tak acuh*"
+      },
+      {
+        "key": "C",
+        "text": "*berharap* pada kalimat (6), seharusnya *mengharap*"
+      },
+      {
+        "key": "D",
+        "text": "*sehingga* pada kalimat (3), seharusnya *karena*"
+      },
+      {
+        "key": "E",
+        "text": "*bagi* pada kalimat (1), seharusnya *untuk*"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Menurut KBBI, *acuh* berarti peduli. Peserta yang awalnya **tidak peduli** pada batik seharusnya disebut *tak acuh*.",
+    "whyWrong": {
+      "A": "*Menyusun jadwal* adalah kolokasi yang tepat.",
+      "C": "*Berharap* sudah tepat.",
+      "D": "Kalimat (3) memang menyatakan akibat, jadi *sehingga* tepat.",
+      "E": "*Bagi pelajar* sudah tepat."
+    }
+  },
+  {
+    "id": "pbm-diksi-mubazir-003",
+    "subtest": "pbm",
+    "topic": "diksi-mubazir",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pbm-sumur-resapan",
+    "prompt": "Perbaikan kata mubazir pada kalimat (6) adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "*Para siswa-siswi juga mendapat pelajaran berharga tentang pengelolaan air.*"
+      },
+      {
+        "key": "B",
+        "text": "*Para pelajar siswa juga mendapat pelajaran berharga tentang pengelolaan air.*"
+      },
+      {
+        "key": "C",
+        "text": "*Para siswa juga mendapat pelajaran berharga tentang pengelolaan air.*"
+      },
+      {
+        "key": "D",
+        "text": "*Siswa-siswa para juga mendapat pelajaran berharga tentang pengelolaan air.*"
+      },
+      {
+        "key": "E",
+        "text": "*Para siswa-siswa mendapat pelajaran berharga tentang pengelolaan air.*"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Para* sudah menyatakan jamak, jadi kata sesudahnya tidak perlu diulang. Tulis *para siswa* atau *siswa-siswa*.",
+    "whyWrong": {
+      "A": "Masih memakai penanda jamak ganda.",
+      "B": "*Pelajar* dan *siswa* bermakna sama sehingga mubazir.",
+      "D": "Susunannya salah.",
+      "E": "*Para* dan bentuk ulang *siswa-siswa* tetap dipakai bersamaan."
+    }
+  },
+  {
+    "id": "pbm-diksi-mubazir-004",
+    "subtest": "pbm",
+    "topic": "diksi-mubazir",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "pbm-kantin-sehat",
+    "prompt": "Kata yang pemakaiannya tidak tepat dalam teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "*mengeluhkan* pada kalimat (5), seharusnya *mengeluh*"
+      },
+      {
+        "key": "B",
+        "text": "*dilarang* pada kalimat (2), seharusnya *dicegah*"
+      },
+      {
+        "key": "C",
+        "text": "*seluruh* pada kalimat (1), seharusnya *semua*"
+      },
+      {
+        "key": "D",
+        "text": "*jam* pada kalimat (6), seharusnya *pukul*"
+      },
+      {
+        "key": "E",
+        "text": "*gantinya* pada kalimat (4), seharusnya *penggantian*"
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Pukul* menunjukkan waktu (titik saat), sedangkan *jam* menunjukkan lamanya waktu (durasi). Jadi, *makan buah setiap pukul 10.00*.",
+    "whyWrong": {
+      "A": "*Mengeluhkan* diikuti objek (*penurunan pendapatan*) sudah tepat.",
+      "B": "*Dilarang* tepat untuk aturan.",
+      "C": "*Seluruh sekolah dasar* sudah tepat.",
+      "E": "*Sebagai gantinya* sudah tepat."
+    }
+  },
+  {
+    "id": "pbm-diksi-mubazir-005",
+    "subtest": "pbm",
+    "topic": "diksi-mubazir",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pbm-tabungan-pelajar",
+    "prompt": "Perbaikan kalimat (7) yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Peningkatan ini menunjukkan bahwa para siswa-siswa sangat antusias mengikuti program tersebut."
+      },
+      {
+        "key": "B",
+        "text": "Peningkatan ini menunjukkan bahwa siswa sangat antusias sekali mengikuti program itu."
+      },
+      {
+        "key": "C",
+        "text": "Peningkatan ini menunjukkan bahwa siswa paling sangat antusias mengikuti program tersebut."
+      },
+      {
+        "key": "D",
+        "text": "Peningkatan ini menunjukkan bahwa siswa amat sangat antusias mengikuti program tersebut."
+      },
+      {
+        "key": "E",
+        "text": "Peningkatan ini menunjukkan bahwa siswa sangat antusias mengikuti program tersebut."
+      }
+    ],
+    "answer": "E",
+    "explanation": "*Sangat* dan *sekali* sama-sama menyatakan tingkat tinggi. Pakai salah satunya: *sangat antusias* atau *antusias sekali*.",
+    "whyWrong": {
+      "A": "Menambah kemubaziran baru (*para siswa-siswa*).",
+      "B": "Hanya mengganti *tersebut* dengan *itu*; *sangat ... sekali* tetap ada.",
+      "C": "*Paling* dan *sangat* tidak dipakai bersamaan.",
+      "D": "*Amat* dan *sangat* bermakna sama sehingga tetap mubazir."
+    }
+  },
+  {
+    "id": "pbm-diksi-mubazir-006",
+    "subtest": "pbm",
+    "topic": "diksi-mubazir",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat yang tidak mengandung kata mubazir adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Banyak siswa mengikuti lomba itu."
+      },
+      {
+        "key": "B",
+        "text": "Kita harus belajar agar supaya lulus."
+      },
+      {
+        "key": "C",
+        "text": "Para hadirin dimohon berdiri."
+      },
+      {
+        "key": "D",
+        "text": "Mereka naik ke atas panggung."
+      },
+      {
+        "key": "E",
+        "text": "Ia mundur ke belakang perlahan-lahan."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kata mubazir adalah kata yang maknanya sudah terkandung dalam kata lain di kalimat yang sama.",
+    "whyWrong": {
+      "B": "*Agar* dan *supaya* bermakna sama.",
+      "C": "*Hadirin* sudah jamak; *para* mubazir.",
+      "D": "*Naik* sudah bermakna ke atas.",
+      "E": "*Mundur* sudah bermakna ke belakang."
+    }
+  },
+  {
+    "id": "pbm-diksi-mubazir-007",
+    "subtest": "pbm",
+    "topic": "diksi-mubazir",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang memakai kata *acuh* dengan tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ia mengacuhkan teguran guru sehingga terus terlambat."
+      },
+      {
+        "key": "B",
+        "text": "Ia tak acuh terhadap teguran guru sehingga terus terlambat."
+      },
+      {
+        "key": "C",
+        "text": "Ia acuh tak acuh sehingga selalu memperhatikan teguran guru."
+      },
+      {
+        "key": "D",
+        "text": "Karena acuh pada teguran guru, ia terus terlambat."
+      },
+      {
+        "key": "E",
+        "text": "Ia acuh terhadap teguran guru sehingga terus terlambat."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Menurut KBBI, *acuh* berarti peduli atau mengindahkan. Untuk makna tidak peduli dipakai *tak acuh* atau *acuh tak acuh*.",
+    "whyWrong": {
+      "A": "*Mengacuhkan* berarti memedulikan, bertentangan dengan *terus terlambat*.",
+      "C": "*Acuh tak acuh* berarti tidak peduli, bertentangan dengan *selalu memperhatikan*.",
+      "D": "Logikanya terbalik: peduli tetapi tetap terlambat.",
+      "E": "*Acuh* berarti peduli, sehingga tidak cocok dengan *terus terlambat*."
+    }
+  },
+  {
+    "id": "pbm-diksi-mubazir-008",
+    "subtest": "pbm",
+    "topic": "diksi-mubazir",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang memakai kata *pukul* dan *jam* dengan tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rapat dimulai pada jam pukul 08.00 dan berlangsung dua jam."
+      },
+      {
+        "key": "B",
+        "text": "Rapat dimulai jam 08.00 dan berlangsung selama dua jam."
+      },
+      {
+        "key": "C",
+        "text": "Rapat dimulai pukul 08.00 dan berlangsung selama dua jam."
+      },
+      {
+        "key": "D",
+        "text": "Rapat dimulai jam 08.00 dan berlangsung selama dua pukul."
+      },
+      {
+        "key": "E",
+        "text": "Rapat dimulai pukul 08.00 dan berlangsung selama dua pukul."
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Pukul* menyatakan waktu (titik saat); *jam* menyatakan lamanya waktu (durasi).",
+    "whyWrong": {
+      "A": "*Jam pukul* mubazir.",
+      "B": "Untuk menunjukkan waktu dipakai *pukul*.",
+      "D": "Keduanya terbalik.",
+      "E": "Durasi dinyatakan dengan *jam*."
+    }
+  },
+  {
+    "id": "pbm-diksi-mubazir-009",
+    "subtest": "pbm",
+    "topic": "diksi-mubazir",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang memakai kata *bergeming* dengan tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Andi tidak bergeming ketika dipanggil sehingga tetap diam di kursinya."
+      },
+      {
+        "key": "B",
+        "text": "Andi bergeming dengan cepat menuju pintu."
+      },
+      {
+        "key": "C",
+        "text": "Mendengar namanya dipanggil, Andi bergeming lalu berdiri."
+      },
+      {
+        "key": "D",
+        "text": "Ditegur berkali-kali, Andi tetap bergeming dan terus menatap jendela."
+      },
+      {
+        "key": "E",
+        "text": "Andi langsung bergeming dan berlari ke depan kelas."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Menurut KBBI, *bergeming* berarti diam saja atau tidak bergerak sedikit pun. Kalimat yang tepat menggambarkan Andi tetap diam.",
+    "whyWrong": {
+      "A": "*Tidak bergeming* berarti bergerak, bertentangan dengan *tetap diam*.",
+      "B": "Diam tidak dapat dilakukan *dengan cepat menuju pintu*.",
+      "C": "Berdiri adalah gerakan.",
+      "E": "*Bergeming* berarti diam, bertentangan dengan *berlari*."
+    }
+  },
+  {
+    "id": "pbm-diksi-mubazir-010",
+    "subtest": "pbm",
+    "topic": "diksi-mubazir",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat yang penulisan dan pemilihan katanya tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jarak antar kedua kota itu sekitar 50 kilometer."
+      },
+      {
+        "key": "B",
+        "text": "Final itu mempertemukan antara SMA Pelita melawan SMA Cendekia."
+      },
+      {
+        "key": "C",
+        "text": "Lomba debat antar sekolah itu diikuti dua puluh tim."
+      },
+      {
+        "key": "D",
+        "text": "Ia duduk diantara kedua temannya."
+      },
+      {
+        "key": "E",
+        "text": "Lomba debat antarsekolah itu diikuti dua puluh tim."
+      }
+    ],
+    "answer": "E",
+    "explanation": "*Antar-* (unsur terikat, bermakna *saling* atau *di antara*) ditulis serangkai: *antarsekolah*, *antarwarga*. *Antara* adalah kata yang berpasangan dengan *dan*: *antara A dan B*.",
+    "whyWrong": {
+      "A": "Untuk jarak di antara dua hal dipakai *antara*: *jarak antara kedua kota*.",
+      "B": "*Antara* berpasangan dengan *dan*, bukan *melawan*; dan *mempertemukan antara* mubazir.",
+      "C": "*Antar-* adalah unsur terikat, jadi ditulis serangkai: *antarsekolah*.",
+      "D": "*Di antara* ditulis terpisah."
+    }
+  }
+]
