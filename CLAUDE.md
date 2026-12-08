@@ -135,8 +135,8 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
   MDX + KaTeX, penyimpanan progres, pengaturan.
 - **Fase 2 (selesai):** konten lengkap PU (standar kualitas).
 - **Fase 3 (selesai):** konten subtes lain, satu per satu: LBE → PK → PM → LBI → PBM → PPU.
-- **Fase 4 (selesai, menunggu review):** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
-- **Fase 5:** dark mode, aksesibilitas, performa, PWA opsional, panduan deploy Vercel di README.
+- **Fase 4 (selesai):** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
+- **Fase 5 (selesai, menunggu review):** dark mode, aksesibilitas, performa, PWA, panduan deploy Vercel di README.
 
 ## Catatan Fase 1
 
@@ -145,8 +145,7 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - Halaman topik wajib berisi judul `## Konsep inti`, `## Contoh soal`, `## Trik dan jebakan`, `## Ringkasan`
   berurutan dan minimal dua `<Contoh>`; urutannya ada di `src/config/topic-page.ts` dan dicek `npm run validate`.
 - Di MDX, daftar opsi A–E dipisah baris kosong (baris berturutan akan digabung jadi satu paragraf).
-- Teks soal (Markdown + LaTeX) dirender di klien dengan `react-markdown`. Bundel halaman topik ±130 kB; bisa
-  dioptimalkan di Fase 5 dengan pre-render Markdown di server.
+- Teks soal (Markdown + LaTeX) dirender menjadi HTML saat build (lihat Catatan Fase 5).
 - Progres: `src/lib/progress/model.ts` (fungsi murni + skema Zod, dites), `store.ts` (localStorage dengan
   try/catch, `useSyncExternalStore`), kunci `belajar-utbk:v1` di `keys.ts`. Setiap jawaban dicatat per ID soal
   beserta mode (`topik`, `subtes`, `tryout`, `diagnostik`, `ulang`), jadi bank kesalahan dan bookmark di Fase 4
@@ -252,6 +251,22 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
   stimulus di `content/stimulus/tryout-01.json` (ID `to01-...`). Sebaran kesulitan tiap subtes 30/50/20.
   Kunci dihitung ulang di `scripts/checks/tryout.ts`; soal "menilai simpulan", P vs Q, dan kecukupan data memakai
   urutan opsi baku (tidak diacak).
+
+## Catatan Fase 5
+
+- Performa: Markdown + LaTeX di soal, opsi, pernyataan, `whyWrong`, dan stimulus dirender menjadi HTML di server
+  (`src/lib/content/render.ts`, unified + rehype-katex). Semua jalur ke klien lewat `clientBundle`/`clientTryout`
+  di `load.ts` (halaman topik dan route `/data/...`); komponen klien menampilkannya dengan `<RichText html>`.
+  `react-markdown` tidak dipakai lagi; First Load JS halaman soal turun dari ±270 kB ke ±145 kB.
+  `getQuestions`/`getTryout` tetap mengembalikan Markdown mentah (dipakai validasi dan skrip).
+- Warna: semua lewat variabel CSS di `globals.css`. Teks berwarna aksen pakai `text-accent-ink` (kontras ≥4,5:1);
+  `accent` hanya untuk border dan latar.
+- Aksesibilitas: audit axe-core pada semua halaman (terang dan gelap, lebar 390 px) tanpa pelanggaran.
+  Ada tautan "Lewati ke konten", fokus terlihat, `prefers-reduced-motion` dihormati.
+- PWA: `src/app/manifest.ts`, ikon di `public/icons/` dan `src/app/icon.svg`/`favicon.ico`, service worker
+  `public/sw.js` (aset statis cache dulu; halaman dan data jaringan dulu, cache saat offline). Didaftarkan oleh
+  `ServiceWorker.tsx` hanya di produksi. Naikkan `VERSION` di `sw.js` kalau strategi cache berubah.
+- Panduan deploy Vercel dan pemasangan PWA ada di README.
 
 ## Halaman (target)
 

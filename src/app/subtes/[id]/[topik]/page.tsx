@@ -6,7 +6,7 @@ import { MarkReadButton } from "@/components/progres/MarkReadButton";
 import { TopicPractice } from "@/components/soal/TopicPractice";
 import { TOPIC_SECTIONS } from "@/config/topic-page";
 import { SUBTESTS, getSubtest, isSubtestId } from "@/config/subtests";
-import { getTopicDoc, getTopicQuestions, stimuliFor } from "@/lib/content/load";
+import { clientBundle, getTopicDoc, getTopicQuestions } from "@/lib/content/load";
 
 export function generateStaticParams() {
   return SUBTESTS.flatMap((s) => s.topics.map((t) => ({ id: s.id, topik: t.slug })));
@@ -74,7 +74,7 @@ export default async function TopicPage({ params }: Params) {
             </h2>
             <p className="text-muted">Tanpa timer. Jawabanmu langsung dicek, lalu pembahasan muncul.</p>
           </div>
-          <TopicPractice questions={questions} stimuli={stimuliFor(questions)} />
+          <TopicPractice {...clientBundle(questions)} />
         </section>
 
         <nav aria-label="Topik lain" className="no-print flex flex-wrap justify-between gap-3 border-t border-line pt-6">

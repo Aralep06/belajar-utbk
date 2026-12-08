@@ -37,7 +37,7 @@ export function Catatan({ children, judul }: { children: ReactNode; judul?: stri
 export function Contoh({ children, judul }: { children: ReactNode; judul?: string }) {
   return (
     <section className="my-6 rounded-xl border border-line bg-surface p-4 sm:p-5">
-      <p className="mb-2 font-sans text-sm font-bold tracking-wide text-accent uppercase">{judul ?? "Contoh soal"}</p>
+      <p className="mb-2 font-sans text-sm font-bold tracking-wide text-accent-ink uppercase">{judul ?? "Contoh soal"}</p>
       <div className="space-y-3">{children}</div>
     </section>
   );

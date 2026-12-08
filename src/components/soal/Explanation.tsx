@@ -1,4 +1,4 @@
-import { Markdown } from "@/components/Markdown";
+import { RichText } from "@/components/RichText";
 import type { Question } from "@/lib/schema";
 
 /** Pembahasan langkah demi langkah plus alasan tiap opsi lain salah. */
@@ -8,7 +8,7 @@ export function Explanation({ question: q }: { question: Question }) {
     <div className="space-y-4 rounded-lg border border-line bg-surface-2/60 p-4">
       <div>
         <h4 className="mb-2 font-bold">Pembahasan</h4>
-        <Markdown>{q.explanation}</Markdown>
+        <RichText html={q.explanation} />
       </div>
       {wrong.length > 0 && (
         <div>
@@ -17,7 +17,7 @@ export function Explanation({ question: q }: { question: Question }) {
             {wrong.map(([key, why]) => (
               <li key={key} className="flex gap-2">
                 <span className="font-semibold">{key}.</span>
-                <Markdown inline>{why}</Markdown>
+                <RichText inline html={why} />
               </li>
             ))}
           </ul>

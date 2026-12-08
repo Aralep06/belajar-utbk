@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { Literata, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { SITE_DESCRIPTION, SITE_NAME } from "@/config/site";
 import { SiteHeader } from "@/components/SiteHeader";
 import { ThemeSync } from "@/components/ThemeSync";
+import { ServiceWorker } from "@/components/ServiceWorker";
 import { themeInitScript } from "@/lib/progress/keys";
 
 const ui = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-ui", display: "swap" });
@@ -13,6 +14,16 @@ const read = Literata({ subsets: ["latin"], variable: "--font-read", display: "s
 export const metadata: Metadata = {
   title: { default: SITE_NAME, template: `%s · ${SITE_NAME}` },
   description: SITE_DESCRIPTION,
+  applicationName: SITE_NAME,
+  appleWebApp: { title: SITE_NAME, statusBarStyle: "default" },
+  icons: { apple: "/icons/apple-touch-icon.png" },
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f6f3ec" },
+    { media: "(prefers-color-scheme: dark)", color: "#11161b" },
+  ],
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -23,6 +34,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className="flex min-h-dvh flex-col antialiased">
         <ThemeSync />
+        <ServiceWorker />
         <SiteHeader />
         <main id="konten" className="mx-auto w-full max-w-5xl flex-1 px-4 py-8">
           {children}

@@ -19,6 +19,7 @@
   --brand-soft: #dcece8;
   --accent: #c98a12;
   --accent-soft: #f7ead0;
+  --accent-ink: #8a5a06;
   --ok: #2c7a4b;
   --ok-soft: #dff0e5;
   --bad: #b23b2a;
@@ -39,6 +40,7 @@
   --brand-soft: #173430;
   --accent: #e5b54d;
   --accent-soft: #3a2f17;
+  --accent-ink: #e5b54d;
   --ok: #6ccf93;
   --ok-soft: #173123;
   --bad: #f08a78;
@@ -59,6 +61,7 @@
   --color-brand-soft: var(--brand-soft);
   --color-accent: var(--accent);
   --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
   --color-ok: var(--ok);
   --color-ok-soft: var(--ok-soft);
   --color-bad: var(--bad);
@@ -209,5 +212,17 @@ html[data-exam] .site-chrome {
   }
   details > :not(summary) {
     display: block !important;
+  }
+}
+
+/* Hormati pengaturan "kurangi gerakan" di perangkat. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
