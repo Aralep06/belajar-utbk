@@ -2,7 +2,7 @@
  * Hitung ulang kunci soal PM. Setiap fungsi menghitung dari data stimulus dan soal, bukan menyalin kunci.
  */
 import { type Checks } from "./types";
-import { pickers, range, sum, mean, median, fact, nCr, nPr, findOne, solve2, round6, gcd } from "./helpers";
+import { pickers, range, sum, mean, median, nCr, nPr, findOne, solve2, round6 } from "./helpers";
 
 const { pick, pickText } = pickers("pm");
 

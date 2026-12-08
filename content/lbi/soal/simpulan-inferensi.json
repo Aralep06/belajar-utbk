@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbi-simpulan-inferensi-001",
+    "subtest": "lbi",
+    "topic": "simpulan-inferensi",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-lumut-kerak",
+    "prompt": "Jika pada sebatang pohon ditemukan banyak lumut kerak dari jenis yang peka, simpulan yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "udara di sekitar pohon itu pasti tercemar sulfur dioksida"
+      },
+      {
+        "key": "B",
+        "text": "pohon itu pasti terletak di tepi jalan raya"
+      },
+      {
+        "key": "C",
+        "text": "alat pengukur kualitas udara di tempat itu rusak"
+      },
+      {
+        "key": "D",
+        "text": "udara di sekitar pohon itu kemungkinan relatif bersih"
+      },
+      {
+        "key": "E",
+        "text": "lumut kerak jenis yang tahan tidak dapat hidup di tempat itu"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 2: jenis yang peka akan memudar atau mati jika udara tercemar. Jadi, bila jenis peka tumbuh subur, udaranya kemungkinan tidak banyak tercemar. Kata \"kemungkinan\" tepat karena paragraf 4 mengingatkan bahwa cara ini tidak menggantikan alat ukur.",
+    "whyWrong": {
+      "A": "Jenis yang peka akan memudar atau mati jika udara tercemar, jadi keberadaannya justru menandakan udara relatif bersih.",
+      "B": "Teks menduga lumut kerak di tepi jalan lebih sedikit; tidak ada dasar menyimpulkan letak pohon.",
+      "C": "Tidak ada hubungan dengan informasi dalam teks.",
+      "E": "Teks tidak menyebut jenis yang tahan hanya hidup di udara tercemar."
+    }
+  },
+  {
+    "id": "lbi-simpulan-inferensi-002",
+    "subtest": "lbi",
+    "topic": "simpulan-inferensi",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bank-sampah",
+    "prompt": "Pernyataan yang dapat disimpulkan dari teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pengepul lebih suka membeli sampah campuran."
+      },
+      {
+        "key": "B",
+        "text": "Saldo bank sampah hanya dapat diambil dalam bentuk uang."
+      },
+      {
+        "key": "C",
+        "text": "Bank sampah di Sleman adalah bank sampah pertama di Indonesia."
+      },
+      {
+        "key": "D",
+        "text": "Semua bank sampah akan berhenti beroperasi setelah beberapa tahun."
+      },
+      {
+        "key": "E",
+        "text": "Bank sampah dapat membantu memperlambat penuhnya tempat pembuangan akhir."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 2 menyebut sampah yang dibawa ke bank sampah tidak berakhir di tempat pembuangan akhir yang kian penuh. Dengan berkurangnya sampah yang masuk, penuhnya tempat itu dapat diperlambat.",
+    "whyWrong": {
+      "A": "Berlawanan: sampah terpilah bernilai lebih tinggi bagi pengepul.",
+      "B": "Paragraf 1 menyebut saldo juga dapat diambil dalam bentuk kebutuhan pokok.",
+      "C": "Teks tidak menyebut sejarah bank sampah.",
+      "D": "Paragraf 3 menyebut ada bank sampah yang bertahan."
+    }
+  },
+  {
+    "id": "lbi-simpulan-inferensi-003",
+    "subtest": "lbi",
+    "topic": "simpulan-inferensi",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bayar-kode-qr",
+    "prompt": "Jika sebuah pasar hanya menerima pembayaran kode QR, kemungkinan yang dapat terjadi berdasarkan teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "transaksi dapat terhambat ketika sinyal internet di pasar itu lemah"
+      },
+      {
+        "key": "B",
+        "text": "pedagang tidak perlu lagi memeriksa uang masuk"
+      },
+      {
+        "key": "C",
+        "text": "kasus bukti transfer palsu pasti hilang"
+      },
+      {
+        "key": "D",
+        "text": "semua pedagang di pasar itu akan memperoleh pinjaman usaha"
+      },
+      {
+        "key": "E",
+        "text": "pembeli akan membawa lebih banyak uang tunai"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 3: di pasar yang sinyalnya lemah, pembayaran bisa tertunda dan antrean memanjang. Tanpa pilihan tunai, hambatan itu tidak punya jalan keluar.",
+    "whyWrong": {
+      "B": "Paragraf 3–4 menekankan pentingnya memeriksa uang masuk.",
+      "C": "Penipuan bukti transfer palsu justru terkait pembayaran nontunai.",
+      "D": "Catatan transaksi hanya membuka peluang, bukan menjamin pinjaman.",
+      "E": "Tidak logis jika uang tunai tidak diterima."
+    }
+  },
+  {
+    "id": "lbi-simpulan-inferensi-004",
+    "subtest": "lbi",
+    "topic": "simpulan-inferensi",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-tenun-ikat",
+    "prompt": "Simpulan yang tepat berdasarkan paragraf 3 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Penenun tangan menjual kain lebih murah daripada pabrik."
+      },
+      {
+        "key": "B",
+        "text": "Berkurangnya penenun muda dan persaingan harga dengan kain pabrik mengancam keberlangsungan tenun tangan."
+      },
+      {
+        "key": "C",
+        "text": "Semua remaja di Nusa Tenggara Timur merantau."
+      },
+      {
+        "key": "D",
+        "text": "Menenun adalah pekerjaan yang penghasilannya paling cepat terlihat."
+      },
+      {
+        "key": "E",
+        "text": "Kain pabrik memiliki makna adat yang sama dengan tenun tangan."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 3 menyebut dua masalah: penenun muda berkurang dan kain pabrik lebih murah. Keduanya membuat tenun tangan sulit bertahan.",
+    "whyWrong": {
+      "A": "Kebalikannya.",
+      "C": "Teks menyebut \"banyak remaja\", bukan semua.",
+      "D": "Kebalikannya: remaja memilih pekerjaan lain yang penghasilannya lebih cepat terlihat.",
+      "E": "Paragraf 3 hanya menyebut motifnya serupa, bukan maknanya."
+    }
+  },
+  {
+    "id": "lbi-simpulan-inferensi-005",
+    "subtest": "lbi",
+    "topic": "simpulan-inferensi",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-mendongeng",
+    "prompt": "Berdasarkan paragraf 1 dan 2, simpulan yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kemampuan membayangkan tidak diperlukan untuk membaca novel."
+      },
+      {
+        "key": "B",
+        "text": "Kata *gemuruh* sering muncul dalam percakapan sehari-hari."
+      },
+      {
+        "key": "C",
+        "text": "Anak yang sering mendengar dongeng berpeluang lebih siap memahami bacaan dan menikmati karya sastra."
+      },
+      {
+        "key": "D",
+        "text": "Anak yang tidak mendengar dongeng pasti tidak dapat membaca novel."
+      },
+      {
+        "key": "E",
+        "text": "Dongeng hanya bermanfaat bagi anak yang sudah bisa membaca."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 1: kosakata dari dongeng memudahkan memahami bacaan. Paragraf 2: daya bayang menjadi bekal menikmati karya sastra panjang. Simpulannya memakai kata \"berpeluang\" karena teks tidak menyatakan kepastian.",
+    "whyWrong": {
+      "A": "Bertentangan dengan paragraf 2.",
+      "B": "Bertentangan: kata itu disebut jarang muncul.",
+      "D": "Kata \"pasti\" berlebihan; teks hanya menyebut dongeng sebagai bekal.",
+      "E": "Paragraf 1 justru menyebut dongeng didengar sebelum anak bisa membaca."
+    }
+  },
+  {
+    "id": "lbi-simpulan-inferensi-006",
+    "subtest": "lbi",
+    "topic": "simpulan-inferensi",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-gula-minuman",
+    "prompt": "Sebuah botol minuman berlabel \"Jumlah sajian per kemasan: 2; gula: 15 g per sajian\". Berdasarkan paragraf 4, kadar gula dalam satu botol itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "7,5 g"
+      },
+      {
+        "key": "B",
+        "text": "60 g"
+      },
+      {
+        "key": "C",
+        "text": "17 g"
+      },
+      {
+        "key": "D",
+        "text": "30 g"
+      },
+      {
+        "key": "E",
+        "text": "15 g"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 4: jika satu botol berisi dua sajian, kadar gula per sajian dikalikan dua. Jadi, 15 g × 2 = 30 g.",
+    "whyWrong": {
+      "A": "Kadar per sajian tidak dibagi, melainkan dikalikan.",
+      "B": "Hasil ini sama dengan mengalikan empat kali, padahal hanya ada dua sajian.",
+      "C": "Jumlah sajian tidak dijumlahkan dengan kadar gula.",
+      "E": "Ini kadar per sajian, belum dikalikan jumlah sajian."
+    }
+  },
+  {
+    "id": "lbi-simpulan-inferensi-007",
+    "subtest": "lbi",
+    "topic": "simpulan-inferensi",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-sisa-makanan",
+    "prompt": "Simpulan yang tepat berdasarkan paragraf 2 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hanya nasi yang menghasilkan metana ketika membusuk."
+      },
+      {
+        "key": "B",
+        "text": "Karbon dioksida tidak termasuk gas rumah kaca."
+      },
+      {
+        "key": "C",
+        "text": "Sisa makanan yang membusuk dengan banyak udara menghasilkan lebih banyak metana."
+      },
+      {
+        "key": "D",
+        "text": "Petani tidak memerlukan air untuk bertani."
+      },
+      {
+        "key": "E",
+        "text": "Mengurangi sisa makanan dapat membantu mengurangi gas rumah kaca."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Sisa makanan di tempat pembuangan menghasilkan metana, gas rumah kaca. Jika sisa makanan berkurang, metana yang dihasilkan juga berkurang.",
+    "whyWrong": {
+      "A": "Teks membicarakan sisa makanan secara umum.",
+      "B": "Teks membandingkan metana dengan karbon dioksida, bukan menyatakan karbon dioksida bukan gas rumah kaca.",
+      "C": "Teks menyebut metana dihasilkan saat membusuk tanpa udara.",
+      "D": "Bertentangan: air disebut ikut terbuang."
+    }
+  },
+  {
+    "id": "lbi-simpulan-inferensi-008",
+    "subtest": "lbi",
+    "topic": "simpulan-inferensi",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-jejak-digital",
+    "prompt": "Simpulan yang tepat berdasarkan paragraf 2 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Komentar kasar di media sosial dapat merugikan peluang seseorang diterima di perguruan tinggi atau tempat kerja."
+      },
+      {
+        "key": "B",
+        "text": "Calon mahasiswa wajib menyerahkan kata sandi akun media sosial."
+      },
+      {
+        "key": "C",
+        "text": "Unggahan lama tidak lagi diperhatikan orang."
+      },
+      {
+        "key": "D",
+        "text": "Semua perusahaan memeriksa akun media sosial calon pegawai."
+      },
+      {
+        "key": "E",
+        "text": "Media sosial hanya dipakai oleh calon pegawai."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 2: pihak yang menentukan masa depan seseorang kadang melihat akun media sosial, dan komentar kasar dapat menimbulkan kesan buruk. Akibatnya, peluang orang itu dapat dirugikan.",
+    "whyWrong": {
+      "B": "Tidak ada dasar.",
+      "C": "Bertentangan: unggahan bertahun-tahun lalu tetap dapat menimbulkan kesan buruk.",
+      "D": "Teks menyebut \"beberapa\" dan \"kadang\".",
+      "E": "Tidak ada dasar."
+    }
+  },
+  {
+    "id": "lbi-simpulan-inferensi-009",
+    "subtest": "lbi",
+    "topic": "simpulan-inferensi",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-jalur-rempah",
+    "prompt": "Berdasarkan paragraf 1 dan 3, kota pelabuhan menjadi tempat bertemunya banyak bangsa karena ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "kota pelabuhan memiliki bandar udara"
+      },
+      {
+        "key": "B",
+        "text": "para pedagang harus tinggal cukup lama sambil menunggu angin musim berbalik arah"
+      },
+      {
+        "key": "C",
+        "text": "setiap pedagang wajib menetap selamanya"
+      },
+      {
+        "key": "D",
+        "text": "bahasa Melayu hanya dipakai di kota pelabuhan"
+      },
+      {
+        "key": "E",
+        "text": "rempah ditanam di kota pelabuhan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 1: pelayaran bergantung pada angin musim. Paragraf 3: karena harus menunggu angin berbalik, pedagang tinggal lama sehingga kota pelabuhan menjadi tempat bertemunya banyak bangsa.",
+    "whyWrong": {
+      "A": "Teks berlatar waktu sebelum ada pesawat terbang.",
+      "C": "Tidak ada kewajiban menetap selamanya.",
+      "D": "Bahasa Melayu adalah hasil pertemuan, bukan penyebabnya.",
+      "E": "Rempah berasal dari Kepulauan Maluku."
+    }
+  },
+  {
+    "id": "lbi-simpulan-inferensi-010",
+    "subtest": "lbi",
+    "topic": "simpulan-inferensi",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-bahasa-daerah",
+    "prompt": "Jika di sebuah desa bahasa daerah hanya dipakai oleh warga berusia di atas 60 tahun, simpulan yang sesuai dengan paragraf 2 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "bahasa itu pasti bertahan karena masih ada penuturnya"
+      },
+      {
+        "key": "B",
+        "text": "bahasa itu akan dipelajari dengan sendirinya oleh anak-anak"
+      },
+      {
+        "key": "C",
+        "text": "bahasa itu berada dalam bahaya karena tidak ada penutur baru yang menggantikan"
+      },
+      {
+        "key": "D",
+        "text": "warga muda di desa itu tidak dapat berbahasa Indonesia"
+      },
+      {
+        "key": "E",
+        "text": "bahasa itu sudah punah"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 2: \"Ketika sebuah bahasa hanya dipakai oleh orang tua, bahasa itu berada dalam bahaya karena tidak ada lagi penutur baru.\" Keadaan di desa itu cocok dengan syarat tersebut.",
+    "whyWrong": {
+      "A": "Paragraf 2 menyatakan bahasa terancam jika hanya dipakai orang tua.",
+      "B": "Bertentangan dengan logika paragraf 2.",
+      "D": "Tidak ada dasar.",
+      "E": "Masih ada penutur, jadi belum punah."
+    }
+  }
+]

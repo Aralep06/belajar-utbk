@@ -1,0 +1,382 @@
+[
+  {
+    "id": "lbi-strategi-membaca-001",
+    "subtest": "lbi",
+    "topic": "strategi-membaca",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Teknik membaca cepat untuk menemukan informasi tertentu, seperti angka, nama, atau tanggal, tanpa membaca seluruh teks disebut ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "membaca sekilas (*skimming*)"
+      },
+      {
+        "key": "B",
+        "text": "membaca kritis"
+      },
+      {
+        "key": "C",
+        "text": "membaca nyaring"
+      },
+      {
+        "key": "D",
+        "text": "memindai (*scanning*)"
+      },
+      {
+        "key": "E",
+        "text": "membaca intensif"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Memindai adalah melompati teks untuk mencari satu informasi tertentu, misalnya angka tahun atau nama tempat.",
+    "whyWrong": {
+      "A": "Membaca sekilas bertujuan mendapat gambaran umum, bukan mencari informasi tertentu.",
+      "B": "Membaca kritis menilai isi dan argumen teks.",
+      "C": "Membaca nyaring berarti membaca dengan bersuara.",
+      "E": "Membaca intensif dilakukan dengan cermat dan menyeluruh."
+    }
+  },
+  {
+    "id": "lbi-strategi-membaca-002",
+    "subtest": "lbi",
+    "topic": "strategi-membaca",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Teknik membaca yang bertujuan mendapat gambaran umum isi teks dengan cepat, misalnya dengan membaca judul dan kalimat pertama tiap paragraf, disebut ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "membaca ulang kata demi kata"
+      },
+      {
+        "key": "B",
+        "text": "membaca indah"
+      },
+      {
+        "key": "C",
+        "text": "memindai (*scanning*)"
+      },
+      {
+        "key": "D",
+        "text": "membaca teknik"
+      },
+      {
+        "key": "E",
+        "text": "membaca sekilas (*skimming*)"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Membaca sekilas memetakan isi teks: topiknya apa dan tiap paragraf membahas apa.",
+    "whyWrong": {
+      "A": "Cara itu lambat dan bukan untuk gambaran umum.",
+      "B": "Membaca indah dipakai untuk karya sastra di depan pendengar.",
+      "C": "Memindai mencari informasi tertentu, bukan gambaran umum.",
+      "D": "Membaca teknik menekankan lafal dan intonasi."
+    }
+  },
+  {
+    "id": "lbi-strategi-membaca-003",
+    "subtest": "lbi",
+    "topic": "strategi-membaca",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Saat mengerjakan soal bacaan panjang dalam ujian berwaktu, langkah yang paling efisien adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "membaca pertanyaan lebih dahulu agar tahu informasi yang perlu dicari"
+      },
+      {
+        "key": "B",
+        "text": "langsung menebak jawaban tanpa membaca teks"
+      },
+      {
+        "key": "C",
+        "text": "menghafal seluruh teks sebelum membaca pertanyaan"
+      },
+      {
+        "key": "D",
+        "text": "membaca teks dari paragraf terakhir ke paragraf pertama"
+      },
+      {
+        "key": "E",
+        "text": "membaca setiap kalimat dua kali"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Dengan membaca pertanyaan lebih dahulu, kita tahu bagian mana yang perlu dibaca cermat dan bagian mana cukup dibaca sekilas.",
+    "whyWrong": {
+      "B": "Jawaban harus didasarkan pada teks.",
+      "C": "Menghafal memakan waktu dan tidak perlu.",
+      "D": "Urutan terbalik menyulitkan memahami alur.",
+      "E": "Membuang waktu tanpa arah."
+    }
+  },
+  {
+    "id": "lbi-strategi-membaca-004",
+    "subtest": "lbi",
+    "topic": "strategi-membaca",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Rani ingin mengetahui tahun berdirinya sebuah museum dari artikel sepanjang 800 kata. Teknik yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "membaca seluruh artikel kata demi kata"
+      },
+      {
+        "key": "B",
+        "text": "memindai teks untuk mencari angka tahun di dekat kata *berdiri* atau *didirikan*"
+      },
+      {
+        "key": "C",
+        "text": "membaca sekilas paragraf terakhir saja"
+      },
+      {
+        "key": "D",
+        "text": "membaca kritis untuk menilai argumen penulis"
+      },
+      {
+        "key": "E",
+        "text": "membaca judulnya saja"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Informasi yang dicari spesifik (angka tahun), jadi teknik yang tepat adalah memindai dengan kata kunci.",
+    "whyWrong": {
+      "A": "Terlalu lambat untuk mencari satu informasi.",
+      "C": "Informasi tahun belum tentu ada di paragraf terakhir.",
+      "D": "Rani tidak perlu menilai argumen.",
+      "E": "Judul jarang memuat tahun berdiri."
+    }
+  },
+  {
+    "id": "lbi-strategi-membaca-005",
+    "subtest": "lbi",
+    "topic": "strategi-membaca",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Pada UTBK-SNBT 2026, subtes Literasi dalam Bahasa Indonesia terdiri atas 30 soal dengan waktu 42,5 menit. Waktu rata-rata untuk satu soal adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "60 detik"
+      },
+      {
+        "key": "B",
+        "text": "100 detik"
+      },
+      {
+        "key": "C",
+        "text": "85 detik"
+      },
+      {
+        "key": "D",
+        "text": "70 detik"
+      },
+      {
+        "key": "E",
+        "text": "90 detik"
+      }
+    ],
+    "answer": "C",
+    "explanation": "42,5 menit × 60 = 2.550 detik. 2.550 : 30 = 85 detik per soal, termasuk waktu membaca teks.",
+    "whyWrong": {
+      "A": "60 × 30 = 1.800 detik = 30 menit.",
+      "B": "100 × 30 = 3.000 detik = 50 menit.",
+      "D": "42,5 menit = 2.550 detik; 2.550 : 30 = 85, bukan 70.",
+      "E": "90 × 30 = 2.700 detik = 45 menit, lebih dari waktu yang tersedia."
+    }
+  },
+  {
+    "id": "lbi-strategi-membaca-006",
+    "subtest": "lbi",
+    "topic": "strategi-membaca",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Untuk menangkap gagasan pokok sebuah paragraf deduktif dengan cepat, bagian yang paling perlu dibaca adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "kalimat yang memuat angka"
+      },
+      {
+        "key": "B",
+        "text": "kalimat yang memuat contoh"
+      },
+      {
+        "key": "C",
+        "text": "kalimat yang paling panjang"
+      },
+      {
+        "key": "D",
+        "text": "kalimat pertama"
+      },
+      {
+        "key": "E",
+        "text": "kalimat terakhir"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf deduktif meletakkan kalimat utama di awal, lalu diikuti kalimat penjelas.",
+    "whyWrong": {
+      "A": "Angka biasanya merupakan rincian penjelas.",
+      "B": "Contoh adalah penjelas, bukan gagasan pokok.",
+      "C": "Panjang kalimat tidak menentukan gagasan pokok.",
+      "E": "Kalimat terakhir memuat gagasan pokok pada paragraf induktif."
+    }
+  },
+  {
+    "id": "lbi-strategi-membaca-007",
+    "subtest": "lbi",
+    "topic": "strategi-membaca",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Strategi yang tepat untuk menjawab soal \"Pernyataan yang TIDAK sesuai dengan isi teks adalah ....\" adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "memilih opsi yang memuat kata dari judul"
+      },
+      {
+        "key": "B",
+        "text": "memilih opsi yang paling sesuai dengan teks"
+      },
+      {
+        "key": "C",
+        "text": "memilih opsi berdasarkan pengetahuan umum"
+      },
+      {
+        "key": "D",
+        "text": "memilih opsi yang paling panjang"
+      },
+      {
+        "key": "E",
+        "text": "mencocokkan setiap opsi dengan teks, lalu memilih satu opsi yang bertentangan atau tidak didukung teks"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Pada soal negatif, empat opsi sesuai dengan teks dan satu tidak. Cara aman: tandai setiap opsi sesuai atau tidak berdasarkan bukti dalam teks.",
+    "whyWrong": {
+      "A": "Opsi yang memuat kata dari judul bisa saja sesuai dengan teks.",
+      "B": "Soal meminta yang TIDAK sesuai.",
+      "C": "Jawaban harus didasarkan pada teks.",
+      "D": "Panjang opsi tidak berhubungan dengan kebenaran."
+    }
+  },
+  {
+    "id": "lbi-strategi-membaca-008",
+    "subtest": "lbi",
+    "topic": "strategi-membaca",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Pada pertanyaan \"Menurut paragraf 3, apa alasan petani menunda panen?\", kata kunci yang perlu dicari di teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "paragraf 3 dan alasan menunda panen"
+      },
+      {
+        "key": "B",
+        "text": "semua kata *petani* di paragraf 1"
+      },
+      {
+        "key": "C",
+        "text": "angka-angka di paragraf terakhir"
+      },
+      {
+        "key": "D",
+        "text": "kata *menurut* di seluruh teks"
+      },
+      {
+        "key": "E",
+        "text": "judul teks"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pertanyaan sudah memberi tempat (paragraf 3) dan informasi yang dicari (alasan menunda panen). Penanda sebab seperti *karena* atau *sebab* di paragraf itu patut dicari.",
+    "whyWrong": {
+      "B": "Pertanyaan menunjuk paragraf 3.",
+      "C": "Tidak berkaitan dengan pertanyaan.",
+      "D": "Kata *menurut* hanya bagian dari pertanyaan.",
+      "E": "Judul tidak memuat alasan secara rinci."
+    }
+  },
+  {
+    "id": "lbi-strategi-membaca-009",
+    "subtest": "lbi",
+    "topic": "strategi-membaca",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Bacalah teks berikut.\n\n(1) Museum Bahari Sejahtera berdiri di bekas gudang rempah di tepi pelabuhan. Bangunannya berdinding tebal dengan jendela kecil untuk menjaga barang tetap kering. (2) Koleksinya meliputi model perahu tradisional, peta pelayaran, dan alat navigasi. Setiap Sabtu, pemandu mengajak pengunjung berkeliling sambil bercerita. (3) Museum buka pukul 08.00–16.00, kecuali hari Senin. Pelajar yang menunjukkan kartu pelajar membayar setengah harga tiket umum.\n\nSeorang siswa hanya ingin mengetahui apakah pelajar mendapat potongan harga tiket. Bagian yang paling efisien untuk dibaca adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "paragraf (1), karena menjelaskan sejarah gedung museum"
+      },
+      {
+        "key": "B",
+        "text": "paragraf (3), karena memuat jam buka dan ketentuan harga tiket"
+      },
+      {
+        "key": "C",
+        "text": "seluruh teks dari awal secara kata demi kata"
+      },
+      {
+        "key": "D",
+        "text": "judul museum saja"
+      },
+      {
+        "key": "E",
+        "text": "paragraf (2), karena menyebut kegiatan pemandu setiap Sabtu"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Dengan memindai, kata *tiket* dan *pelajar* ditemukan di paragraf (3). Hanya bagian itu yang perlu dibaca cermat.",
+    "whyWrong": {
+      "A": "Paragraf (1) tidak menyebut harga tiket.",
+      "C": "Tidak efisien untuk satu informasi.",
+      "D": "Nama museum tidak memuat ketentuan tiket.",
+      "E": "Paragraf (2) tidak menyebut harga tiket."
+    }
+  },
+  {
+    "id": "lbi-strategi-membaca-010",
+    "subtest": "lbi",
+    "topic": "strategi-membaca",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Seorang siswa selalu membaca seluruh teks kata demi kata sebanyak dua kali sebelum melihat soal sehingga sering kehabisan waktu. Saran yang paling tepat untuknya adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "membaca teks tiga kali agar lebih paham"
+      },
+      {
+        "key": "B",
+        "text": "membaca hanya paragraf pertama setiap teks"
+      },
+      {
+        "key": "C",
+        "text": "membaca sekilas seluruh teks untuk memetakan isi tiap paragraf, lalu membaca cermat bagian yang ditanyakan"
+      },
+      {
+        "key": "D",
+        "text": "menjawab hanya berdasarkan opsi tanpa membaca teks"
+      },
+      {
+        "key": "E",
+        "text": "melewati semua soal bacaan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Membaca sekilas memberi peta isi teks dengan cepat. Setelah tahu pertanyaan, pembaca kembali ke bagian yang relevan dan membacanya dengan cermat.",
+    "whyWrong": {
+      "A": "Menambah waktu dan memperparah masalah.",
+      "B": "Banyak soal menanyakan paragraf lain.",
+      "D": "Jawaban harus berdasar pada teks.",
+      "E": "Soal bacaan adalah inti subtes literasi."
+    }
+  }
+]

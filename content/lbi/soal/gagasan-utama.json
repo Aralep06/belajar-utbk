@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbi-gagasan-utama-001",
+    "subtest": "lbi",
+    "topic": "gagasan-utama",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-lumut-kerak",
+    "prompt": "Gagasan utama teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sulfur dioksida adalah satu-satunya pencemar udara di kota."
+      },
+      {
+        "key": "B",
+        "text": "Pohon di tepi jalan raya lebih sedikit daripada pohon di halaman sekolah."
+      },
+      {
+        "key": "C",
+        "text": "Lumut kerak merupakan gabungan jamur dan ganggang yang saling menguntungkan."
+      },
+      {
+        "key": "D",
+        "text": "Lumut kerak peka terhadap pencemaran udara sehingga dapat dimanfaatkan sebagai petunjuk sederhana kualitas udara."
+      },
+      {
+        "key": "E",
+        "text": "Alat pengukur kualitas udara terlalu mahal untuk dimiliki sekolah."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 1 memperkenalkan lumut kerak, paragraf 2 menjelaskan kepekaannya terhadap pencemar, paragraf 3 pemanfaatannya sebagai bioindikator, dan paragraf 4 menilai cara itu murah serta layak dilakukan sekolah. Benang merahnya: kepekaan lumut kerak membuatnya berguna sebagai petunjuk kualitas udara.",
+    "whyWrong": {
+      "A": "Sulfur dioksida hanya disebut sebagai contoh (\"seperti\").",
+      "B": "Yang dibandingkan adalah lumut keraknya, bukan jumlah pohon.",
+      "C": "Terlalu sempit: hanya isi paragraf 1.",
+      "E": "Harga alat tidak dibahas; paragraf 4 hanya menyebut pengamatan lumut kerak murah."
+    }
+  },
+  {
+    "id": "lbi-gagasan-utama-002",
+    "subtest": "lbi",
+    "topic": "gagasan-utama",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-bank-sampah",
+    "prompt": "Gagasan utama paragraf 3 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Warga lebih menyukai bank sampah daripada tempat pembuangan akhir."
+      },
+      {
+        "key": "B",
+        "text": "Harga barang bekas terus naik setiap tahun."
+      },
+      {
+        "key": "C",
+        "text": "Pengurus bank sampah selalu bekerja tanpa upah."
+      },
+      {
+        "key": "D",
+        "text": "Pengepul tetap adalah satu-satunya syarat bank sampah bertahan."
+      },
+      {
+        "key": "E",
+        "text": "Banyak bank sampah tidak bertahan lama, sedangkan yang bertahan memiliki ciri pengelolaan tertentu."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kalimat pertama paragraf 3 menyatakan tidak semua bank sampah bertahan; kalimat berikutnya menjelaskan penyebab berhenti dan ciri bank sampah yang bertahan. Gagasan utamanya mencakup keduanya.",
+    "whyWrong": {
+      "A": "Tidak dibahas di paragraf 3.",
+      "B": "Paragraf 3 justru menyebut harga barang bekas bisa turun.",
+      "C": "Kata \"selalu\" berlebihan; bekerja tanpa upah hanya salah satu penyebab bank sampah berhenti.",
+      "D": "Pengepul tetap hanya satu dari tiga ciri yang disebut."
+    }
+  },
+  {
+    "id": "lbi-gagasan-utama-003",
+    "subtest": "lbi",
+    "topic": "gagasan-utama",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-bayar-kode-qr",
+    "prompt": "Gagasan utama teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembayaran kode QR di pasar tradisional membawa manfaat sekaligus kendala sehingga pembayaran tunai tetap perlu dilayani."
+      },
+      {
+        "key": "B",
+        "text": "Pemerintah perlu memperkuat sinyal internet di pasar."
+      },
+      {
+        "key": "C",
+        "text": "Penipuan dengan bukti transfer palsu terjadi di semua pasar."
+      },
+      {
+        "key": "D",
+        "text": "Catatan transaksi memudahkan pedagang memperoleh pinjaman usaha."
+      },
+      {
+        "key": "E",
+        "text": "Pedagang pasar tradisional menolak pembayaran nontunai."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 1–2 menjelaskan manfaat, paragraf 3 kendala, dan paragraf 4 simpulan bahwa uang tunai belum saatnya ditinggalkan. Gagasan utama harus mencakup ketiganya.",
+    "whyWrong": {
+      "B": "Pemerintah dan usulan itu tidak dibahas.",
+      "C": "Kata \"semua\" berlebihan; teks hanya menyebut ada kasus.",
+      "D": "Terlalu sempit: hanya isi paragraf 2.",
+      "E": "Teks justru menyebut banyak lapak memasang kode QR."
+    }
+  },
+  {
+    "id": "lbi-gagasan-utama-004",
+    "subtest": "lbi",
+    "topic": "gagasan-utama",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-tenun-ikat",
+    "prompt": "Gagasan utama paragraf 2 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kain pabrik lebih murah daripada tenun tangan."
+      },
+      {
+        "key": "B",
+        "text": "Tenun memiliki makna sosial dan budaya bagi masyarakat pembuatnya."
+      },
+      {
+        "key": "C",
+        "text": "Tenun ikat dikerjakan selama berbulan-bulan."
+      },
+      {
+        "key": "D",
+        "text": "Motif tenun hanya boleh dipakai dalam upacara adat."
+      },
+      {
+        "key": "E",
+        "text": "Anak laki-laki tidak boleh belajar menenun."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat pertama paragraf 2 (\"tenun bukan sekadar kain\") adalah kalimat utama. Kalimat lain menjelaskan fungsi adat motif dan cara pengetahuannya diwariskan.",
+    "whyWrong": {
+      "A": "Itu isi paragraf 3.",
+      "C": "Itu isi paragraf 1.",
+      "D": "Kata \"hanya\" berlebihan; motif juga dipakai sebagai mas kawin dan penanda asal kampung.",
+      "E": "Tidak disebutkan dalam teks."
+    }
+  },
+  {
+    "id": "lbi-gagasan-utama-005",
+    "subtest": "lbi",
+    "topic": "gagasan-utama",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-mendongeng",
+    "prompt": "Gagasan utama teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Video kartun lebih bermanfaat daripada dongeng."
+      },
+      {
+        "key": "B",
+        "text": "Orang tua yang bekerja tidak punya waktu untuk anaknya."
+      },
+      {
+        "key": "C",
+        "text": "Mendongeng bermanfaat bagi perkembangan bahasa dan daya bayang anak sehingga kebiasaan itu perlu dihidupkan kembali."
+      },
+      {
+        "key": "D",
+        "text": "Kisah kancil adalah dongeng paling terkenal di Indonesia."
+      },
+      {
+        "key": "E",
+        "text": "Anak sebaiknya membaca novel sejak kecil."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 1–2 berisi manfaat dongeng (kosakata dan daya bayang), paragraf 3 menyebut kebiasaan itu memudar, dan paragraf 4 mengajak meluangkan sepuluh menit untuk mendongeng.",
+    "whyWrong": {
+      "A": "Berlawanan dengan isi paragraf 3.",
+      "B": "Terlalu luas dan tidak dinyatakan teks; paragraf 4 justru menyebut sepuluh menit sudah bisa dipakai.",
+      "D": "Kisah kancil hanya contoh; keterkenalannya tidak dibahas.",
+      "E": "Novel hanya disebut sebagai contoh karya sastra yang lebih panjang."
+    }
+  },
+  {
+    "id": "lbi-gagasan-utama-006",
+    "subtest": "lbi",
+    "topic": "gagasan-utama",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-gula-minuman",
+    "prompt": "Gagasan utama paragraf 2 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Batas gula harian berbeda untuk setiap orang."
+      },
+      {
+        "key": "B",
+        "text": "Semua orang yang minum teh manis akan terkena diabetes."
+      },
+      {
+        "key": "C",
+        "text": "Nasi dan buah mengandung lebih banyak gula daripada minuman."
+      },
+      {
+        "key": "D",
+        "text": "Gula dalam minuman mudah dikonsumsi berlebihan dan dalam jangka panjang meningkatkan risiko penyakit."
+      },
+      {
+        "key": "E",
+        "text": "Minuman manis membuat perut cepat kenyang."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kalimat pertama paragraf 2 adalah kalimat utama; kalimat kedua memberi alasannya (minuman tidak mengenyangkan) dan kalimat ketiga dampak jangka panjangnya.",
+    "whyWrong": {
+      "A": "Tidak dibahas di paragraf 2.",
+      "B": "Teks hanya menyebut risiko meningkat.",
+      "C": "Tidak dibahas; nasi dan buah disebut karena mengenyangkan.",
+      "E": "Kebalikannya."
+    }
+  },
+  {
+    "id": "lbi-gagasan-utama-007",
+    "subtest": "lbi",
+    "topic": "gagasan-utama",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-sisa-makanan",
+    "prompt": "Gagasan utama teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Metana memerangkap panas lebih kuat daripada karbon dioksida."
+      },
+      {
+        "key": "B",
+        "text": "Kompos adalah satu-satunya cara mengurangi sisa makanan."
+      },
+      {
+        "key": "C",
+        "text": "Pedagang harus menjual buah yang kurang menarik dengan harga mahal."
+      },
+      {
+        "key": "D",
+        "text": "Pesta pernikahan adalah penyumbang sisa makanan terbesar."
+      },
+      {
+        "key": "E",
+        "text": "Sisa makanan menimbulkan kerugian sumber daya dan lingkungan, dan dapat dikurangi melalui kebiasaan sehari-hari."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 1 memperkenalkan masalah, paragraf 2 kerugiannya, paragraf 3 penyebabnya, dan paragraf 4 langkah menguranginya. Opsi yang benar mencakup kerugian dan cara mengurangi.",
+    "whyWrong": {
+      "A": "Terlalu sempit: hanya satu detail paragraf 2.",
+      "B": "Kompos hanya salah satu dari beberapa langkah.",
+      "C": "Tidak dibahas.",
+      "D": "Pesta pernikahan hanya contoh pembuka; tidak disebut sebagai penyumbang terbesar."
+    }
+  },
+  {
+    "id": "lbi-gagasan-utama-008",
+    "subtest": "lbi",
+    "topic": "gagasan-utama",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-jejak-digital",
+    "prompt": "Gagasan utama paragraf 3 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jejak digital dapat membahayakan keamanan sehingga remaja perlu berhati-hati membagikan informasi pribadi."
+      },
+      {
+        "key": "B",
+        "text": "Perguruan tinggi memeriksa akun media sosial calon mahasiswa."
+      },
+      {
+        "key": "C",
+        "text": "Orang asing selalu mengetahui lokasi setiap remaja."
+      },
+      {
+        "key": "D",
+        "text": "Jejak digital dapat menjadi bukti kemampuan seseorang."
+      },
+      {
+        "key": "E",
+        "text": "Foto seragam sekolah dilarang diunggah ke media sosial."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat pertama paragraf 3 menyatakan bahaya keamanan; kalimat kedua memberi contoh; kalimat ketiga memberi saran. Gagasan utamanya mencakup bahaya dan sikap hati-hati.",
+    "whyWrong": {
+      "B": "Itu isi paragraf 2.",
+      "C": "Kata \"selalu\" dan \"setiap\" berlebihan.",
+      "D": "Itu isi paragraf 4.",
+      "E": "Tidak ada larangan; foto seragam hanya contoh informasi yang berisiko."
+    }
+  },
+  {
+    "id": "lbi-gagasan-utama-009",
+    "subtest": "lbi",
+    "topic": "gagasan-utama",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-jalur-rempah",
+    "prompt": "Gagasan utama teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pesawat terbang menggantikan perahu dagang di Nusantara."
+      },
+      {
+        "key": "B",
+        "text": "Perdagangan rempah melalui laut di Nusantara tidak hanya memindahkan barang, tetapi juga mempertemukan berbagai budaya."
+      },
+      {
+        "key": "C",
+        "text": "Bahasa Melayu berasal dari Kepulauan Maluku."
+      },
+      {
+        "key": "D",
+        "text": "Cengkih dan pala adalah rempah termahal di dunia."
+      },
+      {
+        "key": "E",
+        "text": "Sejarah sebaiknya diajarkan sebagai daftar tahun."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 1–2 menjelaskan pelayaran dan perdagangan rempah; paragraf 3–4 menekankan pertemuan budaya di kota pelabuhan. Gagasan utama mencakup keduanya.",
+    "whyWrong": {
+      "A": "Tidak dibahas.",
+      "C": "Tidak disebutkan.",
+      "D": "Teks hanya menyebut rempah itu paling dicari, bukan termahal di dunia.",
+      "E": "Penulis justru mengkritik cara itu."
+    }
+  },
+  {
+    "id": "lbi-gagasan-utama-010",
+    "subtest": "lbi",
+    "topic": "gagasan-utama",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-bahasa-daerah",
+    "prompt": "Gagasan utama paragraf 2 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ahli bahasa meneliti percakapan keluarga di Kupang."
+      },
+      {
+        "key": "B",
+        "text": "Orang tua tidak mau memakai bahasa daerah."
+      },
+      {
+        "key": "C",
+        "text": "Sebuah bahasa terancam ketika tidak lagi dipakai oleh generasi muda."
+      },
+      {
+        "key": "D",
+        "text": "Indonesia memiliki ratusan bahasa daerah."
+      },
+      {
+        "key": "E",
+        "text": "Bahasa daerah lebih sulit dipelajari daripada bahasa Indonesia."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 2 menjelaskan bahwa bahasa bertahan selama dipakai generasi muda dan terancam bila hanya dipakai orang tua.",
+    "whyWrong": {
+      "A": "Tidak disebutkan; contoh Kupang ada di paragraf 1.",
+      "B": "Justru orang tua yang masih memakainya.",
+      "D": "Itu isi paragraf 3.",
+      "E": "Tidak dibahas."
+    }
+  }
+]

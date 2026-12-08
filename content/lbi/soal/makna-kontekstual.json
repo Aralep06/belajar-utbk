@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbi-makna-kontekstual-001",
+    "subtest": "lbi",
+    "topic": "makna-kontekstual",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-lumut-kerak",
+    "prompt": "Kata *peka* pada paragraf 2 bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "kebal terhadap sesuatu"
+      },
+      {
+        "key": "B",
+        "text": "mudah ditemukan"
+      },
+      {
+        "key": "C",
+        "text": "tumbuh dengan cepat"
+      },
+      {
+        "key": "D",
+        "text": "mudah terpengaruh atau bereaksi terhadap sesuatu"
+      },
+      {
+        "key": "E",
+        "text": "berwarna cerah"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Jenis yang *peka* akan memudar atau mati jika udara tercemar dan dikontraskan dengan jenis lain yang *lebih tahan*. Jadi, peka berarti mudah terpengaruh.",
+    "whyWrong": {
+      "A": "Berlawanan makna; kebal sama dengan \"tahan\" yang dikontraskan dalam kalimat itu.",
+      "B": "Tidak sesuai konteks kalimat.",
+      "C": "Tidak berkaitan dengan kecepatan tumbuh.",
+      "E": "Tidak berkaitan dengan warna."
+    }
+  },
+  {
+    "id": "lbi-makna-kontekstual-002",
+    "subtest": "lbi",
+    "topic": "makna-kontekstual",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bank-sampah",
+    "prompt": "Kata *pengepul* pada paragraf 2 bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "warga yang menyetorkan sampah"
+      },
+      {
+        "key": "B",
+        "text": "petugas yang mencatat tabungan warga"
+      },
+      {
+        "key": "C",
+        "text": "alat untuk menimbang sampah"
+      },
+      {
+        "key": "D",
+        "text": "tempat pembuangan akhir"
+      },
+      {
+        "key": "E",
+        "text": "orang atau usaha yang membeli dan mengumpulkan barang bekas dalam jumlah banyak"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Sampah terpilah bernilai jual lebih tinggi karena *pengepul* tidak perlu memilahnya lagi. Jadi, pengepul adalah pihak yang membeli dan mengumpulkan barang bekas.",
+    "whyWrong": {
+      "A": "Warga adalah penabung, bukan pengepul.",
+      "B": "Itu peran petugas bank sampah di paragraf 1.",
+      "C": "Pengepul bukan alat.",
+      "D": "Pengepul adalah pelaku, bukan tempat."
+    }
+  },
+  {
+    "id": "lbi-makna-kontekstual-003",
+    "subtest": "lbi",
+    "topic": "makna-kontekstual",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bayar-kode-qr",
+    "prompt": "Kata *seragam* dalam kalimat \"peralihan ini tidak berjalan seragam\" bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sama di semua tempat atau bagi semua orang"
+      },
+      {
+        "key": "B",
+        "text": "resmi"
+      },
+      {
+        "key": "C",
+        "text": "pakaian yang sama bentuk dan warnanya"
+      },
+      {
+        "key": "D",
+        "text": "sesuai jadwal"
+      },
+      {
+        "key": "E",
+        "text": "cepat"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat-kalimat sesudahnya menunjukkan peralihan berjalan berbeda-beda: ada pedagang yang kesulitan, ada pasar yang sinyalnya lemah. Jadi, *seragam* berarti sama di semua tempat atau bagi semua orang.",
+    "whyWrong": {
+      "B": "Tidak sesuai konteks.",
+      "C": "Makna kata benda ini tidak sesuai dengan konteks kalimat.",
+      "D": "Tidak ada jadwal yang dibahas.",
+      "E": "Kalimat tidak membahas kecepatan."
+    }
+  },
+  {
+    "id": "lbi-makna-kontekstual-004",
+    "subtest": "lbi",
+    "topic": "makna-kontekstual",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-tenun-ikat",
+    "prompt": "Frasa *ingatan bersama* pada paragraf 4 bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "kenangan pribadi seorang penenun"
+      },
+      {
+        "key": "B",
+        "text": "pengetahuan dan pengalaman yang dimiliki dan diwariskan sebuah masyarakat"
+      },
+      {
+        "key": "C",
+        "text": "catatan penjualan kain di media sosial"
+      },
+      {
+        "key": "D",
+        "text": "daftar nama penenun di sebuah desa"
+      },
+      {
+        "key": "E",
+        "text": "kemampuan seseorang menghafal motif"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 2 menunjukkan motif terkait upacara adat, mas kawin, dan asal kampung, lalu diwariskan turun-temurun. Itulah *ingatan bersama*: pengetahuan milik masyarakat yang diwariskan.",
+    "whyWrong": {
+      "A": "Kata *bersama* menunjukkan milik banyak orang.",
+      "C": "Tidak sesuai konteks.",
+      "D": "Tidak sesuai konteks.",
+      "E": "Ingatan bersama milik masyarakat, bukan perorangan."
+    }
+  },
+  {
+    "id": "lbi-makna-kontekstual-005",
+    "subtest": "lbi",
+    "topic": "makna-kontekstual",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-mendongeng",
+    "prompt": "Kata *bekal* pada paragraf 2 bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "makanan yang dibawa dalam perjalanan"
+      },
+      {
+        "key": "B",
+        "text": "hambatan dalam membaca"
+      },
+      {
+        "key": "C",
+        "text": "kemampuan yang menjadi modal untuk kegiatan berikutnya"
+      },
+      {
+        "key": "D",
+        "text": "tugas sekolah"
+      },
+      {
+        "key": "E",
+        "text": "hadiah dari orang tua"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Daya bayang disebut \"bekal penting untuk menikmati karya sastra yang lebih panjang\". Dalam konteks ini, *bekal* berarti modal kemampuan untuk kegiatan selanjutnya.",
+    "whyWrong": {
+      "A": "Makna harfiah ini tidak sesuai konteks.",
+      "B": "Berlawanan; bekal bersifat membantu.",
+      "D": "Tidak sesuai konteks.",
+      "E": "Tidak sesuai konteks paragraf 2."
+    }
+  },
+  {
+    "id": "lbi-makna-kontekstual-006",
+    "subtest": "lbi",
+    "topic": "makna-kontekstual",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-gula-minuman",
+    "prompt": "Kata *responden* pada paragraf 3 bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "label informasi nilai gizi"
+      },
+      {
+        "key": "B",
+        "text": "penjual minuman di kantin"
+      },
+      {
+        "key": "C",
+        "text": "orang yang menolak mengikuti survei"
+      },
+      {
+        "key": "D",
+        "text": "orang yang menjawab pertanyaan dalam survei"
+      },
+      {
+        "key": "E",
+        "text": "peneliti yang menyusun survei"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Dalam survei, *responden* adalah orang yang memberi jawaban. Di paragraf 3, responden adalah teman sekelas yang ditanya tentang kebiasaan mereka.",
+    "whyWrong": {
+      "A": "Responden adalah orang, bukan label.",
+      "B": "Tidak sesuai konteks.",
+      "C": "Responden justru orang yang ikut menjawab.",
+      "E": "Penyusun survei adalah siswa SMA yang melakukan survei, bukan responden."
+    }
+  },
+  {
+    "id": "lbi-makna-kontekstual-007",
+    "subtest": "lbi",
+    "topic": "makna-kontekstual",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-sisa-makanan",
+    "prompt": "Kata *sungkan* pada paragraf 3 bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "merasa yakin"
+      },
+      {
+        "key": "B",
+        "text": "merasa marah"
+      },
+      {
+        "key": "C",
+        "text": "merasa bosan"
+      },
+      {
+        "key": "D",
+        "text": "merasa lapar"
+      },
+      {
+        "key": "E",
+        "text": "merasa segan atau malu"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Orang mengambil banyak makanan sekaligus karena *sungkan* menambah lagi, yaitu merasa segan atau malu jika harus kembali mengambil.",
+    "whyWrong": {
+      "A": "Berlawanan dengan rasa ragu untuk menambah.",
+      "B": "Tidak sesuai konteks.",
+      "C": "Tidak sesuai konteks.",
+      "D": "Tidak sesuai konteks."
+    }
+  },
+  {
+    "id": "lbi-makna-kontekstual-008",
+    "subtest": "lbi",
+    "topic": "makna-kontekstual",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-jejak-digital",
+    "prompt": "Ungkapan *berpikir dua kali* pada paragraf 3 bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menimbang dengan saksama sebelum bertindak"
+      },
+      {
+        "key": "B",
+        "text": "berpikir dengan lambat"
+      },
+      {
+        "key": "C",
+        "text": "memikirkan dua hal sekaligus"
+      },
+      {
+        "key": "D",
+        "text": "mengulang pekerjaan sebanyak dua kali"
+      },
+      {
+        "key": "E",
+        "text": "ragu-ragu tanpa alasan"
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Berpikir dua kali* adalah ungkapan yang berarti mempertimbangkan baik-baik sebelum melakukan sesuatu, dalam hal ini sebelum membagikan informasi pribadi.",
+    "whyWrong": {
+      "B": "Ungkapan ini tidak berkaitan dengan kecepatan berpikir.",
+      "C": "Tidak sesuai makna ungkapan.",
+      "D": "Makna harfiah ini tidak sesuai.",
+      "E": "Ungkapan ini justru menganjurkan pertimbangan yang beralasan."
+    }
+  },
+  {
+    "id": "lbi-makna-kontekstual-009",
+    "subtest": "lbi",
+    "topic": "makna-kontekstual",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-jalur-rempah",
+    "prompt": "Frasa *jalan raya utama* pada paragraf 1 bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "rute pesawat terbang"
+      },
+      {
+        "key": "B",
+        "text": "jalur perjalanan dan perdagangan yang paling banyak dipakai"
+      },
+      {
+        "key": "C",
+        "text": "jalan beraspal di tepi pantai"
+      },
+      {
+        "key": "D",
+        "text": "jalan yang dibangun oleh para pelaut"
+      },
+      {
+        "key": "E",
+        "text": "jalan menuju pasar rempah di Eropa"
+      }
+    ],
+    "answer": "B",
+    "explanation": "*Jalan raya utama* dipakai secara kiasan: laut adalah jalur yang paling banyak dilalui untuk bepergian dan berdagang.",
+    "whyWrong": {
+      "A": "Teks berlatar sebelum ada pesawat.",
+      "C": "Makna harfiah ini tidak sesuai; yang dimaksud adalah laut.",
+      "D": "Tidak sesuai konteks.",
+      "E": "Terlalu sempit dan tidak sesuai konteks kalimat."
+    }
+  },
+  {
+    "id": "lbi-makna-kontekstual-010",
+    "subtest": "lbi",
+    "topic": "makna-kontekstual",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bahasa-daerah",
+    "prompt": "Kata *lazim* pada paragraf 1 bermakna ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "resmi"
+      },
+      {
+        "key": "B",
+        "text": "aneh"
+      },
+      {
+        "key": "C",
+        "text": "biasa atau sering terjadi"
+      },
+      {
+        "key": "D",
+        "text": "dilarang"
+      },
+      {
+        "key": "E",
+        "text": "jarang terjadi"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kalimat \"Percakapan seperti ini lazim terjadi di banyak daerah\" menunjukkan hal itu umum. *Lazim* berarti biasa.",
+    "whyWrong": {
+      "A": "Tidak sesuai konteks.",
+      "B": "Tidak sesuai; percakapan itu digambarkan umum.",
+      "D": "Tidak sesuai konteks.",
+      "E": "Berlawanan makna."
+    }
+  }
+]

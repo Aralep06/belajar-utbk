@@ -1,0 +1,381 @@
+[
+  {
+    "id": "lbi-tabel-grafik-teks-001",
+    "subtest": "lbi",
+    "topic": "tabel-grafik-teks",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-tabel-tidur",
+    "prompt": "Berdasarkan tabel, banyak siswa yang tidur kurang dari 6 jam adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "81 siswa"
+      },
+      {
+        "key": "B",
+        "text": "59 siswa"
+      },
+      {
+        "key": "C",
+        "text": "54 siswa"
+      },
+      {
+        "key": "D",
+        "text": "177 siswa"
+      },
+      {
+        "key": "E",
+        "text": "123 siswa"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Tidur kurang dari 6 jam = kelompok \"kurang dari 5 jam\" + \"5 sampai kurang dari 6 jam\" = 18% + 41% = 59%. Banyak siswa = 59% × 300 = 177.",
+    "whyWrong": {
+      "A": "Ini kelompok 6 sampai kurang dari 7 jam (27%).",
+      "B": "59 adalah persentasenya, bukan banyak siswa.",
+      "C": "Ini hanya kelompok kurang dari 5 jam (18%).",
+      "E": "Ini hanya kelompok 5 sampai kurang dari 6 jam (41%); kelompok kurang dari 5 jam belum dihitung."
+    }
+  },
+  {
+    "id": "lbi-tabel-grafik-teks-002",
+    "subtest": "lbi",
+    "topic": "tabel-grafik-teks",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-tabel-tidur",
+    "prompt": "Pernyataan yang didukung oleh teks dan tabel adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lebih dari separuh responden tidur paling sedikit 6 jam."
+      },
+      {
+        "key": "B",
+        "text": "Les sore adalah satu-satunya penyebab siswa tidur larut."
+      },
+      {
+        "key": "C",
+        "text": "Survei membuktikan bahwa kurang tidur menurunkan nilai ujian siswa."
+      },
+      {
+        "key": "D",
+        "text": "Kelompok terbesar responden tidur 6 sampai kurang dari 7 jam."
+      },
+      {
+        "key": "E",
+        "text": "Paling banyak 3% responden yang lama tidurnya memenuhi anjuran para ahli kesehatan."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Anjuran ahli adalah 8–10 jam. Hanya kelompok \"8 jam atau lebih\" (3%) yang mungkin memenuhinya; sebagian dari kelompok itu bisa saja tidur lebih dari 10 jam. Karena itu, yang tepat adalah *paling banyak* 3%.",
+    "whyWrong": {
+      "A": "Yang tidur paling sedikit 6 jam = 27% + 11% + 3% = 41%, kurang dari separuh.",
+      "B": "Teks menyebut les sore *dan* tugas sekolah, dan hanya sebagai alasan yang paling banyak disebut.",
+      "C": "Survei tidak mengukur nilai ujian.",
+      "D": "Kelompok terbesar adalah 5 sampai kurang dari 6 jam (41%)."
+    }
+  },
+  {
+    "id": "lbi-tabel-grafik-teks-003",
+    "subtest": "lbi",
+    "topic": "tabel-grafik-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-tabel-bank-sampah",
+    "prompt": "Berdasarkan teks, penurunan setoran plastik pada April paling mungkin disebabkan oleh ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "pengepul plastik berhenti membeli sementara sehingga warga menahan sampah plastiknya"
+      },
+      {
+        "key": "B",
+        "text": "bank sampah tutup sepanjang April"
+      },
+      {
+        "key": "C",
+        "text": "harga logam naik pada April"
+      },
+      {
+        "key": "D",
+        "text": "warga mengurangi pemakaian plastik secara permanen"
+      },
+      {
+        "key": "E",
+        "text": "warga beralih menyetor plastik ke bank sampah lain"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Teks menyebut pengepul plastik berhenti membeli selama tiga minggu pada April dan sebagian warga menyimpan dulu plastiknya. Kenaikan tajam pada Mei (160 kg) juga cocok dengan plastik yang ditahan lalu disetorkan.",
+    "whyWrong": {
+      "B": "Setoran kertas dan logam April tetap tercatat.",
+      "C": "Harga logam tidak disebut dalam teks.",
+      "D": "Setoran plastik naik lagi pada Mei dan Juni, jadi penurunannya tidak permanen.",
+      "E": "Teks menyebut warga menyimpan plastik di rumah."
+    }
+  },
+  {
+    "id": "lbi-tabel-grafik-teks-004",
+    "subtest": "lbi",
+    "topic": "tabel-grafik-teks",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "lbi-tabel-bank-sampah",
+    "prompt": "Berdasarkan tabel, tentukan apakah setiap pernyataan berikut Benar atau Salah.",
+    "statements": [
+      {
+        "text": "Setiap bulan, setoran logam paling sedikit di antara ketiga jenis sampah.",
+        "correct": true
+      },
+      {
+        "text": "Setoran kertas naik setiap bulan.",
+        "correct": false
+      },
+      {
+        "text": "Total setoran April lebih rendah daripada total setoran Maret.",
+        "correct": true
+      },
+      {
+        "text": "Setoran plastik pada Juni dua kali setoran plastik pada Januari.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Logam (28–35 kg) selalu lebih kecil daripada plastik dan kertas. Benar.\n2. Kertas turun dari 90 kg (Januari) ke 85 kg (Februari) dan dari 100 kg (April) ke 98 kg (Mei). Salah.\n3. Maret: 150 + 95 + 35 = 280 kg; April: 110 + 100 + 32 = 242 kg. Benar.\n4. 2 × 120 = 240 kg, sedangkan Juni 170 kg. Salah."
+  },
+  {
+    "id": "lbi-tabel-grafik-teks-005",
+    "subtest": "lbi",
+    "topic": "tabel-grafik-teks",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-tabel-cabai",
+    "prompt": "Kenaikan harga terbesar dari satu minggu ke minggu berikutnya terjadi antara ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "minggu 2 dan minggu 3"
+      },
+      {
+        "key": "B",
+        "text": "minggu 3 dan minggu 4"
+      },
+      {
+        "key": "C",
+        "text": "minggu 4 dan minggu 5"
+      },
+      {
+        "key": "D",
+        "text": "minggu 5 dan minggu 6"
+      },
+      {
+        "key": "E",
+        "text": "minggu 1 dan minggu 2"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Selisih tiap minggu: +2.000, +13.000, +15.000, −10.000, −12.000. Kenaikan terbesar Rp15.000, yaitu dari minggu 3 ke minggu 4.",
+    "whyWrong": {
+      "A": "Naik Rp13.000, lebih kecil daripada minggu 3 ke 4.",
+      "C": "Harga turun Rp10.000.",
+      "D": "Harga turun Rp12.000.",
+      "E": "Naik Rp2.000."
+    }
+  },
+  {
+    "id": "lbi-tabel-grafik-teks-006",
+    "subtest": "lbi",
+    "topic": "tabel-grafik-teks",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-tabel-cabai",
+    "prompt": "Simpulan yang paling didukung oleh teks dan tabel adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Harga cabai pada minggu 6 sudah kembali sama dengan minggu 1."
+      },
+      {
+        "key": "B",
+        "text": "Curah hujan naik karena harga cabai naik."
+      },
+      {
+        "key": "C",
+        "text": "Harga cenderung naik saat curah hujan tinggi dan turun saat curah hujan berkurang, tetapi data ini belum membuktikan bahwa hujan adalah satu-satunya penyebab."
+      },
+      {
+        "key": "D",
+        "text": "Harga tertinggi terjadi pada minggu dengan curah hujan terendah."
+      },
+      {
+        "key": "E",
+        "text": "Setiap kenaikan curah hujan 10 mm menaikkan harga tepat Rp1.000."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Harga dan curah hujan bergerak searah: keduanya memuncak di minggu 4 lalu turun. Teks memberi penjelasan yang masuk akal (hujan merusak tanaman), tetapi enam minggu data dari satu pasar hanya menunjukkan kecenderungan, belum membuktikan hujan sebagai satu-satunya penyebab.",
+    "whyWrong": {
+      "A": "Minggu 6 Rp48.000, minggu 1 Rp40.000.",
+      "B": "Arah sebab-akibatnya terbalik dan tidak masuk akal.",
+      "D": "Harga tertinggi (minggu 4) justru bersamaan dengan curah hujan tertinggi.",
+      "E": "Tidak ada pola tetap seperti itu; misalnya dari minggu 1 ke 2 hujan naik 15 mm, harga naik Rp2.000."
+    }
+  },
+  {
+    "id": "lbi-tabel-grafik-teks-007",
+    "subtest": "lbi",
+    "topic": "tabel-grafik-teks",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-tabel-perpustakaan",
+    "prompt": "Kategori buku yang jumlah peminjamannya naik paling banyak dari 2024 ke 2025 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "buku pelajaran"
+      },
+      {
+        "key": "B",
+        "text": "komik"
+      },
+      {
+        "key": "C",
+        "text": "sejarah"
+      },
+      {
+        "key": "D",
+        "text": "sains populer"
+      },
+      {
+        "key": "E",
+        "text": "novel"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Perubahan: novel −60, komik +70, sains populer +120, sejarah −10, buku pelajaran −20. Kenaikan terbesar pada sains populer.",
+    "whyWrong": {
+      "A": "Turun 20.",
+      "B": "Naik 70, lebih kecil daripada sains populer (naik 120).",
+      "C": "Turun 10.",
+      "E": "Turun 60."
+    }
+  },
+  {
+    "id": "lbi-tabel-grafik-teks-008",
+    "subtest": "lbi",
+    "topic": "tabel-grafik-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-tabel-perpustakaan",
+    "prompt": "Pernyataan yang TIDAK sesuai dengan tabel adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Peminjaman sains populer naik lebih dari 50%."
+      },
+      {
+        "key": "B",
+        "text": "Peminjaman buku sejarah turun dari 2024 ke 2025."
+      },
+      {
+        "key": "C",
+        "text": "Peminjaman komik pada 2025 lebih dari 600."
+      },
+      {
+        "key": "D",
+        "text": "Novel tetap menjadi kategori yang paling banyak dipinjam pada kedua tahun."
+      },
+      {
+        "key": "E",
+        "text": "Total peminjaman pada 2025 lebih sedikit daripada 2024."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Total 2024 = 820 + 540 + 210 + 150 + 400 = 2.120. Total 2025 = 760 + 610 + 330 + 140 + 380 = 2.220. Total 2025 justru lebih banyak, jadi pernyataan itu tidak sesuai.",
+    "whyWrong": {
+      "A": "Sesuai: naik 120 dari 210, yaitu sekitar 57%.",
+      "B": "Sesuai: 150 menjadi 140.",
+      "C": "Sesuai: 610.",
+      "D": "Sesuai: 820 dan 760 adalah angka terbesar di setiap tahun."
+    }
+  },
+  {
+    "id": "lbi-tabel-grafik-teks-009",
+    "subtest": "lbi",
+    "topic": "tabel-grafik-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-tabel-bus-sekolah",
+    "prompt": "Cara berangkat yang persentasenya turun paling banyak dari Juni ke Oktober adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "diantar dengan motor"
+      },
+      {
+        "key": "B",
+        "text": "mengendarai motor sendiri"
+      },
+      {
+        "key": "C",
+        "text": "jalan kaki"
+      },
+      {
+        "key": "D",
+        "text": "sepeda"
+      },
+      {
+        "key": "E",
+        "text": "angkot"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Perubahan: jalan kaki −1, sepeda +1, diantar motor −12, motor sendiri −5, angkot −5, bus sekolah +22. Penurunan terbesar pada siswa yang diantar dengan motor.",
+    "whyWrong": {
+      "B": "Turun 5 poin persen.",
+      "C": "Turun 1 poin persen.",
+      "D": "Naik 1 poin persen.",
+      "E": "Turun 5 poin persen."
+    }
+  },
+  {
+    "id": "lbi-tabel-grafik-teks-010",
+    "subtest": "lbi",
+    "topic": "tabel-grafik-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-tabel-bus-sekolah",
+    "prompt": "Simpulan yang paling tepat berdasarkan teks dan tabel adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Persentase siswa yang bersepeda berkurang setelah ada bus sekolah."
+      },
+      {
+        "key": "B",
+        "text": "Beroperasinya bus sekolah sejalan dengan berkurangnya persentase siswa yang diantar motor, mengendarai motor sendiri, dan naik angkot."
+      },
+      {
+        "key": "C",
+        "text": "Semua siswa yang sebelumnya berjalan kaki beralih ke bus sekolah."
+      },
+      {
+        "key": "D",
+        "text": "Bus sekolah menjadi cara berangkat yang paling banyak dipilih pada Oktober."
+      },
+      {
+        "key": "E",
+        "text": "Persentase siswa yang naik angkot naik setelah ada bus sekolah."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Bus sekolah naik dari 0% menjadi 22%, sementara diantar motor (−12), motor sendiri (−5), dan angkot (−5) turun. Kata \"sejalan\" tepat karena tabel menunjukkan perubahan bersamaan, bukan perpindahan tiap siswa.",
+    "whyWrong": {
+      "A": "Persentase sepeda naik dari 8% ke 9%.",
+      "C": "Persentase pejalan kaki hanya turun 1 poin.",
+      "D": "Pada Oktober, diantar dengan motor (28%) masih lebih banyak daripada bus sekolah (22%).",
+      "E": "Angkot turun dari 15% ke 10%."
+    }
+  }
+]

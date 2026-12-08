@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lbi-membandingkan-teks-001",
+    "subtest": "lbi",
+    "topic": "membandingkan-teks",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-banding-pr",
+    "prompt": "Persamaan kedua teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kedua penulis menyarankan agar PR dihapus."
+      },
+      {
+        "key": "B",
+        "text": "Kedua teks menyajikan data jumlah PR per hari."
+      },
+      {
+        "key": "C",
+        "text": "Kedua teks menyalahkan siswa yang menyalin PR."
+      },
+      {
+        "key": "D",
+        "text": "Kedua penulis sama-sama menyarankan perbaikan cara pemberian PR."
+      },
+      {
+        "key": "E",
+        "text": "Kedua teks menyatakan bahwa PR melatih kemandirian."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Teks 1 menyarankan PR dibuat lebih singkat dan terarah. Teks 2 menyarankan sekolah mengatur jumlah PR antarguru. Keduanya sama-sama mengusulkan perbaikan cara pemberian PR.",
+    "whyWrong": {
+      "A": "Teks 1 menyatakan PR sebaiknya tidak dihapus, dan Teks 2 hanya meminta jumlahnya diatur.",
+      "B": "Hanya Teks 2 yang menyebut rata-rata empat mata pelajaran.",
+      "C": "Teks 2 menyebut penyalinan sebagai akibat kelelahan, bukan menyalahkan siswa; Teks 1 tidak membahasnya.",
+      "E": "Hanya Teks 1 yang menyatakannya."
+    }
+  },
+  {
+    "id": "lbi-membandingkan-teks-002",
+    "subtest": "lbi",
+    "topic": "membandingkan-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-banding-pr",
+    "prompt": "Perbedaan kedua teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Teks 1 berisi data survei, sedangkan Teks 2 berisi pendapat tanpa data."
+      },
+      {
+        "key": "B",
+        "text": "Teks 1 menolak semua PR, sedangkan Teks 2 mendukung semua PR."
+      },
+      {
+        "key": "C",
+        "text": "Teks 1 membahas siswa SD, sedangkan Teks 2 membahas siswa SMA."
+      },
+      {
+        "key": "D",
+        "text": "Teks 1 menekankan dampak buruk PR, sedangkan Teks 2 menekankan manfaatnya."
+      },
+      {
+        "key": "E",
+        "text": "Teks 1 menekankan manfaat PR, sedangkan Teks 2 menekankan dampak buruk PR yang menumpuk."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Teks 1 menguraikan manfaat PR (berlatih mandiri, mengenali kelemahan, mengatur waktu). Teks 2 menguraikan akibat PR yang menumpuk (kurang tidur, dikerjakan asal, menguras tenaga).",
+    "whyWrong": {
+      "A": "Justru Teks 2 yang menyebut data rata-rata PR.",
+      "B": "Teks 1 tidak menolak PR, dan Teks 2 tidak mendukung semua PR.",
+      "C": "Teks 1 tidak menyebut jenjang SD; ia menyinggung persiapan ke perguruan tinggi.",
+      "D": "Terbalik."
+    }
+  },
+  {
+    "id": "lbi-membandingkan-teks-003",
+    "subtest": "lbi",
+    "topic": "membandingkan-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-banding-kerja-paruh-waktu",
+    "prompt": "Informasi dalam Teks 2 melengkapi Teks 1 dengan cara ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menunjukkan bahwa manfaat kerja paruh waktu perlu diimbangi dengan pembatasan jam kerja"
+      },
+      {
+        "key": "B",
+        "text": "membuktikan bahwa semua mahasiswa yang bekerja nilainya turun"
+      },
+      {
+        "key": "C",
+        "text": "menjelaskan cara menghadapi wawancara kerja"
+      },
+      {
+        "key": "D",
+        "text": "membantah bahwa kerja paruh waktu memberi pengalaman"
+      },
+      {
+        "key": "E",
+        "text": "menambahkan contoh tempat kerja selain kafe dan toko buku"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Teks 1 hanya membahas manfaat. Teks 2 menambahkan syarat: manfaat itu tidak merugikan kuliah selama jam kerjanya tidak berlebihan.",
+    "whyWrong": {
+      "B": "Mahasiswa yang bekerja kurang dari 10 jam nilainya hampir sama dengan yang tidak bekerja.",
+      "C": "Tidak dibahas dalam Teks 2.",
+      "D": "Teks 2 tidak membahas pengalaman kerja.",
+      "E": "Teks 2 tidak menyebut tempat kerja."
+    }
+  },
+  {
+    "id": "lbi-membandingkan-teks-004",
+    "subtest": "lbi",
+    "topic": "membandingkan-teks",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-banding-kerja-paruh-waktu",
+    "prompt": "Seorang mahasiswa ingin bekerja paruh waktu tanpa mengorbankan kuliahnya. Berdasarkan kedua teks, saran yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "memilih pekerjaan bergaji tertinggi tanpa memperhatikan jam kerja"
+      },
+      {
+        "key": "B",
+        "text": "bekerja paruh waktu dengan jam kerja terbatas, misalnya kurang dari 10 jam per minggu"
+      },
+      {
+        "key": "C",
+        "text": "tidak bekerja sama sekali karena bekerja pasti menurunkan indeks prestasi"
+      },
+      {
+        "key": "D",
+        "text": "bekerja hanya di kafe karena hanya di sana mahasiswa belajar melayani orang"
+      },
+      {
+        "key": "E",
+        "text": "bekerja lebih dari 20 jam per minggu agar pengalamannya lebih banyak"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Teks 1 memberi alasan untuk bekerja (pengalaman, menghargai uang). Teks 2 memberi batasnya (jam kerja rendah tidak mengganggu prestasi). Gabungan keduanya: bekerja dengan jam terbatas.",
+    "whyWrong": {
+      "A": "Bertentangan dengan Teks 2 yang menekankan jam kerja.",
+      "C": "Teks 2 menunjukkan kerja kurang dari 10 jam per minggu hampir tidak berpengaruh.",
+      "D": "Teks 1 menyebut kafe, toko buku, dan kantor kecil; tidak ada kata \"hanya\".",
+      "E": "Teks 2 mengaitkan jam kerja sebanyak itu dengan indeks prestasi yang lebih rendah."
+    }
+  },
+  {
+    "id": "lbi-membandingkan-teks-005",
+    "subtest": "lbi",
+    "topic": "membandingkan-teks",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-banding-hujan",
+    "prompt": "Perbedaan sudut pandang kedua penggalan cerita adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Teks 1 memakai sudut pandang orang ketiga, sedangkan Teks 2 memakai sudut pandang orang pertama."
+      },
+      {
+        "key": "B",
+        "text": "Kedua teks memakai sudut pandang orang pertama."
+      },
+      {
+        "key": "C",
+        "text": "Teks 1 memakai sudut pandang orang pertama, sedangkan Teks 2 memakai sudut pandang orang ketiga."
+      },
+      {
+        "key": "D",
+        "text": "Kedua teks memakai sudut pandang orang ketiga."
+      },
+      {
+        "key": "E",
+        "text": "Teks 1 memakai sudut pandang orang kedua."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Teks 1 dituturkan oleh tokoh *aku* (orang pertama). Teks 2 dituturkan oleh pencerita di luar cerita yang menyebut tokoh dengan nama *Pak Darto* dan *ia* (orang ketiga).",
+    "whyWrong": {
+      "A": "Terbalik: Teks 1 memakai kata *aku*.",
+      "B": "Teks 2 memakai nama tokoh dan kata *ia*.",
+      "D": "Teks 1 memakai kata *aku*.",
+      "E": "Tidak ada kata *kamu* atau *engkau* sebagai pusat cerita."
+    }
+  },
+  {
+    "id": "lbi-membandingkan-teks-006",
+    "subtest": "lbi",
+    "topic": "membandingkan-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-banding-hujan",
+    "prompt": "Perbedaan perasaan tokoh terhadap hujan dalam kedua teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kedua tokoh sama-sama gembira karena hujan."
+      },
+      {
+        "key": "B",
+        "text": "Kedua tokoh sama-sama kecewa karena hujan."
+      },
+      {
+        "key": "C",
+        "text": "Tokoh Teks 1 senang karena ujian dibatalkan."
+      },
+      {
+        "key": "D",
+        "text": "Tokoh Teks 1 merasa hujan menghalanginya, sedangkan tokoh Teks 2 menyambut hujan dengan lega."
+      },
+      {
+        "key": "E",
+        "text": "Tokoh Teks 2 sedih karena payungnya sobek."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Teks 1: hujan \"seakan-akan sengaja menahan langkahku\" pada hari ujian, sehingga tokoh merasa terhalang. Teks 2: setelah kemarau panjang, hujan terasa seperti jawaban doa, sehingga tokoh lega.",
+    "whyWrong": {
+      "A": "Tokoh Teks 1 merasa langkahnya ditahan.",
+      "B": "Pak Darto tersenyum dan merasa doanya terjawab.",
+      "C": "Tidak ada informasi bahwa ujian dibatalkan.",
+      "E": "Payung sobek hanya detail latar; Pak Darto tetap tersenyum."
+    }
+  },
+  {
+    "id": "lbi-membandingkan-teks-007",
+    "subtest": "lbi",
+    "topic": "membandingkan-teks",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-banding-kantong-plastik",
+    "prompt": "Hal yang disetujui oleh kedua teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aturan itu sudah berhasil mengurangi seluruh sampah plastik di kota."
+      },
+      {
+        "key": "B",
+        "text": "Pembeli menolak membawa tas belanja sendiri."
+      },
+      {
+        "key": "C",
+        "text": "Kantong sampah plastik tebal tidak lagi dibeli."
+      },
+      {
+        "key": "D",
+        "text": "Pasar tradisional juga terkena aturan kantong plastik berbayar."
+      },
+      {
+        "key": "E",
+        "text": "Pemakaian kantong plastik di kasir toko swalayan berkurang setelah aturan diterapkan."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Teks 1 melaporkan penurunan lebih dari separuh, dan Teks 2 mengakui \"kantong plastik di kasir memang berkurang\". Itulah titik temu keduanya.",
+    "whyWrong": {
+      "A": "Teks 2 meragukan hal ini.",
+      "B": "Teks 1 menyebut banyak pembeli membawa tas sendiri.",
+      "C": "Teks 2 menyebut pembelian kantong sampah tebal justru bertambah.",
+      "D": "Teks 2 menyatakan pasar tradisional tidak terkena aturan."
+    }
+  },
+  {
+    "id": "lbi-membandingkan-teks-008",
+    "subtest": "lbi",
+    "topic": "membandingkan-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-banding-kantong-plastik",
+    "prompt": "Sikap penulis Teks 2 terhadap simpulan Teks 1 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menganggap simpulan itu terlalu cepat karena belum memperhitungkan pemakaian plastik di tempat lain"
+      },
+      {
+        "key": "B",
+        "text": "tidak peduli terhadap masalah sampah plastik"
+      },
+      {
+        "key": "C",
+        "text": "menganggap aturan itu seharusnya dicabut"
+      },
+      {
+        "key": "D",
+        "text": "menyetujui sepenuhnya simpulan Teks 1"
+      },
+      {
+        "key": "E",
+        "text": "menolak bahwa kantong plastik di kasir berkurang"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Teks 1 menyimpulkan aturan berhasil mengubah kebiasaan. Teks 2 menerima data di kasir, tetapi menunjukkan plastik berpindah ke kantong sampah tebal dan pasar tradisional. Jadi, penulis Teks 2 menilai simpulan itu terlalu cepat.",
+    "whyWrong": {
+      "B": "Teks 2 membahas masalah itu dengan rinci.",
+      "C": "Teks 2 tidak meminta aturan dicabut, hanya cara menilai keberhasilannya diperluas.",
+      "D": "Teks 2 menyebut penurunan di kasir \"belum seluruh cerita\".",
+      "E": "Teks 2 justru mengakui pengurangan itu."
+    }
+  },
+  {
+    "id": "lbi-membandingkan-teks-009",
+    "subtest": "lbi",
+    "topic": "membandingkan-teks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-banding-buku",
+    "prompt": "Perbedaan fokus kedua teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Teks 1 menyoroti kemudahan akses buku digital, sedangkan Teks 2 menyoroti keunggulan buku cetak."
+      },
+      {
+        "key": "B",
+        "text": "Teks 1 menyoroti keunggulan buku cetak untuk pemahaman mendalam, sedangkan Teks 2 menyoroti kemudahan akses buku digital."
+      },
+      {
+        "key": "C",
+        "text": "Kedua teks menolak buku digital."
+      },
+      {
+        "key": "D",
+        "text": "Teks 1 membahas kamus, sedangkan Teks 2 membahas novel."
+      },
+      {
+        "key": "E",
+        "text": "Teks 1 membahas harga buku, sedangkan Teks 2 membahas penerbit."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Teks 1 berfokus pada daya ingat dan pemahaman saat membaca buku cetak. Teks 2 berfokus pada akses dan fitur buku digital.",
+    "whyWrong": {
+      "A": "Terbalik.",
+      "C": "Teks 2 justru menguraikan kelebihan buku digital.",
+      "D": "Kamus disebut di Teks 2, dan Teks 1 tidak membahas novel secara khusus.",
+      "E": "Harga dan penerbit tidak dibahas."
+    }
+  },
+  {
+    "id": "lbi-membandingkan-teks-010",
+    "subtest": "lbi",
+    "topic": "membandingkan-teks",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-banding-buku",
+    "prompt": "Kedua penulis kemungkinan besar sepakat bahwa ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "kamus tidak diperlukan saat membaca"
+      },
+      {
+        "key": "B",
+        "text": "siswa di daerah terpencil tidak membutuhkan buku"
+      },
+      {
+        "key": "C",
+        "text": "membaca di layar memiliki kelemahan yang perlu diperhatikan"
+      },
+      {
+        "key": "D",
+        "text": "buku cetak harus diganti seluruhnya dengan buku digital"
+      },
+      {
+        "key": "E",
+        "text": "isi buku digital lebih mudah diingat daripada buku cetak"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Teks 1 menyiratkan bahwa membaca di layar kurang mendukung ingatan pada cerita panjang. Teks 2 menyebut membaca di layar mudah terganggu pemberitahuan. Keduanya mengakui ada kelemahan membaca di layar.",
+    "whyWrong": {
+      "A": "Teks 2 menyebut kamus sebagai kemudahan.",
+      "B": "Teks 2 justru menyebut buku digital membantu mereka.",
+      "D": "Teks 1 menyatakan buku cetak masih layak dipilih.",
+      "E": "Bertentangan dengan Teks 1."
+    }
+  }
+]

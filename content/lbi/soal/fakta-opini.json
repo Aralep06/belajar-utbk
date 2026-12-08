@@ -1,0 +1,378 @@
+[
+  {
+    "id": "lbi-fakta-opini-001",
+    "subtest": "lbi",
+    "topic": "fakta-opini",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-lumut-kerak",
+    "prompt": "Kalimat yang merupakan opini dalam teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menurut saya, sekolah-sekolah sebaiknya menjadikan pengamatan lumut kerak sebagai kegiatan rutin agar siswa belajar membaca tanda-tanda dari alam di sekitarnya."
+      },
+      {
+        "key": "B",
+        "text": "Beberapa jenis lumut kerak sangat peka terhadap zat tersebut dan akan memudar atau mati jika udara tercemar, sementara jenis lain lebih tahan."
+      },
+      {
+        "key": "C",
+        "text": "Lumut kerak tidak memiliki akar."
+      },
+      {
+        "key": "D",
+        "text": "Ia memperoleh air dan zat hara langsung dari udara dan air hujan."
+      },
+      {
+        "key": "E",
+        "text": "Jamur menyediakan tempat berlindung serta menyerap air, sedangkan ganggang membuat makanan melalui fotosintesis."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Opini ditandai ungkapan pendapat pribadi (*menurut saya*) dan saran (*sebaiknya*). Kalimat lain berisi informasi yang dapat dibuktikan.",
+    "whyWrong": {
+      "B": "Fakta hasil pengamatan ilmiah.",
+      "C": "Fakta ilmiah yang dapat diperiksa.",
+      "D": "Fakta tentang cara hidup lumut kerak.",
+      "E": "Fakta tentang pembagian peran dalam lumut kerak."
+    }
+  },
+  {
+    "id": "lbi-fakta-opini-002",
+    "subtest": "lbi",
+    "topic": "fakta-opini",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bank-sampah",
+    "prompt": "Kalimat yang merupakan opini dalam teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Petugas mencatat berat setiap jenis sampah di buku tabungan masing-masing warga."
+      },
+      {
+        "key": "B",
+        "text": "Sayangnya, aspek inilah yang paling sering diabaikan ketika bank sampah baru didirikan dengan semangat besar, tetapi tanpa rencana pengelolaan yang jelas."
+      },
+      {
+        "key": "C",
+        "text": "Setiap Minggu pagi, balai warga di sebuah kampung di Sleman berubah menjadi tempat penimbangan."
+      },
+      {
+        "key": "D",
+        "text": "Bank sampah yang bertahan umumnya memiliki pengurus yang bergantian, bekerja sama dengan pengepul tetap, dan rutin mengumumkan hasil tabungan warga."
+      },
+      {
+        "key": "E",
+        "text": "Warga datang membawa kantong berisi botol plastik, kardus, dan kaleng bekas yang sudah dipilah dari rumah."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kata *sayangnya* menunjukkan penilaian penulis, dan klaim \"paling sering diabaikan\" adalah pandangan penulis, bukan data yang disajikan.",
+    "whyWrong": {
+      "A": "Fakta: kegiatan yang benar-benar terjadi.",
+      "C": "Fakta: keterangan waktu dan tempat yang dapat diperiksa.",
+      "D": "Fakta: hasil pengamatan terhadap bank sampah yang bertahan.",
+      "E": "Fakta: peristiwa yang dapat diamati."
+    }
+  },
+  {
+    "id": "lbi-fakta-opini-003",
+    "subtest": "lbi",
+    "topic": "fakta-opini",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-bayar-kode-qr",
+    "prompt": "Kalimat yang merupakan opini dalam teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembayaran nontunai juga meninggalkan catatan transaksi."
+      },
+      {
+        "key": "B",
+        "text": "Ada pula kasus penipuan dengan bukti transfer palsu."
+      },
+      {
+        "key": "C",
+        "text": "Pasar yang baik adalah pasar yang memberi pilihan: pembeli yang ingin memindai kode dipersilakan, pembeli yang membawa uang tunai tetap dilayani."
+      },
+      {
+        "key": "D",
+        "text": "Pembeli cukup memindai kode itu dengan ponsel, memasukkan nominal, lalu menunjukkan bukti pembayaran kepada pedagang."
+      },
+      {
+        "key": "E",
+        "text": "Sebagian pedagang lanjut usia merasa kesulitan memeriksa apakah uang benar-benar sudah masuk."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kalimat \"Pasar yang baik adalah ...\" berisi penilaian tentang pasar yang ideal menurut penulis. Ukuran \"baik\" bersifat pendapat.",
+    "whyWrong": {
+      "A": "Fakta tentang cara kerja pembayaran nontunai.",
+      "B": "Fakta: kejadian yang dapat dibuktikan.",
+      "D": "Fakta: langkah pembayaran yang dapat diamati.",
+      "E": "Fakta hasil pengamatan terhadap pedagang."
+    }
+  },
+  {
+    "id": "lbi-fakta-opini-004",
+    "subtest": "lbi",
+    "topic": "fakta-opini",
+    "difficulty": 2,
+    "type": "multi",
+    "stimulusId": "lbi-tenun-ikat",
+    "prompt": "Kalimat-kalimat berikut yang merupakan fakta adalah .... (Pilih semua jawaban yang benar.)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Upaya ini patut dihargai karena yang dipertahankan bukan hanya keterampilan, melainkan juga ingatan bersama sebuah masyarakat."
+      },
+      {
+        "key": "B",
+        "text": "Proses ini diulang untuk setiap warna yang diinginkan."
+      },
+      {
+        "key": "C",
+        "text": "Benang terlebih dahulu diikat pada bagian-bagian tertentu, lalu dicelup ke dalam pewarna."
+      },
+      {
+        "key": "D",
+        "text": "Mereka mencatat makna setiap motif, menjual kain langsung kepada pembeli melalui media sosial, dan mengajak remaja belajar menenun pada akhir pekan."
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "Fakta adalah informasi yang dapat dibuktikan: proses pengikatan dan pencelupan, pengulangan untuk tiap warna, serta kegiatan kelompok penenun. Kalimat \"Upaya ini patut dihargai ...\" berisi penilaian, jadi opini.",
+    "whyWrong": {
+      "A": "Opini: frasa *patut dihargai* adalah penilaian penulis."
+    }
+  },
+  {
+    "id": "lbi-fakta-opini-005",
+    "subtest": "lbi",
+    "topic": "fakta-opini",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lbi-mendongeng",
+    "prompt": "Kalimat yang merupakan opini dalam teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lagi pula, anak yang menonton sendirian kehilangan kesempatan bertanya dan bercakap dengan orang dewasa."
+      },
+      {
+        "key": "B",
+        "text": "Dongeng yang dibacakan orang tua atau guru memperkenalkan anak pada kata-kata yang jarang muncul dalam percakapan sehari-hari."
+      },
+      {
+        "key": "C",
+        "text": "Orang tua yang lelah sepulang bekerja sering memilih memberikan gawai berisi video kartun."
+      },
+      {
+        "key": "D",
+        "text": "Bagi saya, sepuluh menit itu adalah hadiah paling berharga yang dapat diberikan orang tua kepada anaknya."
+      },
+      {
+        "key": "E",
+        "text": "Ketika mendengar kisah kancil yang menyeberangi sungai, anak harus membangun sendiri gambaran sungai, buaya, dan kecerdikan sang kancil."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Ungkapan *bagi saya* dan penilaian *hadiah paling berharga* menandai pendapat pribadi penulis.",
+    "whyWrong": {
+      "A": "Pernyataan logis tentang keadaan: menonton sendirian berarti tidak ada lawan bicara.",
+      "B": "Informasi yang dapat diperiksa dengan membandingkan kosakata dongeng dan percakapan.",
+      "C": "Fakta: kebiasaan yang dapat diamati.",
+      "E": "Penjelasan tentang proses yang terjadi saat anak mendengar cerita."
+    }
+  },
+  {
+    "id": "lbi-fakta-opini-006",
+    "subtest": "lbi",
+    "topic": "fakta-opini",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-gula-minuman",
+    "prompt": "Kalimat yang merupakan opini dalam teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pada sebagian produk, satu botol saja dapat memuat lebih dari separuh batas gula harian yang dianjurkan untuk orang dewasa."
+      },
+      {
+        "key": "B",
+        "text": "Minuman tidak membuat perut terasa kenyang seperti nasi atau buah sehingga orang tetap makan dalam jumlah biasa setelah minum."
+      },
+      {
+        "key": "C",
+        "text": "Hanya sedikit responden yang pernah membaca label informasi nilai gizi sebelum membeli."
+      },
+      {
+        "key": "D",
+        "text": "Alasan yang paling sering disebut adalah tulisannya kecil dan angkanya sulit dipahami."
+      },
+      {
+        "key": "E",
+        "text": "Kebiasaan sederhana ini seharusnya diajarkan di sekolah sejak dini, sama pentingnya dengan pelajaran membaca peta atau tabel."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kata *seharusnya* dan penilaian \"sama pentingnya dengan ...\" menunjukkan pendapat penulis.",
+    "whyWrong": {
+      "A": "Fakta yang dapat diperiksa melalui label produk.",
+      "B": "Fakta tentang efek minuman terhadap rasa kenyang.",
+      "C": "Fakta: hasil survei.",
+      "D": "Fakta: hasil survei, meskipun isinya adalah alasan responden."
+    }
+  },
+  {
+    "id": "lbi-fakta-opini-007",
+    "subtest": "lbi",
+    "topic": "fakta-opini",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lbi-sisa-makanan",
+    "prompt": "Kalimat \"Jika setiap keluarga melakukannya, dampaknya tidak lagi kecil\" pada paragraf 4 termasuk ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "opini, karena berisi perkiraan penulis yang tidak disertai bukti"
+      },
+      {
+        "key": "B",
+        "text": "opini, karena setiap kalimat yang memuat kata *jika* adalah opini"
+      },
+      {
+        "key": "C",
+        "text": "fakta, karena kalimat itu terletak di akhir paragraf"
+      },
+      {
+        "key": "D",
+        "text": "fakta, karena didukung data jumlah keluarga di Indonesia"
+      },
+      {
+        "key": "E",
+        "text": "fakta, karena semua keluarga sudah melakukannya"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat itu berisi perkiraan penulis tentang dampak yang belum terjadi dan tidak disertai data. Karena itu, kalimat tersebut opini.",
+    "whyWrong": {
+      "B": "Alasannya keliru: kalimat bersyarat bisa saja fakta, misalnya \"jika air dipanaskan sampai 100 °C pada tekanan normal, air mendidih\".",
+      "C": "Letak kalimat tidak menentukan fakta atau opini.",
+      "D": "Teks tidak menyajikan data jumlah keluarga.",
+      "E": "Kata *jika* menunjukkan hal itu belum terjadi."
+    }
+  },
+  {
+    "id": "lbi-fakta-opini-008",
+    "subtest": "lbi",
+    "topic": "fakta-opini",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-jejak-digital",
+    "prompt": "Kalimat yang merupakan opini dalam teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Beberapa perguruan tinggi dan perusahaan mengakui bahwa mereka kadang melihat akun media sosial calon mahasiswa atau calon pegawai."
+      },
+      {
+        "key": "B",
+        "text": "Oleh sebab itu, remaja perlu memeriksa pengaturan privasi dan berpikir dua kali sebelum membagikan informasi pribadi."
+      },
+      {
+        "key": "C",
+        "text": "Unggahan yang sudah dihapus pun mungkin telah disimpan atau ditangkap layar oleh orang lain."
+      },
+      {
+        "key": "D",
+        "text": "Setiap kali kita mengunggah foto, menulis komentar, atau sekadar menyukai unggahan orang lain, kita meninggalkan jejak digital."
+      },
+      {
+        "key": "E",
+        "text": "Foto seragam sekolah, nomor rumah yang terlihat di latar belakang, atau unggahan lokasi secara langsung memudahkan orang asing mengetahui keberadaan seseorang."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat itu berisi saran (*perlu*) yang merupakan pendapat penulis tentang apa yang sebaiknya dilakukan remaja.",
+    "whyWrong": {
+      "A": "Fakta: pengakuan pihak tertentu yang dapat dibuktikan.",
+      "C": "Fakta tentang cara kerja unggahan daring.",
+      "D": "Fakta sesuai definisi jejak digital.",
+      "E": "Fakta: informasi itu memang menunjukkan identitas dan lokasi."
+    }
+  },
+  {
+    "id": "lbi-fakta-opini-009",
+    "subtest": "lbi",
+    "topic": "fakta-opini",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lbi-jalur-rempah",
+    "prompt": "Kalimat yang merupakan opini dalam teks tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Perahu-perahu dagang berlayar mengikuti angin musim: pada musim tertentu angin bertiup dari barat, pada musim lain dari timur."
+      },
+      {
+        "key": "B",
+        "text": "Rempah itu dibawa ke pelabuhan-pelabuhan besar di Jawa, Sumatra, dan Semenanjung Malaya, lalu diteruskan ke India, Timur Tengah, hingga Eropa."
+      },
+      {
+        "key": "C",
+        "text": "Padahal, kisah yang lebih menarik justru terletak pada orang-orang biasa: pelaut, pedagang, dan penduduk pelabuhan yang membentuk keragaman budaya yang kita warisi sekarang."
+      },
+      {
+        "key": "D",
+        "text": "Cengkih dan pala dari Kepulauan Maluku termasuk barang yang paling dicari."
+      },
+      {
+        "key": "E",
+        "text": "Bahasa Melayu, misalnya, dipakai luas sebagai bahasa perdagangan antarpulau."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Penilaian \"lebih menarik\" bersifat pribadi. Kalimat itu menyatakan pandangan penulis, bukan fakta yang dapat diuji.",
+    "whyWrong": {
+      "A": "Fakta tentang pelayaran.",
+      "B": "Fakta tentang jalur perdagangan.",
+      "D": "Fakta sejarah.",
+      "E": "Fakta sejarah."
+    }
+  },
+  {
+    "id": "lbi-fakta-opini-010",
+    "subtest": "lbi",
+    "topic": "fakta-opini",
+    "difficulty": 1,
+    "type": "true-false",
+    "stimulusId": "lbi-bahasa-daerah",
+    "prompt": "Tentukan apakah setiap pernyataan berikut tentang kalimat dalam teks Benar atau Salah.",
+    "statements": [
+      {
+        "text": "Kalimat \"Indonesia memiliki ratusan bahasa daerah, dan sebagian di antaranya kini hanya memiliki sedikit penutur\" merupakan fakta.",
+        "correct": true
+      },
+      {
+        "text": "Kalimat \"Yang dibutuhkan adalah ruang untuk memakai bahasa daerah ...\" merupakan fakta.",
+        "correct": false
+      },
+      {
+        "text": "Kalimat \"Di sebuah keluarga di Kupang, kakek berbicara kepada cucunya dalam bahasa daerah ...\" merupakan fakta.",
+        "correct": true
+      },
+      {
+        "text": "Kalimat \"Upaya pelestarian tidak harus bertentangan dengan penguasaan bahasa Indonesia dan bahasa asing\" merupakan opini.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Jumlah bahasa dan penuturnya dapat dibuktikan dengan data. Benar.\n2. \"Yang dibutuhkan adalah ...\" berisi pendapat penulis tentang solusi. Kalimat itu opini, jadi pernyataan Salah.\n3. Peristiwa yang dapat diamati. Benar.\n4. Kalimat itu berisi pandangan penulis. Benar."
+  }
+]

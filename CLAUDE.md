@@ -134,7 +134,7 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - **Fase 1 (selesai):** layout, navigasi, dashboard, halaman subtes dan topik, komponen keempat tipe soal,
   MDX + KaTeX, penyimpanan progres, pengaturan.
 - **Fase 2 (selesai):** konten lengkap PU (standar kualitas).
-- **Fase 3:** konten subtes lain, satu per satu: LBE (selesai) → PK (selesai) → PM (selesai, menunggu review) → LBI → PBM → PPU.
+- **Fase 3:** konten subtes lain, satu per satu: LBE (selesai) → PK (selesai) → PM (selesai) → LBI (selesai, menunggu review) → PBM → PPU.
 - **Fase 4:** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
 - **Fase 5:** dark mode, aksesibilitas, performa, PWA opsional, panduan deploy Vercel di README.
 
@@ -198,6 +198,18 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
   Stimulus di `content/stimulus/pm-<topik>.json`.
 - Alat cek bersama ada di `scripts/checks/helpers.ts` (`pickers(subtes)`, `range`, `nCr`, `solve2`, dan lain-lain);
   `pk.ts` dan `pm.ts` memakainya. `nCr`/`nPr` dihitung bertahap supaya tetap bulat untuk n besar.
+
+## Catatan Fase 3 (LBI)
+
+- 14 topik, 140 soal (130 mcq, 7 benar-salah, 3 multi); kunci mcq tersebar rata A–E (26 per huruf).
+- 10 bacaan orisinal berbahasa Indonesia (4 paragraf bernomor, tema sains, sosial, ekonomi, budaya, sastra, kesehatan,
+  lingkungan, teknologi, sejarah, bahasa) di `content/stimulus/lbi-bacaan.json`; tiap bacaan punya satu soal untuk
+  tiap 9 topik bacaan (pola sama dengan LBE).
+- `tabel-grafik-teks`: 5 teks bertabel (`lbi-tabel.json`), `membandingkan-teks`: 5 pasangan Teks 1/Teks 2
+  (`lbi-banding.json`, termasuk satu pasangan penggalan cerita). Masing-masing 2 soal per stimulus.
+- Soal fundamental (strategi membaca, jenis teks, struktur paragraf) berdiri sendiri dengan teks pendek di soal.
+- Soal fakta/opini hanya memakai kalimat yang jelas statusnya; soal fungsi kata hubung memakai opsi hubungan baku
+  (pertentangan, sebab-akibat, penambahan informasi, pemberian contoh, penyimpulan, urutan waktu, syarat, penegasan).
 
 ## Halaman (target)
 
