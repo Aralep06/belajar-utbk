@@ -1,0 +1,382 @@
+[
+  {
+    "id": "pbm-unsur-kalimat-001",
+    "subtest": "pbm",
+    "topic": "unsur-kalimat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Pada kalimat *Rina membaca novel di perpustakaan*, kata *novel* berfungsi sebagai ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "keterangan"
+      },
+      {
+        "key": "B",
+        "text": "objek"
+      },
+      {
+        "key": "C",
+        "text": "pelengkap"
+      },
+      {
+        "key": "D",
+        "text": "predikat"
+      },
+      {
+        "key": "E",
+        "text": "subjek"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Objek terletak setelah predikat transitif dan dapat menjadi subjek jika kalimat dipasifkan: *Novel dibaca Rina di perpustakaan.*",
+    "whyWrong": {
+      "A": "Keterangannya *di perpustakaan*.",
+      "C": "*Novel* dapat menjadi subjek kalimat pasif (*Novel dibaca Rina*), jadi objek.",
+      "D": "Predikatnya *membaca*.",
+      "E": "Subjeknya *Rina*."
+    }
+  },
+  {
+    "id": "pbm-unsur-kalimat-002",
+    "subtest": "pbm",
+    "topic": "unsur-kalimat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Predikat pada kalimat *Adik saya sakit sejak kemarin* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "adik"
+      },
+      {
+        "key": "B",
+        "text": "adik saya"
+      },
+      {
+        "key": "C",
+        "text": "sakit"
+      },
+      {
+        "key": "D",
+        "text": "saya sakit"
+      },
+      {
+        "key": "E",
+        "text": "sejak kemarin"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Predikat menyatakan apa atau bagaimana subjek. Dalam kalimat ini predikatnya kata sifat *sakit*.",
+    "whyWrong": {
+      "A": "*Adik saya* adalah subjek.",
+      "B": "Itu subjek.",
+      "D": "Bukan satuan fungsi; *saya* bagian dari subjek *adik saya*.",
+      "E": "Itu keterangan waktu."
+    }
+  },
+  {
+    "id": "pbm-unsur-kalimat-003",
+    "subtest": "pbm",
+    "topic": "unsur-kalimat",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Pada kalimat *Kemarin sore kami bermain bola di lapangan*, frasa *kemarin sore* berfungsi sebagai ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "objek"
+      },
+      {
+        "key": "B",
+        "text": "keterangan tempat"
+      },
+      {
+        "key": "C",
+        "text": "predikat"
+      },
+      {
+        "key": "D",
+        "text": "keterangan waktu"
+      },
+      {
+        "key": "E",
+        "text": "subjek"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Keterangan waktu menjawab pertanyaan *kapan* dan dapat dipindahkan posisinya dalam kalimat.",
+    "whyWrong": {
+      "A": "Tidak ada objek; *bola* adalah pelengkap dari *bermain*.",
+      "B": "Keterangan tempatnya *di lapangan*.",
+      "C": "Predikatnya *bermain*.",
+      "E": "Subjeknya *kami*."
+    }
+  },
+  {
+    "id": "pbm-unsur-kalimat-004",
+    "subtest": "pbm",
+    "topic": "unsur-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Pada kalimat *Ayah berjualan sayur di pasar*, kata *sayur* berfungsi sebagai ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "predikat"
+      },
+      {
+        "key": "B",
+        "text": "subjek"
+      },
+      {
+        "key": "C",
+        "text": "keterangan"
+      },
+      {
+        "key": "D",
+        "text": "objek"
+      },
+      {
+        "key": "E",
+        "text": "pelengkap"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Pelengkap mirip objek karena terletak setelah predikat, tetapi tidak dapat menjadi subjek kalimat pasif. Predikat berawalan *ber-* (*berjualan*) biasanya diikuti pelengkap.",
+    "whyWrong": {
+      "A": "Predikatnya *berjualan*.",
+      "B": "Subjeknya *Ayah*.",
+      "C": "Keterangannya *di pasar*.",
+      "D": "Kalimat tidak dapat dipasifkan (*Sayur dijualani Ayah* tidak berterima), jadi *sayur* bukan objek."
+    }
+  },
+  {
+    "id": "pbm-unsur-kalimat-005",
+    "subtest": "pbm",
+    "topic": "unsur-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Subjek kalimat *Surat undangan itu dikirim oleh Rani kemarin* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "surat undangan itu"
+      },
+      {
+        "key": "B",
+        "text": "surat"
+      },
+      {
+        "key": "C",
+        "text": "Rani"
+      },
+      {
+        "key": "D",
+        "text": "kemarin"
+      },
+      {
+        "key": "E",
+        "text": "dikirim"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Dalam kalimat pasif, subjek adalah yang dikenai tindakan dan berada sebelum predikat *di-*.",
+    "whyWrong": {
+      "B": "Subjeknya frasa utuh *surat undangan itu*.",
+      "C": "*Oleh Rani* adalah pelaku dalam kalimat pasif, bukan subjek.",
+      "D": "Itu keterangan waktu.",
+      "E": "Itu predikat."
+    }
+  },
+  {
+    "id": "pbm-unsur-kalimat-006",
+    "subtest": "pbm",
+    "topic": "unsur-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Pola kalimat *Bu Sari menyimpan buku itu di lemari* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "K–S–P–O"
+      },
+      {
+        "key": "B",
+        "text": "S–P–O–K"
+      },
+      {
+        "key": "C",
+        "text": "S–P–K"
+      },
+      {
+        "key": "D",
+        "text": "S–P–Pel–K"
+      },
+      {
+        "key": "E",
+        "text": "S–P–O–Pel"
+      }
+    ],
+    "answer": "B",
+    "explanation": "*Bu Sari* (S) *menyimpan* (P) *buku itu* (O) *di lemari* (K).",
+    "whyWrong": {
+      "A": "Kalimat tidak diawali keterangan.",
+      "C": "Ada objek *buku itu*.",
+      "D": "*Buku itu* dapat menjadi subjek pasif (*Buku itu disimpan Bu Sari*), jadi objek.",
+      "E": "*Di lemari* adalah keterangan tempat."
+    }
+  },
+  {
+    "id": "pbm-unsur-kalimat-007",
+    "subtest": "pbm",
+    "topic": "unsur-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat yang tidak memiliki subjek adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dalam rapat itu, guru membahas jadwal ujian."
+      },
+      {
+        "key": "B",
+        "text": "Dalam rapat itu dibahas jadwal ujian."
+      },
+      {
+        "key": "C",
+        "text": "Dalam rapat itu membahas jadwal ujian."
+      },
+      {
+        "key": "D",
+        "text": "Rapat itu membahas jadwal ujian."
+      },
+      {
+        "key": "E",
+        "text": "Jadwal ujian dibahas dalam rapat itu."
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Dalam rapat itu* adalah keterangan. Predikat aktif *membahas* memerlukan pelaku sebagai subjek, tetapi tidak ada. Hapus *Dalam* atau tambahkan subjek.",
+    "whyWrong": {
+      "A": "Subjeknya *guru*.",
+      "B": "Subjeknya *jadwal ujian* (susunan inversi, predikat pasif *dibahas*).",
+      "D": "Subjeknya *rapat itu*.",
+      "E": "Subjeknya *jadwal ujian*."
+    }
+  },
+  {
+    "id": "pbm-unsur-kalimat-008",
+    "subtest": "pbm",
+    "topic": "unsur-kalimat",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Subjek kalimat *Gedung olahraga yang baru itu diresmikan wali kota pada hari Sabtu* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "wali kota"
+      },
+      {
+        "key": "B",
+        "text": "yang baru itu"
+      },
+      {
+        "key": "C",
+        "text": "gedung olahraga"
+      },
+      {
+        "key": "D",
+        "text": "gedung olahraga yang baru itu"
+      },
+      {
+        "key": "E",
+        "text": "gedung"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Subjek dapat berupa frasa panjang. Seluruh bagian sebelum predikat *diresmikan* adalah subjek.",
+    "whyWrong": {
+      "A": "*Wali kota* adalah pelaku dalam kalimat pasif.",
+      "B": "Itu bagian dari subjek, bukan subjek sendiri.",
+      "C": "Belum lengkap; *yang baru itu* masih bagian dari subjek.",
+      "E": "Subjeknya frasa utuh beserta keterangannya."
+    }
+  },
+  {
+    "id": "pbm-unsur-kalimat-009",
+    "subtest": "pbm",
+    "topic": "unsur-kalimat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Pada kalimat *Kakaknya menjadi guru di Bandung*, kata *guru* berfungsi sebagai ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "keterangan"
+      },
+      {
+        "key": "B",
+        "text": "predikat"
+      },
+      {
+        "key": "C",
+        "text": "objek"
+      },
+      {
+        "key": "D",
+        "text": "subjek"
+      },
+      {
+        "key": "E",
+        "text": "pelengkap"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kata kerja seperti *menjadi*, *merupakan*, dan *berupa* memerlukan pelengkap yang tidak dapat dipindahkan menjadi subjek kalimat pasif.",
+    "whyWrong": {
+      "A": "*Guru* tidak menyatakan tempat, waktu, atau cara.",
+      "B": "Predikatnya *menjadi*.",
+      "C": "*Menjadi* tidak dapat dipasifkan, jadi *guru* bukan objek.",
+      "D": "Subjeknya *kakaknya*."
+    }
+  },
+  {
+    "id": "pbm-unsur-kalimat-010",
+    "subtest": "pbm",
+    "topic": "unsur-kalimat",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Kalimat yang berpola S–P–Pel–K adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ibu berjualan kue di depan rumah."
+      },
+      {
+        "key": "B",
+        "text": "Kue itu sangat manis."
+      },
+      {
+        "key": "C",
+        "text": "Ibu membuat kue di dapur."
+      },
+      {
+        "key": "D",
+        "text": "Ibu memasak di dapur."
+      },
+      {
+        "key": "E",
+        "text": "Kemarin Ibu pergi ke pasar."
+      }
+    ],
+    "answer": "A",
+    "explanation": "*Ibu* (S) *berjualan* (P) *kue* (Pel) *di depan rumah* (K). *Kue* tidak dapat menjadi subjek pasif dari *berjualan*.",
+    "whyWrong": {
+      "B": "Polanya S–P.",
+      "C": "*Kue* dapat menjadi subjek pasif (*Kue dibuat Ibu*), jadi polanya S–P–O–K.",
+      "D": "Polanya S–P–K.",
+      "E": "Polanya K–S–P–K."
+    }
+  }
+]

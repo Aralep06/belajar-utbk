@@ -1,0 +1,382 @@
+[
+  {
+    "id": "pbm-struktur-paragraf-001",
+    "subtest": "pbm",
+    "topic": "struktur-paragraf",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kalimat dalam paragraf yang berisi rincian, contoh, atau alasan untuk mendukung gagasan pokok disebut kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "tanya"
+      },
+      {
+        "key": "B",
+        "text": "penjelas"
+      },
+      {
+        "key": "C",
+        "text": "utama"
+      },
+      {
+        "key": "D",
+        "text": "sumbang"
+      },
+      {
+        "key": "E",
+        "text": "langsung"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf terdiri atas kalimat utama dan kalimat-kalimat penjelas yang mengembangkannya.",
+    "whyWrong": {
+      "A": "Istilah ini terkait fungsi kalimat.",
+      "C": "Kalimat utama berisi gagasan pokok, bukan rinciannya.",
+      "D": "Kalimat sumbang justru tidak mendukung gagasan pokok.",
+      "E": "Istilah ini terkait petikan ujaran."
+    }
+  },
+  {
+    "id": "pbm-struktur-paragraf-002",
+    "subtest": "pbm",
+    "topic": "struktur-paragraf",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Kata yang sering mengawali kalimat utama pada paragraf induktif adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kemudian"
+      },
+      {
+        "key": "B",
+        "text": "Misalnya"
+      },
+      {
+        "key": "C",
+        "text": "Jadi"
+      },
+      {
+        "key": "D",
+        "text": "Selain itu"
+      },
+      {
+        "key": "E",
+        "text": "Pertama"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf induktif menempatkan gagasan pokok di akhir sebagai simpulan, sering diawali *jadi*, *dengan demikian*, atau *oleh karena itu*.",
+    "whyWrong": {
+      "A": "Menandai urutan waktu.",
+      "B": "Menandai contoh (kalimat penjelas).",
+      "D": "Menandai tambahan (kalimat penjelas).",
+      "E": "Menandai urutan langkah."
+    }
+  },
+  {
+    "id": "pbm-struktur-paragraf-003",
+    "subtest": "pbm",
+    "topic": "struktur-paragraf",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Paragraf yang baik harus memenuhi syarat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "memiliki dua atau lebih gagasan pokok"
+      },
+      {
+        "key": "B",
+        "text": "setiap kalimat diawali kata hubung"
+      },
+      {
+        "key": "C",
+        "text": "terdiri atas paling sedikit sepuluh kalimat"
+      },
+      {
+        "key": "D",
+        "text": "memiliki satu gagasan pokok dan kalimat-kalimatnya saling berkaitan"
+      },
+      {
+        "key": "E",
+        "text": "selalu diakhiri kalimat tanya"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Dua syarat utama paragraf: kesatuan (satu gagasan pokok) dan kepaduan (kalimat saling berhubungan).",
+    "whyWrong": {
+      "A": "Paragraf yang baik hanya memiliki satu gagasan pokok.",
+      "B": "Tidak setiap kalimat perlu kata hubung.",
+      "C": "Panjang paragraf bukan syarat utama.",
+      "E": "Tidak ada syarat itu."
+    }
+  },
+  {
+    "id": "pbm-struktur-paragraf-004",
+    "subtest": "pbm",
+    "topic": "struktur-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah paragraf berikut.\n\n(1) Sampah plastik menjadi masalah serius di pesisir kota kami. (2) Setiap pagi, petugas mengumpulkan puluhan karung plastik dari bibir pantai. (3) Nelayan sering mendapati jaring mereka tersangkut kantong plastik. (4) Beberapa penyu juga ditemukan mati dengan plastik di dalam perutnya.\n\nKalimat utama paragraf tersebut adalah kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(2) dan (4)"
+      },
+      {
+        "key": "B",
+        "text": "(2)"
+      },
+      {
+        "key": "C",
+        "text": "(3)"
+      },
+      {
+        "key": "D",
+        "text": "(4)"
+      },
+      {
+        "key": "E",
+        "text": "(1)"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kalimat (1) bersifat umum; kalimat (2)–(4) merinci wujud masalah sampah plastik. Paragraf ini deduktif.",
+    "whyWrong": {
+      "A": "Keduanya kalimat penjelas.",
+      "B": "Rincian kegiatan petugas.",
+      "C": "Rincian dampak bagi nelayan.",
+      "D": "Rincian dampak bagi penyu."
+    }
+  },
+  {
+    "id": "pbm-struktur-paragraf-005",
+    "subtest": "pbm",
+    "topic": "struktur-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah paragraf berikut.\n\n(1) Membaca setiap hari dapat memperkaya kosakata. (2) Pembaca juga terbiasa memahami susunan kalimat yang beragam. (3) Selain itu, membaca melatih daya konsentrasi. (4) Jadi, kebiasaan membaca setiap hari sangat bermanfaat bagi kemampuan berbahasa.\n\nBerdasarkan letak gagasan pokoknya, paragraf tersebut termasuk paragraf ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "induktif"
+      },
+      {
+        "key": "B",
+        "text": "campuran"
+      },
+      {
+        "key": "C",
+        "text": "naratif"
+      },
+      {
+        "key": "D",
+        "text": "deduktif"
+      },
+      {
+        "key": "E",
+        "text": "ineratif"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat (1)–(3) adalah rincian manfaat, dan kalimat (4) yang diawali *Jadi* merangkumnya sebagai gagasan pokok. Gagasan pokok di akhir menandai paragraf induktif.",
+    "whyWrong": {
+      "B": "Gagasan pokok tidak dinyatakan di awal paragraf.",
+      "C": "Naratif menunjukkan isi bercerita, bukan letak gagasan pokok.",
+      "D": "Kalimat (1) hanya satu manfaat, bukan gagasan umum seluruh paragraf.",
+      "E": "Gagasan pokok tidak berada di tengah."
+    }
+  },
+  {
+    "id": "pbm-struktur-paragraf-006",
+    "subtest": "pbm",
+    "topic": "struktur-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "*Olahraga pagi memberi banyak manfaat bagi pelajar.* Kalimat penjelas yang paling sesuai untuk kalimat utama tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pertandingan sepak bola biasanya digelar sore hari."
+      },
+      {
+        "key": "B",
+        "text": "Udara pagi yang segar membantu tubuh lebih bugar sebelum belajar."
+      },
+      {
+        "key": "C",
+        "text": "Lapangan olahraga sekolah kami cukup luas."
+      },
+      {
+        "key": "D",
+        "text": "Harga sepatu olahraga terus naik."
+      },
+      {
+        "key": "E",
+        "text": "Banyak atlet terkenal berasal dari Jawa Timur."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat penjelas harus menjelaskan gagasan pokok, yaitu **manfaat** olahraga pagi bagi pelajar.",
+    "whyWrong": {
+      "A": "Membahas waktu pertandingan, bukan manfaat olahraga pagi.",
+      "C": "Tidak menjelaskan manfaat olahraga pagi.",
+      "D": "Tidak berhubungan dengan manfaat.",
+      "E": "Tidak berhubungan dengan pelajar dan olahraga pagi."
+    }
+  },
+  {
+    "id": "pbm-struktur-paragraf-007",
+    "subtest": "pbm",
+    "topic": "struktur-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Kalimat-kalimat penjelas: *Air hujan dapat ditampung di tandon. Air itu dipakai untuk menyiram tanaman dan mencuci kendaraan. Tagihan air bulanan pun berkurang.* Kalimat utama yang paling tepat untuk kalimat-kalimat tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tandon air terbuat dari plastik atau beton."
+      },
+      {
+        "key": "B",
+        "text": "Tanaman membutuhkan air untuk tumbuh."
+      },
+      {
+        "key": "C",
+        "text": "Menampung air hujan dapat menghemat penggunaan air bersih."
+      },
+      {
+        "key": "D",
+        "text": "Mencuci kendaraan sebaiknya dilakukan pada akhir pekan."
+      },
+      {
+        "key": "E",
+        "text": "Hujan turun setiap sore di kota kami."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Ketiga kalimat penjelas menunjukkan manfaat menampung air hujan: air dipakai ulang dan tagihan turun. Kalimat utama harus mencakup semuanya.",
+    "whyWrong": {
+      "A": "Membahas bahan tandon, bukan manfaatnya.",
+      "B": "Terlalu umum dan tidak mencakup tagihan air.",
+      "D": "Terlalu sempit dan menyimpang.",
+      "E": "Tidak mencakup manfaat penampungan air."
+    }
+  },
+  {
+    "id": "pbm-struktur-paragraf-008",
+    "subtest": "pbm",
+    "topic": "struktur-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah paragraf berikut.\n\n(1) Taman kota kini dilengkapi perpustakaan kecil. (2) Pengunjung dapat meminjam buku secara gratis. (3) Setiap akhir pekan, relawan mengadakan kegiatan mendongeng untuk anak-anak. (4) ....\n\nKalimat penutup yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Akan tetapi, banyak warga yang memelihara kucing."
+      },
+      {
+        "key": "B",
+        "text": "Taman kota dibangun pada tahun 1990."
+      },
+      {
+        "key": "C",
+        "text": "Buku cerita anak biasanya bergambar."
+      },
+      {
+        "key": "D",
+        "text": "Dengan fasilitas itu, taman kota tidak hanya menjadi tempat bersantai, tetapi juga tempat belajar."
+      },
+      {
+        "key": "E",
+        "text": "Misalnya, relawan membawa boneka tangan."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kalimat penutup merangkum dan menegaskan gagasan pokok: taman kota dilengkapi fasilitas belajar.",
+    "whyWrong": {
+      "A": "Menyimpang dari gagasan pokok.",
+      "B": "Detail sejarah, bukan penutup.",
+      "C": "Detail baru yang tidak menutup paragraf.",
+      "E": "Contoh rinci, bukan penutup."
+    }
+  },
+  {
+    "id": "pbm-struktur-paragraf-009",
+    "subtest": "pbm",
+    "topic": "struktur-paragraf",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Bacalah paragraf berikut.\n\n(1) Petani di desa itu menanam padi dua kali setahun. (2) Pada musim kemarau, sebagian lahan ditanami jagung. (3) Pola tanam bergilir ini menjaga kesuburan tanah dan memutus siklus hama. (4) Hama wereng, misalnya, kehilangan makanan ketika sawah ditanami jagung. (5) Hasil panen pun lebih stabil dari tahun ke tahun.\n\nGagasan pokok paragraf tersebut terdapat pada kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(4)"
+      },
+      {
+        "key": "B",
+        "text": "(1)"
+      },
+      {
+        "key": "C",
+        "text": "(5)"
+      },
+      {
+        "key": "D",
+        "text": "(2)"
+      },
+      {
+        "key": "E",
+        "text": "(3)"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kalimat (1)–(2) memperkenalkan pola tanam, kalimat (3) menyatakan gagasan pokoknya (manfaat pola tanam bergilir), lalu kalimat (4)–(5) menjelaskannya. Gagasan pokok di tengah menandai paragraf ineratif.",
+    "whyWrong": {
+      "A": "Kalimat (4) adalah contoh (*misalnya*).",
+      "B": "Kalimat (1) hanya menyebut pola tanam padi, belum gagasan pokok.",
+      "C": "Kalimat (5) adalah akibat tambahan, bukan gagasan pokok.",
+      "D": "Kalimat (2) merinci tanaman musim kemarau."
+    }
+  },
+  {
+    "id": "pbm-struktur-paragraf-010",
+    "subtest": "pbm",
+    "topic": "struktur-paragraf",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Bacalah paragraf berikut.\n\n(1) Hutan di hulu sungai itu banyak ditebang untuk perkebunan. (2) Tanah kehilangan akar pohon yang menahannya. (3) Ketika hujan deras turun, tanah mudah longsor dan terbawa arus. (4) Akibatnya, sungai menjadi dangkal dan banjir melanda desa di hilir.\n\nPola pengembangan paragraf tersebut adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sebab-akibat"
+      },
+      {
+        "key": "B",
+        "text": "contoh"
+      },
+      {
+        "key": "C",
+        "text": "proses langkah kerja"
+      },
+      {
+        "key": "D",
+        "text": "perbandingan"
+      },
+      {
+        "key": "E",
+        "text": "definisi"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf menyusun rantai sebab-akibat: penebangan → tanah tidak tertahan → longsor → sungai dangkal dan banjir.",
+    "whyWrong": {
+      "B": "Tidak ada penanda dan rincian contoh.",
+      "C": "Tidak berisi langkah melakukan sesuatu.",
+      "D": "Tidak ada dua hal yang dibandingkan.",
+      "E": "Tidak ada istilah yang didefinisikan."
+    }
+  }
+]

@@ -134,7 +134,7 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - **Fase 1 (selesai):** layout, navigasi, dashboard, halaman subtes dan topik, komponen keempat tipe soal,
   MDX + KaTeX, penyimpanan progres, pengaturan.
 - **Fase 2 (selesai):** konten lengkap PU (standar kualitas).
-- **Fase 3:** konten subtes lain, satu per satu: LBE (selesai) → PK (selesai) → PM (selesai) → LBI (selesai, menunggu review) → PBM → PPU.
+- **Fase 3:** konten subtes lain, satu per satu: LBE (selesai) → PK (selesai) → PM (selesai) → LBI (selesai) → PBM (selesai, menunggu review) → PPU.
 - **Fase 4:** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
 - **Fase 5:** dark mode, aksesibilitas, performa, PWA opsional, panduan deploy Vercel di README.
 
@@ -210,6 +210,15 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - Soal fundamental (strategi membaca, jenis teks, struktur paragraf) berdiri sendiri dengan teks pendek di soal.
 - Soal fakta/opini hanya memakai kalimat yang jelas statusnya; soal fungsi kata hubung memakai opsi hubungan baku
   (pertentangan, sebab-akibat, penambahan informasi, pemberian contoh, penyimpulan, urutan waktu, syarat, penegasan).
+
+## Catatan Fase 3 (PBM)
+
+- 11 topik, 110 soal (106 mcq, 2 multi, 2 benar-salah); kunci mcq tersebar rata A–E.
+- 5 teks bersoal dengan kalimat bernomor (`content/stimulus/pbm-teks.json`). Setiap teks sengaja memuat satu
+  kesalahan untuk tiap topik kata baku, kalimat efektif, diksi/mubazir, kepaduan, dan menyusun kalimat; teks lain
+  di dalamnya harus bebas kesalahan agar kunci tunggal. Topik lain berisi soal mandiri.
+- Kaidah mengacu pada EYD Edisi V dan KBBI. Hindari soal yang kaidahnya masih diperdebatkan (misalnya status kalimat
+  dengan klausa relatif *yang*, atau *bertujuan untuk*).
 
 ## Halaman (target)
 

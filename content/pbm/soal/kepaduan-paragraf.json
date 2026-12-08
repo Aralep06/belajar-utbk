@@ -1,0 +1,387 @@
+[
+  {
+    "id": "pbm-kepaduan-paragraf-001",
+    "subtest": "pbm",
+    "topic": "kepaduan-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pbm-pojok-baca",
+    "prompt": "Frasa *Rak-rak kecil itu* pada kalimat (2) merujuk pada ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "buku catatan peminjaman"
+      },
+      {
+        "key": "B",
+        "text": "lemari di ruang OSIS"
+      },
+      {
+        "key": "C",
+        "text": "rak di pojok baca yang disebut pada kalimat (1)"
+      },
+      {
+        "key": "D",
+        "text": "rak buku di perpustakaan kota"
+      },
+      {
+        "key": "E",
+        "text": "kantin sekolah"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kata penunjuk *itu* merujuk pada hal yang sudah disebut sebelumnya, yaitu pojok baca di kalimat (1). Rujukan seperti ini menjaga kohesi antarkalimat.",
+    "whyWrong": {
+      "A": "Buku catatan baru disebut di kalimat (3).",
+      "B": "Tidak disebut dalam teks.",
+      "D": "Perpustakaan kota tidak disebut.",
+      "E": "Kantin disebut di kalimat (7) dan tidak berupa rak."
+    }
+  },
+  {
+    "id": "pbm-kepaduan-paragraf-002",
+    "subtest": "pbm",
+    "topic": "kepaduan-paragraf",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pbm-pelatihan-batik",
+    "prompt": "Kalimat yang tidak padu (kalimat sumbang) dalam teks tersebut adalah kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(5)"
+      },
+      {
+        "key": "B",
+        "text": "(6)"
+      },
+      {
+        "key": "C",
+        "text": "(3)"
+      },
+      {
+        "key": "D",
+        "text": "(4)"
+      },
+      {
+        "key": "E",
+        "text": "(2)"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf membahas pelatihan membatik bagi pelajar. Kalimat (4) membahas harga kain sutra di pasar internasional sehingga keluar dari gagasan pokok.",
+    "whyWrong": {
+      "A": "Kalimat (5) menjelaskan dampak pelatihan bagi peserta.",
+      "B": "Kalimat (6) berisi harapan tentang keberlangsungan pelatihan.",
+      "C": "Kalimat (3) menjelaskan pembiayaan pelatihan.",
+      "E": "Kalimat (2) menjelaskan tempat dan materi pelatihan."
+    }
+  },
+  {
+    "id": "pbm-kepaduan-paragraf-003",
+    "subtest": "pbm",
+    "topic": "kepaduan-paragraf",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "pbm-sumur-resapan",
+    "prompt": "Agar hubungan kalimat (1) dan kalimat (2) lebih tepat, kata *kemudian* pada kalimat (2) sebaiknya diganti dengan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "*Akan tetapi,* di awal kalimat (2)"
+      },
+      {
+        "key": "B",
+        "text": "*Misalnya,* di awal kalimat (2)"
+      },
+      {
+        "key": "C",
+        "text": "*Selain itu,* di awal kalimat (2)"
+      },
+      {
+        "key": "D",
+        "text": "*Sebaliknya,* di awal kalimat (2)"
+      },
+      {
+        "key": "E",
+        "text": "*Oleh karena itu,* di awal kalimat (2)"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kalimat (1) menyebut masalah (halaman tergenang), dan kalimat (2) menyebut tindakan sebagai tanggapan atas masalah itu. Hubungannya sebab-akibat, jadi *Oleh karena itu,* lebih tepat daripada *kemudian* yang hanya menyatakan urutan waktu.",
+    "whyWrong": {
+      "A": "Kalimat (2) tidak bertentangan dengan kalimat (1).",
+      "B": "Kalimat (2) bukan contoh dari kalimat (1).",
+      "C": "Kalimat (2) bukan informasi tambahan yang setara.",
+      "D": "Tidak ada hal yang berlawanan."
+    }
+  },
+  {
+    "id": "pbm-kepaduan-paragraf-004",
+    "subtest": "pbm",
+    "topic": "kepaduan-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "pbm-kantin-sehat",
+    "prompt": "Kata penghubung yang tepat untuk mengisi bagian rumpang pada kalimat (6) adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Akan tetapi"
+      },
+      {
+        "key": "B",
+        "text": "Misalnya"
+      },
+      {
+        "key": "C",
+        "text": "Selain itu"
+      },
+      {
+        "key": "D",
+        "text": "Dengan kata lain"
+      },
+      {
+        "key": "E",
+        "text": "Oleh karena itu"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat (5) menyebut penurunan pendapatan, sedangkan kalimat (6) menyebut kenaikan penjualan. Hubungannya pertentangan sehingga tepat diawali *Akan tetapi*.",
+    "whyWrong": {
+      "B": "Kalimat (6) bukan contoh keluhan.",
+      "C": "Kalimat (6) tidak searah dengan kalimat (5).",
+      "D": "Kalimat (6) tidak mengulang kalimat (5).",
+      "E": "Kenaikan penjualan buah bukan akibat dari keluhan pedagang."
+    }
+  },
+  {
+    "id": "pbm-kepaduan-paragraf-005",
+    "subtest": "pbm",
+    "topic": "kepaduan-paragraf",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "pbm-tabungan-pelajar",
+    "prompt": "Frasa *Peningkatan ini* pada kalimat (7) merujuk pada ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "naiknya uang saku siswa"
+      },
+      {
+        "key": "B",
+        "text": "naiknya jumlah rekening pelajar dua kali lipat dalam enam bulan"
+      },
+      {
+        "key": "C",
+        "text": "kenaikan setoran awal menjadi Rp10.000"
+      },
+      {
+        "key": "D",
+        "text": "bertambahnya hari kedatangan petugas bank"
+      },
+      {
+        "key": "E",
+        "text": "meningkatnya jumlah hadiah dari bank"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kata penunjuk *ini* merujuk pada informasi terdekat sebelumnya, yaitu kalimat (6): jumlah rekening pelajar meningkat dua kali lipat.",
+    "whyWrong": {
+      "A": "Tidak disebut dalam teks.",
+      "C": "Setoran awal tidak disebut naik.",
+      "D": "Tidak disebut dalam teks.",
+      "E": "Tidak disebut dalam teks."
+    }
+  },
+  {
+    "id": "pbm-kepaduan-paragraf-006",
+    "subtest": "pbm",
+    "topic": "kepaduan-paragraf",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "*Pak Darto menanam padi di sawahnya. .... menanam padi itu pada awal musim hujan.* Kata yang tepat untuk mengisi bagian rumpang adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Itu"
+      },
+      {
+        "key": "B",
+        "text": "Kami"
+      },
+      {
+        "key": "C",
+        "text": "Ia"
+      },
+      {
+        "key": "D",
+        "text": "Mereka"
+      },
+      {
+        "key": "E",
+        "text": "Kalian"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kata ganti orang ketiga tunggal (*ia/dia*) dipakai untuk merujuk *Pak Darto*. Rujukan yang tepat menjaga kohesi.",
+    "whyWrong": {
+      "A": "*Itu* tidak lazim merujuk pada orang sebagai pelaku.",
+      "B": "*Kami* merujuk pada penutur, bukan Pak Darto.",
+      "D": "Rujukannya tunggal (*Pak Darto*).",
+      "E": "*Kalian* merujuk pada lawan bicara jamak."
+    }
+  },
+  {
+    "id": "pbm-kepaduan-paragraf-007",
+    "subtest": "pbm",
+    "topic": "kepaduan-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Bacalah paragraf berikut.\n\n(1) Kampung kami memiliki tradisi bersih desa setiap bulan Sura. (2) Warga bergotong royong membersihkan jalan, saluran air, dan makam leluhur. (3) Malam harinya, digelar pertunjukan wayang kulit semalam suntuk. (4) Wayang kulit juga populer di beberapa negara Asia Tenggara. (5) Tradisi ini mempererat hubungan antarwarga sekaligus menjaga kebersihan desa.\n\nKalimat yang merusak kepaduan paragraf tersebut adalah kalimat ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "(1)"
+      },
+      {
+        "key": "B",
+        "text": "(3)"
+      },
+      {
+        "key": "C",
+        "text": "(2)"
+      },
+      {
+        "key": "D",
+        "text": "(4)"
+      },
+      {
+        "key": "E",
+        "text": "(5)"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf membahas tradisi bersih desa di kampung penulis. Kalimat (4) beralih ke popularitas wayang kulit di negara lain sehingga tidak padu.",
+    "whyWrong": {
+      "A": "Kalimat (1) adalah kalimat utama.",
+      "B": "Kalimat (3) merinci rangkaian acara tradisi itu.",
+      "C": "Kalimat (2) merinci kegiatan bersih desa.",
+      "E": "Kalimat (5) menyimpulkan manfaat tradisi."
+    }
+  },
+  {
+    "id": "pbm-kepaduan-paragraf-008",
+    "subtest": "pbm",
+    "topic": "kepaduan-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "*Harga cabai turun tajam bulan ini. ...., petani di desa itu memilih menunda panen sambil menunggu harga membaik.* Kata penghubung yang tepat untuk mengisi bagian rumpang adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Misalnya"
+      },
+      {
+        "key": "B",
+        "text": "Sebaliknya"
+      },
+      {
+        "key": "C",
+        "text": "Akan tetapi"
+      },
+      {
+        "key": "D",
+        "text": "Selain itu"
+      },
+      {
+        "key": "E",
+        "text": "Oleh karena itu"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Harga turun adalah sebab; petani menunda panen adalah akibat. Penghubung yang tepat: *Oleh karena itu*.",
+    "whyWrong": {
+      "A": "Kalimat kedua bukan contoh.",
+      "B": "Tidak ada hal yang berlawanan.",
+      "C": "Kalimat kedua bukan pertentangan, melainkan tanggapan atas kalimat pertama.",
+      "D": "Kalimat kedua bukan tambahan yang setara."
+    }
+  },
+  {
+    "id": "pbm-kepaduan-paragraf-009",
+    "subtest": "pbm",
+    "topic": "kepaduan-paragraf",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "*Para siswa membersihkan kelas sebelum pulang. Ia juga menyiram tanaman di depan kelas.* Perbaikan yang tepat untuk menjaga kohesi kedua kalimat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "mengganti *Ia* dengan *Mereka*"
+      },
+      {
+        "key": "B",
+        "text": "menghapus kata *juga*"
+      },
+      {
+        "key": "C",
+        "text": "mengganti *Para siswa* dengan *Kami*"
+      },
+      {
+        "key": "D",
+        "text": "mengganti *Ia* dengan *Dia*"
+      },
+      {
+        "key": "E",
+        "text": "menambahkan *Oleh karena itu,* di awal kalimat kedua"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kata ganti harus sesuai dengan yang dirujuk. *Para siswa* jamak, jadi dirujuk dengan *mereka*.",
+    "whyWrong": {
+      "B": "Masalahnya ada pada kata ganti, bukan *juga*.",
+      "C": "Mengubah sudut pandang dan tidak memperbaiki rujukan secara tepat.",
+      "D": "*Dia* tetap tunggal, padahal yang dirujuk *para siswa*.",
+      "E": "Kalimat kedua bukan akibat kalimat pertama."
+    }
+  },
+  {
+    "id": "pbm-kepaduan-paragraf-010",
+    "subtest": "pbm",
+    "topic": "kepaduan-paragraf",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Bacalah kalimat-kalimat berikut.\n\n(1) Banyak warga kota kini memilih bersepeda ke tempat kerja. (2) .... (3) Pemerintah kota pun menambah jalur khusus sepeda di jalan-jalan utama.\n\nKalimat yang paling tepat mengisi bagian rumpang (2) agar paragraf koheren adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian warga lebih suka naik kereta."
+      },
+      {
+        "key": "B",
+        "text": "Jumlah pesepeda yang melintas di jalan protokol naik hampir dua kali lipat dalam setahun."
+      },
+      {
+        "key": "C",
+        "text": "Jalur sepeda di kota lain berwarna hijau."
+      },
+      {
+        "key": "D",
+        "text": "Namun, harga sepeda di toko daring cenderung mahal."
+      },
+      {
+        "key": "E",
+        "text": "Sepeda pertama kali dibuat di Eropa pada abad ke-19."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat (3) memakai *pun*, menandakan tindakan pemerintah adalah tanggapan atas kenyataan sebelumnya. Kalimat (2) yang tepat memperkuat kalimat (1) dengan data peningkatan pesepeda.",
+    "whyWrong": {
+      "A": "Tidak mendukung gagasan peningkatan pesepeda.",
+      "C": "Tidak berkaitan dengan kalimat (1) dan (3).",
+      "D": "Pertentangan ini tidak menjelaskan mengapa pemerintah menambah jalur.",
+      "E": "Sejarah sepeda tidak menghubungkan kalimat (1) dan (3)."
+    }
+  }
+]
