@@ -4849,6 +4849,905 @@
           "sourceRef": "PM Day 6 Sesi 2 no. 12"
         }
       ]
+    },
+    {
+      "id": "snbt25-pm-d7s1",
+      "title": "Day 7 Sesi 1",
+      "questions": [
+        {
+          "id": "snbt25-pm-d7s1-01",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s1-t1",
+          "prompt": "Jika ketiga siswa mendapat bacaan berbeda (masing-masing satu), peluang Agus mendapat bacaan tentang buah-buahan, sedangkan Badu dan Cici mendapatkan bacaan dengan topik berbeda adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{4}{23}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{34}{161}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{5}{23}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{40}{161}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{6}{23}$"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Total $23 \\times 22 \\times 21 = 10.626$. Agus buah: 11 cara; tersisa 10 buah dan 12 sayur, Badu dan Cici beda topik: $10 \\times 12 \\times 2 = 240$. Peluangnya $\\frac{2.640}{10.626} = \\frac{40}{161}$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 1 no. 1"
+        },
+        {
+          "id": "snbt25-pm-d7s1-02",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s1-t1",
+          "prompt": "Jika dipilih empat bacaan berbeda untuk Agus, banyak cara terpilihnya tiga bacaan dengan topik tentang buah-buahan dan satu bacaan tentang sayuran adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "11.880"
+            },
+            {
+              "key": "B",
+              "text": "5.940"
+            },
+            {
+              "key": "C",
+              "text": "1.980"
+            },
+            {
+              "key": "D",
+              "text": "1.080"
+            },
+            {
+              "key": "E",
+              "text": "177"
+            }
+          ],
+          "answer": "C",
+          "explanation": "$C(11, 3) \\times C(12, 1) = 165 \\times 12 = 1.980$.",
+          "whyWrong": {
+            "A": "Memperhatikan urutan.",
+            "B": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Menjumlahkan, bukan mengalikan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 1 no. 2"
+        },
+        {
+          "id": "snbt25-pm-d7s1-04",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s1-t1",
+          "prompt": "Jika dipilih tiga bacaan berbeda untuk Badu, peluang terpilih satu bacaan dengan topik tentang buah-buahan dan dua bacaan tentang sayuran atau ketiganya bacaan tentang sayuran adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{18}{23}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{43}{161}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{6}{23}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{86}{161}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{5}{23}$"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Total $C(23, 3) = 1.771$. Satu buah dua sayur: $11 \\times 66 = 726$; tiga sayur: $C(12, 3) = 220$. Peluangnya $\\frac{946}{1.771} = \\frac{86}{161}$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Setengah dari jawaban yang benar.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 1 no. 4"
+        },
+        {
+          "id": "snbt25-pm-d7s1-05",
+          "subtest": "pm",
+          "topic": "barisan-deret-kontekstual",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s1-t2",
+          "prompt": "Jika $\\ell_n$ menyatakan panjang lintasan (dalam km) yang ditempuh Femi pada pekan ke-$n$ selama jaraknya masih bertambah, $\\ell_n = $ ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$0{,}25n + 2{,}05$, $n = 1, 2, \\ldots, 28$"
+            },
+            {
+              "key": "B",
+              "text": "$0{,}25n + 2{,}05$, $n = 1, 2, \\ldots, 24$"
+            },
+            {
+              "key": "C",
+              "text": "$0{,}25n + 2{,}3$, $n = 0, 1, 2, \\ldots, 28$"
+            },
+            {
+              "key": "D",
+              "text": "$0{,}2n + 2{,}3$, $n = 0, 1, 2, \\ldots, 24$"
+            },
+            {
+              "key": "E",
+              "text": "$0{,}2n + 2{,}1$, $n = 1, 2, \\ldots, 28$"
+            }
+          ],
+          "answer": "B",
+          "explanation": "$\\ell_n = 2{,}3 + 0{,}25(n - 1) = 0{,}25n + 2{,}05$. Jarak pertama kali melampaui 8 km saat $0{,}25n + 2{,}05 > 8$, yaitu $n = 24$ ($\\ell_{24} = 8{,}05$ km). Setelah itu jaraknya tetap, jadi rumus ini berlaku untuk $n = 1, \\ldots, 24$.",
+          "whyWrong": {
+            "A": "Setelah pekan ke-24 jaraknya tidak bertambah lagi.",
+            "C": "Bedanya benar, tetapi suku pertamanya menjadi 2,55.",
+            "D": "Bedanya 0,25, bukan 0,2.",
+            "E": "Bedanya 0,25, bukan 0,2."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 1 no. 5"
+        },
+        {
+          "id": "snbt25-pm-d7s1-07",
+          "subtest": "pm",
+          "topic": "barisan-deret-kontekstual",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s1-t2",
+          "prompt": "Jika pada pekan ke-10, ke-13, dan ke-17 Femi tidak dapat melakukan latihan (jadwal jarak pekan-pekan lain tetap), jumlah jarak yang Femi tempuh sampai pekan ke-18 adalah ... km.",
+          "options": [
+            {
+              "key": "A",
+              "text": "51,90"
+            },
+            {
+              "key": "B",
+              "text": "57,20"
+            },
+            {
+              "key": "C",
+              "text": "58,20"
+            },
+            {
+              "key": "D",
+              "text": "63,50"
+            },
+            {
+              "key": "E",
+              "text": "79,65"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Jumlah pekan 1–18: $\\frac{18}{2}(2{,}3 + 6{,}55) = 79{,}65$ km. Dikurangi $\\ell_{10} + \\ell_{13} + \\ell_{17} = 4{,}55 + 5{,}3 + 6{,}3 = 16{,}15$ km. Hasilnya $63{,}5$ km.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Belum mengurangi pekan yang terlewat."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 1 no. 7"
+        },
+        {
+          "id": "snbt25-pm-d7s1-08",
+          "subtest": "pm",
+          "topic": "barisan-deret-kontekstual",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s1-t2",
+          "prompt": "Jika kalori yang terbakar pada tubuh Femi sebesar 60 kalori ketika dia berlari sejauh 1 km, jumlah kalori yang telah terbakar selama 28 pekan latihan yang telah dilakukan Femi adalah ... kalori.",
+          "options": [
+            {
+              "key": "A",
+              "text": "7.452"
+            },
+            {
+              "key": "B",
+              "text": "8.901"
+            },
+            {
+              "key": "C",
+              "text": "9.261"
+            },
+            {
+              "key": "D",
+              "text": "9.384"
+            },
+            {
+              "key": "E",
+              "text": "9.534"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Pekan 1–24: $\\frac{24}{2}(2{,}3 + 8{,}05) = 124{,}2$ km. Pekan 25–28: $4 \\times 8{,}05 = 32{,}2$ km. Total $156{,}4$ km, jadi $156{,}4 \\times 60 = 9.384$ kalori.",
+          "whyWrong": {
+            "A": "Hanya pekan 1–24.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 1 no. 8"
+        },
+        {
+          "id": "snbt25-pm-d7s1-10",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s1-t3",
+          "prompt": "Di dekat lampu PJU terdapat lampu lalu lintas yang tingginya 3 m. Jika tinggi tiang lampu PJU adalah 9 m dan panjang bayangan lampu lalu lintas oleh lampu PJU adalah 6 m, jarak antara lampu lalu lintas dan PJU adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "11"
+            },
+            {
+              "key": "B",
+              "text": "12"
+            },
+            {
+              "key": "C",
+              "text": "14"
+            },
+            {
+              "key": "D",
+              "text": "15"
+            },
+            {
+              "key": "E",
+              "text": "16"
+            }
+          ],
+          "answer": "B",
+          "explanation": "$\\frac{9}{d + 6} = \\frac{3}{6}$, jadi $d + 6 = 18$ dan $d = 12$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 1 no. 10"
+        },
+        {
+          "id": "snbt25-pm-d7s1-12",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s1-t3",
+          "prompt": "Misalkan tinggi tiang lampu PJU adalah 8 m dan tinggi lampu lalu lintas adalah 3 m. Diketahui jarak antara tiang lampu PJU dan tiang lampu lalu lintas adalah 10 m. Jika tinggi kotak lampu lalu lintas (di puncak tiangnya) adalah 1 m, panjang bayangan kotak lampu itu adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "$2\\frac{1}{3}$"
+            },
+            {
+              "key": "B",
+              "text": "$2\\frac{2}{3}$"
+            },
+            {
+              "key": "C",
+              "text": "3"
+            },
+            {
+              "key": "D",
+              "text": "$3\\frac{1}{3}$"
+            },
+            {
+              "key": "E",
+              "text": "4"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kotak berada pada ketinggian 2 m sampai 3 m. Titik setinggi $h$ berbayang sejauh $\\frac{10 \\times 8}{8 - h}$ dari kaki tiang PJU: $h = 3$ memberi 16 m dan $h = 2$ memberi $13\\frac{1}{3}$ m. Panjangnya $2\\frac{2}{3}$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 1 no. 12"
+        },
+        {
+          "id": "snbt25-pm-d7s1-17",
+          "subtest": "pm",
+          "topic": "satuan-konversi",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s1-t5",
+          "prompt": "Misalkan $x$ menyatakan banyaknya kaca tebal yang diperlukan. Jika $f$ adalah fungsi luas dinding (dalam m²), $f(x) = $ ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$400x$"
+            },
+            {
+              "key": "B",
+              "text": "$40x$"
+            },
+            {
+              "key": "C",
+              "text": "$4x$"
+            },
+            {
+              "key": "D",
+              "text": "$0{,}4x$"
+            },
+            {
+              "key": "E",
+              "text": "$0{,}04x$"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Satu kaca menutup $0{,}2 \\times 0{,}2 = 0{,}04$ m² dinding.",
+          "whyWrong": {
+            "A": "Masih dalam cm².",
+            "B": "Salah konversi.",
+            "C": "Salah konversi.",
+            "D": "Salah konversi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 1 no. 17"
+        },
+        {
+          "id": "snbt25-pm-d7s1-18",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s1-t5",
+          "prompt": "Jika banyaknya kaca tebal yang diperlukan adalah 900, tinggi ruangan adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "5,6"
+            },
+            {
+              "key": "B",
+              "text": "5,7"
+            },
+            {
+              "key": "C",
+              "text": "5,8"
+            },
+            {
+              "key": "D",
+              "text": "5,9"
+            },
+            {
+              "key": "E",
+              "text": "6,0"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Dinding persegi (ruangan kubus) tersusun $30 \\times 30$ kaca, jadi sisinya $30 \\times 0{,}2 = 6$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 1 no. 18"
+        },
+        {
+          "id": "snbt25-pm-d7s1-20",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s1-t5",
+          "prompt": "Agar tampak lebih indah dan artistik, kaca tebal berwarna keemasan dengan ukuran yang sama dengan kaca tebal semula dipasang pada kedua diagonal dinding tersebut untuk menggantikan kaca tebal semula. Jika terdapat 29 kaca tebal berwarna keemasan yang dipasang, luas dinding tersebut adalah ... m².",
+          "options": [
+            {
+              "key": "A",
+              "text": "6,76"
+            },
+            {
+              "key": "B",
+              "text": "7,84"
+            },
+            {
+              "key": "C",
+              "text": "9,00"
+            },
+            {
+              "key": "D",
+              "text": "10,24"
+            },
+            {
+              "key": "E",
+              "text": "12,00"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Pada susunan $n \\times n$, kedua diagonal memuat $2n$ kaca jika $n$ genap atau $2n - 1$ jika $n$ ganjil (kaca tengah dihitung sekali). 29 ganjil, jadi $2n - 1 = 29$ dan $n = 15$. Sisi dinding $15 \\times 0{,}2 = 3$ m, luasnya 9 m².",
+          "whyWrong": {
+            "A": "Sisi 2,6 m memberi 25 kaca diagonal.",
+            "B": "Sisi 2,8 m memberi 28 kaca diagonal.",
+            "D": "Sisi 3,2 m memberi 32 kaca diagonal.",
+            "E": "Bukan luas persegi yang sesuai."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 1 no. 20"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-pm-d7s2",
+      "title": "Day 7 Sesi 2",
+      "questions": [
+        {
+          "id": "snbt25-pm-d7s2-01",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s2-t1",
+          "prompt": "Jika awalnya dipilih secara berurutan tiga kelurahan untuk diberi bantuan, banyak cara terpilihnya kelurahan pertama di barat sungai, kelurahan kedua di barat sungai, dan kelurahan ketiga di timur sungai adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "144"
+            },
+            {
+              "key": "B",
+              "text": "257"
+            },
+            {
+              "key": "C",
+              "text": "504"
+            },
+            {
+              "key": "D",
+              "text": "576"
+            },
+            {
+              "key": "E",
+              "text": "648"
+            }
+          ],
+          "answer": "C",
+          "explanation": "$8 \\times 7 \\times 9 = 504$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "D": "Memakai $8 \\times 8 \\times 9$.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 2 no. 1"
+        },
+        {
+          "id": "snbt25-pm-d7s2-02",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s2-t1",
+          "prompt": "Jika pada tahap pertama dipilih empat kelurahan untuk bersama-sama diberi bantuan, peluang yang terpilih dua kelurahan di barat sungai dan dua kelurahan di timur sungai adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{36}{85}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{20}{85}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{10}{85}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{6}{85}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{5}{85}$"
+            }
+          ],
+          "answer": "A",
+          "explanation": "$\\frac{C(8, 2) \\times C(9, 2)}{C(17, 4)} = \\frac{28 \\times 36}{2.380} = \\frac{36}{85}$.",
+          "whyWrong": {
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 2 no. 2"
+        },
+        {
+          "id": "snbt25-pm-d7s2-03",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s2-t1",
+          "prompt": "Jika pada tahap pertama dipilih empat kelurahan untuk bersama-sama diberi bantuan, peluang terpilihnya satu kelurahan di barat sungai dan tiga kelurahan di timur sungai atau satu kelurahan di timur sungai dan tiga kelurahan di barat sungai adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{21}{170}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{17}{72}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{19}{72}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{25}{72}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{42}{85}$"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Satu barat tiga timur: $8 \\times 84 = 672$; satu timur tiga barat: $9 \\times 56 = 504$. Peluangnya $\\frac{1.176}{2.380} = \\frac{42}{85}$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 2 no. 3"
+        },
+        {
+          "id": "snbt25-pm-d7s2-04",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s2-t1",
+          "prompt": "Jika pada tahap pertama akan dipilih empat kelurahan secara berurutan, peluang urutan pertama dan kedua adalah dua kelurahan yang dipisahkan oleh sungai serta urutan ketiga dan keempat adalah kelurahan di barat sungai adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{3}{170}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{18}{170}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{17}{72}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{23}{72}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{25}{72}$"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Urutan 1–2 beda sisi: $8 \\times 9 \\times 2 = 144$. Tersisa 7 kelurahan barat: $7 \\times 6 = 42$. Total $17 \\times 16 \\times 15 \\times 14 = 57.120$. Peluangnya $\\frac{6.048}{57.120} = \\frac{18}{170}$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 2 no. 4"
+        },
+        {
+          "id": "snbt25-pm-d7s2-09",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s2-t3",
+          "prompt": "Ketika berada 4 m di belakang jendela, Joko dapat melihat 8 lantai dari bangunan Gedung A. Jika tinggi tiap lantai Gedung A adalah 4 m, jarak antara bangunan tempat kantor Joko berada dan bangunan Gedung A adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "62"
+            },
+            {
+              "key": "B",
+              "text": "60"
+            },
+            {
+              "key": "C",
+              "text": "56"
+            },
+            {
+              "key": "D",
+              "text": "64"
+            },
+            {
+              "key": "E",
+              "text": "50"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Bagian jendela yang terbuka dari 0,6 m sampai 2,6 m, yaitu dari 1,2 m di bawah mata sampai 0,8 m di atas mata (rentang 2 m). Pada jarak $D$ dari mata, rentang pandangannya $\\frac{2}{4}D = 32$ m, jadi $D = 64$ m dan jarak antarbangunan $64 - 4 = 60$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Itu jarak dari mata Joko, belum dikurangi 4 m.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 2 no. 9"
+        },
+        {
+          "id": "snbt25-pm-d7s2-10",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s2-t3",
+          "prompt": "Misalkan tinggi tiap lantai di Gedung A adalah 3 m dan jarak antara bangunan tempat kantor Joko berada dan bangunan Gedung A adalah 44 m. Agar dapat melihat 10 lantai dari Gedung A, Joko harus berdiri paling jauh ... m di belakang jendela.",
+          "options": [
+            {
+              "key": "A",
+              "text": "$3\\frac{2}{7}$"
+            },
+            {
+              "key": "B",
+              "text": "$3\\frac{1}{7}$"
+            },
+            {
+              "key": "C",
+              "text": "$2\\frac{5}{7}$"
+            },
+            {
+              "key": "D",
+              "text": "$2\\frac{3}{7}$"
+            },
+            {
+              "key": "E",
+              "text": "$2\\frac{1}{7}$"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Jika Joko berdiri $d$ m di belakang jendela, rentang pandangnya di Gedung A $\\frac{2}{d}(44 + d)$. Syarat $\\frac{2(44 + d)}{d} \\ge 30$: $88 + 2d \\ge 30d$, jadi $d \\le \\frac{88}{28} = 3\\frac{1}{7}$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 2 no. 10"
+        },
+        {
+          "id": "snbt25-pm-d7s2-11",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s2-t3",
+          "prompt": "Misalkan jarak antara bangunan tempat kantor Joko berada dan bangunan Gedung A adalah 44 m. Agar dapat melihat lantai dasar (kaki) Gedung A, Joko harus berdiri paling jauh 1 m di belakang jendela. Tinggi lantai kantor tempat Joko berdiri dari tanah adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "52,2"
+            },
+            {
+              "key": "B",
+              "text": "52,6"
+            },
+            {
+              "key": "C",
+              "text": "53,0"
+            },
+            {
+              "key": "D",
+              "text": "53,4"
+            },
+            {
+              "key": "E",
+              "text": "54,0"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Garis pandang melalui tepi bawah jendela turun 1,2 m per meter. Sampai kaki Gedung A (45 m dari mata) turun 54 m, jadi mata Joko 54 m di atas tanah dan lantainya $54 - 1{,}8 = 52{,}2$ m.",
+          "whyWrong": {
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Itu tinggi mata Joko."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 2 no. 11"
+        },
+        {
+          "id": "snbt25-pm-d7s2-13",
+          "subtest": "pm",
+          "topic": "statistika-grafik",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s2-t4",
+          "prompt": "Selisih rata-rata ulangan geometri kelompok A dan kelompok B di kelas itu adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "0,60"
+            },
+            {
+              "key": "B",
+              "text": "0,65"
+            },
+            {
+              "key": "C",
+              "text": "0,70"
+            },
+            {
+              "key": "D",
+              "text": "0,75"
+            },
+            {
+              "key": "E",
+              "text": "0,80"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kelompok A: $\\frac{10 + 18 + 14 + 16 + 9}{10} = 6{,}7$. Kelompok B: $\\frac{12 + 35 + 8 + 18}{10} = 7{,}3$. Selisihnya 0,6.",
+          "whyWrong": {
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 2 no. 13"
+        },
+        {
+          "id": "snbt25-pm-d7s2-14",
+          "subtest": "pm",
+          "topic": "statistika-grafik",
+          "difficulty": 2,
+          "type": "true-false",
+          "stimulusId": "snbt25-pm-d7s2-t4",
+          "prompt": "Tentukan apakah setiap pernyataan berikut sesuai.",
+          "statements": [
+            {
+              "text": "Rata-rata nilai ulangan geometri di kelas tersebut adalah 7,3.",
+              "correct": false
+            },
+            {
+              "text": "Median kelompok A kurang dari median kelompok B.",
+              "correct": true
+            },
+            {
+              "text": "Modus kelompok A lebih kecil dari modus kelompok B.",
+              "correct": true
+            }
+          ],
+          "explanation": "- Rata-rata kelas: $\\frac{67 + 73}{20} = 7{,}0$, bukan 7,3 (7,3 adalah rata-rata kelompok B).\n- Median A: data ke-5 dan ke-6 adalah 6 dan 7, jadi 6,5. Median B: data ke-5 dan ke-6 adalah 7 dan 7, jadi 7. Median A < median B. Sesuai.\n- Modus A adalah 6 dan modus B adalah 7. Sesuai.",
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 2 no. 14"
+        },
+        {
+          "id": "snbt25-pm-d7s2-15",
+          "subtest": "pm",
+          "topic": "statistika-grafik",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s2-t4",
+          "prompt": "Karena kelompok A lebih aktif dan rapi dalam pengerjaan tugas, Pak Dedi memberikan tambahan 1 poin bagi semua anggota kelompok A. Karena pengerjaan kurang sempurna, nilai kelompok B dikurangi 0,5 poin bagi semua anggota. Selisih rata-rata kelompok A dan B menjadi ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "0,9"
+            },
+            {
+              "key": "B",
+              "text": "1,8"
+            },
+            {
+              "key": "C",
+              "text": "2,0"
+            },
+            {
+              "key": "D",
+              "text": "6,9"
+            },
+            {
+              "key": "E",
+              "text": "14,5"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Rata-rata A menjadi $6{,}7 + 1 = 7{,}7$ dan B menjadi $7{,}3 - 0{,}5 = 6{,}8$. Selisihnya 0,9.",
+          "whyWrong": {
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Jumlah kedua rata-rata."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 2 no. 15"
+        },
+        {
+          "id": "snbt25-pm-d7s2-16",
+          "subtest": "pm",
+          "topic": "statistika-grafik",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d7s2-t4",
+          "prompt": "Siswa dikatakan tuntas jika nilainya lebih dari nilai rata-rata kelas ditambah $\\frac{1}{4}$ simpangan baku nilai kelas. Siswa yang tuntas mendapat penghargaan. Persentase siswa Pak Dedi yang belum mendapat penghargaan adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "70%"
+            },
+            {
+              "key": "B",
+              "text": "45%"
+            },
+            {
+              "key": "C",
+              "text": "40%"
+            },
+            {
+              "key": "D",
+              "text": "30%"
+            },
+            {
+              "key": "E",
+              "text": "15%"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Rata-rata kelas 7,0. Jumlah kuadrat simpangan: nilai 5 ($2 \\times 4$), 6 ($5 \\times 1$), 8 ($3 \\times 1$), 9 ($3 \\times 4$), totalnya 28; simpangan baku $\\sqrt{\\frac{28}{20}} \\approx 1{,}18$. Batasnya $7 + 0{,}30 = 7{,}30$. Yang tuntas hanya nilai 8 dan 9: $3 + 3 = 6$ siswa (30%). Yang belum mendapat penghargaan 70%.",
+          "whyWrong": {
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Itu persentase yang tuntas.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 7 Sesi 2 no. 16"
+        }
+      ]
     }
   ]
 }

@@ -347,4 +347,67 @@ export const checks: Checks = {
   "snbt25-pm-d6s2-10": () => pickv(1 / (7.2 / 79.2 - 4.8 / 76.8), 34.8, 35.0, 35.2, 35.4, 35.6),
   "snbt25-pm-d6s2-11": () => pickv((20 - 16) * (76.8 / 4.8), 66, 64, 56, 50, 44),
   "snbt25-pm-d6s2-12": () => pickv((Math.hypot(80, 60) - 80) * (4.8 / 76.8), 6.25, 5.0, 3.0, 2.75, 1.25),
+  // ---------- Day 7 Sesi 1 ----------
+  "snbt25-pm-d7s1-01": () => pickv((11 * (10 * 12 * 2)) / (23 * 22 * 21), 4 / 23, 34 / 161, 5 / 23, 40 / 161, 6 / 23),
+  "snbt25-pm-d7s1-02": () => pickv(nCr(11, 3) * 12, 11880, 5940, 1980, 1080, 177),
+  "snbt25-pm-d7s1-04": () => pickv((11 * nCr(12, 2) + nCr(12, 3)) / nCr(23, 3), 18 / 23, 43 / 161, 6 / 23, 86 / 161, 5 / 23),
+  "snbt25-pm-d7s1-05": () => {
+    const l = (n: number) => 2.3 + 0.25 * (n - 1), last = range(1, 28).find((n) => l(n) > 8)!;
+    const near = (a: number, b: number) => Math.abs(a - b) < 1e-9;
+    const cands: [(n: number) => number, number, number][] = [[(n) => 0.25 * n + 2.05, 1, 28], [(n) => 0.25 * n + 2.05, 1, 24], [(n) => 0.25 * n + 2.3, 0, 28], [(n) => 0.2 * n + 2.3, 0, 24], [(n) => 0.2 * n + 2.1, 1, 28]];
+    const ok = cands.map(([f, lo, hi]) => lo === 1 && hi === last && range(1, last).every((n) => near(f(n), l(n))));
+    if (ok.filter(Boolean).length !== 1) throw new Error("opsi tidak tunggal");
+    return "ABCDE"[ok.indexOf(true)];
+  },
+  "snbt25-pm-d7s1-07": () => {
+    const l = (n: number) => 2.3 + 0.25 * (n - 1);
+    return pickv(range(1, 18).filter((n) => ![10, 13, 17].includes(n)).reduce((s, n) => s + l(n), 0), 51.9, 57.2, 58.2, 63.5, 79.65);
+  },
+  "snbt25-pm-d7s1-08": () => {
+    let d = 2.3, s = 0;
+    for (let n = 1; n <= 28; n++) { s += d; if (d <= 8) d += 0.25; }
+    return pickv(Math.round(s * 60), 7452, 8901, 9261, 9384, 9534);
+  },
+  "snbt25-pm-d7s1-10": () => pickv((9 * 6) / 3 - 6, 11, 12, 14, 15, 16),
+  "snbt25-pm-d7s1-12": () => {
+    const sh = (h: number) => (10 * 8) / (8 - h);
+    return pickv(sh(3) - sh(2), 7 / 3, 8 / 3, 3, 10 / 3, 4);
+  },
+  "snbt25-pm-d7s1-17": () => pickv(0.2 * 0.2, 400, 40, 4, 0.4, 0.04),
+  "snbt25-pm-d7s1-18": () => pickv(Math.sqrt(900) * 0.2, 5.6, 5.7, 5.8, 5.9, 6.0),
+  "snbt25-pm-d7s1-20": () => {
+    const diag = (n: number) => (n % 2 ? 2 * n - 1 : 2 * n), n = range(1, 50).filter((k) => diag(k) === 29);
+    if (n.length !== 1) throw new Error("n");
+    return pickv((n[0] * 0.2) ** 2, 6.76, 7.84, 9.0, 10.24, 12.0);
+  },
+  // ---------- Day 7 Sesi 2 ----------
+  "snbt25-pm-d7s2-01": () => pickv(8 * 7 * 9, 144, 257, 504, 576, 648),
+  "snbt25-pm-d7s2-02": () => pickv((nCr(8, 2) * nCr(9, 2)) / nCr(17, 4), 36 / 85, 20 / 85, 10 / 85, 6 / 85, 5 / 85),
+  "snbt25-pm-d7s2-03": () => pickv((8 * nCr(9, 3) + 9 * nCr(8, 3)) / nCr(17, 4), 21 / 170, 17 / 72, 19 / 72, 25 / 72, 42 / 85),
+  "snbt25-pm-d7s2-04": () => pickv((8 * 9 * 2 * 7 * 6) / (17 * 16 * 15 * 14), 3 / 170, 18 / 170, 17 / 72, 23 / 72, 25 / 72),
+  "snbt25-pm-d7s2-09": () => pickv((32 * 4) / (2.6 - 0.6) - 4, 62, 60, 56, 64, 50),
+  "snbt25-pm-d7s2-10": () => pickv(88 / (30 - 2), 23 / 7, 22 / 7, 19 / 7, 17 / 7, 15 / 7),
+  "snbt25-pm-d7s2-11": () => pickv(((1.8 - 0.6) / 1) * 45 - 1.8, 52.2, 52.6, 53.0, 53.4, 54.0),
+  "snbt25-pm-d7s2-13": () => {
+    const v = [5, 6, 7, 8, 9], A = [2, 3, 2, 2, 1], B = [0, 2, 5, 1, 2];
+    const m = (f: number[]) => f.reduce((s, x, i) => s + x * v[i], 0) / f.reduce((s, x) => s + x, 0);
+    return pickv(Math.abs(m(A) - m(B)), 0.6, 0.65, 0.7, 0.75, 0.8);
+  },
+  "snbt25-pm-d7s2-14": () => {
+    const v = [5, 6, 7, 8, 9], A = [2, 3, 2, 2, 1], B = [0, 2, 5, 1, 2];
+    const list = (f: number[]) => f.flatMap((x, i) => Array(x).fill(v[i]) as number[]);
+    const med = (xs: number[]) => (xs[xs.length / 2 - 1] + xs[xs.length / 2]) / 2;
+    const mode = (f: number[]) => v[f.indexOf(Math.max(...f))];
+    const all = [...list(A), ...list(B)];
+    return [Math.abs(all.reduce((s, x) => s + x, 0) / all.length - 7.3) < 1e-9, med(list(A)) < med(list(B)), mode(A) < mode(B)];
+  },
+  "snbt25-pm-d7s2-15": () => pickv(Math.abs(6.7 + 1 - (7.3 - 0.5)), 0.9, 1.8, 2.0, 6.9, 14.5),
+  "snbt25-pm-d7s2-16": () => {
+    const v = [5, 6, 7, 8, 9], f = [2, 5, 7, 3, 3], xs = f.flatMap((x, i) => Array(x).fill(v[i]) as number[]);
+    const m = xs.reduce((s, x) => s + x, 0) / xs.length, sd = Math.sqrt(xs.reduce((s, x) => s + (x - m) ** 2, 0) / xs.length);
+    const sdS = Math.sqrt(xs.reduce((s, x) => s + (x - m) ** 2, 0) / (xs.length - 1));
+    const notYet = (s: number) => xs.filter((x) => !(x > m + s / 4)).length / xs.length;
+    if (notYet(sd) !== notYet(sdS)) throw new Error("bergantung jenis simpangan baku");
+    return pickv(notYet(sd) * 100, 70, 45, 40, 30, 15);
+  },
 };
