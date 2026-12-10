@@ -4,15 +4,17 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { PracticeQuestion, StimulusBox } from "@/components/soal/TopicPractice";
 import { SUBTESTS, SUBTEST_IDS } from "@/config/subtests";
-import { fetchSubtestBundle, fetchTryout, useLoad, type ClientBundle } from "@/lib/content/client";
+import { fetchRealBank, fetchSubtestBundle, fetchTryout, useLoad, type ClientBundle } from "@/lib/content/client";
 import { mistakeIds } from "@/lib/progress/stats";
 import { getProgress, useHydrated, useProgress } from "@/lib/progress/store";
 import type { Question } from "@/lib/schema";
 
-/** Sumber data untuk satu ID soal: subtes latihan (awalan ID) atau paket tryout. */
-function sourceOf(id: string, tryoutIds: string[]): string | null {
+/** Sumber data untuk satu ID soal: paket tryout, bank soal asli, atau subtes latihan (dari awalan ID). */
+function sourceOf(id: string, tryoutIds: string[], realBankIds: string[]): string | null {
   const t = tryoutIds.find((p) => id.startsWith(`${p}-`));
   if (t) return `tryout:${t}`;
+  const r = realBankIds.find((p) => id.startsWith(`${p}-`));
+  if (r) return `asli:${r}`;
   const s = SUBTEST_IDS.find((x) => id.startsWith(`${x}-`));
   return s ? `soal:${s}` : null;
 }
@@ -22,6 +24,7 @@ async function loadSources(sources: string[]): Promise<ClientBundle> {
     sources.map(async (src) => {
       const [kind, id] = src.split(":");
       if (kind === "soal") return fetchSubtestBundle(id);
+      if (kind === "asli") return fetchRealBank(id);
       const t = await fetchTryout(id);
       return { questions: t.tryout.subtests.flatMap((s) => s.questions), stimuli: t.stimuli };
     }),
@@ -35,10 +38,11 @@ async function loadSources(sources: string[]): Promise<ClientBundle> {
 interface Props {
   kind: "kesalahan" | "bookmark";
   tryoutIds: string[];
+  realBankIds: string[];
 }
 
 /** Bank kesalahan dan bookmark: soal dikerjakan ulang satu per satu dengan pembahasan langsung. */
-export function QuestionCollection({ kind, tryoutIds }: Props) {
+export function QuestionCollection({ kind, tryoutIds, realBankIds }: Props) {
   const hydrated = useHydrated();
   const progress = useProgress();
   const [stillWrong, setStillWrong] = useState(true);
@@ -51,7 +55,7 @@ export function QuestionCollection({ kind, tryoutIds }: Props) {
     setIds(kind === "kesalahan" ? mistakeIds(p, stillWrong) : [...p.bookmarks].reverse());
   }, [hydrated, kind, stillWrong]);
 
-  const sources = [...new Set((ids ?? []).map((id) => sourceOf(id, tryoutIds)).filter((s): s is string => s !== null))].sort();
+  const sources = [...new Set((ids ?? []).map((id) => sourceOf(id, tryoutIds, realBankIds)).filter((s): s is string => s !== null))].sort();
   const data = useLoad(ids === null ? null : sources.join(","), () => loadSources(sources));
 
   if (!hydrated || ids === null) return <p className="text-muted">Memuat ...</p>;

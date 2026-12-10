@@ -62,7 +62,7 @@ describe("validateContent", () => {
     });
     const r = validateContent(root, MINI);
     expect(r.errors).toEqual([]);
-    expect(r.stats).toEqual({ questions: 4, stimuli: 1, tryouts: 1, topicPages: 1 });
+    expect(r.stats).toEqual({ questions: 4, stimuli: 1, tryouts: 1, topicPages: 1, realQuestions: 0 });
   });
 
   it("menangkap ID duplikat, topik/stimulus tak terdaftar, dan folder salah", () => {
@@ -117,5 +117,34 @@ describe("validateContent", () => {
     const e = validateContent(root, MINI).errors.join("\n");
     expect(e).toMatch(/JSON tidak valid/);
     expect(e).toMatch(/b\.json/);
+  });
+  it("memeriksa bank soal asli dari sumber luar", () => {
+    const src = { source: "mma-snbt-2025", sourceRef: "PU Day 1 no. 1" };
+    const bank = {
+      id: "snbt25-pu",
+      subtest: "pu",
+      source: "mma-snbt-2025",
+      title: "SNBT 2025 PU",
+      sets: [{ id: "snbt25-pu-d1", title: "Day 1", questions: [q("snbt25-pu-d1-01", "pu", "pola", src)] }],
+    };
+    const ok = setup({ "asli/snbt25-pu.json": bank });
+    const r = validateContent(ok, MINI);
+    expect(r.errors).toEqual([]);
+    expect(r.stats.realQuestions).toBe(1);
+
+    const bad = structuredClone(bank);
+    bad.sets[0].questions = [
+      q("lain-01", "pu", "pola", src),
+      q("snbt25-pu-d1-02", "pu", "pola", { sourceRef: "x" }),
+      q("snbt25-pu-d1-03", "pu", "tidak-ada", src),
+    ];
+    fs.writeFileSync(path.join(ok, "asli/snbt25-pu.json"), JSON.stringify(bad));
+    fs.mkdirSync(path.join(ok, "pu/soal"), { recursive: true });
+    fs.writeFileSync(path.join(ok, "pu/soal/x.json"), JSON.stringify([q("pu-x-001", "pu", "pola", src)]));
+    const e = validateContent(ok, MINI).errors.join("\n");
+    expect(e).toMatch(/lain-01 harus berawalan "snbt25-pu-d1-"/);
+    expect(e).toMatch(/snbt25-pu-d1-02 harus memakai source/);
+    expect(e).toMatch(/topik "tidak-ada"/);
+    expect(e).toMatch(/pu-x-001 bersumber luar harus disimpan di content\/asli/);
   });
 });

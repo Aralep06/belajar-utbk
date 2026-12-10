@@ -1,4 +1,5 @@
 import { RichText } from "@/components/RichText";
+import { SourceCredit } from "@/components/SourceCredit";
 import type { Question } from "@/lib/schema";
 
 /** Pembahasan langkah demi langkah plus alasan tiap opsi lain salah. */
@@ -23,6 +24,7 @@ export function Explanation({ question: q }: { question: Question }) {
           </ul>
         </div>
       )}
+      {q.source && <SourceCredit source={q.source} sourceRef={q.sourceRef} />}
     </div>
   );
 }

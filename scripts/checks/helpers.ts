@@ -18,6 +18,14 @@ export function pickers(subtest: string) {
     for (const f of fs.readdirSync(tryoutDir).filter((f) => f.endsWith(".json")))
       for (const b of JSON.parse(fs.readFileSync(path.join(tryoutDir, f), "utf8")).subtests)
         for (const q of b.questions) if (q.options && q.subtest === subtest) options[q.id] = q.options;
+  // bank soal asli dari sumber luar
+  const asliDir = path.resolve("content/asli");
+  if (fs.existsSync(asliDir))
+    for (const f of fs.readdirSync(asliDir).filter((f) => f.endsWith(".json"))) {
+      const bank = JSON.parse(fs.readFileSync(path.join(asliDir, f), "utf8"));
+      if (bank.subtest !== subtest) continue;
+      for (const set of bank.sets) for (const q of set.questions) if (q.options) options[q.id] = q.options;
+    }
   /** Huruf opsi bernilai `value`; harus tepat satu. */
   const pick = (id: string, value: number): string => {
     const hits = (options[id] ?? []).filter((o) => Math.abs(parseOption(o.text) - value) < 1e-6);

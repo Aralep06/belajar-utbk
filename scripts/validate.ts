@@ -8,7 +8,7 @@ for (const w of warnings) console.warn(`⚠  ${w}`);
 for (const e of errors) console.error(`✗  ${e}`);
 
 console.log(
-  `\n${stats.questions} soal, ${stats.stimuli} stimulus, ${stats.tryouts} paket tryout, ${stats.topicPages} halaman materi.`,
+  `\n${stats.questions} soal, ${stats.stimuli} stimulus, ${stats.tryouts} paket tryout, ${stats.topicPages} halaman materi, ${stats.realQuestions} soal asli dari sumber luar.`,
 );
 if (errors.length) {
   console.error(`Validasi GAGAL: ${errors.length} error, ${warnings.length} peringatan.`);

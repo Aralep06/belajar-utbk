@@ -6,6 +6,7 @@ import { NavLink } from "@/components/NavLink";
 const MAIN_NAV = [
   { href: "/", label: "Beranda" },
   { href: "/tryout", label: "Tryout" },
+  { href: "/soal-snbt", label: "Soal SNBT" },
   { href: "/rencana", label: "Rencana" },
   { href: "/bank-kesalahan", label: "Bank kesalahan" },
   { href: "/bookmark", label: "Bookmark" },

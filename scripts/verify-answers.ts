@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { SUBTESTS } from "../src/config/subtests";
-import { questionFileSchema, tryoutSchema, type Question } from "../src/lib/schema";
+import { questionFileSchema, realBankSchema, tryoutSchema, type Question } from "../src/lib/schema";
 import type { Checks, Expected } from "./checks/types";
 
 const root = path.resolve("content");
@@ -81,6 +81,18 @@ async function main() {
         )
     : [];
   run(tryoutQuestions, await loadChecks("tryout"));
+
+  // Bank soal asli (content/asli): semua cek ada di scripts/checks/asli.ts.
+  const asliDir = path.join(root, "asli");
+  const asliQuestions = fs.existsSync(asliDir)
+    ? fs
+        .readdirSync(asliDir)
+        .filter((f) => f.endsWith(".json"))
+        .flatMap((f) =>
+          realBankSchema.parse(JSON.parse(fs.readFileSync(path.join(asliDir, f), "utf8"))).sets.flatMap((s) => s.questions),
+        )
+    : [];
+  run(asliQuestions, await loadChecks("asli"));
 
   for (const e of errors) console.error(`✗  ${e}`);
   if (errors.length) {
