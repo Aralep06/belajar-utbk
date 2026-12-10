@@ -4032,6 +4032,823 @@
           "sourceRef": "PM Day 5 Sesi 2 no. 12"
         }
       ]
+    },
+    {
+      "id": "snbt25-pm-d6s1",
+      "title": "Day 6 Sesi 1",
+      "questions": [
+        {
+          "id": "snbt25-pm-d6s1-01",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t1",
+          "prompt": "Jika Bu Erwin memilih empat tanaman, banyak cara terpilihnya dua aglonema merah dan dua aglonema hijau adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "100"
+            },
+            {
+              "key": "B",
+              "text": "200"
+            },
+            {
+              "key": "C",
+              "text": "1.225"
+            },
+            {
+              "key": "D",
+              "text": "2.475"
+            },
+            {
+              "key": "E",
+              "text": "9.900"
+            }
+          ],
+          "answer": "D",
+          "explanation": "$C(10, 2) \\times C(11, 2) = 45 \\times 55 = 2.475$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Memperhatikan urutan, padahal tidak."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 1"
+        },
+        {
+          "id": "snbt25-pm-d6s1-02",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t1",
+          "prompt": "Jika Bu Budi memberi tamunya masing-masing satu tanaman, peluang Bu Erwin mendapat aglonema merah dan tiga tamu yang lain mendapat aglonema hijau adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{15}{266}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{55}{798}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{55}{399}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{4}{21}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{11}{21}$"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Total $21 \\times 20 \\times 19 \\times 18 = 143.640$. Yang diminta: $10 \\times 11 \\times 10 \\times 9 = 9.900$. Peluangnya $\\frac{9.900}{143.640} = \\frac{55}{798}$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Dua kali jawaban yang benar.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Itu peluang satu tamu mendapat hijau."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 2"
+        },
+        {
+          "id": "snbt25-pm-d6s1-03",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t1",
+          "prompt": "Jika Bu Denis memilih empat tanaman, peluang terpilih keempatnya hijau atau satu aglonema hijau dan tiga aglonema merah adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{6}{19}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{40}{133}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{110}{399}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{20}{133}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{44}{399}$"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Total $C(21, 4) = 5.985$. Empat hijau: $C(11, 4) = 330$; satu hijau tiga merah: $11 \\times 120 = 1.320$. Peluangnya $\\frac{1.650}{5.985} = \\frac{110}{399}$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 3"
+        },
+        {
+          "id": "snbt25-pm-d6s1-04",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t1",
+          "prompt": "Jika masing-masing tamu memilih satu tanaman, peluang Bu Erwin mendapat aglonema merah, sedangkan aglonema yang diperoleh Bu Amir berbeda warna dengan yang diperoleh Bu Cholis dan Bu Denis (Bu Cholis dan Bu Denis sewarna) adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{10}{99}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{33}{266}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{1}{8}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{55}{418}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{14}{99}$"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Bu Erwin merah: 10 cara; tersisa 9 merah dan 11 hijau. Bu Amir merah, Bu Cholis dan Bu Denis hijau: $9 \\times 11 \\times 10 = 990$. Bu Amir hijau, keduanya merah: $11 \\times 9 \\times 8 = 792$. Peluangnya $\\frac{10 \\times 1.782}{143.640} = \\frac{33}{266}$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 4"
+        },
+        {
+          "id": "snbt25-pm-d6s1-05",
+          "subtest": "pm",
+          "topic": "barisan-deret-kontekstual",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t2",
+          "prompt": "Jika $K_n$ menyatakan banyak kursi mengelilingi meja ketika $n$ meja disatukan secara memanjang, $K_n = $ ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$4n - 2$, $n = 1, 2, \\ldots$"
+            },
+            {
+              "key": "B",
+              "text": "$4n$, $n = 1, 2, \\ldots$"
+            },
+            {
+              "key": "C",
+              "text": "$2n + 2$, $n = 1, 2, \\ldots$"
+            },
+            {
+              "key": "D",
+              "text": "$2n^2 + 2$, $n = 1, 2, \\ldots$"
+            },
+            {
+              "key": "E",
+              "text": "$n^2 + 2n + 1$, $n = 1, 2, \\ldots$"
+            }
+          ],
+          "answer": "C",
+          "explanation": "4, 6, 8, ... bertambah 2: $K_n = 2n + 2$ (dua kursi di tiap sisi panjang per meja, ditambah dua di ujung).",
+          "whyWrong": {
+            "A": "$K_1 = 2$.",
+            "B": "$K_2 = 8$.",
+            "D": "$K_2 = 10$.",
+            "E": "$K_2 = 9$."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 5"
+        },
+        {
+          "id": "snbt25-pm-d6s1-06",
+          "subtest": "pm",
+          "topic": "barisan-deret-kontekstual",
+          "difficulty": 2,
+          "type": "true-false",
+          "stimulusId": "snbt25-pm-d6s1-t2",
+          "prompt": "Tentukan apakah setiap pernyataan berikut sesuai.",
+          "statements": [
+            {
+              "text": "Jika 20 meja disatukan secara memanjang, jumlah kursi yang mengelilingi meja adalah 42.",
+              "correct": true
+            },
+            {
+              "text": "Jika setiap kursi memiliki 4 kaki, jumlah kaki kursi ketika 25 meja disusun secara memanjang adalah 204.",
+              "correct": false
+            },
+            {
+              "text": "Jika sejumlah meja tertentu disusun membentuk persegi yang lebih besar dan setiap kursi diletakkan pada sisi meja yang terbuka, jumlah kursi yang digunakan selalu 4 kali jumlah meja yang digunakan.",
+              "correct": false
+            }
+          ],
+          "explanation": "- 20 meja memanjang: $K_{20} = 42$. Sesuai.\n- 25 meja memanjang: $K_{25} = 52$ kursi, kakinya $208$, bukan 204.\n- Meja $k \\times k$ membentuk persegi besar dikelilingi $4k$ kursi, sedangkan banyak mejanya $k^2$; banyak kursi bukan 4 kali banyak meja (kecuali $k = 1$).",
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 6"
+        },
+        {
+          "id": "snbt25-pm-d6s1-07",
+          "subtest": "pm",
+          "topic": "barisan-deret-kontekstual",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t2",
+          "prompt": "Jika 36 meja disusun sehingga membentuk persegi yang lebih besar dan setiap kursi diletakkan mengelilingi sisi meja yang terbuka, selisih jumlah kursi ketika meja disusun secara memanjang dan ketika membentuk persegi yang lebih besar adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "18"
+            },
+            {
+              "key": "B",
+              "text": "24"
+            },
+            {
+              "key": "C",
+              "text": "32"
+            },
+            {
+              "key": "D",
+              "text": "50"
+            },
+            {
+              "key": "E",
+              "text": "74"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Memanjang: $K_{36} = 74$. Persegi $6 \\times 6$: keliling $4 \\times 6 = 24$ kursi. Selisihnya $50$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Itu banyak kursi susunan persegi.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Itu banyak kursi susunan memanjang."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 7"
+        },
+        {
+          "id": "snbt25-pm-d6s1-08",
+          "subtest": "pm",
+          "topic": "barisan-deret-kontekstual",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t2",
+          "prompt": "Jika meja dengan jumlah ganjil disusun sehingga berbentuk huruf L dan setiap kursi diletakkan di hadapan setiap sisi yang terbuka, jumlah kursi yang diperlukan untuk mengelilingi 31 meja berbentuk huruf L adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "32"
+            },
+            {
+              "key": "B",
+              "text": "40"
+            },
+            {
+              "key": "C",
+              "text": "48"
+            },
+            {
+              "key": "D",
+              "text": "56"
+            },
+            {
+              "key": "E",
+              "text": "64"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Huruf L dengan lengan sepanjang $a$ dan $b$ meja (berbagi satu meja sudut) memakai $a + b - 1 = 31$ meja, jadi $a + b = 32$. Keliling bentuk L sama dengan keliling persegi panjang pembatasnya, $2(a + b) = 64$ sisi, jadi 64 kursi.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 8"
+        },
+        {
+          "id": "snbt25-pm-d6s1-09",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t3",
+          "prompt": "Agar dapat melihat dasar bangunan di seberang, Dinda harus berdiri di titik yang jaraknya paling jauh 1 m dari jendela. Jika jarak antara kedua gedung adalah 40 m, tinggi lantai apartemen Dinda dari tanah adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "72"
+            },
+            {
+              "key": "B",
+              "text": "70"
+            },
+            {
+              "key": "C",
+              "text": "68"
+            },
+            {
+              "key": "D",
+              "text": "64"
+            },
+            {
+              "key": "E",
+              "text": "62"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Garis pandang melalui tepi bawah jendela turun 1,6 m tiap 1 m mendatar. Sampai dasar bangunan (41 m dari mata) turun $1{,}6 \\times 41 = 65{,}6$ m, jadi mata Dinda 65,6 m di atas tanah dan lantainya $65{,}6 - 1{,}6 = 64$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 9"
+        },
+        {
+          "id": "snbt25-pm-d6s1-10",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t3",
+          "prompt": "Lebar apartemen Dinda (dan jendelanya) adalah 4 m. Misalkan jarak antara kedua gedung adalah $x = 30$ m. Jika berdiri 1 m dari jendela dan 1 m dari dinding di sebelah kiri, Dinda tepat bisa melihat seluruh bangunan di seberang, dari kiri hingga kanan. Lebar bangunan di seberang adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "120"
+            },
+            {
+              "key": "B",
+              "text": "121"
+            },
+            {
+              "key": "C",
+              "text": "122"
+            },
+            {
+              "key": "D",
+              "text": "123"
+            },
+            {
+              "key": "E",
+              "text": "124"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Tepi kiri jendela 1 m ke kiri dan 1 m ke depan, jadi garis pandangnya melebar 1 m per meter: di bangunan seberang (31 m dari mata) 31 m ke kiri. Tepi kanan 3 m ke kanan dan 1 m ke depan: $3 \\times 31 = 93$ m ke kanan. Lebarnya $31 + 93 = 124$ m.",
+          "whyWrong": {
+            "A": "Memakai jarak 30 m, bukan 31 m, dari mata.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 10"
+        },
+        {
+          "id": "snbt25-pm-d6s1-11",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t3",
+          "prompt": "Dinda sedang berada di apartemen sahabatnya, dalam gedung yang sama, yang lantainya berada pada ketinggian 60 m dari tanah. Misalkan jarak antara kedua gedung adalah 30 m. Jika Dinda harus berada paling jauh 40 cm dari jendela untuk dapat melihat puncak bangunan di seberang, tinggi bangunan tersebut adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "165"
+            },
+            {
+              "key": "B",
+              "text": "168"
+            },
+            {
+              "key": "C",
+              "text": "173"
+            },
+            {
+              "key": "D",
+              "text": "180"
+            },
+            {
+              "key": "E",
+              "text": "183"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Mata 61,6 m; tepi atas jendela 1,4 m di atas mata. Garis pandang naik $\\frac{1{,}4}{0{,}4} = 3{,}5$ m per meter. Sampai bangunan (30,4 m dari mata) naik $106{,}4$ m: $61{,}6 + 106{,}4 = 168$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 11"
+        },
+        {
+          "id": "snbt25-pm-d6s1-12",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t3",
+          "prompt": "Misalkan jarak antara kedua gedung adalah $x = 30$ m. Untuk mengurangi ketidaknyamanan penghuni apartemen, terutama yang disebabkan oleh sinar matahari dan hujan, apartemen dipasangi kanopi mendatar di tepi atas jendela yang lebarnya 1 m. Pandangan Dinda menjadi sedikit terhalang karena adanya kanopi. Jika Dinda berdiri pada jarak 1 m dari jendela, ketinggian maksimum titik pada bangunan di seberang yang dapat dilihat oleh Dinda berkurang ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "20,3"
+            },
+            {
+              "key": "B",
+              "text": "21,0"
+            },
+            {
+              "key": "C",
+              "text": "21,4"
+            },
+            {
+              "key": "D",
+              "text": "21,7"
+            },
+            {
+              "key": "E",
+              "text": "22,0"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Tanpa kanopi, garis pandang naik $\\frac{1{,}4}{1} = 1{,}4$ m per meter; sampai bangunan (31 m) naik $43{,}4$ m. Dengan kanopi, garis pandang melalui ujung kanopi (2 m dari mata): naik $0{,}7$ m per meter, jadi $21{,}7$ m. Berkurang $43{,}4 - 21{,}7 = 21{,}7$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Memakai jarak 30 m dari mata.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 12"
+        },
+        {
+          "id": "snbt25-pm-d6s1-17",
+          "subtest": "pm",
+          "topic": "satuan-konversi",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t5",
+          "prompt": "Misalkan banyaknya panel yang dibutuhkan adalah $x$ buah. Jika $f$ adalah fungsi yang menyatakan luas langit-langit ruang tamu, $f(x) = $ ... m².",
+          "options": [
+            {
+              "key": "A",
+              "text": "$9.604x$"
+            },
+            {
+              "key": "B",
+              "text": "$9.406x$"
+            },
+            {
+              "key": "C",
+              "text": "$96{,}04x$"
+            },
+            {
+              "key": "D",
+              "text": "$0{,}9604x$"
+            },
+            {
+              "key": "E",
+              "text": "$0{,}9406x$"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Satu panel $0{,}98 \\times 0{,}98 = 0{,}9604$ m².",
+          "whyWrong": {
+            "A": "Masih dalam cm².",
+            "B": "Salah hitung dan salah satuan.",
+            "C": "Membagi 100 saja.",
+            "E": "Salah hitung $0{,}98^2$."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 17"
+        },
+        {
+          "id": "snbt25-pm-d6s1-18",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t5",
+          "prompt": "Jika dibutuhkan 25 panel, luas langit-langit ruang tamu adalah ... m².",
+          "options": [
+            {
+              "key": "A",
+              "text": "$4{,}80 \\times 4{,}80$"
+            },
+            {
+              "key": "B",
+              "text": "$4{,}58 \\times 4{,}58$"
+            },
+            {
+              "key": "C",
+              "text": "$4{,}68 \\times 4{,}68$"
+            },
+            {
+              "key": "D",
+              "text": "$4{,}89 \\times 4{,}89$"
+            },
+            {
+              "key": "E",
+              "text": "$4{,}90 \\times 4{,}90$"
+            }
+          ],
+          "answer": "E",
+          "explanation": "25 panel membentuk $5 \\times 5$; sisinya $5 \\times 0{,}98 = 4{,}90$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 18"
+        },
+        {
+          "id": "snbt25-pm-d6s1-19",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t5",
+          "prompt": "Agar tampak lebih artistik dan menarik, panel-panel tersebut dipasang pada rangkaian kisi berwarna oranye dengan lebar 3 cm di antara panel, kecuali untuk kisi yang menempel pada dinding yang lebarnya 4 cm. Jika jumlah panel yang dipasang adalah 25 buah, luas langit-langit ruang tamu adalah ... m².",
+          "options": [
+            {
+              "key": "A",
+              "text": "$4{,}90 \\times 4{,}90$"
+            },
+            {
+              "key": "B",
+              "text": "$4{,}95 \\times 4{,}95$"
+            },
+            {
+              "key": "C",
+              "text": "$5{,}00 \\times 5{,}00$"
+            },
+            {
+              "key": "D",
+              "text": "$5{,}05 \\times 5{,}05$"
+            },
+            {
+              "key": "E",
+              "text": "$5{,}10 \\times 5{,}10$"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Satu sisi: 5 panel, 4 kisi tengah, dan 2 kisi tepi: $490 + 12 + 8 = 510$ cm $= 5{,}10$ m.",
+          "whyWrong": {
+            "A": "Tanpa kisi.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 19"
+        },
+        {
+          "id": "snbt25-pm-d6s1-20",
+          "subtest": "pm",
+          "topic": "persen-rasio-skala",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s1-t5",
+          "prompt": "Penyedia jasa pemasangan panel pada langit-langit ruang tamu memberikan diskon sebesar 20% jika banyaknya panel yang dipasang lebih dari 35 buah. Jika untuk langit-langit ruang tamu dengan panjang sisi 5,88 m diperlukan biaya sebesar Rp1.440.000,00, biaya pemasangan 20 panel adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Rp750.000,00"
+            },
+            {
+              "key": "B",
+              "text": "Rp850.000,00"
+            },
+            {
+              "key": "C",
+              "text": "Rp900.000,00"
+            },
+            {
+              "key": "D",
+              "text": "Rp1.000.000,00"
+            },
+            {
+              "key": "E",
+              "text": "Rp1.100.000,00"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Sisi $5{,}88 = 6 \\times 0{,}98$, jadi ada 36 panel (> 35, dapat diskon). Harga normal per panel: $\\frac{1.440.000}{36 \\times 0{,}8} = 50.000$. Untuk 20 panel (tanpa diskon): Rp1.000.000,00.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 1 no. 20"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-pm-d6s2",
+      "title": "Day 6 Sesi 2",
+      "questions": [
+        {
+          "id": "snbt25-pm-d6s2-09",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s2-t3",
+          "prompt": "Jika bayangan lampu yang ada di permukaan laut memiliki jarak 10 m dari kapal, jarak dari kapal ke lampu suar adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "170"
+            },
+            {
+              "key": "B",
+              "text": "165"
+            },
+            {
+              "key": "C",
+              "text": "160"
+            },
+            {
+              "key": "D",
+              "text": "155"
+            },
+            {
+              "key": "E",
+              "text": "150"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Mata Sinta $3 + 1{,}8 = 4{,}8$ m di atas laut. Sebangun: $\\frac{72}{d} = \\frac{4{,}8}{10}$, jadi titik pantul berjarak $d = 150$ m dari menara. Jarak kapal ke menara $150 + 10 = 160$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Itu jarak titik pantul ke menara."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 2 no. 9"
+        },
+        {
+          "id": "snbt25-pm-d6s2-10",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s2-t3",
+          "prompt": "Ketika naik ke lantai atas yang lebih tinggi 2,4 m dari lantai sebelumnya, Sinta melihat bayangan lampu suar di permukaan laut menjauh 1 m dari bayangan lampu saat berada di lantai sebelumnya. Jarak kapal dari menara suar adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "34,8"
+            },
+            {
+              "key": "B",
+              "text": "35,0"
+            },
+            {
+              "key": "C",
+              "text": "35,2"
+            },
+            {
+              "key": "D",
+              "text": "35,4"
+            },
+            {
+              "key": "E",
+              "text": "35,6"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Jika jarak kapal ke menara $D$, titik pantul berjarak $\\frac{h}{72 + h}D$ dari kapal untuk mata setinggi $h$. Lantai bawah ($h = 4{,}8$): $\\frac{D}{16}$; lantai atas ($h = 7{,}2$): $\\frac{D}{11}$. Selisihnya $\\frac{5D}{176} = 1$, jadi $D = 35{,}2$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 2 no. 10"
+        },
+        {
+          "id": "snbt25-pm-d6s2-11",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s2-t3",
+          "prompt": "Karena kapal bergerak, jarak bayangan lampu suar ke kapal berubah dari 16 m menjadi 20 m. Dari informasi tersebut, Sinta dapat menyimpulkan bahwa kapal bergerak menjauhi lampu suar sejauh ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "66"
+            },
+            {
+              "key": "B",
+              "text": "64"
+            },
+            {
+              "key": "C",
+              "text": "56"
+            },
+            {
+              "key": "D",
+              "text": "50"
+            },
+            {
+              "key": "E",
+              "text": "44"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Jarak kapal ke menara selalu 16 kali jarak titik pantul ke kapal ($\\frac{72 + 4{,}8}{4{,}8} = 16$): dari 256 m menjadi 320 m. Kapal menjauh 64 m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 2 no. 11"
+        },
+        {
+          "id": "snbt25-pm-d6s2-12",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d6s2-t3",
+          "prompt": "Kapal yang ditumpangi Sinta berada pada jarak 80 m dari kaki menara suar. Jika kapal bergerak sejauh 60 m sejajar garis pantai (tegak lurus arah ke menara), jarak bayangan lampu menara suar ke kapal bertambah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "6,25"
+            },
+            {
+              "key": "B",
+              "text": "5,00"
+            },
+            {
+              "key": "C",
+              "text": "3,00"
+            },
+            {
+              "key": "D",
+              "text": "2,75"
+            },
+            {
+              "key": "E",
+              "text": "1,25"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Jarak baru ke menara $\\sqrt{80^2 + 60^2} = 100$ m. Jarak titik pantul ke kapal $\\frac{1}{16}$ jarak ke menara: dari 5 m menjadi 6,25 m. Bertambah 1,25 m.",
+          "whyWrong": {
+            "A": "Itu jarak yang baru.",
+            "B": "Itu jarak yang lama.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 6 Sesi 2 no. 12"
+        }
+      ]
     }
   ]
 }

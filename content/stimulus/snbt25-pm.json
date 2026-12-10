@@ -178,5 +178,35 @@
     "subtest": "pm",
     "title": "Teks 3",
     "body": "Pada suatu ruas jalan raya yang lurus terdapat lampu penerangan jalan umum yang ditempatkan pada median jalan (separator jalan, tepat di tengah lebar jalan). Di pinggir jalan terdapat dua tiang tegak yang sama tinggi. Jarak antarkedua tiang adalah 2 m. Titik $A$ dan $B$ adalah ujung bayangan kedua tiang oleh lampu tersebut. Jarak antara titik $A$ dan titik $B$ adalah 5 m."
+  },
+  {
+    "id": "snbt25-pm-d6s1-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Bu Budi mempunyai 10 tanaman aglonema merah dan 11 aglonema hijau yang semuanya berbeda. Pada suatu hari, empat tetangganya, yaitu Bu Amir, Bu Cholis, Bu Denis, dan Bu Erwin, bertamu ke rumahnya. Bu Budi akan memberi tamunya tanaman aglonema. Tanamannya dipilih secara acak."
+  },
+  {
+    "id": "snbt25-pm-d6s1-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Perusahaan penyewaan alat pesta memiliki beberapa meja persegi dan kursi. Empat kursi dapat diletakkan mengelilingi satu meja persegi (satu kursi di tiap sisi meja yang terbuka). Jika dua meja persegi disatukan, dapat diletakkan enam kursi mengelilinginya. Jika tiga meja persegi disatukan secara memanjang, dapat diletakkan delapan kursi mengelilinginya. Demikian seterusnya, jika meja-meja tersebut disatukan secara memanjang, terdapat sejumlah kursi yang mengelilinginya dengan pola yang sama."
+  },
+  {
+    "id": "snbt25-pm-d6s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Dinda tinggal di sebuah apartemen. Di seberang gedung apartemen tersebut berdiri sebuah bangunan bertingkat. Tiap apartemen mempunyai jendela kaca selebar dinding depan yang ketinggiannya sama dengan ketinggian ruang apartemen tersebut, yaitu 3 m. Pada saat Dinda berdiri, jarak matanya ke lantai ruangan apartemennya adalah 1,6 m. Pandangan ke luar hanya bisa melalui jendela itu."
+  },
+  {
+    "id": "snbt25-pm-d6s1-t5",
+    "subtest": "pm",
+    "title": "Teks 5",
+    "body": "Untuk mempercantik ruang tamu, Pak Tono bermaksud memasangi langit-langit ruang tamu tersebut dengan panel berwarna hijau muda dengan ukuran 98 cm $\\times$ 98 cm. Langit-langit ruang tamu berbentuk persegi."
+  },
+  {
+    "id": "snbt25-pm-d6s2-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Sinta berada di atas suatu kapal sehingga dapat melihat bayangan pantulan lampu suar di permukaan laut. Lampu suar berada pada ketinggian 72 m di atas permukaan laut. Lantai kapal tempat Sinta berdiri berada pada ketinggian 3 m di atas permukaan laut, sementara tinggi badan Sinta (sampai mata) adalah 180 cm. Permukaan laut berlaku sebagai cermin datar."
   }
 ]

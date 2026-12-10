@@ -299,4 +299,52 @@ export const checks: Checks = {
     const k = 5 / (5 - 3), s = 9 / (k - 1), A = k * s, kD = (A - 3) / s, h = 5 - 5 / kD;
     return pickv(Math.round((3 - h) * 1000) / 10, 70, 60, 50, 45, 40);
   },
+  // ---------- Day 6 Sesi 1 ----------
+  "snbt25-pm-d6s1-01": () => pickv(nCr(10, 2) * nCr(11, 2), 100, 200, 1225, 2475, 9900),
+  "snbt25-pm-d6s1-02": () => pickv((10 * 11 * 10 * 9) / (21 * 20 * 19 * 18), 15 / 266, 55 / 798, 55 / 399, 4 / 21, 11 / 21),
+  "snbt25-pm-d6s1-03": () => pickv((nCr(11, 4) + 11 * nCr(10, 3)) / nCr(21, 4), 6 / 19, 40 / 133, 110 / 399, 20 / 133, 44 / 399),
+  "snbt25-pm-d6s1-04": () => {
+    const g = range(0, 20).map((i) => (i < 10 ? "M" : "H"));
+    let ok = 0, all = 0;
+    for (const e of range(0, 20)) for (const a of range(0, 20)) for (const c of range(0, 20)) for (const d of range(0, 20)) {
+      if (new Set([e, a, c, d]).size < 4) continue;
+      all++;
+      if (g[e] === "M" && g[c] === g[d] && g[a] !== g[c]) ok++;
+    }
+    return pickv(ok / all, 10 / 99, 33 / 266, 1 / 8, 55 / 418, 14 / 99);
+  },
+  "snbt25-pm-d6s1-05": () => {
+    const K = (n: number) => 2 * n + 2; // dua sisi panjang n meja + dua ujung
+    const cands = [(n: number) => 4 * n - 2, (n: number) => 4 * n, (n: number) => 2 * n + 2, (n: number) => 2 * n * n + 2, (n: number) => n * n + 2 * n + 1];
+    const ok = cands.map((f) => [1, 2, 3].every((n) => f(n) === [4, 6, 8][n - 1]) && range(1, 30).every((n) => f(n) === K(n)));
+    if (ok.filter(Boolean).length !== 1) throw new Error("opsi tidak tunggal");
+    return "ABCDE"[ok.indexOf(true)];
+  },
+  "snbt25-pm-d6s1-06": () => {
+    const K = (n: number) => 2 * n + 2;
+    return [K(20) === 42, 4 * K(25) === 204, range(1, 10).every((k) => 4 * k === 4 * k * k)];
+  },
+  "snbt25-pm-d6s1-07": () => pickv(2 * 36 + 2 - 4 * Math.sqrt(36), 18, 24, 32, 50, 74),
+  "snbt25-pm-d6s1-08": () => {
+    // keliling bentuk L (lengan a dan b, berbagi satu meja) untuk semua pembagian a + b - 1 = 31
+    const per = range(1, 31).map((a) => { const b = 32 - a; return 2 * (a + b); });
+    if (new Set(per).size !== 1) throw new Error("tidak tunggal");
+    return pickv(per[0], 32, 40, 48, 56, 64);
+  },
+  "snbt25-pm-d6s1-09": () => pickv(1.6 * 41 - 1.6, 72, 70, 68, 64, 62),
+  "snbt25-pm-d6s1-10": () => pickv((1 / 1) * 31 + (3 / 1) * 31, 120, 121, 122, 123, 124),
+  "snbt25-pm-d6s1-11": () => pickv(61.6 + (1.4 / 0.4) * 30.4, 165, 168, 173, 180, 183),
+  "snbt25-pm-d6s1-12": () => pickv(1.4 * 31 - (1.4 / 2) * 31, 20.3, 21.0, 21.4, 21.7, 22.0),
+  "snbt25-pm-d6s1-17": () => pickv(0.98 * 0.98, 9604, 9406, 96.04, 0.9604, 0.9406),
+  "snbt25-pm-d6s1-18": () => pickv(5 * 0.98, 4.8, 4.58, 4.68, 4.89, 4.9),
+  "snbt25-pm-d6s1-19": () => pickv((5 * 98 + 4 * 3 + 2 * 4) / 100, 4.9, 4.95, 5.0, 5.05, 5.1),
+  "snbt25-pm-d6s1-20": () => {
+    const n = Math.round(5.88 / 0.98) ** 2, price = 1440000 / (n * (n > 35 ? 0.8 : 1));
+    return pickv(20 * price, 750000, 850000, 900000, 1000000, 1100000);
+  },
+  // ---------- Day 6 Sesi 2 ----------
+  "snbt25-pm-d6s2-09": () => pickv((72 * 10) / 4.8 + 10, 170, 165, 160, 155, 150),
+  "snbt25-pm-d6s2-10": () => pickv(1 / (7.2 / 79.2 - 4.8 / 76.8), 34.8, 35.0, 35.2, 35.4, 35.6),
+  "snbt25-pm-d6s2-11": () => pickv((20 - 16) * (76.8 / 4.8), 66, 64, 56, 50, 44),
+  "snbt25-pm-d6s2-12": () => pickv((Math.hypot(80, 60) - 80) * (4.8 / 76.8), 6.25, 5.0, 3.0, 2.75, 1.25),
 };
