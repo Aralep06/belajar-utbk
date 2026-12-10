@@ -1,0 +1,272 @@
+[
+  {
+    "id": "snbt25-pm-d1s1-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Pertemuan keluarga RT IX dihadiri oleh 15 laki-laki dan 10 perempuan. Pada pertemuan ini setiap keluarga diwakili satu orang. Salah satu agenda pertemuan tersebut adalah memilih pengurus RT baru yang terdiri atas ketua, bendahara, dan sekretaris. Tiga calon diambil di antara yang hadir. Pemilihan dilakukan secara acak."
+  },
+  {
+    "id": "snbt25-pm-d1s1-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Kertas berpetak memiliki ukuran $8 \\times 8$ petak. Pada baris pertama, petak pertama, yaitu paling kiri, ditulis bilangan 1, petak kedua bilangan 2, petak ketiga bilangan 4, petak keempat bilangan 8, demikian seterusnya sampai petak kedelapan ditulis bilangan 128. Pola baris kedua mengikuti pola baris pertama yang dimulai dengan bilangan 256 dan seterusnya sampai baris ke-8."
+  },
+  {
+    "id": "snbt25-pm-d1s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Pada dinding suatu ruangan dipasang lampu dengan ketinggian 4 m dari lantai ruangan. Sebuah meja berbentuk segitiga $ABC$ (permukaannya mendatar) ditempatkan di bawah lampu dengan titik $A$ dan $B$ menempel pada dinding. Panjang sisi $AB$ adalah 1 meter dan bayangannya di lantai adalah $A'B'$ dengan panjang $\\frac{5}{3}$ m.\n\n*Catatan: gambar pada soal asli menunjukkan lampu di dinding, meja $ABC$, dan bayangannya $A'B'C'$ di lantai; bayangan dibentuk oleh garis lurus dari lampu.*"
+  },
+  {
+    "id": "snbt25-pm-d1s1-t5",
+    "subtest": "pm",
+    "title": "Teks 5",
+    "body": "Sepetak sawah terdiri atas $x$ petak-petak kecil lahan untuk ditanami tanaman pertanian dengan masing-masing petak berukuran $6 \\times 6$ m²."
+  },
+  {
+    "id": "snbt25-pm-d1s2-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Pak Budi yang posisi matanya 1,80 m dari lantai berdiri di depan suatu gedung berbentuk balok. Rusuk tegak depan gedung adalah $AD$ (titik $D$ di lantai, $A$ di puncak) dan rusuk tegak sampingnya adalah $BC$ (titik $C$ di lantai, $B$ di puncak), dengan lebar $AB = DC = 30$ m dan $DC$ tegak lurus $OD$. Tepat di depan Pak Budi yang berdiri di titik $O$ terdapat genangan air sehingga Pak Budi dapat melihat bayangan titik $A$ dan $B$ di permukaannya, yaitu $A'$ (pada ruas $OD$) dan $B'$ (pada ruas $OC$). Jarak Pak Budi dari gedung adalah $OD = 40$ m dan jaraknya dengan $A'$ adalah $OA' = 2$ m.\n\nGenangan air berlaku sebagai cermin datar: sudut datang sama dengan sudut pantul.\n\n*Catatan: gambar pada soal asli dideskripsikan dalam teks.*"
+  },
+  {
+    "id": "snbt25-pm-d2s1-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Wilayah RT Suka Maju terpisah oleh jalan. Ada 10 keluarga tinggal di utara jalan dan 14 keluarga tinggal di selatan jalan. Suatu gapura jalan akan dibangun di RT tersebut. Untuk itu, diadakan pertemuan untuk memilih panitia inti pembangunan yang terdiri atas ketua, bendahara, dan sekretaris dari 24 wakil keluarga yang menghadiri pertemuan tersebut. Setiap keluarga diwakili oleh satu orang, pemilihan dilakukan secara acak."
+  },
+  {
+    "id": "snbt25-pm-d2s1-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Terdapat 64 kotak yang diberi nomor mulai dari 1 sampai 64. Kotak-kotak tersebut diisi kelereng warna merah dan putih dengan aturan: kotak mulai dari nomor 1 sampai nomor 64 diisi kelereng merah sejumlah bilangan ganjil mulai dari 1 kelereng secara berurutan (1, 3, 5, ...). Sebaliknya, kotak nomor 64 sampai nomor 1 diisi kelereng putih dengan beda 3 dimulai dari 1 kelereng secara berurutan (kotak 64 berisi 1, kotak 63 berisi 4, dan seterusnya)."
+  },
+  {
+    "id": "snbt25-pm-d2s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Sebuah tiang lampu (di titik $L$) dengan lampu terpasang di puncaknya berada di sudut lapangan olahraga. Ani dengan tinggi badan 1,5 m berdiri sejauh 15 m di depan tiang tersebut. Di sisi lain, di depan tiang lampu tersebut, dipasang dua tiang tegak, yaitu di titik $A$ dan $B$, untuk menyangga sebuah papan pengumuman berbentuk persegi panjang $CDEF$: sisi $DE$ menempel pada tiang $A$ dan sisi $CF$ menempel pada tiang $B$, dengan $E$ dan $F$ di puncak tiang. Jarak tiang pengumuman ke tiang lampu adalah $AL = BL = 5$ m. Tinggi papan pengumuman $CF = 3$ m dan lebarnya $CD = 5$ m (sisi $CD$ dan $EF$ mendatar), sedangkan tinggi tiang $AE = 8$ m. Bayangan dibentuk oleh garis lurus dari lampu ke lantai lapangan.\n\n*Catatan: gambar pada soal asli dideskripsikan dalam teks.*"
+  },
+  {
+    "id": "snbt25-pm-d2s1-t5",
+    "subtest": "pm",
+    "title": "Teks 5",
+    "body": "Sebuah papan reklame terbuat dari $x$ papan-papan berbentuk persegi, masing-masing berukuran 58 cm $\\times$ 58 cm."
+  },
+  {
+    "id": "snbt25-pm-d2s2-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Di RT A terdapat 8 keluarga tinggal di utara jalan dan 12 keluarga tinggal di selatan jalan. RT A akan mengadakan acara keakraban. Untuk persiapan acara tersebut diadakan pertemuan dengan setiap keluarga diwakili satu orang. Pada pertemuan tersebut akan dipilih panitia inti acara keakraban yang terdiri atas ketua, wakil ketua, bendahara, dan sekretaris dari 20 wakil keluarga yang hadir. Pemilihan dilakukan secara acak."
+  },
+  {
+    "id": "snbt25-pm-d2s2-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Terdapat kotak bernomor 1 sampai 12. Kotak-kotak tersebut diisi kelereng warna biru dan hijau dengan aturan: kotak pertama diisi 1 kelereng biru, kotak kedua diisi 2 kelereng hijau, kotak ketiga diisi 4 kelereng biru, kotak keempat diisi 8 kelereng hijau, dan seterusnya sampai kotak ke-12 menggunakan pola yang sama."
+  },
+  {
+    "id": "snbt25-pm-d2s2-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Di halaman sekolah, Fani berdiri di titik $B$ di antara sebuah dinding tegak dan sebuah tiang yang dipasang lampu di puncaknya. Tinggi badan Fani adalah 175 cm dan panjang bayangannya pada dinding adalah 50 cm (bayangan tubuhnya jatuh di lantai lalu naik di dinding setinggi 50 cm). Pada dinding terdapat sebuah jendela berbentuk persegi panjang, yaitu $PQRS$, dengan sisi $PQ$ tegak dan $Q$ di bawah $P$. Titik $A$ di kaki dinding dan $L$ di kaki tiang lampu; garis $AL$ tegak lurus dengan dinding dan tiang lampu, dan $B$ terletak pada $AL$.\n\n*Catatan: gambar pada soal asli dideskripsikan dalam teks.*"
+  },
+  {
+    "id": "snbt25-pm-d3s1-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Dua tangga yang masing-masing memiliki 10 anak tangga disandarkan di dinding pada sisi yang berlawanan. Pada setiap anak tangga digantungkan kotak yang diisi dengan kelereng. Anak tangga pertama setiap tangga diisi 2 kelereng, anak tangga kedua 3 kelereng, anak tangga ketiga 5 kelereng, anak tangga keempat 8 kelereng, dan seterusnya sampai anak tangga kesepuluh menggunakan pola yang sama."
+  },
+  {
+    "id": "snbt25-pm-d3s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Sebuah lampu tergantung di langit-langit suatu ruangan, tepat di atas pusat suatu meja bundar. Jari-jari meja tersebut 1,5 m dan jari-jari bayangannya di lantai adalah 2,5 m. Sebuah gelas berbentuk tabung diletakkan tepat di tengah meja."
+  },
+  {
+    "id": "snbt25-pm-d3s1-t5",
+    "subtest": "pm",
+    "title": "Teks 5",
+    "body": "Seorang dokter gigi menjadikan salah satu ruangan di rumahnya untuk praktik. Untuk efisiensi dan menjaga estetika, ruangan tersebut disekat dengan penyekat persegi panjang yang terbuat dari $x$ kaca berukuran 58 cm $\\times$ 58 cm yang diletakkan secara berdampingan. Satu sisi digunakan untuk ruang layanan, sisi yang lain digunakan untuk ruang administrasi."
+  },
+  {
+    "id": "snbt25-pm-d3s2-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Rombongan klub sepeda tingkat kelurahan yang terdiri atas 12 laki-laki dan 10 perempuan akan mengadakan kegiatan bersepeda menuju suatu tempat wisata. Akan dibawa tiga bendera, yaitu bendera merah putih, bendera klub, dan bendera kota. Di tempat wisata akan dipilih pengurus klub baru yang terdiri atas ketua, bendahara, sekretaris, dan kepala humas. Pembawa bendera dan pengurus klub akan dipilih secara acak di antara anggota rombongan."
+  },
+  {
+    "id": "snbt25-pm-d3s2-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Suatu pohon diketahui tumbuh sampai mencapai ketinggian 150 cm pada akhir tahun pertama, pada akhir tahun kedua tinggi pohon adalah 214 cm, pada akhir tahun ketiga tingginya 262 cm, pada akhir tahun keempat tingginya 298 cm, serta pada akhir tahun kelima tinggi pohon adalah 325 cm. Selanjutnya, pohon tumbuh dengan pola kenaikan tinggi yang sama."
+  },
+  {
+    "id": "snbt25-pm-d3s2-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Dalam sebuah aula besar, lampu utama terpasang pada langit-langit yang tingginya 6 m dari lantai. Cermin terpasang pada salah satu dinding. Dengan demikian, selain bayangan oleh sinar langsung dari lampu, tiap benda juga mempunyai bayangan oleh pantulan sinar dari cermin yang kita sebut bayangan kedua benda tersebut.\n\nMisalkan $P$ adalah titik pada lantai tepat di bawah lampu dan $Q$ adalah titik pada garis pertemuan cermin dan lantai sehingga $PQ$ tegak lurus garis pertemuan cermin dan lantai. Jarak $P$ dan $Q$ adalah 10 m.\n\nSeseorang berdiri di garis $PQ$ sehingga bayangan kepalanya oleh sinar lampu berada tepat pada titik $Q$."
+  },
+  {
+    "id": "snbt25-pm-d3s2-t5",
+    "subtest": "pm",
+    "title": "Teks 5",
+    "body": "Agar tampak lebih estetis, Pak Tono bermaksud menambahkan sekat pada ruang tamu yang menyatu dengan ruang keluarga. Sekat berbentuk persegi panjang yang lebarnya setengah dari lebar ruangan dan tingginya sampai plafon. Sekat terbuat dari $x$ kaca-kaca persegi yang disatukan dengan bingkai kayu."
+  },
+  {
+    "id": "snbt25-pm-d4s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Dalam sebuah aula besar, terpasang sebuah lampu pada langit-langit dan cermin yang cukup besar pada salah satu dindingnya. Jarak lampu ke cermin 12 m. Setiap benda yang berada dalam aula memiliki dua bayangan, yaitu bayangan pertama diakibatkan oleh cahaya lampu dan bayangan kedua diakibatkan oleh pantulan cahaya lampu oleh cermin.\n\nMisalkan $P$ adalah titik pada lantai yang berada tepat di bawah lampu dan $Q$ adalah titik pada garis pertemuan cermin dan lantai sehingga $PQ$ tegak lurus garis tersebut.\n\nBagus berdiri di garis $PQ$ sehingga bayangan bahunya yang disebabkan oleh sinar lampu berada tepat pada titik $Q$."
+  },
+  {
+    "id": "snbt25-pm-d4s2-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Akan diadakan pemilihan kepala daerah dengan tiga calon, yaitu Sabar, Subur, dan Makmur. Sebelum dilaksanakan pemilihan, diadakan debat para calon. Pada debat pertama, panitia menyediakan 11 masalah kelompok ekonomi dan 9 masalah kelompok pendidikan. Masalah akan diberikan kepada para calon secara acak untuk dicari penyelesaiannya."
+  },
+  {
+    "id": "snbt25-pm-d4s2-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Cika mengendarai sepedanya pada jalan yang menurun. Pada detik ke-1, Cika menempuh jarak sejauh 1 m, detik ke-2 menempuh jarak 2 m, detik ke-3 menempuh jarak 4 m, detik ke-4 menempuh jarak 7 m, demikian seterusnya dengan pola yang sama sampai Cika mengakhiri perjalanannya di ujung jalan."
+  },
+  {
+    "id": "snbt25-pm-d4s2-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Pada salah satu sisi jalan raya yang lurus terdapat lampu penerangan jalan umum. Pada sisi yang lain, berdiri seorang anak bernama Kris. Tinggi badan Kris 180 cm, sedangkan panjang bayangannya 3,6 m."
+  },
+  {
+    "id": "snbt25-pm-d4s2-t5",
+    "subtest": "pm",
+    "title": "Teks 5",
+    "body": "Pada ruang pajang barang di suatu toko mainan, dinding bagian depannya dibuat dari $x$ kaca persegi, masing-masing berukuran 68 cm $\\times$ 68 cm, yang disusun membentuk persegi panjang."
+  },
+  {
+    "id": "snbt25-pm-d5s1-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Bu guru menyediakan 22 bacaan berbeda yang terdiri atas 12 bacaan tentang pahlawan dan 10 bacaan tentang kesehatan. Bu guru akan memberikan bacaan untuk dibaca oleh tiga siswa, yaitu Aisah, Banu, dan Candra; setiap siswa menerima satu bacaan yang berbeda. Setelah selesai membaca, siswa diminta membuat rangkuman isi bacaan. Bacaan yang diberikan kepada siswa dipilih secara acak."
+  },
+  {
+    "id": "snbt25-pm-d5s1-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Seorang pekerja pabrik baja ringan sedang menumpuk baja ringan. Produk baja ringan berbentuk balok dengan penampang persegi yang panjang sisinya 3 cm. Pekerja tersebut menumpuk baja ringan di atas meja yang tingginya 90 cm. Tinggi tumpukan baja ringan adalah 3 m dari lantai. Banyak baja ringan pada tiap tingkat selalu satu lebih sedikit daripada baja ringan pada tingkat di bawahnya. Pada tingkat paling atas terdapat 3 baja ringan. Tingkat ke-1 adalah tingkat paling bawah.\n\n*Catatan: modul menulis \"satu lebih banyak dari baja ringan pada tingkat di bawahnya\"; kalimat dibetulkan agar sesuai dengan tingkat teratas yang berisi 3 batang dan pilihan jawaban.*"
+  },
+  {
+    "id": "snbt25-pm-d5s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Toni berdiri di kantornya yang berada pada gedung bertingkat, yaitu Gedung A. Tinggi lantai kantor adalah 52,20 m di atas permukaan tanah. Pada saat berdiri, jarak mata Toni ke lantai kantor adalah 1,80 m. Kantor dilengkapi dengan jendela kaca setinggi 3 m yang dipasang menempel di atas lantai kantor (tepi bawah jendela setinggi lantai kantor). Di seberang jalan, berdiri gedung lain, yaitu Gedung B. Pandangan Toni ke luar hanya bisa melalui jendela itu."
+  },
+  {
+    "id": "snbt25-pm-d5s1-t5",
+    "subtest": "pm",
+    "title": "Teks 5",
+    "body": "Dinding bagian depan sebuah toko dipasangi jendela besar berbentuk persegi panjang berdiri yang dibuat dari $x$ panel kaca persegi, masing-masing berukuran 52 cm $\\times$ 52 cm."
+  },
+  {
+    "id": "snbt25-pm-d5s2-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Suatu kelurahan terdiri atas 21 RT yang terpisahkan oleh sebuah sungai. Di sebelah barat sungai terdapat 11 RT dan di sebelah timur sungai 10 RT. Setiap RT akan mendapatkan bantuan uang dari suatu perusahaan, masing-masing sebesar Rp10.000.000,00. Bantuan tidak diberikan sekaligus kepada semua RT, tetapi diberikan secara bertahap. Giliran RT yang akan mendapat bantuan ditentukan secara acak."
+  },
+  {
+    "id": "snbt25-pm-d5s2-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Pada suatu ruas jalan raya yang lurus terdapat lampu penerangan jalan umum yang ditempatkan pada median jalan (separator jalan, tepat di tengah lebar jalan). Di pinggir jalan terdapat dua tiang tegak yang sama tinggi. Jarak antarkedua tiang adalah 2 m. Titik $A$ dan $B$ adalah ujung bayangan kedua tiang oleh lampu tersebut. Jarak antara titik $A$ dan titik $B$ adalah 5 m."
+  },
+  {
+    "id": "snbt25-pm-d6s1-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Bu Budi mempunyai 10 tanaman aglonema merah dan 11 aglonema hijau yang semuanya berbeda. Pada suatu hari, empat tetangganya, yaitu Bu Amir, Bu Cholis, Bu Denis, dan Bu Erwin, bertamu ke rumahnya. Bu Budi akan memberi tamunya tanaman aglonema. Tanamannya dipilih secara acak."
+  },
+  {
+    "id": "snbt25-pm-d6s1-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Perusahaan penyewaan alat pesta memiliki beberapa meja persegi dan kursi. Empat kursi dapat diletakkan mengelilingi satu meja persegi (satu kursi di tiap sisi meja yang terbuka). Jika dua meja persegi disatukan, dapat diletakkan enam kursi mengelilinginya. Jika tiga meja persegi disatukan secara memanjang, dapat diletakkan delapan kursi mengelilinginya. Demikian seterusnya, jika meja-meja tersebut disatukan secara memanjang, terdapat sejumlah kursi yang mengelilinginya dengan pola yang sama."
+  },
+  {
+    "id": "snbt25-pm-d6s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Dinda tinggal di sebuah apartemen. Di seberang gedung apartemen tersebut berdiri sebuah bangunan bertingkat. Tiap apartemen mempunyai jendela kaca selebar dinding depan yang ketinggiannya sama dengan ketinggian ruang apartemen tersebut, yaitu 3 m. Pada saat Dinda berdiri, jarak matanya ke lantai ruangan apartemennya adalah 1,6 m. Pandangan ke luar hanya bisa melalui jendela itu."
+  },
+  {
+    "id": "snbt25-pm-d6s1-t5",
+    "subtest": "pm",
+    "title": "Teks 5",
+    "body": "Untuk mempercantik ruang tamu, Pak Tono bermaksud memasangi langit-langit ruang tamu tersebut dengan panel berwarna hijau muda dengan ukuran 98 cm $\\times$ 98 cm. Langit-langit ruang tamu berbentuk persegi."
+  },
+  {
+    "id": "snbt25-pm-d6s2-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Sinta berada di atas suatu kapal sehingga dapat melihat bayangan pantulan lampu suar di permukaan laut. Lampu suar berada pada ketinggian 72 m di atas permukaan laut. Lantai kapal tempat Sinta berdiri berada pada ketinggian 3 m di atas permukaan laut, sementara tinggi badan Sinta (sampai mata) adalah 180 cm. Permukaan laut berlaku sebagai cermin datar."
+  },
+  {
+    "id": "snbt25-pm-d7s1-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Pak guru menyediakan 23 bacaan berbeda, yaitu 11 bacaan dengan topik tentang buah-buahan dan 12 bacaan tentang sayuran. Pak guru akan memberikan beberapa bacaan kepada tiga siswa, yaitu Agus, Badu, dan Cici, untuk dibaca. Setelah selesai membaca, ketiga siswa diminta membuat rangkuman isi bacaan. Bacaan yang diberikan kepada siswa dipilih secara acak."
+  },
+  {
+    "id": "snbt25-pm-d7s1-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Femi mulai berlatih untuk mengikuti lomba lari lintas alam sejauh 8 km dengan berlari setiap pekan selama 28 pekan. Femi mengawali latihan dengan berlari sejauh 2,3 km pada pekan pertama. Setiap pekan setelah itu dia berlari 250 m lebih jauh daripada pekan sebelumnya sampai dia berlari melampaui jarak yang sesungguhnya untuk dapat menyelesaikan panjang lintasan lari lintas alam. Setiap pekan setelah itu dia berlari sejauh itu tanpa menambah jarak."
+  },
+  {
+    "id": "snbt25-pm-d7s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Di pinggir sebuah jalan dekat pertigaan terdapat sebuah lampu penerangan jalan umum (PJU) dan sebuah lampu lalu lintas. Bayangan dibentuk oleh sinar dari lampu PJU di puncak tiangnya; tiang-tiang berdiri tegak di tanah yang datar."
+  },
+  {
+    "id": "snbt25-pm-d7s1-t5",
+    "subtest": "pm",
+    "title": "Teks 5",
+    "body": "Salah satu ruangan di rumah Pak Tono berbentuk kubus. Agar pencahayaan ruang cukup, salah satu dinding sisi ruangan dibuat secara penuh dari kaca tebal tidak berwarna berbentuk balok dengan panjang dan lebar 20 cm, sedangkan tebalnya 10 cm (sisi 20 cm $\\times$ 20 cm menghadap ke dalam ruangan)."
+  },
+  {
+    "id": "snbt25-pm-d7s2-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Suatu kecamatan terdiri atas 17 kelurahan yang terpisahkan oleh suatu sungai dengan 8 kelurahan di sebelah barat sungai dan 9 kelurahan di sebelah timur sungai. Setiap kelurahan akan mendapatkan bantuan uang dari suatu perusahaan, masing-masing sebesar Rp50.000.000,00. Bantuan tidak diberikan sekaligus kepada semua kelurahan, tetapi diberikan secara bertahap. Giliran kelurahan yang akan mendapat bantuan ditentukan secara acak."
+  },
+  {
+    "id": "snbt25-pm-d7s2-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Joko sedang berdiri di dalam kantornya dengan tinggi langit-langit 3 m dari lantai. Kantor Joko dilengkapi sebuah jendela menghadap Gedung A. Tepi bawah jendela berada 60 cm di atas lantai dan jendela itu memanjang sampai langit-langit, tetapi bagian atasnya tertutup oleh tirai yang tingginya 40 cm. Jarak mata Joko dengan lantai saat ia berdiri adalah 180 cm. Pandangan ke luar hanya bisa melalui bagian jendela yang terbuka.\n\n*Catatan: gambar pada soal asli dideskripsikan dalam teks.*"
+  },
+  {
+    "id": "snbt25-pm-d7s2-t4",
+    "subtest": "pm",
+    "title": "Teks 4",
+    "body": "Pak Dedi, guru matematika kelas X di suatu SMA, memberikan ulangan geometri. Di kelas tersebut terdapat dua kelompok belajar (kelompok A dan kelompok B). Nilai ulangan geometri kedua kelompok disajikan pada tabel frekuensi berikut.\n\n| Nilai | 5 | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|---|\n| Kelompok A | 2 | 3 | 2 | 2 | 1 |\n| Kelompok B | 0 | 2 | 5 | 1 | 2 |\n\n*Catatan: diagram batang pada soal asli disajikan sebagai tabel.*"
+  },
+  {
+    "id": "snbt25-pm-d8s1-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Biaya pemakaian air minum suatu daerah untuk 1 m³ pertama sebesar Rp2.600,00 dan tarifnya meningkat tiap m³-nya. Biaya untuk pemakaian 1 m³ kedua sebesar Rp3.200,00, untuk 1 m³ ketiga sebesar Rp3.900,00, untuk 1 m³ keempat sebesar Rp4.700,00, dan seterusnya dengan pola yang sama hingga pemakaian 20 m³. Setelah pemakaian ke-20, tarif tetap. Biaya layanan per bulan tetap sebesar Rp85.000,00."
+  },
+  {
+    "id": "snbt25-pm-d8s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Di titik $L$ di pinggir sebuah jalan terdapat lampu penerangan jalan umum (PJU). Di titik $D$ yang jaraknya 5 m dari lampu PJU terdapat tiang yang tingginya 3 m. Bayangan dibentuk oleh sinar lampu PJU di puncak tiangnya pada tanah yang datar."
+  },
+  {
+    "id": "snbt25-pm-d8s1-t4",
+    "subtest": "pm",
+    "title": "Teks 4",
+    "body": "Suatu panel surya berbentuk persegi panjang yang terdiri atas sel-sel surya dalam baris dan kolom. Tiap sel surya berukuran 65 cm $\\times$ 65 cm. Sel-sel surya dirangkai dengan suatu rangka dengan lebar 8 cm (rangka ada di antara sel dan di sekeliling tepi panel)."
+  }
+]

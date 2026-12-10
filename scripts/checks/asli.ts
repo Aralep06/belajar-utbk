@@ -4,6 +4,8 @@
  */
 import { range, sufficiency } from "./helpers";
 import { keyOf, type Checks } from "./types";
+import { checks as pk } from "./asli-pk";
+import { checks as pm } from "./asli-pm";
 
 const opt = (...values: (number | string)[]) => Object.fromEntries(values.map((v, i) => ["ABCDE"[i], v]));
 const argmax = (xs: number[]) => xs.indexOf(Math.max(...xs));
@@ -11,6 +13,8 @@ const argmin = (xs: number[]) => xs.indexOf(Math.min(...xs));
 const L = "ABCDE";
 
 export const checks: Checks = {
+  ...pk,
+  ...pm,
   // ---------- PU Day 1 ----------
   "snbt25-pu-d1-21": () => {
     // hari 3..7: 66, 73, 70, 77, 74; selisih bergantian +7, -3

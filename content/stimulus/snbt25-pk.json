@@ -1,0 +1,104 @@
+[
+  {
+    "id": "snbt25-pk-d1s1-t1",
+    "subtest": "pk",
+    "title": "Teks 1",
+    "body": "Grafik fungsi $f(x) = 2x^2 - x - 1$ dan $g(x) = x^2 - 3x + 7$ berpotongan di dua titik berbeda, yaitu $K(a, b)$ dan $L(c, d)$. Garis $m$ melalui kedua titik tersebut."
+  },
+  {
+    "id": "snbt25-pk-d1s1-t2",
+    "subtest": "pk",
+    "title": "Teks 2",
+    "body": "Suatu limas dengan volume 30 memiliki alas berupa daerah segitiga $KLM$ dengan titik sudut $K(2, 3)$, $L(8, 3)$, dan $M(6, 8)$.\n\n*Catatan: gambar pada soal asli dideskripsikan dengan koordinat titik-titiknya.*"
+  },
+  {
+    "id": "snbt25-pk-d1s2-t1",
+    "subtest": "pk",
+    "title": "Teks 1",
+    "body": "Grafik fungsi $g(x) = x^2 + 4x + 3$ dan $h(x) = 3x^2 - 2x - 5$ berpotongan di dua titik berbeda, yaitu $P(a, b)$ dan $Q(c, d)$. Garis $t$ melalui kedua titik tersebut."
+  },
+  {
+    "id": "snbt25-pk-d1s2-t2",
+    "subtest": "pk",
+    "title": "Teks 2",
+    "body": "Suatu limas dengan volume 42 memiliki alas berupa daerah segitiga $PQR$ dengan titik sudut $P(2, 5)$, $Q(9, 2)$, dan $R(9, 6)$.\n\n*Catatan: gambar pada soal asli dideskripsikan dengan koordinat titik-titiknya.*"
+  },
+  {
+    "id": "snbt25-pk-d2-t1",
+    "subtest": "pk",
+    "title": "Teks 1",
+    "body": "Grafik fungsi $g(x) = x^2 + 4x + 3$ dan $h(x) = 3x^2 - 2x - 5$ berpotongan di dua titik berbeda, yaitu $P(a, b)$ dan $Q(c, d)$. Garis $t$ melalui kedua titik tersebut."
+  },
+  {
+    "id": "snbt25-pk-d2-t2",
+    "subtest": "pk",
+    "title": "Teks 2",
+    "body": "Suatu prisma dengan volume 105 memiliki alas berupa daerah trapesium $PQRS$ dengan titik sudut $P(3, 2)$, $Q(11, 2)$, $R(10, 7)$, dan $S(4, 7)$.\n\n*Catatan: gambar pada soal asli dideskripsikan dengan koordinat titik-titiknya.*"
+  },
+  {
+    "id": "snbt25-pk-d3s1-t1",
+    "subtest": "pk",
+    "title": "Teks 1",
+    "body": "Grafik fungsi $g(x) = x^2 - 20$ dan garis $ax - 2y + 30 = 0$ berpotongan di dua titik berbeda, yaitu $C(p, q)$ dan $D(-5, t)$. Garis $k$ melalui kedua titik tersebut."
+  },
+  {
+    "id": "snbt25-pk-d3s1-t2",
+    "subtest": "pk",
+    "title": "Teks 2",
+    "body": "Suatu prisma dengan volume 48 memiliki alas berupa daerah segitiga $PQR$ dengan titik sudut $P(6, 10)$, $Q(3, 2)$, dan $R(9, 2)$.\n\n*Catatan: gambar pada soal asli dideskripsikan dengan koordinat titik-titiknya.*"
+  },
+  {
+    "id": "snbt25-pk-d4-t1",
+    "subtest": "pk",
+    "title": "Teks 1",
+    "body": "Grafik fungsi $f(x) = 2x^2 - x + 1$ dan $g(x) = x^2 + 2x - 1$ berpotongan di dua titik berbeda, yaitu $A(a, b)$ dan $B(p, q)$. Garis $l$ melalui kedua titik tersebut."
+  },
+  {
+    "id": "snbt25-pk-d5-t1",
+    "subtest": "pk",
+    "title": "Teks 1",
+    "body": "Grafik fungsi $f(x) = x^2 + 6x - 3$ dan garis $2y - bx + 12 = 0$ berpotongan di dua titik berbeda, yaitu $B(3, a)$ dan $M(p, q)$. Garis $k$ melalui kedua titik tersebut."
+  },
+  {
+    "id": "snbt25-pk-d5-t2",
+    "subtest": "pk",
+    "title": "Teks 2",
+    "body": "Suatu prisma dengan tinggi 3 memiliki alas berupa daerah trapesium $ABCD$. Koordinat titik-titik sudut trapesium tersebut adalah $A(2, 1)$, $B(6, 0)$, $C(6, 5)$, dan $D(2, 9)$.\n\n*Catatan: gambar pada soal asli dideskripsikan dengan koordinat titik-titiknya.*"
+  },
+  {
+    "id": "snbt25-pk-d6s1-t1",
+    "subtest": "pk",
+    "title": "Teks 1",
+    "body": "Grafik fungsi $f(x) = 2x^2 + 13x + 9$ dan grafik fungsi $g(x) = x^2 - 33$ berpotongan di dua titik berbeda, yaitu $P(a, b)$ dan $Q(c, d)$. Garis $k$ melalui kedua titik tersebut."
+  },
+  {
+    "id": "snbt25-pk-d6s1-t2",
+    "subtest": "pk",
+    "title": "Teks 2",
+    "body": "Suatu prisma dengan volume 105 memiliki alas berupa daerah trapesium $PQRS$. Koordinat titik-titik sudut trapesium tersebut adalah $P(3, 2)$, $Q(11, 2)$, $R(10, 7)$, dan $S(4, 7)$.\n\n*Catatan: gambar pada soal asli dideskripsikan dengan koordinat titik-titiknya.*"
+  },
+  {
+    "id": "snbt25-pk-d6s2-t1",
+    "subtest": "pk",
+    "title": "Teks 1",
+    "body": "Grafik fungsi $g(x) = x^2 + 4x - 4$ dan $h(x) = 2x - x^2$ berpotongan di dua titik berbeda, yaitu $A(p, q)$ dan $B(r, t)$. Garis $m$ melalui kedua titik tersebut."
+  },
+  {
+    "id": "snbt25-pk-d6s2-t2",
+    "subtest": "pk",
+    "title": "Teks 2",
+    "body": "Suatu limas dengan volume 40 memiliki alas berupa daerah segitiga $DEF$. Koordinat titik-titik sudut segitiga tersebut adalah $D(1, 0)$, $E(7, 4)$, dan $F(1, 5)$.\n\n*Catatan: gambar pada soal asli dideskripsikan dengan koordinat titik-titiknya.*"
+  },
+  {
+    "id": "snbt25-pk-d7-t1",
+    "subtest": "pk",
+    "title": "Teks 1",
+    "body": "Grafik fungsi $f(x) = -x^2 + 5x$ dan grafik fungsi $g(x) = x^2 + 3x - 12$ berpotongan di dua titik berbeda, yaitu $A(p, q)$ dan $B(r, t)$. Garis $h$ melalui kedua titik tersebut."
+  },
+  {
+    "id": "snbt25-pk-d7-t2",
+    "subtest": "pk",
+    "title": "Teks 2",
+    "body": "Suatu limas dengan volume 42 memiliki alas berupa daerah trapesium $ABCD$. Koordinat titik-titik sudut trapesium tersebut adalah $A(1, 2)$, $B(9, 2)$, $C(8, 8)$, dan $D(2, 8)$.\n\n*Catatan: gambar pada soal asli dideskripsikan dengan koordinat titik-titiknya.*"
+  }
+]

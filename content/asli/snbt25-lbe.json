@@ -1,0 +1,3605 @@
+{
+  "id": "snbt25-lbe",
+  "subtest": "lbe",
+  "source": "mma-snbt-2025",
+  "title": "SNBT 2025 Literasi dalam Bahasa Inggris",
+  "sets": [
+    {
+      "id": "snbt25-lbe-d1s1",
+      "title": "Day 1 Sesi 1",
+      "questions": [
+        {
+          "id": "snbt25-lbe-d1s1-01",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-forum",
+          "prompt": "Who posted the negative effect of social media on their lives?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dewgong and Golden"
+            },
+            {
+              "key": "B",
+              "text": "Lightning and Ironman"
+            },
+            {
+              "key": "C",
+              "text": "Lightning and Dewgong"
+            },
+            {
+              "key": "D",
+              "text": "Infinity and Golden"
+            },
+            {
+              "key": "E",
+              "text": "Ironman and Golden"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Lightning menyebut dampak buruk Instagram: setelah menghapusnya ia tidak lagi terus membandingkan diri dengan orang lain (artinya sebelumnya media sosial membuatnya begitu). Ironman menulis bahwa *doomscrolling* di malam hari “has had impacts on my sleep schedule”. Keduanya menyebut dampak negatif yang nyata pada hidup mereka.",
+          "whyWrong": {
+            "A": "Dewgong hanya mengaku sulit lepas dari TikTok, dan Golden hanya ingin mengurangi pemakaian; keduanya tidak menyebut dampak buruk tertentu.",
+            "C": "Dewgong tidak menyebut dampak negatif apa pun.",
+            "D": "Golden tidak menyebut dampak negatif; Infinity hanya merasa membuang waktu, tetapi pasangannya salah.",
+            "E": "Ironman benar, tetapi Golden tidak menyebut dampak negatif."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 1"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-02",
+          "subtest": "lbe",
+          "topic": "tenses-sentence-structure",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-forum",
+          "prompt": "The word *may* in Stormy’s post is used to express a …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Possibility"
+            },
+            {
+              "key": "B",
+              "text": "Permission"
+            },
+            {
+              "key": "C",
+              "text": "Wish"
+            },
+            {
+              "key": "D",
+              "text": "Suggestion"
+            },
+            {
+              "key": "E",
+              "text": "Request"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kalimatnya “But you *may* find yourself struggling with endless doomscrolling …”. *May* di sini menyatakan sesuatu yang mungkin terjadi, yaitu kemungkinan (*possibility*).",
+          "whyWrong": {
+            "B": "Tidak ada izin yang diberikan; kalimatnya menggambarkan kemungkinan.",
+            "C": "*May* untuk harapan biasanya berbentuk “May you …”, bukan pola ini.",
+            "D": "Stormy tidak menyarankan apa pun dalam kalimat itu.",
+            "E": "Kalimat itu bukan permintaan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 2"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-03",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-forum",
+          "prompt": "Which of the following issues is stated at the beginning of the thread?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Talking about experiences on handling distractions"
+            },
+            {
+              "key": "B",
+              "text": "Asking for a suggestion to focus on work"
+            },
+            {
+              "key": "C",
+              "text": "Finding a solution for not comparing oneself to others"
+            },
+            {
+              "key": "D",
+              "text": "Sharing tips on limiting the use of social media"
+            },
+            {
+              "key": "E",
+              "text": "Discussing issues related to the use of social media"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Stormy membuka thread dengan masalah pemakaian media sosial (gangguan, *doomscrolling*, membandingkan diri) lalu bertanya cara melepaskan diri darinya. Jadi isu awalnya adalah masalah seputar pemakaian media sosial.",
+          "whyWrong": {
+            "A": "Stormy tidak menceritakan pengalamannya mengatasi gangguan; ia justru bertanya.",
+            "B": "Tidak ada pembahasan tentang fokus bekerja.",
+            "C": "Membandingkan diri hanya salah satu contoh masalah, bukan isu utama.",
+            "D": "Stormy tidak membagikan kiat; ia meminta pendapat."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 3"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-04",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-forum",
+          "prompt": "Who shared the positive impact of disconnecting from social media by giving evidence?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dewgong"
+            },
+            {
+              "key": "B",
+              "text": "Lightning"
+            },
+            {
+              "key": "C",
+              "text": "Infinity"
+            },
+            {
+              "key": "D",
+              "text": "Ironman"
+            },
+            {
+              "key": "E",
+              "text": "Golden"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Lightning menghapus Instagram dan menyebut buktinya: kesehatan mentalnya membaik, tidak lagi membandingkan diri, dan bisa lebih menghargai hal kecil.",
+          "whyWrong": {
+            "A": "Dewgong masih mencoba membatasi diri; belum ada dampak positif yang diceritakan.",
+            "C": "Infinity hanya menyadari waktunya terbuang.",
+            "D": "Ironman mengurangi pemakaian, tetapi tidak menceritakan dampak positifnya.",
+            "E": "Golden mengaku usahanya masih “a work in progress”."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 4"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-05",
+          "subtest": "lbe",
+          "topic": "authors-purpose",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-forum",
+          "prompt": "The aim of Golden’s response to Stormy’s post is to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Find other solutions to disconnect from social media"
+            },
+            {
+              "key": "B",
+              "text": "Talk about his/her experience in using social media"
+            },
+            {
+              "key": "C",
+              "text": "Share one effective way to limit social media use"
+            },
+            {
+              "key": "D",
+              "text": "Introduce an app to maximize social media use"
+            },
+            {
+              "key": "E",
+              "text": "Show how to create a social media apps"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Golden menulis “I am curious to hear what others have to say on the topic.” Aplikasi Flora disebut, tetapi Golden mengakui hasilnya masih “a work in progress”. Jadi tujuannya mencari solusi lain dari pengguna lain.",
+          "whyWrong": {
+            "B": "Golden tidak menceritakan pengalaman memakai media sosial secara rinci.",
+            "C": "Cara itu belum terbukti efektif karena Golden menyebutnya masih dalam proses.",
+            "D": "Aplikasi Flora justru untuk menjauhkan diri dari ponsel, bukan memaksimalkan media sosial.",
+            "E": "Tidak ada pembahasan membuat aplikasi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 5"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-06",
+          "subtest": "lbe",
+          "topic": "inference",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-forum",
+          "prompt": "Who posted the most relevant answer to Stormy’s question?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dewgong and Lightning"
+            },
+            {
+              "key": "B",
+              "text": "Dewgong and Infinity"
+            },
+            {
+              "key": "C",
+              "text": "Lightning and Golden"
+            },
+            {
+              "key": "D",
+              "text": "Infinity and Ironman"
+            },
+            {
+              "key": "E",
+              "text": "Ironman and Golden"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Stormy bertanya “How do you disconnect from social media?”. Jawaban yang paling langsung menyebut caranya: Lightning (menghapus Instagram) dan Golden (memasang aplikasi Flora agar jauh dari ponsel).",
+          "whyWrong": {
+            "A": "Dewgong hanya menyebut “set boundaries” tanpa cara yang jelas.",
+            "B": "Dewgong dan Infinity tidak memberi cara melepaskan diri.",
+            "D": "Infinity dan Ironman hanya bercerita tentang kebiasaan mereka.",
+            "E": "Ironman tidak menyebut caranya mengurangi pemakaian."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 6"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-07",
+          "subtest": "lbe",
+          "topic": "tone-attitude",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-forum",
+          "prompt": "What is the tone of the thread?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Professional"
+            },
+            {
+              "key": "B",
+              "text": "Emotional"
+            },
+            {
+              "key": "C",
+              "text": "Sarcastic"
+            },
+            {
+              "key": "D",
+              "text": "Provocative"
+            },
+            {
+              "key": "E",
+              "text": "Introspective"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Para pengguna merenungkan kebiasaan mereka sendiri (“I’m going to be honest here and admit …”, “I’m not proud of it”, “I noticed I was spending hours …”). Nada seperti ini introspektif.",
+          "whyWrong": {
+            "A": "Bahasanya santai, bukan profesional.",
+            "B": "Ada perasaan, tetapi isinya lebih berupa refleksi diri daripada luapan emosi.",
+            "C": "Tidak ada sindiran.",
+            "D": "Tidak ada yang memancing perdebatan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 7"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-10",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-teks-a",
+          "prompt": "Which of the following is the best main idea of Text 1?",
+          "options": [
+            {
+              "key": "A",
+              "text": "There are some reasons why sanyan is selected by Nengi Omuku as the fabric of her paintings."
+            },
+            {
+              "key": "B",
+              "text": "The artist Nengi Omuku prefers to use materials from her own country because of its quality."
+            },
+            {
+              "key": "C",
+              "text": "For Nengi Omuku, the fabric chosen is less important compared to the painting itself."
+            },
+            {
+              "key": "D",
+              "text": "The use of sanyan by Nengi Omuku is meant to popularize it among painters."
+            },
+            {
+              "key": "E",
+              "text": "Sanyan is as good as canvas to be used as the base of painting."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kedua paragraf Text 1 menjelaskan alasan Omuku memakai sanyan: memberi “jiwa” pada karya, dibuat bersama perajin Nigeria, kanvas bermutu sulit didapat, dan ketertarikannya pada identitas lewat pakaian.",
+          "whyWrong": {
+            "B": "Alasannya bukan semata mutu; teks justru menekankan identitas dan kebutuhan.",
+            "C": "Bertentangan dengan teks: kainnya “as crucial as her paintings themselves”.",
+            "D": "Tidak ada tujuan memopulerkan sanyan.",
+            "E": "Teks tidak membandingkan mutu sanyan dengan kanvas."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 10"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-11",
+          "subtest": "lbe",
+          "topic": "supported-statements",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-teks-a",
+          "prompt": "Which of the following best restates the statement “They will also receive a certificate of authenticity and official instructions for installing the work.” in Text 2 Paragraph 2?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The work should be installed by paying attention to the original guidelines received and the original certification issued."
+            },
+            {
+              "key": "B",
+              "text": "A certificate of authenticity will also be given, and to install the work, they should ask the official who writes the manual."
+            },
+            {
+              "key": "C",
+              "text": "A document of originality and authorized directions for putting the work in place will also be given to them."
+            },
+            {
+              "key": "D",
+              "text": "A letter of originality that contains the formal directions to build the work will also be given to them."
+            },
+            {
+              "key": "E",
+              "text": "To set the work in place, formal instructions and license will also be provided."
+            }
+          ],
+          "answer": "C",
+          "explanation": "*Certificate of authenticity* = dokumen keaslian (*document of originality*), *official instructions for installing* = petunjuk resmi untuk memasang (*authorized directions for putting the work in place*), dan *they will also receive* = *will also be given to them*. Pilihan C mempertahankan semua unsur itu.\n\n*Catatan: kutipan di soal modul tertulis “certificate of authority”; di sini disamakan dengan teks.*",
+          "whyWrong": {
+            "A": "Mengubah makna menjadi perintah cara memasang, bukan pemberitahuan apa yang diterima.",
+            "B": "Menambah gagasan bertanya kepada pejabat penulis manual.",
+            "D": "Sertifikat dan petunjuk adalah dua barang terpisah, bukan satu surat yang berisi petunjuk; *build* juga berbeda dari *install*.",
+            "E": "*License* tidak sama dengan sertifikat keaslian."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 11"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-12",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-teks-a",
+          "prompt": "According to Text 2, the purpose of providing a certificate of authenticity is to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "State that the artwork is genuine"
+            },
+            {
+              "key": "B",
+              "text": "Provide directions to install the artwork"
+            },
+            {
+              "key": "C",
+              "text": "Inform that the artwork uses real materials"
+            },
+            {
+              "key": "D",
+              "text": "Help the owner get a new buyer in the future"
+            },
+            {
+              "key": "E",
+              "text": "Explain that “Comedian” is a conceptual artwork"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Sertifikat keaslian (*certificate of authenticity*) menyatakan bahwa karya itu asli. Teks bahkan menegaskan bahwa pita dan pisangnya bukan yang asli, jadi keaslian karya dijamin oleh sertifikat, bukan bendanya.",
+          "whyWrong": {
+            "B": "Itu fungsi *official instructions*, bukan sertifikat.",
+            "C": "Teks menyebut bahan fisiknya bukan yang asli dan selalu diganti.",
+            "D": "Teks tidak menyebut tujuan ini.",
+            "E": "Penjelasan karya konseptual datang dari juru bicara, bukan fungsi sertifikat."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 12"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-13",
+          "subtest": "lbe",
+          "topic": "tone-attitude",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-teks-a",
+          "prompt": "Which of the following statements from Text 2 shows the author’s negative attitude toward the value of the artwork?",
+          "options": [
+            {
+              "key": "A",
+              "text": "When a banana duct-taped to a wall sold for $120,000 in 2019, social media uproar and an age-old debate about the meaning of art ensued. (Paragraph 1)"
+            },
+            {
+              "key": "B",
+              "text": "I doubt that it will be sold at this high price. (Paragraph 1)"
+            },
+            {
+              "key": "C",
+              "text": "For their money, the winning bidder will receive a roll of duct tape and one banana. (Paragraph 2)"
+            },
+            {
+              "key": "D",
+              "text": "Sotheby’s confirmed to CNN that neither the tape nor the banana are the originals. (Paragraph 2)"
+            },
+            {
+              "key": "E",
+              "text": "Cattelan and French art gallery Perrotin made headlines around the world five years ago when they displayed “Comedian” with a six-figure asking price at the Art Basel Miami Beach fair. (Paragraph 3)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Hanya kalimat B yang memuat pendapat pribadi penulis (“I doubt …”): penulis meragukan karya itu akan laku semahal itu. Ini sikap negatif terhadap nilai karya.",
+          "whyWrong": {
+            "A": "Kalimat ini melaporkan reaksi publik, bukan sikap penulis.",
+            "C": "Kalimat ini fakta tentang barang yang diterima pemenang lelang.",
+            "D": "Kalimat ini fakta yang dikonfirmasi Sotheby’s.",
+            "E": "Kalimat ini fakta tentang pameran lima tahun lalu."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 13"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-14",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-teks-a",
+          "prompt": "Which of the following is the best synthesis of the two texts?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Materials can be so important in artworks like Nengi Omuku’s paintings, that they are not replaceable, but in the case of “Comedian” by Maurizio Cattelan, the material can be replaced with every installation."
+            },
+            {
+              "key": "B",
+              "text": "Nengi Omuku spent a lot of time looking for appropriate fabric for her artwork while Maurizio Cattelan did not really think of it as something which is important."
+            },
+            {
+              "key": "C",
+              "text": "Nengi Omuku and Maurizio Cattelan believe that physical materials of their works should always be of high-quality to produce excellent artworks."
+            },
+            {
+              "key": "D",
+              "text": "Nengi Omuku and Maurizio Cattelan used different tools in producing their artworks, but both share an attachment to their ethnic identities."
+            },
+            {
+              "key": "E",
+              "text": "Both Text 1 and Text 2 discuss the value of integrating excellent physical materials in creating beautiful artworks."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Text 1: bagi Omuku, kain sanyan sama pentingnya dengan lukisannya. Text 2: bahan fisik “Comedian” (pisang dan lakban) diganti setiap kali dipasang. Sintesis yang tepat memadukan perbedaan peran bahan ini, yaitu pilihan A.",
+          "whyWrong": {
+            "B": "Text 1 tidak menyebut Omuku menghabiskan banyak waktu mencari kain.",
+            "C": "Bahan “Comedian” justru pisang biasa yang bisa diganti.",
+            "D": "Text 2 tidak membahas identitas etnis Cattelan.",
+            "E": "Text 2 tidak membahas bahan yang unggul."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 14"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-15",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-teks-b",
+          "prompt": "According to Text 3, a triboelectric nanogenerator (TENG) generates electricity when the nanogenerator materials …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Produce electrical power from sensors like a balloon sticks to hair"
+            },
+            {
+              "key": "B",
+              "text": "Work like an open door and collect energy using laser technique"
+            },
+            {
+              "key": "C",
+              "text": "Are driven by regular daily movements"
+            },
+            {
+              "key": "D",
+              "text": "Come into contact and separate"
+            },
+            {
+              "key": "E",
+              "text": "Use the laser technique"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Paragraf 3 Text 3: “These special materials get electrically charged when they touch and separate.” Jadi listrik muncul ketika bahan-bahannya bersentuhan lalu berpisah.",
+          "whyWrong": {
+            "A": "Sensor adalah rencana pemakaian, bukan sumber listriknya; balon hanya perumpamaan.",
+            "B": "Membuka pintu hanya contoh gerakan; teknik laser untuk memperbaiki pengumpul energi.",
+            "C": "Gerakan sehari-hari adalah sumber energi mekanisnya, tetapi soal menanyakan apa yang terjadi pada bahannya.",
+            "E": "Teknik laser dipakai untuk memperbaiki pengumpul energi, bukan cara menghasilkan listrik."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 15"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-16",
+          "subtest": "lbe",
+          "topic": "reference",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-teks-b",
+          "prompt": "The word *They* in Text 4 Paragraph 3 refers to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Small wearable devices"
+            },
+            {
+              "key": "B",
+              "text": "Triboelectrical devices"
+            },
+            {
+              "key": "C",
+              "text": "Everyday activities"
+            },
+            {
+              "key": "D",
+              "text": "Body movements"
+            },
+            {
+              "key": "E",
+              "text": "Small gadgets"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Paragraf 3 dibuka dengan “Triboelectric devices have many uses. *They* can turn energy from everyday activities …”. *They* merujuk pada *triboelectric devices*.",
+          "whyWrong": {
+            "A": "Perangkat kecil adalah penerima daya, bukan yang mengubah energi.",
+            "C": "Kegiatan sehari-hari adalah sumber energinya.",
+            "D": "Gerakan tubuh adalah sumber energi, bukan pelaku.",
+            "E": "Gawai kecil adalah yang diberi daya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 16"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-17",
+          "subtest": "lbe",
+          "topic": "paragraph-organization",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-teks-b",
+          "prompt": "Information about how the triboelectric nanogenerator can produce electricity can be found in …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Text 3 Paragraph 1 and Text 4 Paragraph 1"
+            },
+            {
+              "key": "B",
+              "text": "Text 3 Paragraph 1 and Text 4 Paragraph 2"
+            },
+            {
+              "key": "C",
+              "text": "Text 3 Paragraph 2 and Text 4 Paragraph 4"
+            },
+            {
+              "key": "D",
+              "text": "Text 3 Paragraph 3 and Text 4 Paragraph 1"
+            },
+            {
+              "key": "E",
+              "text": "Text 3 Paragraph 3 and Text 4 Paragraph 4"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Text 3 Paragraf 3 menjelaskan bahwa bahan khusus TENG bermuatan listrik saat bersentuhan dan berpisah. Text 4 Paragraf 1 menjelaskan efek triboelektrik: elektron berpindah saat dua bahan bersentuhan sehingga terbentuk muatan positif dan negatif.",
+          "whyWrong": {
+            "A": "Text 3 Paragraf 1 membahas besarnya daya, bukan cara kerjanya.",
+            "B": "Text 3 Paragraf 1 tidak menjelaskan cara menghasilkan listrik.",
+            "C": "Text 4 Paragraf 4 membahas manfaat (mengurangi baterai), bukan cara kerja.",
+            "E": "Text 4 Paragraf 4 membahas manfaat, bukan cara kerja."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 17"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-18",
+          "subtest": "lbe",
+          "topic": "paragraph-organization",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-teks-b",
+          "prompt": "What is the relationship between Text 3 and Text 4?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Text 3 explains the development of energy source devices whose energy generation mechanism is further described in Text 4."
+            },
+            {
+              "key": "B",
+              "text": "Text 3 illustrates various daily activities that can generate electricity through the triboelectric effect elaborated in Text 4."
+            },
+            {
+              "key": "C",
+              "text": "Text 3 describes the potential use of energy sources from triboelectric materials with the development process discussed in Text 4."
+            },
+            {
+              "key": "D",
+              "text": "Both texts predict the success of the development of electrically generated materials from the triboelectric effect."
+            },
+            {
+              "key": "E",
+              "text": "Both texts explain the development of electrical instruments that are produced from the triboelectric effect"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Text 3 memberitakan pengembangan nanogenerator baru yang jauh lebih bertenaga. Text 4 menjelaskan lebih rinci mekanisme efek triboelektrik yang menjadi dasar perangkat itu menghasilkan listrik.",
+          "whyWrong": {
+            "B": "Text 3 tidak berfokus pada daftar kegiatan sehari-hari.",
+            "C": "Text 4 tidak membahas proses pengembangan; justru Text 3 yang membahasnya.",
+            "D": "Tidak ada ramalan keberhasilan di kedua teks.",
+            "E": "Text 4 tidak membahas pengembangan alat baru."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 18"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-19",
+          "subtest": "lbe",
+          "topic": "inference",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-teks-b",
+          "prompt": "Based on the two texts, which of the following will most likely happen in the future? Scientists will …",
+          "options": [
+            {
+              "key": "A",
+              "text": "find a cheaper triboelectric effect mechanism that can be an alternative for conventional batteries."
+            },
+            {
+              "key": "B",
+              "text": "be able to explain the mechanism of generating electrical energy from the environment."
+            },
+            {
+              "key": "C",
+              "text": "develop solar panels that work as an environmentally friendly energy source."
+            },
+            {
+              "key": "D",
+              "text": "produce conventional batteries that use greater electrical power and are environmentally friendly."
+            },
+            {
+              "key": "E",
+              "text": "be able to develop a triboelectric nanogenerator that produces greater electrical power for use in a variety of devices."
+            }
+          ],
+          "answer": "E",
+          "explanation": "Text 3 menyebut daya TENG baru naik 140 kali, akan dibuat dalam jumlah besar, dan bisa dipakai di rumah pintar, keamanan, dan kesehatan. Text 4 menyebut TENG bisa mengurangi bahkan menggantikan baterai. Kelanjutan yang paling mungkin adalah TENG berdaya lebih besar untuk berbagai perangkat.",
+          "whyWrong": {
+            "A": "Biaya tidak dibahas di kedua teks.",
+            "B": "Mekanismenya sudah dijelaskan sekarang (Text 4), jadi bukan hal yang baru akan terjadi.",
+            "C": "Panel surya hanya pembanding, bukan arah penelitian.",
+            "D": "TENG justru diharapkan mengurangi pemakaian baterai konvensional."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 19"
+        },
+        {
+          "id": "snbt25-lbe-d1s1-20",
+          "subtest": "lbe",
+          "topic": "supported-statements",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d1s1-teks-b",
+          "prompt": "Based on Text 3 and Text 4, which of the following recommendations is appropriate to be implemented?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The Triboelectric Nanogenerator should operate by limiting mechanical energy obtained from human daily activities."
+            },
+            {
+              "key": "B",
+              "text": "Small electronic devices must utilize traditional batteries as a power source for human daily activities."
+            },
+            {
+              "key": "C",
+              "text": "Electronic devices that use energy from the triboelectric effect mechanism should be continually developed to support green energy."
+            },
+            {
+              "key": "D",
+              "text": "The Triboelectric Nanogenerator in small electronic devices should use solar panels as an energy source."
+            },
+            {
+              "key": "E",
+              "text": "Small wearable devices should be used to convert electrical energy into mechanical energy to support green energy."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Text 3 menekankan pentingnya solusi energi hijau lokal, dan Text 4 menyebut TENG mengurangi limbah baterai. Rekomendasi yang sejalan adalah terus mengembangkan perangkat berbasis efek triboelektrik untuk mendukung energi hijau.",
+          "whyWrong": {
+            "A": "TENG justru memanfaatkan energi mekanis dari kegiatan sehari-hari, bukan membatasinya.",
+            "B": "Bertentangan dengan Text 4 yang ingin mengurangi baterai konvensional.",
+            "D": "TENG tidak memakai panel surya.",
+            "E": "Arah konversinya terbalik: TENG mengubah energi mekanis menjadi listrik."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 1 Sesi 1 no. 20"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-lbe-d2",
+      "title": "Day 2",
+      "questions": [
+        {
+          "id": "snbt25-lbe-d2-01",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-forum",
+          "prompt": "Who said that a daycare near the workplace was more convenient?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kaldestroyer"
+            },
+            {
+              "key": "B",
+              "text": "Zorblaces"
+            },
+            {
+              "key": "C",
+              "text": "Midage"
+            },
+            {
+              "key": "D",
+              "text": "Samee"
+            },
+            {
+              "key": "E",
+              "text": "Jackpackage"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Zorblaces menulis bahwa penitipan dekat kantor “somewhat better”: kalau pulang larut, orang tua sudah dekat dan bisa lebih cepat datang saat darurat.",
+          "whyWrong": {
+            "A": "Kaldestroyer menyerahkan pilihan kepada penanya dan menyarankan meminta bantuan kerabat.",
+            "C": "Midage memilih dekat rumah.",
+            "D": "Samee hanya menyebut dirinya tinggal dekat kantor; ia tidak membahas penitipan.",
+            "E": "Jackpackage memilih dekat rumah."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 1"
+        },
+        {
+          "id": "snbt25-lbe-d2-02",
+          "subtest": "lbe",
+          "topic": "tenses-sentence-structure",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-forum",
+          "prompt": "The word *might* in Purplefreedom’s post is used to express a …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Request"
+            },
+            {
+              "key": "B",
+              "text": "Certainty"
+            },
+            {
+              "key": "C",
+              "text": "Possibility"
+            },
+            {
+              "key": "D",
+              "text": "Suggestion"
+            },
+            {
+              "key": "E",
+              "text": "Permission"
+            }
+          ],
+          "answer": "C",
+          "explanation": "“If I leave work late or get stuck in traffic, I *might* struggle to make it in time …” *Might* menyatakan sesuatu yang mungkin terjadi (*possibility*).",
+          "whyWrong": {
+            "A": "Bukan permintaan.",
+            "B": "*Might* justru menyatakan ketidakpastian.",
+            "D": "Penulis tidak menyarankan apa pun.",
+            "E": "Tidak ada izin dalam kalimat itu."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 2"
+        },
+        {
+          "id": "snbt25-lbe-d2-03",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-forum",
+          "prompt": "Which of the following issues is stated at the beginning of the thread?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Choosing a daycare close to home or work"
+            },
+            {
+              "key": "B",
+              "text": "Offering some advice on how to pick a daycare"
+            },
+            {
+              "key": "C",
+              "text": "Selecting a daycare based on the services it offers"
+            },
+            {
+              "key": "D",
+              "text": "Choosing a daycare close to home to avoid the traffic"
+            },
+            {
+              "key": "E",
+              "text": "Finding a daycare that provides a pick-up service for children"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Purplefreedom langsung bertanya “whether it’s better to have daycare close to home or work” dan menjelaskan dilemanya.",
+          "whyWrong": {
+            "B": "Purplefreedom meminta pendapat, bukan memberi saran.",
+            "C": "Layanan penitipan tidak dibahas.",
+            "D": "Ini hanya salah satu sisi dilema, belum pilihan.",
+            "E": "Layanan antar-jemput tidak dibahas."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 3"
+        },
+        {
+          "id": "snbt25-lbe-d2-04",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-forum",
+          "prompt": "Who suggested to choose a daycare close to home by giving detailed scenarios?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kaldestroyer"
+            },
+            {
+              "key": "B",
+              "text": "Zorblaces"
+            },
+            {
+              "key": "C",
+              "text": "Midage"
+            },
+            {
+              "key": "D",
+              "text": "Samee"
+            },
+            {
+              "key": "E",
+              "text": "Jackpackage"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Midage memilih dekat rumah dan memberi beberapa gambaran rinci: undangan ulang tahun, teman bermain di sekitar rumah, kenalan sesama orang tua, sekolah dasar yang sama, dan kemungkinan pindah kerja.",
+          "whyWrong": {
+            "A": "Kaldestroyer tidak memilih dekat rumah.",
+            "B": "Zorblaces memilih dekat kantor.",
+            "D": "Samee tidak membahas pilihan penitipan.",
+            "E": "Jackpackage memilih dekat rumah, tetapi alasannya satu (bekerja dari rumah), tidak serinci Midage."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 4"
+        },
+        {
+          "id": "snbt25-lbe-d2-05",
+          "subtest": "lbe",
+          "topic": "authors-purpose",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-forum",
+          "prompt": "The purpose of Zorblaces’ response to Purplefreedom’s post is to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Emphasize the importance of having friends to pick up"
+            },
+            {
+              "key": "B",
+              "text": "Suggest that daycare should be chosen based on proximity to school"
+            },
+            {
+              "key": "C",
+              "text": "Recommend daycare close to home for convenience"
+            },
+            {
+              "key": "D",
+              "text": "Suggest choosing a daycare close to work so that she/he can be late"
+            },
+            {
+              "key": "E",
+              "text": "Argue that daycare close to work allows more flexibilities"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Zorblaces berpendapat penitipan dekat kantor lebih baik karena orang tua tetap dekat meski pulang larut dan bisa cepat datang saat darurat. Itu argumen bahwa dekat kantor memberi lebih banyak keleluasaan.",
+          "whyWrong": {
+            "A": "Itu saran Kaldestroyer.",
+            "B": "Kedekatan dengan sekolah tidak dibahas Zorblaces.",
+            "C": "Zorblaces justru condong ke dekat kantor.",
+            "D": "Zorblaces tidak menyarankan agar orang tua boleh terlambat."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 5"
+        },
+        {
+          "id": "snbt25-lbe-d2-06",
+          "subtest": "lbe",
+          "topic": "inference",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-forum",
+          "prompt": "Who posted the most irrelevant response to Purplefreedom?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kaldestroyer"
+            },
+            {
+              "key": "B",
+              "text": "Zorblaces"
+            },
+            {
+              "key": "C",
+              "text": "Midage"
+            },
+            {
+              "key": "D",
+              "text": "Samee"
+            },
+            {
+              "key": "E",
+              "text": "Jackpackage"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Purplefreedom bertanya letak penitipan anak. Samee hanya menulis “That’s why I always choose to live close to my workplace,” yang membahas tempat tinggal, bukan penitipan anak.",
+          "whyWrong": {
+            "A": "Kaldestroyer memberi jalan keluar untuk masalah keterlambatan menjemput.",
+            "B": "Zorblaces menjawab langsung dengan memilih dekat kantor.",
+            "C": "Midage menjawab langsung dengan memilih dekat rumah.",
+            "E": "Jackpackage menjawab dari pengalaman memilih penitipan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 6"
+        },
+        {
+          "id": "snbt25-lbe-d2-07",
+          "subtest": "lbe",
+          "topic": "tone-attitude",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-forum",
+          "prompt": "What is the tone of the thread?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Supportive"
+            },
+            {
+              "key": "B",
+              "text": "Indifferent"
+            },
+            {
+              "key": "C",
+              "text": "Optimistic"
+            },
+            {
+              "key": "D",
+              "text": "Defensive"
+            },
+            {
+              "key": "E",
+              "text": "Critical"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Semua tanggapan berusaha membantu penanya dengan saran dan pengalaman (“Just sharing!”, “I think it’s up to you”). Nadanya mendukung.",
+          "whyWrong": {
+            "B": "Para pengguna peduli dan memberi saran, bukan acuh.",
+            "C": "Tidak ada harapan atau ramalan baik yang ditonjolkan.",
+            "D": "Tidak ada yang membela diri.",
+            "E": "Tidak ada yang mengkritik penanya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 7"
+        },
+        {
+          "id": "snbt25-lbe-d2-08",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-teks-a",
+          "prompt": "According to Text 1, MSG …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Can be derived from tapioca, beets, sugar cane or corn"
+            },
+            {
+              "key": "B",
+              "text": "Can be obtained from extremely wet seaweed"
+            },
+            {
+              "key": "C",
+              "text": "Is produced by combining some chemicals"
+            },
+            {
+              "key": "D",
+              "text": "Is made from shiitake mushrooms"
+            },
+            {
+              "key": "E",
+              "text": "Can be soaked in liquid"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Paragraf 3: MSG diekstrak dari kaldu tapioka yang difermentasi, dan “other plant ingredients such as beets, sugarcane or corn may be used instead.”",
+          "whyWrong": {
+            "B": "Rumput laut hanya contoh bahan yang air rendamannya kaya umami.",
+            "C": "Teks menyatakan MSG “is not derived from combining specific levels of chemicals”.",
+            "D": "Jamur shiitake hanya contoh bahan beraroma umami.",
+            "E": "Yang direndam adalah jamur atau rumput laut, bukan MSG."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 8"
+        },
+        {
+          "id": "snbt25-lbe-d2-09",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-teks-a",
+          "prompt": "Which of the following is the best main idea of Text 1?",
+          "options": [
+            {
+              "key": "A",
+              "text": "While so many people think MSG can cause health problems, it is actually made from natural substances that can enhance food taste"
+            },
+            {
+              "key": "B",
+              "text": "MSG is avoided because it can activate umami taste receptors on the tongue and makes the food delicious"
+            },
+            {
+              "key": "C",
+              "text": "Chefs and private cooks like MSG very much because it is made from natural ingredients"
+            },
+            {
+              "key": "D",
+              "text": "MSG is actually present in all foods because it is made from natural ingredients"
+            },
+            {
+              "key": "E",
+              "text": "Although MSG is made from natural ingredients, it is better to stop using it"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Paragraf 1 menyindir anggapan bahwa MSG menyebabkan gangguan kesehatan, paragraf 2 menunjukkan para juru masak enggan mengaku memakainya, dan paragraf 3 menjelaskan bahwa MSG berasal dari bahan alami dan menguatkan rasa umami.",
+          "whyWrong": {
+            "B": "MSG tidak dihindari karena membuat makanan lezat.",
+            "C": "Teks justru menyebut juru masak menghindari pengakuan memakai MSG.",
+            "D": "Teks menyebut “many foods”, bukan semua makanan.",
+            "E": "Penulis tidak menyarankan berhenti memakai MSG."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 9"
+        },
+        {
+          "id": "snbt25-lbe-d2-10",
+          "subtest": "lbe",
+          "topic": "vocabulary-in-context",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-teks-a",
+          "prompt": "The expression *the flavor enhancer* in Text 1 Paragraph 1 is closest in meaning to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Food stabilizer"
+            },
+            {
+              "key": "B",
+              "text": "Taste booster"
+            },
+            {
+              "key": "C",
+              "text": "Food coloring"
+            },
+            {
+              "key": "D",
+              "text": "Preservative"
+            },
+            {
+              "key": "E",
+              "text": "Supplement"
+            }
+          ],
+          "answer": "B",
+          "explanation": "*Enhancer* berarti penguat; *flavor enhancer* adalah penguat rasa, yaitu *taste booster*.",
+          "whyWrong": {
+            "A": "Penstabil makanan menjaga tekstur, bukan menguatkan rasa.",
+            "C": "Pewarna mengubah warna.",
+            "D": "Pengawet memperpanjang umur simpan.",
+            "E": "Suplemen menambah gizi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 10"
+        },
+        {
+          "id": "snbt25-lbe-d2-11",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-teks-a",
+          "prompt": "According to the text, the purpose of conducting clinical studies on MSG is to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Persuade people to use MSG"
+            },
+            {
+              "key": "B",
+              "text": "Counter the information provided by the Chinese doctor"
+            },
+            {
+              "key": "C",
+              "text": "Help international food organization find the best food umami"
+            },
+            {
+              "key": "D",
+              "text": "Find out whether or not it is secure to add MSG on food"
+            },
+            {
+              "key": "E",
+              "text": "Improve the quality of MSG"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Text 2 Paragraf 2: setelah bertahun-tahun studi klinis yang lebih baik, lembaga keamanan pangan internasional menyatakan MSG aman. Jadi studi itu dilakukan untuk memastikan aman tidaknya MSG.",
+          "whyWrong": {
+            "A": "Studi klinis tidak bertujuan membujuk.",
+            "B": "Teks tidak menyebut studi itu ditujukan untuk membantah dokter tersebut.",
+            "C": "Mencari makanan paling umami tidak dibahas.",
+            "E": "Mutu MSG tidak dibahas."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 11"
+        },
+        {
+          "id": "snbt25-lbe-d2-12",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-teks-a",
+          "prompt": "Which of the following is the best synthesis of the two texts?",
+          "options": [
+            {
+              "key": "A",
+              "text": "MSG can be extracted from the dried shiitake mushroom, so many chefs consider its use"
+            },
+            {
+              "key": "B",
+              "text": "MSG is made from natural ingredients and studies have shown that it is safe to add on food; so many chefs have no more fear of proclaiming their use of MSG."
+            },
+            {
+              "key": "C",
+              "text": "Since MSG can cause nausea, heart palpitations, headaches, numbness or excessive thirst after meal, it is now replaced by vegetables such as mushrooms or seaweed by most chefs."
+            },
+            {
+              "key": "D",
+              "text": "Since MSG is made from a fermented tapioca broth, it has been declared safe to be used in food; therefore, the number of people using it increase significantly"
+            },
+            {
+              "key": "E",
+              "text": "MSG is made from chemical substances, therefore, many chefs do not want to mention that they use it"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Text 1 menjelaskan MSG berasal dari bahan alami. Text 2 menyebut studi yang lebih baik menyatakan MSG aman dan kini koki Amerika terang-terangan menyukainya. Pilihan B memadukan keduanya.",
+          "whyWrong": {
+            "A": "MSG tidak diekstrak dari jamur shiitake.",
+            "C": "Gejala itu disebut dengan nada sindiran, dan tidak ada koki yang menggantinya dengan sayuran.",
+            "D": "Status aman berasal dari studi klinis, bukan karena bahannya tapioka; jumlah pemakai juga tidak disebut.",
+            "E": "MSG justru tidak dibuat dari campuran bahan kimia."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 12"
+        },
+        {
+          "id": "snbt25-lbe-d2-13",
+          "subtest": "lbe",
+          "topic": "supported-statements",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-teks-a",
+          "prompt": "Which of the following best restates the statement “The use of MSG created a cultural fear and backlash against American Chinese food” in Text 2 Paragraph 1?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Massive reactions to support American Chinese food happened due to the use of MSG."
+            },
+            {
+              "key": "B",
+              "text": "A culture of fear was created to stop American Chinese restaurants adding MSG on their food."
+            },
+            {
+              "key": "C",
+              "text": "There was fear of using MSG and it created a lot of tension to food in American Chinese restaurants."
+            },
+            {
+              "key": "D",
+              "text": "Because of the use of MSG, a painful agitation as well as strong and adverse reaction toward American Chinese food happened."
+            },
+            {
+              "key": "E",
+              "text": "American Chinese restaurants were asked to respond to the reactions and fear that occurred in society because of the use of MSG in their food."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kalimat asal: penyebabnya pemakaian MSG; akibatnya rasa takut (*fear*, di sini *agitation*) dan reaksi penolakan keras (*backlash* = *strong and adverse reaction*) terhadap masakan Tionghoa-Amerika. Pilihan D mempertahankan sebab, akibat, dan sasarannya.",
+          "whyWrong": {
+            "A": "*Backlash* adalah reaksi menentang, bukan mendukung.",
+            "B": "Rasa takut itu akibat, bukan sesuatu yang sengaja diciptakan untuk menghentikan pemakaian MSG.",
+            "C": "Urutan sebab-akibatnya bergeser: kalimat asal tidak menyebut takut memakai MSG yang lalu menimbulkan ketegangan.",
+            "E": "Tidak ada permintaan kepada restoran untuk menanggapi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 13"
+        },
+        {
+          "id": "snbt25-lbe-d2-14",
+          "subtest": "lbe",
+          "topic": "tone-attitude",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-teks-a",
+          "prompt": "Which of the following statements from Text 2 shows the author’s positive attitude toward MSG?",
+          "options": [
+            {
+              "key": "A",
+              "text": "This still persists to some degree to this day. (Paragraph 1)"
+            },
+            {
+              "key": "B",
+              "text": "However, people still believed that the findings of the study were accurate. (Paragraph 2)"
+            },
+            {
+              "key": "C",
+              "text": "Many chefs may avoid admitting its use because they want to maintain a perception of using only ‘natural’ ingredients. (Paragraph 3)"
+            },
+            {
+              "key": "D",
+              "text": "However, there has been a sea change in the culinary scene. (Paragraph 3)"
+            },
+            {
+              "key": "E",
+              "text": "The white stuff is like the cook’s cheat code to level up a dish’s umami-ness without overlong flavor-extraction processes. (Paragraph 3)"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Penulis menyamakan MSG dengan “cheat code” yang menaikkan rasa umami tanpa proses panjang. Ungkapan ini jelas memuji MSG.",
+          "whyWrong": {
+            "A": "Kalimat ini menyatakan bahwa rasa takut masih ada, bukan pujian.",
+            "B": "Kalimat ini melaporkan keyakinan orang.",
+            "C": "Kalimat ini menjelaskan alasan koki menutupi pemakaian MSG.",
+            "D": "Kalimat ini menyatakan ada perubahan besar, tetapi belum memuat penilaian terhadap MSG itu sendiri."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 14"
+        },
+        {
+          "id": "snbt25-lbe-d2-15",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-teks-b",
+          "prompt": "According to Text 1, what is the advantage of using perovskite nanosheets as the dielectric materials in capacitors?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The capacitors still perform well even when operating at high temperatures."
+            },
+            {
+              "key": "B",
+              "text": "The capacitors can store more layers of dielectric materials at high temperatures."
+            },
+            {
+              "key": "C",
+              "text": "The dielectric layers in the capacitors will easily break down over time operations."
+            },
+            {
+              "key": "D",
+              "text": "The capacitors will resemble a lithium battery that serves as a source of electrical energy."
+            },
+            {
+              "key": "E",
+              "text": "The charging time of the capacitors will become longer, especially during repeated operations."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Paragraf 4 Text 1: kapasitor baru “stayed stable even after many uses and at high temperatures” dan perangkatnya “work well in high temperatures”.",
+          "whyWrong": {
+            "B": "Yang disimpan adalah energi, bukan lapisan dielektrik.",
+            "C": "Mudah rusak adalah masalah baterai litium, bukan keunggulan kapasitor.",
+            "D": "Kapasitor justru ditawarkan sebagai alternatif baterai litium.",
+            "E": "Kapasitor disebut cepat diisi (*fast-charging*)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 15"
+        },
+        {
+          "id": "snbt25-lbe-d2-16",
+          "subtest": "lbe",
+          "topic": "reference",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-teks-b",
+          "prompt": "The word *They* in Text 2 Paragraph 3 refers to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Calcium and oxygen"
+            },
+            {
+              "key": "B",
+              "text": "Capacitors"
+            },
+            {
+              "key": "C",
+              "text": "Elements"
+            },
+            {
+              "key": "D",
+              "text": "Scientists"
+            },
+            {
+              "key": "E",
+              "text": "These nanosheets"
+            }
+          ],
+          "answer": "E",
+          "explanation": "“These nanosheets are ultra-thin layers made from elements like calcium and oxygen. *They* are particularly good at storing energy …” Yang pandai menyimpan energi adalah nanosheet tersebut.",
+          "whyWrong": {
+            "A": "Kalsium dan oksigen hanya unsur penyusunnya.",
+            "B": "Kapasitor adalah hasil pemakaian nanosheet.",
+            "C": "Unsur hanya bahan penyusun.",
+            "D": "Ilmuwan tidak menyimpan energi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 16"
+        },
+        {
+          "id": "snbt25-lbe-d2-18",
+          "subtest": "lbe",
+          "topic": "paragraph-organization",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-teks-b",
+          "prompt": "What is the relationship between Text 1 and Text 2?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Text 1 compares the performance of capacitors using the materials elaborated in Text 2"
+            },
+            {
+              "key": "B",
+              "text": "Text 1 discusses the modification of lithium batteries using materials described in Text 2."
+            },
+            {
+              "key": "C",
+              "text": "Text 1 explains the innovation of capacitors using the material whose function is described in Text 2"
+            },
+            {
+              "key": "D",
+              "text": "Both texts outline the use of perovskite dielectric capacitors to replace lithium batteries as energy storage."
+            },
+            {
+              "key": "E",
+              "text": "Both texts highlight the improvement of capacitors and lithium batteries using nanosheet dielectric materials"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Text 1 memberitakan inovasi kapasitor berlapis nanosheet perovskit. Text 2 menjelaskan sifat dan fungsi bahan perovskit itu sebagai penyimpan energi.",
+          "whyWrong": {
+            "A": "Text 1 tidak membandingkan kinerja beberapa kapasitor.",
+            "B": "Tidak ada modifikasi baterai litium.",
+            "D": "Text 2 tidak membahas penggantian baterai litium.",
+            "E": "Baterai litium tidak diperbaiki dengan nanosheet."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 18"
+        },
+        {
+          "id": "snbt25-lbe-d2-19",
+          "subtest": "lbe",
+          "topic": "inference",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d2-teks-b",
+          "prompt": "Based on the two texts, which of the following will most likely happen in the future?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Scientists will discover new crystal structures of perovskite materials to be applied as capacitors and electrical energy storage"
+            },
+            {
+              "key": "B",
+              "text": "Capacitors with perovskite nanosheet dielectric materials will be combined with lithium batteries to achieve large-capacity electrical energy storage."
+            },
+            {
+              "key": "C",
+              "text": "Lithium batteries with perovskite-type dielectric nanosheet materials will replace capacitors for efficiently and high-density storing electrical energy"
+            },
+            {
+              "key": "D",
+              "text": "Capacitors with perovskite nanosheet dielectric materials will be widely used for storing electrical energy due to their excellent performance"
+            },
+            {
+              "key": "E",
+              "text": "The researchers will develop a new dielectric material that performs well at low operating temperatures for electrical energy storage."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kedua teks menonjolkan kinerja kapasitor nanosheet perovskit (energi 10–100 kali lebih besar, cepat diisi, stabil di suhu tinggi) dan menyebut pemakaiannya di mobil listrik serta sistem energi terbarukan. Yang paling mungkin terjadi: kapasitor ini makin banyak dipakai.",
+          "whyWrong": {
+            "A": "Teks tidak menyinggung pencarian struktur kristal baru.",
+            "B": "Penggabungan dengan baterai litium tidak dibahas.",
+            "C": "Arahnya terbalik: kapasitor yang menjadi alternatif baterai litium.",
+            "E": "Keunggulan yang dibahas justru kinerja di suhu tinggi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 2 no. 19"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-lbe-d3s1",
+      "title": "Day 3 Sesi 1",
+      "questions": [
+        {
+          "id": "snbt25-lbe-d3s1-01",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-forum",
+          "prompt": "Who also shared personal struggles about body changes because of medication?",
+          "options": [
+            {
+              "key": "A",
+              "text": "NancyW"
+            },
+            {
+              "key": "B",
+              "text": "Rawlinsc"
+            },
+            {
+              "key": "C",
+              "text": "Meaow12"
+            },
+            {
+              "key": "D",
+              "text": "Mayflower7"
+            },
+            {
+              "key": "E",
+              "text": "Sober4Life"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Mayflower7 menulis “It’s frustrating how my medications made me gain weight” dan merasa hancur karena perubahan tubuhnya. Itu pergulatan pribadi yang sama dengan Spookin.",
+          "whyWrong": {
+            "A": "NancyW hanya berkomentar umum dan bertanya.",
+            "B": "Rawlinsc hanya menyebut tidak tahu obat mana yang menimbulkan efek samping, tanpa menyebut perubahan tubuh.",
+            "C": "Meaow12 membahas dampak kesehatan dari kenaikan berat badan, tetapi tidak menyebut obat sebagai penyebabnya.",
+            "E": "Sober4Life bercerita tentang rasa dihakimi setelah berat badannya turun."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 1"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-02",
+          "subtest": "lbe",
+          "topic": "tenses-sentence-structure",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-forum",
+          "prompt": "The word *can* in NancyW’s response is used to express …",
+          "options": [
+            {
+              "key": "A",
+              "text": "a doubt"
+            },
+            {
+              "key": "B",
+              "text": "a certainty"
+            },
+            {
+              "key": "C",
+              "text": "a possibility"
+            },
+            {
+              "key": "D",
+              "text": "a permission"
+            },
+            {
+              "key": "E",
+              "text": "an obligation"
+            }
+          ],
+          "answer": "C",
+          "explanation": "“Weight *can* deeply influence how people perceive and treat us.” *Can* di sini menyatakan bahwa hal itu mungkin terjadi (*possibility*).",
+          "whyWrong": {
+            "A": "NancyW tidak meragukan apa pun.",
+            "B": "Kepastian lazim dinyatakan dengan *will* atau bentuk pernyataan langsung.",
+            "D": "Tidak ada izin.",
+            "E": "Kewajiban dinyatakan dengan *must* atau *have to*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 2"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-03",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-forum",
+          "prompt": "Which of the following issues is stated at the beginning of the thread?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Difficulty in being attractive"
+            },
+            {
+              "key": "B",
+              "text": "Effects of taking obesity medication"
+            },
+            {
+              "key": "C",
+              "text": "Loss of self-confidence due to weight gain"
+            },
+            {
+              "key": "D",
+              "text": "How to treat people with weight problems"
+            },
+            {
+              "key": "E",
+              "text": "Health issues resulted from weight gaining"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Spookin dulu bangga pada tubuhnya, kini “can barely stand to look at myself”, merasa dikecewakan keluarga, dan sulit merasa menarik. Intinya hilangnya rasa percaya diri karena berat badan naik.",
+          "whyWrong": {
+            "A": "Sulit merasa menarik hanya salah satu bagian dari hilangnya rasa percaya diri.",
+            "B": "Obatnya obat psikiatri, bukan obat obesitas.",
+            "D": "Spookin tidak bertanya cara memperlakukan orang lain.",
+            "E": "Masalah kesehatan disebut sekilas; fokusnya perasaan terhadap diri dan perlakuan orang."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 3"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-04",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-forum",
+          "prompt": "Who gave evidence on experiencing a health issue because of weight gain?",
+          "options": [
+            {
+              "key": "A",
+              "text": "NancyW"
+            },
+            {
+              "key": "B",
+              "text": "Rawlinsc"
+            },
+            {
+              "key": "C",
+              "text": "Meaow12"
+            },
+            {
+              "key": "D",
+              "text": "Mayflower7"
+            },
+            {
+              "key": "E",
+              "text": "Sober4Life"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Meaow12 menulis “the biggest issue … is my health” lalu memberi bukti: dulu bisa naik tangga dan berlari, kini cepat terengah-engah, jantung berdebar, dan pusing.",
+          "whyWrong": {
+            "A": "NancyW tidak bercerita tentang kesehatannya.",
+            "B": "Rawlinsc menyebut efek samping obat secara umum, tanpa bukti masalah kesehatan.",
+            "D": "Mayflower7 membahas perasaan dihakimi, bukan masalah kesehatan.",
+            "E": "Sober4Life membahas rasa dihakimi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 4"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-05",
+          "subtest": "lbe",
+          "topic": "authors-purpose",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-forum",
+          "prompt": "The purpose of Sober4Life’s response in the thread is to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "recommend others be thinner"
+            },
+            {
+              "key": "B",
+              "text": "stop medication for a healthier life"
+            },
+            {
+              "key": "C",
+              "text": "offer medical advice on weight loss"
+            },
+            {
+              "key": "D",
+              "text": "praise others for their weight-loss journey"
+            },
+            {
+              "key": "E",
+              "text": "express frustration over being judged even after losing weight"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Sober4Life menulis “I stopped taking the meds and lost over 100 pounds, but I still feel judged.” Tujuannya mengungkapkan rasa kesal karena tetap dihakimi.",
+          "whyWrong": {
+            "A": "Tidak ada anjuran agar orang lain lebih kurus.",
+            "B": "Berhenti minum obat hanya diceritakan, bukan dianjurkan.",
+            "C": "Tidak ada nasihat medis.",
+            "D": "Tidak ada pujian untuk orang lain."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 5"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-06",
+          "subtest": "lbe",
+          "topic": "inference",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-forum",
+          "prompt": "Who posted the most irrelevant response to Spookin?",
+          "options": [
+            {
+              "key": "A",
+              "text": "NancyW"
+            },
+            {
+              "key": "B",
+              "text": "Rawlinsc"
+            },
+            {
+              "key": "C",
+              "text": "Meaow12"
+            },
+            {
+              "key": "D",
+              "text": "Mayflower7"
+            },
+            {
+              "key": "E",
+              "text": "Sober4Life"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Spookin bertanya apakah orang lain diperlakukan berbeda setelah berat badannya naik. Rawlinsc hanya menulis bahwa ia memakai terlalu banyak obat sehingga tidak tahu obat mana yang menimbulkan efek samping. Tanggapan ini tidak menjawab pertanyaan Spookin.",
+          "whyWrong": {
+            "A": "NancyW membahas pengaruh berat badan terhadap cara orang memperlakukan kita.",
+            "C": "Meaow12 membahas perlakuan orang terhadap perempuan bertubuh besar dan pengalamannya.",
+            "D": "Mayflower7 menyebut merasa dihakimi, sesuai pertanyaan.",
+            "E": "Sober4Life menyebut tetap dihakimi, sesuai pertanyaan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 6"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-07",
+          "subtest": "lbe",
+          "topic": "tone-attitude",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-forum",
+          "prompt": "What is the tone of the thread?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Reflective"
+            },
+            {
+              "key": "B",
+              "text": "Dismissive"
+            },
+            {
+              "key": "C",
+              "text": "Persuasive"
+            },
+            {
+              "key": "D",
+              "text": "Encouraging"
+            },
+            {
+              "key": "E",
+              "text": "Lighthearted"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Para pengguna merenungkan pengalaman pribadi mereka tentang tubuh, obat, dan perlakuan orang lain. Nadanya reflektif.",
+          "whyWrong": {
+            "B": "Tidak ada yang meremehkan masalah Spookin.",
+            "C": "Tidak ada yang berusaha membujuk.",
+            "D": "Hampir tidak ada kata penyemangat.",
+            "E": "Topiknya serius, bukan santai."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 7"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-08",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-teks-a",
+          "prompt": "According to Text 1, what is the effect of overlooking children with disabilities in developing policies?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Their access to many aspects of life is not highly prioritized by their family members."
+            },
+            {
+              "key": "B",
+              "text": "Schools do not provide financial or social support for students with disabilities."
+            },
+            {
+              "key": "C",
+              "text": "They struggle to get access to education and participate fully in their societies."
+            },
+            {
+              "key": "D",
+              "text": "They start to fight for their rights in social, economic, and political sectors."
+            },
+            {
+              "key": "E",
+              "text": "Their communities tend to see them as a burden in their daily lives."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Paragraf 2: diabaikan dalam pembuatan kebijakan “limits their access to education and their ability to participate in social, economic, and political life.”",
+          "whyWrong": {
+            "A": "Keluarga tidak disebut.",
+            "B": "Dukungan dana sekolah tidak disebut di Text 1.",
+            "D": "Teks tidak menyebut mereka mulai memperjuangkan hak.",
+            "E": "Anggapan sebagai beban tidak disebut."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 8"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-09",
+          "subtest": "lbe",
+          "topic": "vocabulary-in-context",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-teks-a",
+          "prompt": "The phrase *out of school* in Text 1 Paragraph 2 is closest in meaning to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "working instead of studying"
+            },
+            {
+              "key": "B",
+              "text": "being on a school holiday"
+            },
+            {
+              "key": "C",
+              "text": "graduating from school"
+            },
+            {
+              "key": "D",
+              "text": "not studying indoors"
+            },
+            {
+              "key": "E",
+              "text": "not attending school"
+            }
+          ],
+          "answer": "E",
+          "explanation": "“These children are among the most likely to be out of school. They often struggle to get an education.” *Out of school* berarti tidak bersekolah.",
+          "whyWrong": {
+            "A": "Teks tidak menyebut mereka bekerja.",
+            "B": "Bukan libur sekolah.",
+            "C": "Lulus justru berarti sudah bersekolah.",
+            "D": "Tidak ada kaitan dengan belajar di dalam atau luar ruangan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 9"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-10",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-teks-a",
+          "prompt": "Which of the following is the best main idea of Text 1?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Speakers of minority languages must be in the same group with children with disabilities to learn necessary life skills."
+            },
+            {
+              "key": "B",
+              "text": "The number of children with disabilities in many parts of the world is alarming."
+            },
+            {
+              "key": "C",
+              "text": "Inclusive education is important to ensure that children with disabilities can access education and participate in social, economic, and political life."
+            },
+            {
+              "key": "D",
+              "text": "Children with disabilities are often discriminated and unable to get proper education."
+            },
+            {
+              "key": "E",
+              "text": "Having all children in the same classrooms means that the school is inclusive, thus supporting the development of this school."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Teks memaparkan kebutuhan anak penyandang disabilitas (P1), hambatan yang mereka hadapi (P2), lalu menawarkan pendidikan inklusif sebagai jalan terbaik (P3). Pilihan C merangkum ketiganya.",
+          "whyWrong": {
+            "A": "Penutur bahasa minoritas hanya contoh kelompok lain.",
+            "B": "Jumlah anak hanya pembuka.",
+            "D": "Ini isi paragraf 2 saja, belum gagasan utama.",
+            "E": "Teks tidak membahas perkembangan sekolah."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 10"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-11",
+          "subtest": "lbe",
+          "topic": "supported-statements",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-teks-a",
+          "prompt": "Which of the following best restates the statement “Many people still hold outdated views and resist including students with disabilities.” in Text 2 Paragraph 3?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Most people, especially those who are old, tend to refuse welcoming students with special needs."
+            },
+            {
+              "key": "B",
+              "text": "Many people still cling to old beliefs and are against including students with disabilities."
+            },
+            {
+              "key": "C",
+              "text": "Whether people are old or young, they can still believe in obsolete ideas that students with disabilities."
+            },
+            {
+              "key": "D",
+              "text": "Many students with special need have outdated ideas that they are social outcasts."
+            },
+            {
+              "key": "E",
+              "text": "Old-fashioned mindsets and rejection towards students with disabilities are prevalent among older generation."
+            }
+          ],
+          "answer": "B",
+          "explanation": "*Hold outdated views* = *cling to old beliefs*, *resist including* = *are against including*. Pilihan B mempertahankan subjek (*many people*) dan seluruh maknanya.",
+          "whyWrong": {
+            "A": "Menambah informasi tentang orang tua (usia) yang tidak ada di kalimat asal.",
+            "C": "Kalimatnya tidak lengkap dan menambah unsur usia.",
+            "D": "Subjeknya berubah menjadi para siswa.",
+            "E": "Menambah unsur generasi tua."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 11"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-12",
+          "subtest": "lbe",
+          "topic": "authors-purpose",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-teks-a",
+          "prompt": "The purpose of Text 2 is to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "inform possible ways to address the challenges of including students with disabilities"
+            },
+            {
+              "key": "B",
+              "text": "highlight why inclusive teaching needs plenty of funding"
+            },
+            {
+              "key": "C",
+              "text": "describe the burden of teachers in inclusive schools"
+            },
+            {
+              "key": "D",
+              "text": "explain the obstacles of inclusive education"
+            },
+            {
+              "key": "E",
+              "text": "stand against inclusive education"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Setelah pengantar, Text 2 menguraikan tantangan satu per satu: guru kurang terlatih, norma masyarakat, kurangnya dana metode inklusif, teknologi, dan kurikulum. Tujuannya menjelaskan hambatan pendidikan inklusif.",
+          "whyWrong": {
+            "A": "Teks tidak menawarkan cara mengatasinya.",
+            "B": "Dana hanya satu dari beberapa tantangan.",
+            "C": "Guru hanya satu tantangan.",
+            "E": "Penulis mendukung pendidikan inklusif."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 12"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-14",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-teks-a",
+          "prompt": "Which of the following is the best synthesis of the two texts?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Children with disabilities should be given opportunities to study through inclusive education, despite some challenges."
+            },
+            {
+              "key": "B",
+              "text": "Changing the old paradigm that children with disabilities do not need to be prioritized in education is challenging."
+            },
+            {
+              "key": "C",
+              "text": "The challenges of inclusive education can be addressed by having more resources for schools."
+            },
+            {
+              "key": "D",
+              "text": "Societies have to be educated to welcome children with disabilities to their lives."
+            },
+            {
+              "key": "E",
+              "text": "People should consider the pros and cons of inclusive education."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Text 1 menegaskan pendidikan inklusif adalah cara terbaik memberi kesempatan belajar bagi anak penyandang disabilitas. Text 2 memaparkan tantangannya. Pilihan A memadukan keduanya.",
+          "whyWrong": {
+            "B": "Hanya menyentuh satu tantangan dari Text 2.",
+            "C": "Solusi tidak dibahas di kedua teks.",
+            "D": "Terlalu sempit, hanya soal masyarakat.",
+            "E": "Kedua teks tidak menimbang untung-rugi; Text 1 jelas mendukung."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 14"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-15",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-teks-b",
+          "prompt": "According to Text 1, hydrogen dissociation is important in the diamond growth process because it …",
+          "options": [
+            {
+              "key": "A",
+              "text": "can be accelerated using methane to form NV centers without damaging the diamond’s surface"
+            },
+            {
+              "key": "B",
+              "text": "can react with acetylene to produce soot that can grow diamonds at low temperatures"
+            },
+            {
+              "key": "C",
+              "text": "produces soot that accelerates diamond growth at relatively low temperatures"
+            },
+            {
+              "key": "D",
+              "text": "can react with methane to prevent the formation of soot, which is toxic to diamond growth"
+            },
+            {
+              "key": "E",
+              "text": "converts methane into acetylene and delivers atomic hydrogen to the diamond growth surface"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Paragraf 3: “Hydrogen dissociation is crucial for transforming methane into acetylene and transporting atomic hydrogen to the diamond growth surface.”\n\n*Catatan: opsi E di modul tertulis “converses”; maksudnya “converts”.*",
+          "whyWrong": {
+            "A": "Pusat NV dibahas di paragraf 4 dan tidak dikaitkan dengan disosiasi hidrogen.",
+            "B": "Jelaga justru tidak berguna untuk menumbuhkan berlian.",
+            "C": "Jelaga tidak mempercepat pertumbuhan berlian.",
+            "D": "Teks tidak menyebut hidrogen mencegah jelaga lewat reaksi dengan metana."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 15"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-16",
+          "subtest": "lbe",
+          "topic": "reference",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-teks-b",
+          "prompt": "The word *They* in Text 2 Paragraph 1 refers to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "hard materials"
+            },
+            {
+              "key": "B",
+              "text": "atoms"
+            },
+            {
+              "key": "C",
+              "text": "temperatures and pressures"
+            },
+            {
+              "key": "D",
+              "text": "diamonds"
+            },
+            {
+              "key": "E",
+              "text": "electronics"
+            }
+          ],
+          "answer": "D",
+          "explanation": "“Diamonds are used in jewellery because they sparkle, but they are also important in industry. *They* can cut through hard materials …” Yang memotong bahan keras adalah berlian.",
+          "whyWrong": {
+            "A": "Bahan keras adalah yang dipotong.",
+            "B": "Atom tidak memotong bahan.",
+            "C": "Suhu dan tekanan adalah yang ditahan berlian.",
+            "E": "Elektronik adalah bidang pemakaian berlian."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 16"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-17",
+          "subtest": "lbe",
+          "topic": "paragraph-organization",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-teks-b",
+          "prompt": "Information about types of carbon products that are harmful to health can be found in …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Text 1 Paragraph 1 and Text 2 Paragraph 1"
+            },
+            {
+              "key": "B",
+              "text": "Text 1 Paragraph 2 and Text 2 Paragraph 2"
+            },
+            {
+              "key": "C",
+              "text": "Text 1 Paragraph 3 and Text 2 Paragraph 1"
+            },
+            {
+              "key": "D",
+              "text": "Text 1 Paragraph 3 and Text 2 Paragraph 3"
+            },
+            {
+              "key": "E",
+              "text": "Text 1 Paragraph 4 and Text 2 Paragraph 4"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Text 1 Paragraf 2: jelaga “is considered a hazardous substance with carcinogenic properties”. Text 2 Paragraf 2: jelaga “can be harmful to health if inhaled”.",
+          "whyWrong": {
+            "A": "Kedua paragraf itu membahas berlian.",
+            "C": "Text 1 P3 membahas peran hidrogen; Text 2 P1 membahas berlian.",
+            "D": "Text 2 P3 membahas susunan atom, bukan bahaya kesehatan.",
+            "E": "Kedua paragraf membahas berlian kuantum dan pengendalian pembentukan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 17"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-18",
+          "subtest": "lbe",
+          "topic": "paragraph-organization",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-teks-b",
+          "prompt": "What is the relationship between Text 1 and Text 2?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Text 1 explains two types of carbon structure, and the growth process of soot is discussed in Text 2."
+            },
+            {
+              "key": "B",
+              "text": "Text 2 highlights the forms of carbon structure, while Text 1 illustrates the growth process of one of the forms."
+            },
+            {
+              "key": "C",
+              "text": "Text 2 outlines the utilization of one type of carbon structure in the electronics industry described in Text 1."
+            },
+            {
+              "key": "D",
+              "text": "Both texts explain the use of methane gas and acetylene gas in the low-temperature diamond growth process."
+            },
+            {
+              "key": "E",
+              "text": "Both texts explain the process of diamond growth for use in the electronics industry."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Text 2 menjelaskan bentuk-bentuk karbon (berlian dan jelaga) dan perbedaan susunan atomnya. Text 1 membahas proses menumbuhkan salah satu bentuk itu, yaitu berlian, pada suhu lebih rendah.",
+          "whyWrong": {
+            "A": "Perannya terbalik, dan proses tumbuh jelaga tidak dibahas.",
+            "C": "Text 2 tidak berfokus pada pemakaian di industri elektronik.",
+            "D": "Metana dan asetilena hanya dibahas di Text 1.",
+            "E": "Text 2 tidak menjelaskan proses penumbuhan berlian."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 18"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-19",
+          "subtest": "lbe",
+          "topic": "inference",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-teks-b",
+          "prompt": "Based on the two texts, which of the following will most likely happen in the future?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The use of diamond in the electronics industry will become more widespread in line with the development of low-temperature diamond growth methods."
+            },
+            {
+              "key": "B",
+              "text": "The nitrogen-vacancy centers will be used in quantum computing industries to create an efficient mechanism of low temperature diamond growth."
+            },
+            {
+              "key": "C",
+              "text": "The use of soot as a raw material for electronic components will increase due to the successful growth of diamond at low temperatures."
+            },
+            {
+              "key": "D",
+              "text": "Methane and acetylene gases will increasingly be used along with hydrogen to produce sparkle and expensive jewellery like diamonds."
+            },
+            {
+              "key": "E",
+              "text": "Soot, another form of carbon, will be widely produced by burning wood or coal and will be used in car exhausts."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Text 1 menyebut berlian berharga di sektor semikonduktor dan peneliti mencari cara menumbuhkannya pada suhu rendah. Text 2 menyebut berlian bersuhu rendah bisa dipakai di elektronik tanpa merusak komponen lain. Kelanjutan logisnya, berlian makin luas dipakai di elektronik.",
+          "whyWrong": {
+            "B": "Pusat NV dipakai untuk komputasi kuantum, bukan untuk menumbuhkan berlian.",
+            "C": "Jelaga bukan bahan baku elektronik.",
+            "D": "Fokus penelitiannya elektronik, bukan perhiasan.",
+            "E": "Jelaga dianggap polutan, bukan untuk diproduksi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 19"
+        },
+        {
+          "id": "snbt25-lbe-d3s1-20",
+          "subtest": "lbe",
+          "topic": "supported-statements",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d3s1-teks-b",
+          "prompt": "Based on Text 1 and Text 2, which of the following recommendations is appropriate to be implemented?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Diamonds should be widely used in jewellery industry due to their mechanical properties as hard materials and excellent heat conductors."
+            },
+            {
+              "key": "B",
+              "text": "The low-temperature soot fabrication process should be continuously developed for its application in the production of electronic components."
+            },
+            {
+              "key": "C",
+              "text": "The low-temperature diamond fabrication process should be continuously developed for wide applications of diamond materials in electronic goods."
+            },
+            {
+              "key": "D",
+              "text": "Hydrogen dissociation should be used in transporting methane into acetylene gas as a catalyst in the process of the diamond growth at low temperatures."
+            },
+            {
+              "key": "E",
+              "text": "The use of hydrogen, methane, and acetylene gases in the low-temperature diamond growth process should be reduced due to their dangers to human health."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kedua teks menekankan manfaat berlian di elektronik dan pentingnya menumbuhkannya pada suhu rendah. Rekomendasi yang sesuai adalah terus mengembangkan proses itu.",
+          "whyWrong": {
+            "A": "Sifat yang dibahas justru penting untuk industri elektronik, bukan perhiasan.",
+            "B": "Jelaga tidak berguna untuk komponen elektronik.",
+            "D": "Teks tidak menyebut disosiasi hidrogen sebagai katalis pengangkut metana.",
+            "E": "Bahaya kesehatan hanya disebut untuk jelaga."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 3 Sesi 1 no. 20"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-lbe-d4s2",
+      "title": "Day 4 Sesi 2",
+      "questions": [
+        {
+          "id": "snbt25-lbe-d4s2-01",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-forum",
+          "prompt": "Who highlighted the importance of building social connection in order to build self-confidence?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Laura"
+            },
+            {
+              "key": "B",
+              "text": "Jacquilien"
+            },
+            {
+              "key": "C",
+              "text": "Fairy Lucretia"
+            },
+            {
+              "key": "D",
+              "text": "He_Man"
+            },
+            {
+              "key": "E",
+              "text": "Clarence788"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Clarence788 menulis “Social interactions rebuild confidence” dan menjelaskan bahwa setelah rasa percaya diri pulih, hubungan yang lebih bermakna menyusul.",
+          "whyWrong": {
+            "A": "Laura menyarankan mencari akar rasa tidak aman.",
+            "B": "Jacquilien menyarankan penerimaan diri.",
+            "C": "Fairy Lucretia hanya menyebut asal rasa tidak amannya.",
+            "D": "He_Man menceritakan interaksi kecil membantunya pulih dari kecemasan sosial, tetapi tidak menekankan pembangunan rasa percaya diri."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 1"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-02",
+          "subtest": "lbe",
+          "topic": "tenses-sentence-structure",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-forum",
+          "prompt": "The word *can* in Jacquilien’s post is used to express …",
+          "options": [
+            {
+              "key": "A",
+              "text": "an ability"
+            },
+            {
+              "key": "B",
+              "text": "a probability"
+            },
+            {
+              "key": "C",
+              "text": "an obligation"
+            },
+            {
+              "key": "D",
+              "text": "a permission"
+            },
+            {
+              "key": "E",
+              "text": "a suggestion"
+            }
+          ],
+          "answer": "A",
+          "explanation": "“The closest thing I *can* give you as advice is acceptance.” *Can* menyatakan kemampuan Jacquilien memberi nasihat (*ability*).",
+          "whyWrong": {
+            "B": "Kalimatnya tidak membicarakan kemungkinan.",
+            "C": "Tidak ada kewajiban.",
+            "D": "Tidak ada izin yang diminta atau diberikan.",
+            "E": "Sarannya ada pada kata *acceptance*, bukan fungsi *can*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 2"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-03",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-forum",
+          "prompt": "Which of the following issues is stated at the beginning of the thread?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Efforts of overcoming insecurities"
+            },
+            {
+              "key": "B",
+              "text": "Finding ways to get close to people with insecurity"
+            },
+            {
+              "key": "C",
+              "text": "Ways to get close to new people in a new environment"
+            },
+            {
+              "key": "D",
+              "text": "Solving the problems of insecurities by meeting people"
+            },
+            {
+              "key": "E",
+              "text": "Personal insecurity that creates a barrier to meeting new people"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Kaleidoskop menulis “I don’t know how to get close to people because these huge insecurities always come up.” Masalahnya rasa tidak aman pribadi yang menghalanginya dekat dengan orang baru.",
+          "whyWrong": {
+            "A": "Kaleidoskop belum membahas usaha yang berhasil; ia justru merasa tidak membaik.",
+            "B": "Yang punya rasa tidak aman adalah Kaleidoskop, bukan orang yang didekati.",
+            "C": "Tidak ada lingkungan baru.",
+            "D": "Bertemu orang belum terbukti menyelesaikan masalahnya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 3"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-04",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-forum",
+          "prompt": "Who shared the experience as well as solution about social anxiety by giving evidence?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Laura"
+            },
+            {
+              "key": "B",
+              "text": "Jacquilien"
+            },
+            {
+              "key": "C",
+              "text": "Fairy Lucretia"
+            },
+            {
+              "key": "D",
+              "text": "He_Man"
+            },
+            {
+              "key": "E",
+              "text": "Clarence788"
+            }
+          ],
+          "answer": "D",
+          "explanation": "He_Man menceritakan kecemasan sosial yang dialaminya (pusing, nyeri mata), lalu solusinya (interaksi sosial kecil) beserta contoh nyata: berbicara singkat dengan pustakawan dan kasir.",
+          "whyWrong": {
+            "A": "Laura tidak bercerita tentang pengalamannya.",
+            "B": "Jacquilien memberi saran tanpa pengalaman pribadi.",
+            "C": "Fairy Lucretia hanya menyebut penyebab, tanpa solusi.",
+            "E": "Clarence788 menyetujui dan menjelaskan, tanpa pengalaman pribadi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 4"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-05",
+          "subtest": "lbe",
+          "topic": "authors-purpose",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-forum",
+          "prompt": "The aim of Laura’s response to Kaleidoskop’s post is to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "highlight the main factor of insecurity problems"
+            },
+            {
+              "key": "B",
+              "text": "help him adjust to a new environment during the process of finding the root of the problem"
+            },
+            {
+              "key": "C",
+              "text": "tell him to identify the cause of his problem"
+            },
+            {
+              "key": "D",
+              "text": "make him engaged to new people in order to help him heal from the problem of insecurity"
+            },
+            {
+              "key": "E",
+              "text": "explain the importance of trying to meet new people"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Laura menulis bahwa Kaleidoskop terlalu fokus bertemu orang baru “without trying to find the root of your insecurities.” Maksudnya menyuruh Kaleidoskop mencari penyebab masalahnya.",
+          "whyWrong": {
+            "A": "Laura tidak menyebut faktor utama tertentu.",
+            "B": "Tidak ada lingkungan baru.",
+            "D": "Laura justru mengkritik fokus pada bertemu orang baru.",
+            "E": "Berlawanan dengan maksud Laura."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 5"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-07",
+          "subtest": "lbe",
+          "topic": "tone-attitude",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-forum",
+          "prompt": "What is the tone of the thread?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Speculative"
+            },
+            {
+              "key": "B",
+              "text": "Reflective"
+            },
+            {
+              "key": "C",
+              "text": "Forceful"
+            },
+            {
+              "key": "D",
+              "text": "Assertive"
+            },
+            {
+              "key": "E",
+              "text": "Emotional"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Para pengguna merenungkan pengalaman dan pandangan masing-masing tentang rasa tidak aman (“some of my old insecurities developed through peer rejection”, “I was an extrovert most of my life …”). Nadanya reflektif.",
+          "whyWrong": {
+            "A": "Tanggapannya berdasar pengalaman, bukan dugaan.",
+            "C": "Tidak ada yang memaksa.",
+            "D": "Sebagian besar disampaikan dengan lunak, misalnya “It may be different for you”.",
+            "E": "Perasaan muncul di unggahan pertama, tetapi utas secara umum tenang dan merenung."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 7"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-08",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-a",
+          "prompt": "According to Text 1, what action did some locals take in Barcelona and Mallorca to protest the effects of mass tourism?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Organizing anti-tourism marches"
+            },
+            {
+              "key": "B",
+              "text": "Blocking major tourist attractions"
+            },
+            {
+              "key": "C",
+              "text": "Spraying tourists with water pistols"
+            },
+            {
+              "key": "D",
+              "text": "Holding online campaigns against tourism"
+            },
+            {
+              "key": "E",
+              "text": "Distributing leaflets to tourists about responsible travel"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Paragraf 1: “In Barcelona and Mallorca, locals took symbolic actions. They sprayed tourists with water pistols and filled beaches …”",
+          "whyWrong": {
+            "A": "Pawai tidak disebut untuk kedua kota itu.",
+            "B": "Tidak ada pemblokiran tempat wisata.",
+            "D": "Kampanye daring tidak disebut.",
+            "E": "Pembagian selebaran tidak disebut."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 8"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-09",
+          "subtest": "lbe",
+          "topic": "vocabulary-in-context",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-a",
+          "prompt": "The phrase *cutting down* in Text 1 Paragraph 2 is closest in meaning to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "increasing"
+            },
+            {
+              "key": "B",
+              "text": "seeking"
+            },
+            {
+              "key": "C",
+              "text": "accumulating"
+            },
+            {
+              "key": "D",
+              "text": "adding"
+            },
+            {
+              "key": "E",
+              "text": "reducing"
+            }
+          ],
+          "answer": "E",
+          "explanation": "“Many locals have also opposed short-term rentals, and cities like Athens and Barcelona are *cutting down* on them.” Kota-kota itu mengurangi sewa jangka pendek (*reducing*).",
+          "whyWrong": {
+            "A": "Berlawanan arti.",
+            "B": "Tidak berarti mencari.",
+            "C": "Berlawanan arti.",
+            "D": "Berlawanan arti."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 9"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-10",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-a",
+          "prompt": "Which of the following is the best main idea of Text 1? European cities are implementing strategies to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "promote their historical and cultural sites more effectively"
+            },
+            {
+              "key": "B",
+              "text": "make tourism more affordable for locals and visitors"
+            },
+            {
+              "key": "C",
+              "text": "attract more international tourists each year"
+            },
+            {
+              "key": "D",
+              "text": "mitigate the negative impacts of tourism"
+            },
+            {
+              "key": "E",
+              "text": "improve the quality of life for tourists"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Text 1 memaparkan protes warga lalu langkah kota-kota: pembatasan, biaya masuk, pajak wisata, pengurangan sewa jangka pendek, dan promosi tempat yang sepi. Semuanya untuk mengurangi dampak buruk pariwisata.",
+          "whyWrong": {
+            "A": "Promosi situs bersejarah tidak dibahas.",
+            "B": "Pajak dan biaya masuk justru membuat wisata lebih mahal.",
+            "C": "Kota-kota itu ingin membatasi jumlah wisatawan.",
+            "E": "Fokusnya warga dan lingkungan, bukan kenyamanan wisatawan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 10"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-11",
+          "subtest": "lbe",
+          "topic": "supported-statements",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-a",
+          "prompt": "Which of the following best restates the statement “Tourists primarily spend money in these central areas, benefiting only a small part of the city.” in Text 2 Paragraph 1?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tourist spending is evenly distributed across the city, helping all neighborhoods."
+            },
+            {
+              "key": "B",
+              "text": "The majority of tourist money is invested back into residents in central areas."
+            },
+            {
+              "key": "C",
+              "text": "Most of tourist spending is enjoyed by limited part of the city."
+            },
+            {
+              "key": "D",
+              "text": "Most of the money tourists spend goes to areas outside the city center."
+            },
+            {
+              "key": "E",
+              "text": "Tourists rarely spend money in central areas, leading to economic decline."
+            }
+          ],
+          "answer": "C",
+          "explanation": "*Primarily spend money in these central areas* = sebagian besar uang wisatawan, *benefiting only a small part of the city* = hanya dinikmati sebagian kecil kota. Pilihan C sesuai.",
+          "whyWrong": {
+            "A": "Berlawanan: uangnya tidak merata.",
+            "B": "Tidak ada penanaman kembali kepada warga.",
+            "D": "Berlawanan: uang justru menumpuk di pusat kota.",
+            "E": "Berlawanan dengan kalimat asal."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 11"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-12",
+          "subtest": "lbe",
+          "topic": "authors-purpose",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-a",
+          "prompt": "The purpose of Text 2 is to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "highlight the challenges brought by tourism to Barcelona residents"
+            },
+            {
+              "key": "B",
+              "text": "outline the historical development of Barcelona as a tourist destination"
+            },
+            {
+              "key": "C",
+              "text": "promote tourism in lesser-known areas of Barcelona"
+            },
+            {
+              "key": "D",
+              "text": "explain how Barcelona has adapted its infrastructure to support tourism"
+            },
+            {
+              "key": "E",
+              "text": "describe the benefits of tourism for Barcelona’s economy"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Paragraf 1 hanya pengantar sejarah singkat; paragraf 1 sampai 3 lalu memaparkan kemacetan, sewa mahal, warga yang tergusur, dan lingkungan yang berubah. Tujuannya menyoroti masalah yang dibawa pariwisata bagi warga Barcelona.",
+          "whyWrong": {
+            "B": "Sejarah hanya pembuka.",
+            "C": "Tidak ada promosi kawasan lain.",
+            "D": "Infrastruktur tidak dibahas.",
+            "E": "Teks justru menyebut manfaatnya hanya untuk sebagian kecil kota."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 12"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-13",
+          "subtest": "lbe",
+          "topic": "tone-attitude",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-a",
+          "prompt": "Which of the following statements from Text 2 shows the author’s negative attitude toward the impacts of tourism on Barcelona?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Barcelona’s rise as a top tourist destination began with the 1992 Olympics. (Paragraph 1)"
+            },
+            {
+              "key": "B",
+              "text": "Today, around 32 million tourists visit each year. (Paragraph 1)"
+            },
+            {
+              "key": "C",
+              "text": "Many stay only briefly or arrive on cruise ships. (Paragraph 1)"
+            },
+            {
+              "key": "D",
+              "text": "Tourists primarily spend money in these central areas, benefiting only a small part of the city. (Paragraph 1)"
+            },
+            {
+              "key": "E",
+              "text": "It is unfortunate that tourism has driven up housing prices. (Paragraph 2)"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Ungkapan “It is unfortunate that …” adalah penilaian pribadi penulis. Ini menunjukkan sikap negatif terhadap dampak pariwisata.",
+          "whyWrong": {
+            "A": "Fakta sejarah.",
+            "B": "Fakta angka.",
+            "C": "Fakta tentang pola kunjungan.",
+            "D": "Pernyataan fakta tentang sebaran belanja, tanpa kata penilaian penulis."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 13"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-14",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-a",
+          "prompt": "Which of the following is the best synthesis of the two texts?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The economic benefits of tourism are celebrated as positive impacts on European neighboring cities."
+            },
+            {
+              "key": "B",
+              "text": "Mass tourism has led to growing discontent among locals due to its negative impacts."
+            },
+            {
+              "key": "C",
+              "text": "Challenges exist in promoting eco-friendly tourism as the sole approach to travel."
+            },
+            {
+              "key": "D",
+              "text": "Various cultural programs have been developed by cities to attract more tourists."
+            },
+            {
+              "key": "E",
+              "text": "Efforts are being made by cities to enhance tourist satisfaction and experiences."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Text 1: warga di berbagai kota Eropa memprotes dampak pariwisata massal. Text 2: warga Barcelona frustrasi karena sewa mahal dan kotanya makin untuk wisatawan. Keduanya bertemu pada ketidakpuasan warga akibat dampak negatif pariwisata massal.",
+          "whyWrong": {
+            "A": "Kedua teks tidak merayakan manfaat ekonomi.",
+            "C": "Wisata ramah lingkungan bukan satu-satunya pendekatan yang dibahas.",
+            "D": "Kota-kota justru membatasi wisatawan.",
+            "E": "Fokusnya warga, bukan kepuasan wisatawan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 14"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-15",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-b",
+          "prompt": "According to Text 1, what is NOT the characteristic of the newly discovered Pavona clavus? It …",
+          "options": [
+            {
+              "key": "A",
+              "text": "has colors like yellow, green, and purple"
+            },
+            {
+              "key": "B",
+              "text": "is 34 meters wide and 32 meters long"
+            },
+            {
+              "key": "C",
+              "text": "consists of multiple different colonies"
+            },
+            {
+              "key": "D",
+              "text": "is an individual creature"
+            },
+            {
+              "key": "E",
+              "text": "grows at a slow pace"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Paragraf 1: “Unlike typical coral reefs, which are made of many distinct colonies, this one is a single organism.” Jadi karang ini tidak terdiri dari banyak koloni.",
+          "whyWrong": {
+            "A": "Disebut di paragraf 2 (“hints of yellow, green, and purple”).",
+            "B": "Disebut di paragraf 1.",
+            "D": "Sesuai: “a single organism”.",
+            "E": "Sesuai: “due to its slow growth”."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 15"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-16",
+          "subtest": "lbe",
+          "topic": "reference",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-b",
+          "prompt": "The word *This* in Text 2 Paragraph 2 refers to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "the disappearance of water potatoes and camas"
+            },
+            {
+              "key": "B",
+              "text": "the first water potato harvest of Aiyana James"
+            },
+            {
+              "key": "C",
+              "text": "the 1909 law that took away tribal lands"
+            },
+            {
+              "key": "D",
+              "text": "Aiyana James’ arrival to the tribal lands"
+            },
+            {
+              "key": "E",
+              "text": "the bad weather during the harvest"
+            }
+          ],
+          "answer": "A",
+          "explanation": "“Water potatoes … have been disappearing along with other plants like camas. *This* is because of past damage to the land …” *This* merujuk pada hilangnya *water potato* dan *camas*.",
+          "whyWrong": {
+            "B": "Panen pertama dibahas di paragraf 1, bukan yang dijelaskan sebabnya.",
+            "C": "Undang-undang 1909 adalah salah satu penyebab, bukan rujukan *This*.",
+            "D": "Kedatangan James tidak disebut.",
+            "E": "Cuaca buruk dibahas di paragraf 1."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 16"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-17",
+          "subtest": "lbe",
+          "topic": "paragraph-organization",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-b",
+          "prompt": "According to the texts, information about the effects of climate change to the environment can be found in …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Text 1 Paragraph 1 and Text 2 Paragraph 2"
+            },
+            {
+              "key": "B",
+              "text": "Text 1 Paragraph 1 and Text 2 Paragraph 3"
+            },
+            {
+              "key": "C",
+              "text": "Text 1 Paragraph 2 and Text 2 Paragraph 1"
+            },
+            {
+              "key": "D",
+              "text": "Text 1 Paragraph 2 and Text 2 Paragraph 3"
+            },
+            {
+              "key": "E",
+              "text": "Text 1 Paragraph 3 and Text 2 Paragraph 2"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Text 1 Paragraf 3: perubahan iklim menghangatkan laut sehingga karang memutih dan mati. Text 2 Paragraf 2: akibat perubahan iklim, tanaman pangan hilang, ikan lenyap dari sungai, dan kebakaran hutan makin sering.",
+          "whyWrong": {
+            "A": "Text 1 P1 membahas ukuran dan keunikan karang.",
+            "B": "Text 1 P1 dan Text 2 P3 tidak membahas dampak iklim.",
+            "C": "Text 1 P2 membahas rupa dan umur karang.",
+            "D": "Kedua paragraf tidak membahas dampak iklim."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 17"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-18",
+          "subtest": "lbe",
+          "topic": "paragraph-organization",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-b",
+          "prompt": "What is the relationship between Text 1 and Text 2?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Text 1 focuses on traditional practices in the Solomon Islands whose examples are elaborated in Text 2."
+            },
+            {
+              "key": "B",
+              "text": "Text 1 is about marine biology, and Text 2 provides the example in Coeur d’Alene Tribe."
+            },
+            {
+              "key": "C",
+              "text": "Both texts describe the direct impact of human actions on the environment."
+            },
+            {
+              "key": "D",
+              "text": "Both texts explore the effects of climate change on the ecosystems."
+            },
+            {
+              "key": "E",
+              "text": "Both texts discuss the maintenance of ecosystems."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Text 1 berakhir dengan ancaman pemanasan laut bagi terumbu karang; Text 2 membahas hilangnya tanaman pangan dan ikan akibat perubahan iklim di tanah suku Coeur d’Alene. Keduanya menelaah dampak perubahan iklim pada ekosistem.",
+          "whyWrong": {
+            "A": "Text 1 tidak membahas tradisi.",
+            "B": "Text 2 bukan contoh biologi laut.",
+            "C": "Kedua teks lebih menyoroti perubahan iklim, bukan tindakan langsung manusia.",
+            "E": "Pemeliharaan ekosistem hanya sedikit disinggung di Text 2."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 18"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-19",
+          "subtest": "lbe",
+          "topic": "inference",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-b",
+          "prompt": "Based on the two texts, which of the following will most likely happen in the future?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Scientists will introduce a new species of algae into the ocean to maintain water temperature."
+            },
+            {
+              "key": "B",
+              "text": "More ecosystems will disappear because of the slow progress in fighting climate change."
+            },
+            {
+              "key": "C",
+              "text": "Coral reefs will immediately recover because more people will fight climate change."
+            },
+            {
+              "key": "D",
+              "text": "Coeur d’Alene Tribe will abandon the farm and start an urban lifestyle."
+            },
+            {
+              "key": "E",
+              "text": "Water potatoes will extinct because climate change is unstoppable."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kedua teks menunjukkan ekosistem (terumbu karang, tanaman pangan, ikan) terus menghilang karena perubahan iklim, dan masalah ini sudah dilawan bertahun-tahun tanpa selesai. Kelanjutan yang paling masuk akal adalah makin banyak ekosistem yang hilang.",
+          "whyWrong": {
+            "A": "Tidak ada rencana memasukkan alga baru.",
+            "C": "“Immediately recover” tidak didukung teks.",
+            "D": "Suku itu justru berjuang melindungi tanahnya.",
+            "E": "Teks tidak menyatakan perubahan iklim tak bisa dihentikan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 19"
+        },
+        {
+          "id": "snbt25-lbe-d4s2-20",
+          "subtest": "lbe",
+          "topic": "supported-statements",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d4s2-teks-b",
+          "prompt": "Based on Text 1 and Text 2, which of the following recommendations is appropriate to be implemented?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Farmers should increase the use of chemical fertilizers to improve food production."
+            },
+            {
+              "key": "B",
+              "text": "The traditions of the Coeur d’Alene Tribe should be preserved as a model for other tribal lands."
+            },
+            {
+              "key": "C",
+              "text": "Immediate actions should be taken to protect coral ecosystems and traditional foods from climate change effects."
+            },
+            {
+              "key": "D",
+              "text": "All human activities around coral reefs and tribal lands should be stopped to prevent environmental damages."
+            },
+            {
+              "key": "E",
+              "text": "Government should promote the use of traditional methods in food harvesting."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Text 1 menunjukkan terumbu karang terancam pemanasan laut, Text 2 menunjukkan pangan tradisional menghilang. Rekomendasi yang sesuai dengan kedua teks adalah segera bertindak melindungi keduanya dari dampak perubahan iklim.",
+          "whyWrong": {
+            "A": "Pupuk kimia tidak dibahas.",
+            "B": "Hanya terkait Text 2.",
+            "D": "Terlalu ekstrem dan tidak didukung teks.",
+            "E": "Hanya terkait Text 2 dan tidak dibahas sebagai solusi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 4 Sesi 2 no. 20"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-lbe-d5",
+      "title": "Day 5",
+      "questions": [
+        {
+          "id": "snbt25-lbe-d5-01",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-forum",
+          "prompt": "Who argued that the most important thing as a fan was to get the pleasure from it?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Alexis Reeves"
+            },
+            {
+              "key": "B",
+              "text": "Keaton Young"
+            },
+            {
+              "key": "C",
+              "text": "Mark Kappe"
+            },
+            {
+              "key": "D",
+              "text": "Kumardev Pathak"
+            },
+            {
+              "key": "E",
+              "text": "Chris Barrera"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Keaton Young menulis “what matters most is the enjoyment it brings to the fans.”",
+          "whyWrong": {
+            "A": "Alexis Reeves membahas konflik kepentingan.",
+            "C": "Mark Kappe membahas ikatan anak muda dengan timnya.",
+            "D": "Kumardev Pathak menekankan kesetiaan.",
+            "E": "Chris Barrera bercerita tentang masa kecilnya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 1"
+        },
+        {
+          "id": "snbt25-lbe-d5-02",
+          "subtest": "lbe",
+          "topic": "tenses-sentence-structure",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-forum",
+          "prompt": "The word *can* in Mark Kappe’s post is used to express …",
+          "options": [
+            {
+              "key": "A",
+              "text": "a certainty"
+            },
+            {
+              "key": "B",
+              "text": "a necessity"
+            },
+            {
+              "key": "C",
+              "text": "a possibility"
+            },
+            {
+              "key": "D",
+              "text": "a suggestion"
+            },
+            {
+              "key": "E",
+              "text": "an obligation"
+            }
+          ],
+          "answer": "C",
+          "explanation": "“Younger people *can* develop a strong connection with their favorite teams.” *Can* menyatakan hal yang mungkin terjadi (*possibility*).",
+          "whyWrong": {
+            "A": "Tidak dinyatakan pasti.",
+            "B": "Tidak ada keharusan.",
+            "D": "Saran Mark Kappe ada di kalimat berikutnya (“It’s good to …”), bukan pada *can*.",
+            "E": "Tidak ada kewajiban."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 2"
+        },
+        {
+          "id": "snbt25-lbe-d5-03",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-forum",
+          "prompt": "Which of the following issues is stated at the beginning of the thread?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The inappropriateness of being in multiple teams"
+            },
+            {
+              "key": "B",
+              "text": "The acceptability of supporting more than one team"
+            },
+            {
+              "key": "C",
+              "text": "The problem of being loyal to the fandom of one team"
+            },
+            {
+              "key": "D",
+              "text": "What is wrong about being a life-time supporter of a team"
+            },
+            {
+              "key": "E",
+              "text": "The possibility of supporting other people’s favorite teams"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Barbarra bertanya “What’s wrong about being a fan of multiple teams?” Ia mempertanyakan apakah mendukung lebih dari satu tim bisa diterima.",
+          "whyWrong": {
+            "A": "Barbarra bertanya, bukan menyatakan hal itu tidak pantas; lagi pula yang dibahas menjadi penggemar, bukan anggota tim.",
+            "C": "Kesetiaan pada satu tim bukan pertanyaan awal.",
+            "D": "Pendukung seumur hidup tidak dibahas Barbarra.",
+            "E": "Tim favorit orang lain tidak dibahas."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 3"
+        },
+        {
+          "id": "snbt25-lbe-d5-04",
+          "subtest": "lbe",
+          "topic": "inference",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-forum",
+          "prompt": "Who posted the most irrelevant response to Barbarra’s post about the problem of being a fan of multiple teams?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Alexis Reeves"
+            },
+            {
+              "key": "B",
+              "text": "Keaton Young"
+            },
+            {
+              "key": "C",
+              "text": "Mark Kappe"
+            },
+            {
+              "key": "D",
+              "text": "Kumardev Pathak"
+            },
+            {
+              "key": "E",
+              "text": "Chris Barrera"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Mark Kappe hanya membahas anak muda yang terikat pada tim favoritnya dan terus mendukungnya. Ia tidak menyinggung soal mendukung banyak tim sekaligus.",
+          "whyWrong": {
+            "A": "Alexis Reeves membahas konflik kepentingan saat tim-tim yang didukung bertanding.",
+            "B": "Keaton Young menjelaskan alasan orang mendukung banyak tim.",
+            "D": "Kumardev Pathak membahas boleh tidaknya mendukung banyak tim dari sisi penggemar sejati.",
+            "E": "Chris Barrera memberi contoh mendukung lebih dari satu tim."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 4"
+        },
+        {
+          "id": "snbt25-lbe-d5-05",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-forum",
+          "prompt": "Who provided evidence that there was no problem of being fans of multiple teams?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Alexis Reeves"
+            },
+            {
+              "key": "B",
+              "text": "Keaton Young"
+            },
+            {
+              "key": "C",
+              "text": "Mark Kappe"
+            },
+            {
+              "key": "D",
+              "text": "Kumardev Pathak"
+            },
+            {
+              "key": "E",
+              "text": "Chris Barrera"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Chris Barrera memberi bukti dari pengalaman: di masa kecilnya di New York, ia dan anak-anak lain menyukai Jets atau Giants, sekaligus satu tim NFL lain yang lebih mereka sukai.",
+          "whyWrong": {
+            "A": "Alexis Reeves justru menyebut masalahnya.",
+            "B": "Keaton Young memberi alasan umum, bukan bukti pengalaman.",
+            "C": "Mark Kappe tidak membahas banyak tim.",
+            "D": "Kumardev Pathak justru tidak menyarankan banyak tim."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 5"
+        },
+        {
+          "id": "snbt25-lbe-d5-06",
+          "subtest": "lbe",
+          "topic": "authors-purpose",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-forum",
+          "prompt": "The aim of Kumardev Pathak’s response to Barbarra’s post is to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "highlight the value of a loyal fan"
+            },
+            {
+              "key": "B",
+              "text": "show why we can support many teams"
+            },
+            {
+              "key": "C",
+              "text": "explain valued reasons before making a decision"
+            },
+            {
+              "key": "D",
+              "text": "show how to be a fan of multiple teams in one time"
+            },
+            {
+              "key": "E",
+              "text": "suggest ways to take before deciding to support a team"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kumardev Pathak mengakui orang boleh mendukung banyak tim, tetapi “that’s not just what a true fan does” dan menyarankan memilih dengan matang lalu tidak berpaling. Ia menonjolkan nilai kesetiaan penggemar.",
+          "whyWrong": {
+            "B": "Ia justru tidak menganjurkan banyak tim.",
+            "C": "Ia tidak menjelaskan alasan-alasan memilih.",
+            "D": "Berlawanan dengan maksudnya.",
+            "E": "Ia hanya menyuruh berpikir matang, tanpa langkah-langkah."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 6"
+        },
+        {
+          "id": "snbt25-lbe-d5-08",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-teks-a",
+          "prompt": "According to Text 1, why are hidden fees considered deceptive? They …",
+          "options": [
+            {
+              "key": "A",
+              "text": "mislead customers about the true costs"
+            },
+            {
+              "key": "B",
+              "text": "are only added to luxury products and services"
+            },
+            {
+              "key": "C",
+              "text": "increase existing trust between consumers and companies"
+            },
+            {
+              "key": "D",
+              "text": "are often required by government regulations"
+            },
+            {
+              "key": "E",
+              "text": "benefit customers only"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Paragraf 1: biaya tersembunyi dianggap menipu “because they hide the real cost of a product or service.”",
+          "whyWrong": {
+            "B": "Barang mewah tidak disebut.",
+            "C": "Biaya tersembunyi justru menggerus kepercayaan.",
+            "D": "Regulator justru mewajibkan semua biaya dicantumkan.",
+            "E": "Biaya tersembunyi merugikan konsumen."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 8"
+        },
+        {
+          "id": "snbt25-lbe-d5-10",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-teks-a",
+          "prompt": "Which of the following is the best main idea of Text 1? Hidden fees …",
+          "options": [
+            {
+              "key": "A",
+              "text": "improve the relationship between consumers and companies by reducing cost clarity"
+            },
+            {
+              "key": "B",
+              "text": "force companies to compromise their transparency to cover additional expenses"
+            },
+            {
+              "key": "C",
+              "text": "negatively impact consumers and businesses so companies need to provide clear information"
+            },
+            {
+              "key": "D",
+              "text": "minimally affect consumer trust and rarely damage brand reputation"
+            },
+            {
+              "key": "E",
+              "text": "primarily harm luxury service providers without affecting regular customers"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Text 1 menjelaskan biaya tersembunyi merugikan konsumen (biaya membengkak) dan perusahaan (kepercayaan dan reputasi rusak, denda), lalu menganjurkan perusahaan terbuka soal semua biaya.",
+          "whyWrong": {
+            "A": "Biaya tersembunyi justru merusak hubungan.",
+            "B": "Teks tidak menyebut perusahaan terpaksa.",
+            "D": "Berlawanan dengan teks.",
+            "E": "Penyedia layanan mewah tidak disebut."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 10"
+        },
+        {
+          "id": "snbt25-lbe-d5-12",
+          "subtest": "lbe",
+          "topic": "authors-purpose",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-teks-a",
+          "prompt": "The purpose of Text 2 is to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "explain how to avoid mandatory fees in advertised prices"
+            },
+            {
+              "key": "B",
+              "text": "argue against transparent pricing practices in California"
+            },
+            {
+              "key": "C",
+              "text": "provide a guide on filing lawsuits against business"
+            },
+            {
+              "key": "D",
+              "text": "describe California’s new law banning hidden fees"
+            },
+            {
+              "key": "E",
+              "text": "highlight the benefits of hidden fees"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Text 2 menjelaskan SB 478: kapan berlaku, apa yang dilarang (*drip pricing*), apa yang dikecualikan, dan contoh penerapannya.",
+          "whyWrong": {
+            "A": "Teks tidak mengajarkan cara menghindari biaya wajib.",
+            "B": "Penulis justru menyambut baik hukum itu.",
+            "C": "Gugatan hukum tidak dibahas pada teks ini.",
+            "E": "Biaya tersembunyi justru dilarang."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 12"
+        },
+        {
+          "id": "snbt25-lbe-d5-14",
+          "subtest": "lbe",
+          "topic": "main-idea",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-teks-a",
+          "prompt": "Which of the following is the best synthesis of the two texts?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Businesses can use hidden fees as long as they are disclosed"
+            },
+            {
+              "key": "B",
+              "text": "Hidden fees primarily affect luxury industries, so regular consumers face minimal impact."
+            },
+            {
+              "key": "C",
+              "text": "Hidden fees are necessary for businesses to cover costs, but transparency can reduce consumer dissatisfaction."
+            },
+            {
+              "key": "D",
+              "text": "Hidden fees are common in business practices and generally have little effect on consumers."
+            },
+            {
+              "key": "E",
+              "text": "Hidden fees harm consumers, leading to a new regulation and an increased transparency."
+            }
+          ],
+          "answer": "E",
+          "explanation": "Text 1 menjelaskan kerugian akibat biaya tersembunyi dan menyebut regulator mulai bertindak. Text 2 menjelaskan hukum baru California yang mewajibkan harga iklan memuat semua biaya wajib. Pilihan E memadukan keduanya.",
+          "whyWrong": {
+            "A": "Biaya yang diungkapkan bukan lagi biaya tersembunyi; hukum justru melarangnya.",
+            "B": "Industri mewah tidak dibahas.",
+            "C": "Kedua teks tidak menyebut biaya tersembunyi perlu.",
+            "D": "Kedua teks menyebut dampaknya besar."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 14"
+        },
+        {
+          "id": "snbt25-lbe-d5-15",
+          "subtest": "lbe",
+          "topic": "reference",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-teks-b",
+          "prompt": "The word *it* in Text 2 Paragraph 1 refers to …",
+          "options": [
+            {
+              "key": "A",
+              "text": "YoPeach"
+            },
+            {
+              "key": "B",
+              "text": "YoPeach Plus"
+            },
+            {
+              "key": "C",
+              "text": "Lactobacillus (L. casei)"
+            },
+            {
+              "key": "D",
+              "text": "immune system"
+            },
+            {
+              "key": "E",
+              "text": "vitamin C"
+            }
+          ],
+          "answer": "B",
+          "explanation": "“This delicious peach-flavored drink is not only tasty but also healthy, as *it* supports digestion …” *It* merujuk pada minuman yang baru diperkenalkan, YoPeach Plus.",
+          "whyWrong": {
+            "A": "YoPeach adalah nama perusahaan atau produk lamanya.",
+            "C": "Bakteri disebut di kalimat berikutnya.",
+            "D": "Sistem imun adalah yang diperkuat.",
+            "E": "Vitamin C disebut di kalimat berikutnya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 15"
+        },
+        {
+          "id": "snbt25-lbe-d5-16",
+          "subtest": "lbe",
+          "topic": "specific-detail",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-teks-b",
+          "prompt": "According to Text 1, which one of these is NOT a fermented food?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tempeh"
+            },
+            {
+              "key": "B",
+              "text": "Kombucha"
+            },
+            {
+              "key": "C",
+              "text": "Yoghurt"
+            },
+            {
+              "key": "D",
+              "text": "Chili peppers"
+            },
+            {
+              "key": "E",
+              "text": "Kimchi"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Paragraf 1 menyebut yoghurt, kombucha, kimchi, dan tempe sebagai makanan fermentasi. Cabai disebut di paragraf 3 sebagai rempah, bukan makanan fermentasi.",
+          "whyWrong": {
+            "A": "Tempe disebut sebagai makanan fermentasi.",
+            "B": "Kombucha disebut sebagai makanan fermentasi.",
+            "C": "Yoghurt disebut sebagai makanan fermentasi.",
+            "E": "Kimchi disebut sebagai makanan fermentasi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 16"
+        },
+        {
+          "id": "snbt25-lbe-d5-17",
+          "subtest": "lbe",
+          "topic": "paragraph-organization",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-lbe-d5-teks-b",
+          "prompt": "According to the texts, information about the benefits of probiotics for gut health can be found in …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Text 1 Paragraph 1 and Text 2 Paragraph 2"
+            },
+            {
+              "key": "B",
+              "text": "Text 1 Paragraph 1 and Text 2 Paragraph 3"
+            },
+            {
+              "key": "C",
+              "text": "Text 1 Paragraph 2 and Text 2 Paragraph 2"
+            },
+            {
+              "key": "D",
+              "text": "Text 1 Paragraph 2 and Text 2 Paragraph 4"
+            },
+            {
+              "key": "E",
+              "text": "Text 1 Paragraph 3 and Text 2 Paragraph 3"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Text 1 Paragraf 1: makanan bermikroba hidup (probiotik) meningkatkan keragaman mikrobiota usus yang penting bagi kesehatan usus. Text 2 Paragraf 2: probiotik *L. casei* Shirota membantu menjaga keragaman bakteri usus dan mengurangi gangguan perut akibat stres.",
+          "whyWrong": {
+            "B": "Text 2 P3 membahas kadar gula dan kalori.",
+            "C": "Text 1 P2 membahas pengaruh mikrobiota terhadap kesehatan mental.",
+            "D": "Text 1 P2 dan Text 2 P4 tidak membahas manfaat probiotik bagi usus.",
+            "E": "Text 2 P3 membahas gula dan kalori."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "LBE Day 5 no. 17"
+        }
+      ]
+    }
+  ]
+}
