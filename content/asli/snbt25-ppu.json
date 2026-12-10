@@ -1,0 +1,2618 @@
+{
+  "id": "snbt25-ppu",
+  "subtest": "ppu",
+  "source": "mma-snbt-2025",
+  "title": "SNBT 2025 Penalaran Umum dan Pengetahuan Umum",
+  "sets": [
+    {
+      "id": "snbt25-ppu-d1s1",
+      "title": "Day 1 Sesi 1",
+      "questions": [
+        {
+          "id": "snbt25-ppu-d1s1-01",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t1",
+          "prompt": "Kelompok kata dalam bacaan tersebut yang memiliki pola makna sama dengan *bengkel mobil* adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "kedai kopi (kalimat 1)"
+            },
+            {
+              "key": "B",
+              "text": "desain interior (kalimat 2)"
+            },
+            {
+              "key": "C",
+              "text": "kaum urban (kalimat 3)"
+            },
+            {
+              "key": "D",
+              "text": "peran penting (kalimat 7)"
+            },
+            {
+              "key": "E",
+              "text": "sejarah panjang (kalimat 9)"
+            }
+          ],
+          "answer": "A",
+          "explanation": "*Bengkel mobil* berpola “tempat + yang dilayani/diurus di tempat itu” (bengkel untuk mobil). *Kedai kopi* berpola sama: tempat yang menjual kopi.",
+          "whyWrong": {
+            "B": "*Desain interior*: desain pada bagian dalam (bidang/letak).",
+            "C": "*Kaum urban*: kelompok + sifat/asal (kaum yang tinggal di kota).",
+            "D": "*Peran penting*: benda + sifat.",
+            "E": "*Sejarah panjang*: benda + sifat."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 1"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-02",
+          "subtest": "ppu",
+          "topic": "kata-hubung",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t1",
+          "prompt": "Fungsi kata penghubung *serta* dalam kalimat (2) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menjelaskan hubungan sebab-akibat"
+            },
+            {
+              "key": "B",
+              "text": "menunjukkan alasan"
+            },
+            {
+              "key": "C",
+              "text": "memberikan informasi tambahan"
+            },
+            {
+              "key": "D",
+              "text": "memerinci pernyataan"
+            },
+            {
+              "key": "E",
+              "text": "menandai hubungan logis"
+            }
+          ],
+          "answer": "C",
+          "explanation": "*Serta* adalah konjungsi penambahan (setara dengan *dan*): kedai kopi menawarkan kopi berkualitas, **ditambah** suasana nyaman dan desain menarik.",
+          "whyWrong": {
+            "A": "Sebab-akibat ditandai *karena*, *sehingga*.",
+            "B": "Alasan ditandai *sebab*, *karena*.",
+            "D": "Perincian ditandai *yaitu*, *antara lain*.",
+            "E": "Terlalu umum; semua konjungsi menandai hubungan logis, fungsi khusus *serta* adalah penambahan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 2"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-03",
+          "subtest": "ppu",
+          "topic": "analogi-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "Hubungan kata *kopi* dan kata *petani* sama dengan hubungan kata *emas* dan kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "perajin"
+            },
+            {
+              "key": "B",
+              "text": "pedagang"
+            },
+            {
+              "key": "C",
+              "text": "pengoleksi"
+            },
+            {
+              "key": "D",
+              "text": "penambang"
+            },
+            {
+              "key": "E",
+              "text": "pembeli"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kopi dihasilkan (dipanen) oleh petani dari alam. Emas dihasilkan (diambil dari alam) oleh penambang.",
+          "whyWrong": {
+            "A": "Perajin mengolah emas menjadi perhiasan, bukan menghasilkannya dari alam.",
+            "B": "Pedagang menjual, bukan menghasilkan.",
+            "C": "Pengoleksi menyimpan.",
+            "E": "Pembeli membeli."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 3"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-05",
+          "subtest": "ppu",
+          "topic": "relasi-makna",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t2",
+          "prompt": "Kata yang memiliki makna lebih luas dari kata *remaja* dalam kalimat (2) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "dewasa"
+            },
+            {
+              "key": "B",
+              "text": "anak"
+            },
+            {
+              "key": "C",
+              "text": "usia"
+            },
+            {
+              "key": "D",
+              "text": "manusia"
+            },
+            {
+              "key": "E",
+              "text": "masyarakat"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Remaja adalah salah satu golongan manusia (seperti anak dan orang dewasa). Jadi *manusia* adalah hipernimnya.",
+          "whyWrong": {
+            "A": "*Dewasa* setingkat dengan remaja (golongan usia).",
+            "B": "*Anak* setingkat dengan remaja.",
+            "C": "*Usia* adalah ukuran umur, bukan golongan yang membawahkan remaja.",
+            "E": "*Masyarakat* adalah kumpulan orang, bukan kelas yang anggotanya *remaja*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 5"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-06",
+          "subtest": "ppu",
+          "topic": "relasi-makna",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t2",
+          "prompt": "Kata *kesulitan* pada kalimat (1) dalam bacaan tersebut paling dekat maknanya dengan kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "kekurangan"
+            },
+            {
+              "key": "B",
+              "text": "batasan"
+            },
+            {
+              "key": "C",
+              "text": "urusan"
+            },
+            {
+              "key": "D",
+              "text": "masalah"
+            },
+            {
+              "key": "E",
+              "text": "penyakit"
+            }
+          ],
+          "answer": "D",
+          "explanation": "*Kesulitan berkonsentrasi* berarti keadaan sulit atau hambatan dalam berkonsentrasi, yaitu *masalah* berkonsentrasi.",
+          "whyWrong": {
+            "A": "*Kekurangan* bermakna tidak cukup.",
+            "B": "*Batasan* bermakna batas.",
+            "C": "*Urusan* bermakna hal yang diurus.",
+            "E": "*Penyakit* terlalu sempit dan bermakna lain."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 6"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-07",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t2",
+          "prompt": "Perumpamaan pada bacaan tersebut dapat ditemukan pada kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "berkonsentrasi (kalimat 1)"
+            },
+            {
+              "key": "B",
+              "text": "belajar (kalimat 3)"
+            },
+            {
+              "key": "C",
+              "text": "melakukan (kalimat 4)"
+            },
+            {
+              "key": "D",
+              "text": "mencuri (kalimat 5)"
+            },
+            {
+              "key": "E",
+              "text": "menggali (kalimat 6)"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Pada (6), *menggali lebih jauh dampak kelelahan* memakai makna kias: dampak diperlakukan seperti tanah yang digali, padahal maksudnya meneliti lebih dalam. Kata lain dipakai dalam makna sebenarnya.",
+          "whyWrong": {
+            "A": "Makna sebenarnya.",
+            "B": "Makna sebenarnya.",
+            "C": "Makna sebenarnya.",
+            "D": "Makna sebenarnya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 7"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-08",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t2",
+          "prompt": "Kalimat (7) dalam bacaan tersebut akan menjadi bermakna bila dilengkapi dengan kata-kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "berdampak; keharusan"
+            },
+            {
+              "key": "B",
+              "text": "nyata; wajibnya"
+            },
+            {
+              "key": "C",
+              "text": "berarti; potensi"
+            },
+            {
+              "key": "D",
+              "text": "jelas; kemungkinan"
+            },
+            {
+              "key": "E",
+              "text": "signifikan; pentingnya"
+            }
+          ],
+          "answer": "E",
+          "explanation": "“Hasilnya sangat **signifikan** dan menggarisbawahi **pentingnya** mengatasi kondisi kelelahan pada remaja secara serius.” *Sangat* cocok dengan kata sifat *signifikan*, dan *menggarisbawahi pentingnya …* lazim dan sesuai dengan *secara serius*.",
+          "whyWrong": {
+            "A": "*Sangat berdampak* janggal, dan *menggarisbawahi keharusan mengatasi* kurang lazim.",
+            "B": "*Menggarisbawahi wajibnya* tidak lazim.",
+            "C": "*Menggarisbawahi potensi mengatasi* tidak sesuai dengan *secara serius*.",
+            "D": "*Kemungkinan mengatasi* melemahkan pesan *secara serius*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 8"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-09",
+          "subtest": "ppu",
+          "topic": "imbuhan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t3",
+          "prompt": "Bentuk *pe-an* pada kata *perawatan* dalam kalimat (2) mempunyai makna yang sama dengan bentuk *pe-an* pada kalimat …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Di pelabuhan itu, banyak kapal pesiar singgah dalam waktu yang cukup lama."
+            },
+            {
+              "key": "B",
+              "text": "Ikan-ikan yang ditangkap para nelayan dijual di pelelangan ikan."
+            },
+            {
+              "key": "C",
+              "text": "Para petani modern sudah menerapkan teknologi pembenihan."
+            },
+            {
+              "key": "D",
+              "text": "Perumahan yang ramah lingkungan harus disiapkan oleh pemerintah."
+            },
+            {
+              "key": "E",
+              "text": "Sebenarnya cerita pewayangan menggambarkan peristiwa dunia nyata."
+            }
+          ],
+          "answer": "C",
+          "explanation": "*Perawatan* bermakna proses atau perbuatan merawat. *Pembenihan* juga bermakna proses membenihkan (menyiapkan benih).",
+          "whyWrong": {
+            "A": "*Pelabuhan* bermakna tempat berlabuh.",
+            "B": "*Pelelangan* bermakna tempat lelang.",
+            "D": "*Perumahan* bermakna kumpulan rumah atau kawasan.",
+            "E": "*Pewayangan* bermakna hal yang berkaitan dengan wayang."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 9"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-10",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t3",
+          "prompt": "Kelompok kata yang berpasangan tetap dalam bacaan tersebut adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "sahabat terbaik (kalimat 2)"
+            },
+            {
+              "key": "B",
+              "text": "kecerdasan buatan (kalimat 3)"
+            },
+            {
+              "key": "C",
+              "text": "tipe kulit (kalimat 4)"
+            },
+            {
+              "key": "D",
+              "text": "formula baru (kalimat 5)"
+            },
+            {
+              "key": "E",
+              "text": "produk kecantikan (kalimat 6)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "*Kecerdasan buatan* adalah istilah tetap (padanan *artificial intelligence*); unsurnya tidak dapat diganti atau disisipi tanpa mengubah makna istilah.",
+          "whyWrong": {
+            "A": "Frasa bebas; *terbaik* dapat diganti (*sahabat setia*).",
+            "C": "Frasa bebas (*tipe rambut*, *jenis kulit*).",
+            "D": "Frasa bebas (*formula lama*).",
+            "E": "Frasa bebas (*produk makanan*)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 10"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-12",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t3",
+          "prompt": "Kata dalam bacaan tersebut yang mengacu pada makna yang sebenarnya adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "sahabat (kalimat 2)"
+            },
+            {
+              "key": "B",
+              "text": "revolusi (kalimat 3)"
+            },
+            {
+              "key": "C",
+              "text": "perawatan (kalimat 4)"
+            },
+            {
+              "key": "D",
+              "text": "dunia (kalimat 5)"
+            },
+            {
+              "key": "E",
+              "text": "membangun (kalimat 6)"
+            }
+          ],
+          "answer": "C",
+          "explanation": "*Perawatan* (rekomendasi perawatan kulit) dipakai dalam makna sebenarnya, yaitu proses merawat.",
+          "whyWrong": {
+            "A": "AI disebut *sahabat* secara kias.",
+            "B": "*Revolusi* dipakai secara kias untuk perubahan besar di bidang kecantikan.",
+            "D": "*Dunia kecantikan* bermakna kias (bidang).",
+            "E": "*Membangun interaksi* bermakna kias."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 12"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-14",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t4",
+          "prompt": "Ungkapan *hambatan udaranya sangat besar pada awan* pada kalimat (9) dapat disempurnakan menjadi …",
+          "options": [
+            {
+              "key": "A",
+              "text": "awan mendapat hambatan udara yang sangat besar"
+            },
+            {
+              "key": "B",
+              "text": "udara yang sangat besar menghambat awan"
+            },
+            {
+              "key": "C",
+              "text": "besarnya udara mendapat hambatan dari awan"
+            },
+            {
+              "key": "D",
+              "text": "dari awan udara mendapat hambatan yang sangat besar"
+            },
+            {
+              "key": "E",
+              "text": "yang sangat besar adalah hambatan udara"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Anak kalimat *Karena tersebar di area yang luas* mengacu pada awan, jadi induk kalimatnya harus bersubjek *awan*: “Karena tersebar di area yang luas, awan mendapat hambatan udara yang sangat besar.”",
+          "whyWrong": {
+            "B": "Yang besar menjadi udaranya, bukan hambatannya.",
+            "C": "Makna terbalik.",
+            "D": "Makna terbalik dan susunannya rancu.",
+            "E": "Tidak bersubjek awan dan rancu."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 14"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-15",
+          "subtest": "ppu",
+          "topic": "kelas-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t4",
+          "prompt": "Frasa *melayang bebas, mengapung tinggi, dan perlawanan gravitasi* pada kalimat (2) dapat diperbaiki menjadi …",
+          "options": [
+            {
+              "key": "A",
+              "text": "kata *gravitasi* seharusnya *bergravitasi*"
+            },
+            {
+              "key": "B",
+              "text": "kata *tinggi* seharusnya *ketinggian*"
+            },
+            {
+              "key": "C",
+              "text": "kata *mengapung* seharusnya *terapung*"
+            },
+            {
+              "key": "D",
+              "text": "kata *perlawanan* seharusnya *melawan*"
+            },
+            {
+              "key": "E",
+              "text": "kata *melayang* seharusnya *layangan*"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Rincian harus sejajar. *Melayang* dan *mengapung* adalah verba, jadi *perlawanan* (nomina) diganti verba *melawan*: “melayang bebas, mengapung tinggi, dan melawan gravitasi”.",
+          "whyWrong": {
+            "A": "Tidak memperbaiki ketidaksejajaran.",
+            "B": "Justru merusak kesejajaran.",
+            "C": "*Mengapung* sudah sejajar dengan *melayang*.",
+            "E": "Mengubah verba menjadi nomina; merusak kesejajaran."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 15"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-17",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t5",
+          "prompt": "Kalimat *Rumah mungil tempat ibu pernah tinggal bersama adik perempuannya itu milik negara* memiliki pola kalimat yang sama dengan kalimat …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(3)"
+            },
+            {
+              "key": "C",
+              "text": "(4)"
+            },
+            {
+              "key": "D",
+              "text": "(7)"
+            },
+            {
+              "key": "E",
+              "text": "(8)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kalimat contoh berpola S–P: subjek panjang (*Rumah mungil tempat ibu … itu*) dan predikat nomina (*milik negara*), tanpa objek atau keterangan. Kalimat (7) juga S–P: *Masalah lain yang dapat mengganjal upaya penghijauan* (S) *adalah perubahan iklim* (P).",
+          "whyWrong": {
+            "A": "(1) berpola S–P–K (ada keterangan sebab *karena …*).",
+            "B": "(3) berpola S–P–O–Pel.",
+            "C": "(4) berpola S–P–O–K.",
+            "E": "(8) berpola S–P–O–K."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 17"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-18",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d1s1-t5",
+          "prompt": "Tujuan penggunaan kata *dapat* pada kalimat (4) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "mewajibkan"
+            },
+            {
+              "key": "B",
+              "text": "memungkinkan"
+            },
+            {
+              "key": "C",
+              "text": "membolehkan"
+            },
+            {
+              "key": "D",
+              "text": "memastikan"
+            },
+            {
+              "key": "E",
+              "text": "menganjurkan"
+            }
+          ],
+          "answer": "B",
+          "explanation": "*Kekurangan air bahkan dapat menghambat …* menyatakan kemungkinan: kekurangan air mungkin menghambat pertumbuhan akar.",
+          "whyWrong": {
+            "A": "Kewajiban ditandai *harus*.",
+            "C": "Izin ditandai *boleh*; di sini tidak ada pemberian izin.",
+            "D": "Kepastian ditandai *pasti*.",
+            "E": "Anjuran ditandai *sebaiknya*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 18"
+        },
+        {
+          "id": "snbt25-ppu-d1s1-20",
+          "subtest": "ppu",
+          "topic": "bahasa-buatan",
+          "difficulty": 3,
+          "type": "mcq",
+          "prompt": "Perhatikan data berikut.\n\n| Bahasa Indonesia | Bahasa buatan |\n|---|---|\n| Truk mengangkut brangkas | Tabila lam cenai mbosh |\n| Kereta menarik gerbong | Grosean noy seano ndosh |\n| Brangkas ditarik kereta | Tabila ndosh noy seano noy |\n\nBagaimana mengatakan “Gerbong diangkut truk” dengan bahasa tersebut?\n\n*Catatan: di modul, kata terakhir baris pertama tertulis* mbos*; di sini diseragamkan menjadi* mbosh *sesuai pilihan jawaban.*",
+          "options": [
+            {
+              "key": "A",
+              "text": "Grosean mbosh lam cenai lam"
+            },
+            {
+              "key": "B",
+              "text": "Grosean ndosh lam cenai lam"
+            },
+            {
+              "key": "C",
+              "text": "Tabila mbosh lam cenai lam"
+            },
+            {
+              "key": "D",
+              "text": "Tabila ndosh lam cenai lam"
+            },
+            {
+              "key": "E",
+              "text": "Seano mbosh noy seano noy"
+            }
+          ],
+          "answer": "A",
+          "explanation": "*Tabila* muncul di kalimat 1 dan 3 yang sama-sama memuat *brangkas*, jadi Tabila = brangkas, dan Grosean = gerbong. Kalimat 2 dan 3 sama-sama memuat *kereta* dan *menarik*: *ndosh* = tarik, *seano* = kereta, dengan penanda *noy*. Pada kalimat aktif, urutannya objek–penanda–subjek–verba; pada kalimat pasif (kalimat 3) urutannya objek–verba–penanda–pelaku–penanda. Dari kalimat 1: cenai = truk, mbosh = angkut, penandanya *lam*. Jadi “Gerbong diangkut truk” = **Grosean mbosh lam cenai lam**.",
+          "whyWrong": {
+            "B": "*Ndosh* berarti tarik, bukan angkut.",
+            "C": "*Tabila* berarti brangkas.",
+            "D": "*Tabila* berarti brangkas dan *ndosh* berarti tarik.",
+            "E": "*Seano* berarti kereta."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 1 Sesi 1 no. 20"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-ppu-d3s1",
+      "title": "Day 3 Sesi 1",
+      "questions": [
+        {
+          "id": "snbt25-ppu-d3s1-02",
+          "subtest": "ppu",
+          "topic": "kata-hubung",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d3s1-t1",
+          "prompt": "Fungsi kata penghubung *selain* dalam kalimat (3) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menjelaskan hubungan sebab akibat"
+            },
+            {
+              "key": "B",
+              "text": "memerinci suatu alasan"
+            },
+            {
+              "key": "C",
+              "text": "memberikan informasi tambahan"
+            },
+            {
+              "key": "D",
+              "text": "menandai hubungan logis"
+            },
+            {
+              "key": "E",
+              "text": "mengungkap ide sebelumnya"
+            }
+          ],
+          "answer": "C",
+          "explanation": "*Selain terbuat dari kedelai, tempe juga dapat dibuat dari …* menambahkan informasi tentang bahan tempe; *selain … juga* menandai penambahan.",
+          "whyWrong": {
+            "A": "Tidak ada hubungan sebab-akibat.",
+            "B": "Tidak ada alasan yang dirinci.",
+            "D": "Terlalu umum.",
+            "E": "*Selain* tidak merujuk ke ide kalimat sebelumnya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 3 Sesi 1 no. 2"
+        },
+        {
+          "id": "snbt25-ppu-d3s1-03",
+          "subtest": "ppu",
+          "topic": "analogi-kata",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Hubungan kata *kedelai* dan kata *protein* sama dengan hubungan kata *ponsel* dengan kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "elektronik"
+            },
+            {
+              "key": "B",
+              "text": "listrik"
+            },
+            {
+              "key": "C",
+              "text": "aplikasi"
+            },
+            {
+              "key": "D",
+              "text": "komputer"
+            },
+            {
+              "key": "E",
+              "text": "pengguna"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kedelai **mengandung** protein (protein ada di dalam kedelai). Ponsel memuat aplikasi (aplikasi ada di dalam ponsel).",
+          "whyWrong": {
+            "A": "Ponsel adalah jenis barang elektronik (hubungan jenis–golongan), bukan isi.",
+            "B": "Listrik adalah sumber tenaga ponsel, bukan isinya.",
+            "D": "Komputer adalah benda yang setara/mirip.",
+            "E": "Pengguna adalah pemakai."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 3 Sesi 1 no. 3"
+        },
+        {
+          "id": "snbt25-ppu-d3s1-05",
+          "subtest": "ppu",
+          "topic": "relasi-makna",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d3s1-t2",
+          "prompt": "Kata yang memiliki makna lebih luas dari kata *tangan* dalam kalimat (2) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "jari"
+            },
+            {
+              "key": "B",
+              "text": "telapak"
+            },
+            {
+              "key": "C",
+              "text": "lengan"
+            },
+            {
+              "key": "D",
+              "text": "tubuh"
+            },
+            {
+              "key": "E",
+              "text": "kaki"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Tangan adalah bagian dari tubuh; *tubuh* mencakup tangan, kaki, dan bagian lain.",
+          "whyWrong": {
+            "A": "*Jari* bagian dari tangan (lebih sempit).",
+            "B": "*Telapak* bagian dari tangan.",
+            "C": "*Lengan* bagian dari anggota gerak atas, tidak lebih luas dari tangan secara umum.",
+            "E": "*Kaki* setingkat dengan tangan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 3 Sesi 1 no. 5"
+        },
+        {
+          "id": "snbt25-ppu-d3s1-08",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d3s1-t2",
+          "prompt": "Kalimat (9) dalam bacaan tersebut akan menjadi bermakna bila dilengkapi dengan kata-kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "melatih; sebagian"
+            },
+            {
+              "key": "B",
+              "text": "merangkai; seluruh"
+            },
+            {
+              "key": "C",
+              "text": "mengerjakan; bermacam-macam"
+            },
+            {
+              "key": "D",
+              "text": "menulis; berbagai"
+            },
+            {
+              "key": "E",
+              "text": "menyalin; separuh"
+            }
+          ],
+          "answer": "D",
+          "explanation": "“Alasannya, **menulis** dengan tangan melibatkan **berbagai** indra dalam prosesnya.” Topik bacaan adalah menulis dengan tangan, dan *melibatkan berbagai indra* menjelaskan mengapa hasilnya lebih diingat.",
+          "whyWrong": {
+            "A": "*Melatih dengan tangan* tidak sesuai topik.",
+            "B": "*Seluruh indra* berlebihan dan *merangkai* tidak sesuai topik.",
+            "C": "*Mengerjakan* terlalu umum.",
+            "E": "*Separuh indra* tidak lazim dan *menyalin* terlalu sempit."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 3 Sesi 1 no. 8"
+        },
+        {
+          "id": "snbt25-ppu-d3s1-09",
+          "subtest": "ppu",
+          "topic": "imbuhan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d3s1-t3",
+          "prompt": "Bentuk *per-an* pada kata *pergerakan* dalam kalimat (4) mempunyai makna yang sama dengan bentuk *per-an* pada kalimat …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Perolehan skor kedua pemain badminton itu cenderung berimbang."
+            },
+            {
+              "key": "B",
+              "text": "Banyak siswa di kelas ini mengajukan pertanyaan menarik."
+            },
+            {
+              "key": "C",
+              "text": "Para siswa dihimbau untuk tenang saat pergantian jam pelajaran."
+            },
+            {
+              "key": "D",
+              "text": "Bulan lalu dua kapal asing itu ditangkap di perairan Semenanjung Malaka."
+            },
+            {
+              "key": "E",
+              "text": "Banyak persawahan yang dikelola secara swadaya."
+            }
+          ],
+          "answer": "C",
+          "explanation": "*Pergerakan arus* bermakna proses atau peristiwa bergerak. *Pergantian jam pelajaran* juga bermakna proses atau peristiwa berganti.",
+          "whyWrong": {
+            "A": "*Perolehan* bermakna hasil memperoleh.",
+            "B": "*Pertanyaan* bermakna hal/hasil yang ditanyakan.",
+            "D": "*Perairan* bermakna wilayah/tempat.",
+            "E": "*Persawahan* bermakna kumpulan atau kawasan sawah."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 3 Sesi 1 no. 9"
+        },
+        {
+          "id": "snbt25-ppu-d3s1-14",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d3s1-t4",
+          "prompt": "Ungkapan *keterwakilan perempuan masih dianggap kurang* pada kalimat (2) dapat disempurnakan menjadi …",
+          "options": [
+            {
+              "key": "A",
+              "text": "perempuan masih dianggap kurang terwakili"
+            },
+            {
+              "key": "B",
+              "text": "keterwakilannya perempuan dianggap masih kurang"
+            },
+            {
+              "key": "C",
+              "text": "anggapan keterwakilan perempuan masih kurang"
+            },
+            {
+              "key": "D",
+              "text": "masih kurangnya keterwakilan perempuan hanyalah anggapan"
+            },
+            {
+              "key": "E",
+              "text": "kekurangan keterwakilan perempuan masih berupa anggapan"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Anak kalimat *Meskipun berpartisipasi dalam sains, teknologi, dan matematika meningkat* menerangkan perempuan, jadi induk kalimat sebaiknya bersubjek *perempuan*: “… perempuan masih dianggap kurang terwakili.”",
+          "whyWrong": {
+            "B": "*Keterwakilannya perempuan* salah bentuk (*-nya* berlebihan).",
+            "C": "Tidak berpredikat jelas dan maknanya bergeser.",
+            "D": "Mengubah makna (menjadi hanya anggapan).",
+            "E": "Mengubah makna dan tidak efektif."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 3 Sesi 1 no. 14"
+        },
+        {
+          "id": "snbt25-ppu-d3s1-15",
+          "subtest": "ppu",
+          "topic": "kelas-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d3s1-t4",
+          "prompt": "Frasa *berkiprah di bidang pendidikan, berkarya dalam ilmu kecerdasan buatan, dan dedikasinya dalam pemrosesan citra* pada kalimat (9) dapat diperbaiki menjadi …",
+          "options": [
+            {
+              "key": "A",
+              "text": "kata *pendidikan* seharusnya *mendidik*"
+            },
+            {
+              "key": "B",
+              "text": "kata *ilmu* seharusnya *berilmu*"
+            },
+            {
+              "key": "C",
+              "text": "kata *pemrosesan* seharusnya *berproses*"
+            },
+            {
+              "key": "D",
+              "text": "kata *dedikasinya* seharusnya *berdedikasi*"
+            },
+            {
+              "key": "E",
+              "text": "kata *berkiprah* seharusnya *kiprahnya*"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Rincian harus sejajar: *berkiprah*, *berkarya*, lalu **berdedikasi** (bukan nomina *dedikasinya*).",
+          "whyWrong": {
+            "A": "*Bidang pendidikan* sudah benar.",
+            "B": "*Ilmu kecerdasan buatan* sudah benar.",
+            "C": "*Pemrosesan citra* sudah benar.",
+            "E": "Justru merusak kesejajaran."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 3 Sesi 1 no. 15"
+        },
+        {
+          "id": "snbt25-ppu-d3s1-17",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d3s1-t5",
+          "prompt": "Kalimat *Dengan modal garasi tidak terpakai, dua bersaudara itu mulai membangun usahanya melalui jalan berliku penuh tantangan* memiliki pola kalimat yang sama dengan kalimat …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(2)"
+            },
+            {
+              "key": "B",
+              "text": "(3)"
+            },
+            {
+              "key": "C",
+              "text": "(4)"
+            },
+            {
+              "key": "D",
+              "text": "(5)"
+            },
+            {
+              "key": "E",
+              "text": "(7)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kalimat contoh berpola K–S–P–O–K: *Dengan modal garasi …* (K), *dua bersaudara itu* (S), *mulai membangun* (P), *usahanya* (O), *melalui jalan berliku …* (K). Kalimat (3) sama: *Untuk mengatasi tantangan ini* (K), *kita* (S), *perlu mengurangi* (P), *emisi gas rumah kaca* (O), *dengan mempromosikan …* (K).",
+          "whyWrong": {
+            "A": "(2) berpola S–P (predikat *adalah …*).",
+            "C": "(4) berpola S–P–Pel (*merupakan tantangan besar*) dengan konjungsi pembuka.",
+            "D": "(5) berpola S–P–O tanpa keterangan pembuka.",
+            "E": "(7) berpola S–P–K–K tanpa keterangan di awal."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 3 Sesi 1 no. 17"
+        },
+        {
+          "id": "snbt25-ppu-d3s1-20",
+          "subtest": "ppu",
+          "topic": "bahasa-buatan",
+          "difficulty": 3,
+          "type": "mcq",
+          "prompt": "Perhatikan data berikut.\n\n| Bahasa Indonesia | Bahasa buatan |\n|---|---|\n| Teknisi menginstal aplikasi | Setsebi se kenya ts’ebeliso |\n| Paman memperbaiki laptop | Malome o lokisa so’lamoea |\n| Aplikasi diinstal Paman | Setsebi se’lamoea kenyase |\n\nBagaimana mengatakan “Laptop diperbaiki teknisi” dengan bahasa tersebut?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Malome ts’ebeliso lokisao"
+            },
+            {
+              "key": "B",
+              "text": "Malome se’lamoea kenyase"
+            },
+            {
+              "key": "C",
+              "text": "Malome se’lamoea lokisao"
+            },
+            {
+              "key": "D",
+              "text": "Setsebi ts’ebeliso kenyase"
+            },
+            {
+              "key": "E",
+              "text": "Kenyase ts’ebeliso lokisao"
+            }
+          ],
+          "answer": "A",
+          "explanation": "*Setsebi* muncul di kalimat 1 dan 3 (sama-sama memuat *aplikasi*): Setsebi = aplikasi. Kalimat 2 dan 3 sama-sama memuat *Paman*: *lamoea* = paman, sehingga Malome = laptop dan lokisa = perbaiki; dari kalimat 1, kenya = instal dan ts’ebeliso = teknisi. Pola pasif (kalimat 3): objek + pelaku + verba berakhiran tambahan (*kenya* → *kenyase*). Jadi “Laptop diperbaiki teknisi” = Malome + ts’ebeliso + bentuk pasif *lokisa*. Satu-satunya pilihan yang memuat laptop, teknisi, dan perbaiki adalah **Malome ts’ebeliso lokisao**.",
+          "whyWrong": {
+            "B": "*Se’lamoea* berarti oleh Paman, dan *kenyase* berarti diinstal.",
+            "C": "*Se’lamoea* berarti oleh Paman, bukan teknisi.",
+            "D": "*Setsebi* berarti aplikasi dan *kenyase* berarti diinstal.",
+            "E": "Tidak memuat kata *laptop* (Malome)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 3 Sesi 1 no. 20"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-ppu-d5",
+      "title": "Day 5",
+      "questions": [
+        {
+          "id": "snbt25-ppu-d5-01",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d5-t1",
+          "prompt": "Kelompok kata dalam bacaan tersebut yang memiliki pola makna sama dengan *kesempatan besar* adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "kenikmatan hidup (kalimat 1)"
+            },
+            {
+              "key": "B",
+              "text": "sangat sulit (kalimat 4)"
+            },
+            {
+              "key": "C",
+              "text": "kegiatan sederhana (kalimat 5)"
+            },
+            {
+              "key": "D",
+              "text": "media sosial (kalimat 6)"
+            },
+            {
+              "key": "E",
+              "text": "keliling kompleks (kalimat 8)"
+            }
+          ],
+          "answer": "C",
+          "explanation": "*Kesempatan besar* berpola nomina + adjektiva yang menerangkan sifatnya (kesempatan yang besar). *Kegiatan sederhana* sama: kegiatan yang sederhana.",
+          "whyWrong": {
+            "A": "*Kenikmatan hidup*: nomina + nomina (kenikmatan dalam hidup).",
+            "B": "*Sangat sulit*: adverbia + adjektiva.",
+            "D": "*Media sosial* adalah istilah tetap untuk jenis media, bukan media yang bersifat sosial.",
+            "E": "*Keliling kompleks*: verba + tempat."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 5 no. 1"
+        },
+        {
+          "id": "snbt25-ppu-d5-02",
+          "subtest": "ppu",
+          "topic": "kata-hubung",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d5-t1",
+          "prompt": "Fungsi kata penghubung *karena* dalam kalimat (4) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menjelaskan hubungan sebab-akibat"
+            },
+            {
+              "key": "B",
+              "text": "memerinci informasi sebelumnya"
+            },
+            {
+              "key": "C",
+              "text": "menegaskan kondisi berlawanan"
+            },
+            {
+              "key": "D",
+              "text": "mempertentangkan pernyataan"
+            },
+            {
+              "key": "E",
+              "text": "menentukan pilihan"
+            }
+          ],
+          "answer": "A",
+          "explanation": "*Hal tersebut sangat sulit dilakukan karena selalu ada dorongan …*: *karena* mengantar sebab dari kesulitan itu.",
+          "whyWrong": {
+            "B": "Perincian ditandai *yaitu*.",
+            "C": "Pertentangan ditandai *namun* (yang muncul di awal kalimat, bukan fungsi *karena*).",
+            "D": "Pertentangan bukan fungsi *karena*.",
+            "E": "Pilihan ditandai *atau*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 5 no. 2"
+        },
+        {
+          "id": "snbt25-ppu-d5-03",
+          "subtest": "ppu",
+          "topic": "analogi-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "Hubungan kata *teknologi* dan kata *internet* sama dengan hubungan kata *mesin* dan kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "alat"
+            },
+            {
+              "key": "B",
+              "text": "tenaga"
+            },
+            {
+              "key": "C",
+              "text": "mobil"
+            },
+            {
+              "key": "D",
+              "text": "montir"
+            },
+            {
+              "key": "E",
+              "text": "diesel"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Internet adalah salah satu jenis teknologi (golongan → anggota). Diesel adalah salah satu jenis mesin.",
+          "whyWrong": {
+            "A": "Mesin termasuk alat (arah terbalik).",
+            "B": "Tenaga dihasilkan mesin.",
+            "C": "Mobil memakai mesin (bagian), bukan jenis mesin.",
+            "D": "Montir memperbaiki mesin."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 5 no. 3"
+        },
+        {
+          "id": "snbt25-ppu-d5-05",
+          "subtest": "ppu",
+          "topic": "relasi-makna",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d5-t2",
+          "prompt": "Kata yang memiliki makna lebih luas dari kata *sayuran* dalam kalimat (2) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "kebun"
+            },
+            {
+              "key": "B",
+              "text": "pasar"
+            },
+            {
+              "key": "C",
+              "text": "lahan"
+            },
+            {
+              "key": "D",
+              "text": "pangan"
+            },
+            {
+              "key": "E",
+              "text": "kangkung"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Sayuran adalah salah satu jenis pangan (bahan makanan); *pangan* adalah hipernimnya.",
+          "whyWrong": {
+            "A": "*Kebun* tempat menanam.",
+            "B": "*Pasar* tempat menjual.",
+            "C": "*Lahan* tempat menanam.",
+            "E": "*Kangkung* adalah jenis sayuran (lebih sempit)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 5 no. 5"
+        },
+        {
+          "id": "snbt25-ppu-d5-08",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d5-t2",
+          "prompt": "Kalimat (5) dalam bacaan tersebut akan menjadi bermakna bila dilengkapi dengan kata-kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "berpotensi; kecakapan"
+            },
+            {
+              "key": "B",
+              "text": "dapat; kelangsungan"
+            },
+            {
+              "key": "C",
+              "text": "seharusnya; kemahiran"
+            },
+            {
+              "key": "D",
+              "text": "mungkin; ketahanan"
+            },
+            {
+              "key": "E",
+              "text": "cenderung; kelestarian"
+            }
+          ],
+          "answer": "A",
+          "explanation": "“Anak-anak yang ikut bekerja di kebun **berpotensi** mengembangkan keterampilan berkebun dan **kecakapan** hidup.” *Kecakapan hidup* adalah padanan baku *life skills*, sejalan dengan kalimat (6) tentang fokus dan percaya diri.",
+          "whyWrong": {
+            "B": "*Kelangsungan hidup* bermakna bertahan hidup, tidak sesuai dengan *mengembangkan keterampilan*.",
+            "C": "*Seharusnya* mengubah pernyataan menjadi keharusan; *kemahiran hidup* tidak lazim.",
+            "D": "*Ketahanan hidup* tidak lazim dalam konteks ini.",
+            "E": "*Kelestarian hidup* tidak sesuai."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 5 no. 8"
+        },
+        {
+          "id": "snbt25-ppu-d5-09",
+          "subtest": "ppu",
+          "topic": "imbuhan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d5-t3",
+          "prompt": "Bentuk *pe-an* pada kata *pemeliharaan* dalam kalimat (5) mempunyai makna yang sama dengan bentuk *pe-an* pada kalimat …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Banyak daerah dekat laut membangun penyulingan air minum untuk warga setempat."
+            },
+            {
+              "key": "B",
+              "text": "Pendapatan dia dari berjualan makanan kemasan secara daring bisa membiayai kuliahnya."
+            },
+            {
+              "key": "C",
+              "text": "Mereka sedang melakukan pembersihan poster dan pamflet yang dipasang tanpa izin."
+            },
+            {
+              "key": "D",
+              "text": "Setelah mengalami kecelakaan beberapa bulan lalu, pendengaran orang itu terganggu."
+            },
+            {
+              "key": "E",
+              "text": "Petani itu membawa padi yang sudah dijemur ke penggilingan."
+            }
+          ],
+          "answer": "C",
+          "explanation": "*Pemeliharaan ikan* bermakna proses atau perbuatan memelihara. *Pembersihan poster* juga bermakna proses membersihkan.",
+          "whyWrong": {
+            "A": "*Penyulingan* di sini bermakna tempat menyuling.",
+            "B": "*Pendapatan* bermakna hasil.",
+            "D": "*Pendengaran* bermakna indra/kemampuan mendengar.",
+            "E": "*Penggilingan* bermakna tempat menggiling."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 5 no. 9"
+        },
+        {
+          "id": "snbt25-ppu-d5-14",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d5-t4",
+          "prompt": "Ungkapan *pemerintah perlu mengupayakan pemerataan pendidikan di Indonesia* pada kalimat (7) dapat disempurnakan menjadi …",
+          "options": [
+            {
+              "key": "A",
+              "text": "di Indonesia pemerintah perlu berupaya memeratakan pendidikan"
+            },
+            {
+              "key": "B",
+              "text": "pemerataan pendidikan perlu diupayakan oleh pemerintah di Indonesia"
+            },
+            {
+              "key": "C",
+              "text": "upaya pemerataan pendidikan diperlukan oleh pemerintah di Indonesia"
+            },
+            {
+              "key": "D",
+              "text": "perlunya pemerataan pendidikan di Indonesia diupayakan oleh pemerintah"
+            },
+            {
+              "key": "E",
+              "text": "pendidikan di Indonesia perlu diupayakan pemerataannya oleh pemerintah"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Anak kalimat *Karena berperan penting dalam pembangunan SDM* menerangkan **pendidikan**, bukan pemerintah. Agar subjeknya sama, induk kalimat harus bersubjek *pendidikan*: “Karena berperan penting dalam pembangunan SDM, pendidikan di Indonesia perlu diupayakan pemerataannya oleh pemerintah.”",
+          "whyWrong": {
+            "A": "Subjeknya tetap *pemerintah*, seolah-olah pemerintah yang berperan dalam pembangunan SDM.",
+            "B": "Subjeknya *pemerataan pendidikan*, padahal yang berperan penting adalah pendidikan.",
+            "C": "Maknanya berubah (pemerintah yang memerlukan).",
+            "D": "Tidak efektif dan subjeknya *perlunya pemerataan*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 5 no. 14"
+        },
+        {
+          "id": "snbt25-ppu-d5-15",
+          "subtest": "ppu",
+          "topic": "kelas-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d5-t4",
+          "prompt": "Frasa *memaksimalkan potensi individu, dorongan partisipasi masyarakat, dan meningkatkan kualitas SDM* pada kalimat (8) dapat diperbaiki menjadi …",
+          "options": [
+            {
+              "key": "A",
+              "text": "kata *memaksimalkan* seharusnya *maksimal*"
+            },
+            {
+              "key": "B",
+              "text": "kata *meningkatkan* seharusnya *tingkatkan*"
+            },
+            {
+              "key": "C",
+              "text": "kata *potensi* seharusnya *berpotensi*"
+            },
+            {
+              "key": "D",
+              "text": "kata *dorongan* seharusnya *mendorong*"
+            },
+            {
+              "key": "E",
+              "text": "kata *partisipasi* seharusnya *berpartisipasi*"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Rincian harus sejajar: *memaksimalkan*, **mendorong**, *meningkatkan* (semuanya verba).",
+          "whyWrong": {
+            "A": "Merusak kesejajaran.",
+            "B": "Bentuk *tingkatkan* tidak sejajar.",
+            "C": "*Potensi individu* sudah benar.",
+            "E": "*Partisipasi masyarakat* sudah benar sebagai objek *mendorong*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 5 no. 15"
+        },
+        {
+          "id": "snbt25-ppu-d5-16",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d5-t4",
+          "prompt": "Kalimat yang tidak logis dalam bacaan di atas adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "kalimat (2)"
+            },
+            {
+              "key": "B",
+              "text": "kalimat (3)"
+            },
+            {
+              "key": "C",
+              "text": "kalimat (4)"
+            },
+            {
+              "key": "D",
+              "text": "kalimat (5)"
+            },
+            {
+              "key": "E",
+              "text": "kalimat (6)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kalimat (3) diawali *Akan tetapi*, padahal isinya tidak berlawanan dengan (2) (perubahan dahsyat dalam pendidikan). Selain itu, (3) tidak lengkap: *perubahan yang tidak hanya menyebabkan …* hanya subjek tanpa predikat. Kalimat lain logis.",
+          "whyWrong": {
+            "A": "Logis: menyatakan perubahan besar dalam pendidikan.",
+            "C": "Logis: sebab kesenjangan adalah akses yang belum merata.",
+            "D": "Logis: pemerataan akses memberi kesempatan.",
+            "E": "Logis."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 5 no. 16"
+        },
+        {
+          "id": "snbt25-ppu-d5-17",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d5-t5",
+          "prompt": "Kalimat *Sekelompok ilmuwan merancang pemrograman yang menggunakan algoritma terbaru dan terkompleks* memiliki pola kalimat yang sama dengan kalimat …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(3)"
+            },
+            {
+              "key": "B",
+              "text": "(4)"
+            },
+            {
+              "key": "C",
+              "text": "(5)"
+            },
+            {
+              "key": "D",
+              "text": "(6)"
+            },
+            {
+              "key": "E",
+              "text": "(8)"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Kalimat contoh berpola S–P–O, dengan objek panjang. Kalimat (8) sama: *Fakta* (S) *menunjukkan* (P) *bahwa hujan es memiliki kemungkinan kecil …* (O).",
+          "whyWrong": {
+            "A": "(3) berpola S–P–K.",
+            "B": "(4) berpola K–S–P–Pel.",
+            "C": "(5) berpola K–S–P–Pel.",
+            "D": "(6) berpola S–P (predikat *adalah lokal …*)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 5 no. 17"
+        },
+        {
+          "id": "snbt25-ppu-d5-20",
+          "subtest": "ppu",
+          "topic": "bahasa-buatan",
+          "difficulty": 3,
+          "type": "mcq",
+          "prompt": "Perhatikan data berikut.\n\n| Bahasa Indonesia | Bahasa buatan |\n|---|---|\n| Kakek menjemur beras | Kokwa omisa rhahayisi |\n| Bibi mencuci baju | Ntsongo hlantswa swiambalo |\n| Beras dicuci Kakek | Omisa kokguawa swiambalo |\n\nBagaimana mengatakan “Baju dijemur Bibi” dengan bahasa tersebut?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kokwana hlantsguawa thahayisi"
+            },
+            {
+              "key": "B",
+              "text": "Hlantswa ntsongguao rhahayisi"
+            },
+            {
+              "key": "C",
+              "text": "Hlantswa ntsongguao omisa"
+            },
+            {
+              "key": "D",
+              "text": "Kokwana hlantsguawa swiambalo"
+            },
+            {
+              "key": "E",
+              "text": "Omisa kokguawa hlantswa"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kalimat 1 dan 3 sama-sama memuat *kakek* dan *beras*: *omisa* dan *kokwa/kokguawa*. Kalimat 2 dan 3 sama-sama memuat *cuci*: *swiambalo* = cuci, sehingga rhahayisi = jemur. Pola aktif subjek–objek–verba memberi Kokwa = kakek, omisa = beras, Ntsongo = bibi, hlantswa = baju. Pola pasif: objek + pelaku berimbuhan (*kokwa* → *kokguawa*) + verba. Jadi “Baju dijemur Bibi” = **Hlantswa ntsongguao rhahayisi**.",
+          "whyWrong": {
+            "A": "Diawali bentuk *kakek*, dan *thahayisi* bukan kata dalam data.",
+            "C": "*Omisa* berarti beras, bukan jemur.",
+            "D": "Memuat *kakek* dan *swiambalo* (cuci).",
+            "E": "Diawali *omisa* (beras) dan memuat *kakek*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 5 no. 20"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-ppu-d6",
+      "title": "Day 6",
+      "questions": [
+        {
+          "id": "snbt25-ppu-d6-02",
+          "subtest": "ppu",
+          "topic": "kata-hubung",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d6-t1",
+          "prompt": "Fungsi kata *sebelum* dalam kalimat (4) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menjelaskan hubungan sebab-akibat"
+            },
+            {
+              "key": "B",
+              "text": "menunjukkan alasan"
+            },
+            {
+              "key": "C",
+              "text": "memerinci gagasan"
+            },
+            {
+              "key": "D",
+              "text": "menjelaskan hubungan waktu"
+            },
+            {
+              "key": "E",
+              "text": "menyatakan pikiran"
+            }
+          ],
+          "answer": "D",
+          "explanation": "*Sebelum* adalah konjungsi waktu: nasihat diberikan pada waktu sebelum anak cucu pergi merantau.",
+          "whyWrong": {
+            "A": "Penanda sebab-akibat misalnya *karena* atau *sehingga*.",
+            "B": "Penanda alasan misalnya *sebab*.",
+            "C": "Penanda rincian misalnya *yaitu*.",
+            "E": "Bukan fungsi konjungsi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 6 no. 2"
+        },
+        {
+          "id": "snbt25-ppu-d6-03",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d6-t1",
+          "prompt": "Kelompok kata dalam bacaan tersebut yang memiliki pola makna sama dengan *baju seragam* adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "aksara tradisional (kalimat 1)"
+            },
+            {
+              "key": "B",
+              "text": "jenis tumbuhan (kalimat 2)"
+            },
+            {
+              "key": "C",
+              "text": "leluhur Bugis (kalimat 4)"
+            },
+            {
+              "key": "D",
+              "text": "empat tanda (kalimat 6)"
+            },
+            {
+              "key": "E",
+              "text": "relasi bisnis (kalimat 9)"
+            }
+          ],
+          "answer": "A",
+          "explanation": "*Baju seragam* berpola benda + sifat yang menerangkan keadaannya (baju yang seragam). *Aksara tradisional* berpola sama: aksara yang tradisional.",
+          "whyWrong": {
+            "B": "*Jenis tumbuhan*: jenis dari tumbuhan (bagian–keseluruhan).",
+            "C": "*Leluhur Bugis*: menyatakan asal (leluhur orang Bugis).",
+            "D": "*Empat tanda*: menyatakan jumlah.",
+            "E": "*Relasi bisnis*: menyatakan bidang (relasi dalam bisnis)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 6 no. 3"
+        },
+        {
+          "id": "snbt25-ppu-d6-04",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d6-t1",
+          "prompt": "Kelompok kata *meninggalkan kampung halaman* dalam kalimat (6) memiliki makna paling dekat dengan kelompok kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "berangkat ke tujuan baru"
+            },
+            {
+              "key": "B",
+              "text": "pergi dari daerah asal"
+            },
+            {
+              "key": "C",
+              "text": "melepaskan masa lalu"
+            },
+            {
+              "key": "D",
+              "text": "mencari pengalaman hidup"
+            },
+            {
+              "key": "E",
+              "text": "mencari kekayaan tambahan"
+            }
+          ],
+          "answer": "B",
+          "explanation": "*Kampung halaman* berarti daerah asal, dan *meninggalkan* berarti pergi dari. Jadi maknanya *pergi dari daerah asal*.",
+          "whyWrong": {
+            "A": "Menekankan tujuan, bukan tempat yang ditinggalkan.",
+            "C": "Makna kiasan, tidak sesuai konteks merantau.",
+            "D": "Itu tujuan merantau, bukan makna frasanya.",
+            "E": "Itu tujuan, bukan makna frasanya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 6 no. 4"
+        },
+        {
+          "id": "snbt25-ppu-d6-05",
+          "subtest": "ppu",
+          "topic": "relasi-makna",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d6-t2",
+          "prompt": "Kata yang memiliki makna lebih luas dari kata *gelas* dalam kalimat (3) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "botol"
+            },
+            {
+              "key": "B",
+              "text": "wadah"
+            },
+            {
+              "key": "C",
+              "text": "fasilitas"
+            },
+            {
+              "key": "D",
+              "text": "pecah"
+            },
+            {
+              "key": "E",
+              "text": "cangkir"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Gelas adalah salah satu jenis wadah; *wadah* adalah hipernimnya.",
+          "whyWrong": {
+            "A": "*Botol* setingkat dengan *gelas* (sama-sama jenis wadah).",
+            "C": "*Fasilitas* tidak membawahkan *gelas* secara langsung.",
+            "D": "*Pecah* adalah keadaan, bukan golongan.",
+            "E": "*Cangkir* setingkat dengan *gelas*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 6 no. 5"
+        },
+        {
+          "id": "snbt25-ppu-d6-07",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d6-t2",
+          "prompt": "Perumpamaan pada bacaan tersebut dapat ditemukan pada kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menyebabkan (kalimat 1)"
+            },
+            {
+              "key": "B",
+              "text": "memerlukan (kalimat 2)"
+            },
+            {
+              "key": "C",
+              "text": "mengonsumsi (kalimat 3)"
+            },
+            {
+              "key": "D",
+              "text": "mengalami (kalimat 6)"
+            },
+            {
+              "key": "E",
+              "text": "menguras (kalimat 8)"
+            }
+          ],
+          "answer": "E",
+          "explanation": "*Menguras* biasanya dipakai untuk mengosongkan bak atau kolam. Pada (8) tubuh diperlakukan seperti wadah air yang dikuras, sejalan dengan perumpamaan di kalimat (7) (*tubuh manusia seperti wadah penampung air*). Kata lain dipakai dalam makna sebenarnya.",
+          "whyWrong": {
+            "A": "Makna sebenarnya.",
+            "B": "Makna sebenarnya.",
+            "C": "Makna sebenarnya.",
+            "D": "Makna sebenarnya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 6 no. 7"
+        },
+        {
+          "id": "snbt25-ppu-d6-09",
+          "subtest": "ppu",
+          "topic": "imbuhan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d6-t3",
+          "prompt": "Bentuk *per-an* pada kata *perdagangan* dalam kalimat (2) mempunyai makna yang sama dengan bentuk *per-an* pada kalimat …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sekelompok mahasiswa membentuk perkumpulan untuk mewadahi kegiatan sosial."
+            },
+            {
+              "key": "B",
+              "text": "Pos penjagaan itu berada di daerah perbatasan antara kabupaten dan kota."
+            },
+            {
+              "key": "C",
+              "text": "Bidang pertanian merupakan bisnis yang ditekuninya setelah pandemi berlalu."
+            },
+            {
+              "key": "D",
+              "text": "Gedung-gedung perkantoran yang baru banyak dibangun di wilayah tersebut."
+            },
+            {
+              "key": "E",
+              "text": "Peristirahatan ini dibangun untuk tempat berkumpul keluarga besar kami."
+            }
+          ],
+          "answer": "C",
+          "explanation": "*Perdagangan dunia* bermakna hal atau kegiatan berdagang. *Pertanian* juga bermakna hal atau kegiatan bertani (bidang usaha).",
+          "whyWrong": {
+            "A": "*Perkumpulan* bermakna organisasi/wadah.",
+            "B": "*Perbatasan* bermakna daerah/tempat.",
+            "D": "*Perkantoran* bermakna kumpulan kantor.",
+            "E": "*Peristirahatan* bermakna tempat beristirahat."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 6 no. 9"
+        },
+        {
+          "id": "snbt25-ppu-d6-10",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d6-t3",
+          "prompt": "Kelompok kata yang berpasangan tetap pada bacaan tersebut adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "logistik global (kalimat 1)"
+            },
+            {
+              "key": "B",
+              "text": "transportasi laut (kalimat 3)"
+            },
+            {
+              "key": "C",
+              "text": "ramah lingkungan (kalimat 4)"
+            },
+            {
+              "key": "D",
+              "text": "efisiensi operasional (kalimat 5)"
+            },
+            {
+              "key": "E",
+              "text": "sepanjang waktu (kalimat 8)"
+            }
+          ],
+          "answer": "C",
+          "explanation": "*Ramah lingkungan* adalah ungkapan tetap: maknanya (tidak merusak lingkungan) tidak sama dengan gabungan makna kata *ramah* + *lingkungan*, dan unsurnya tidak dapat diganti.",
+          "whyWrong": {
+            "A": "Frasa bebas (*logistik nasional*).",
+            "B": "Frasa bebas (*transportasi darat*).",
+            "D": "Frasa bebas (*efisiensi biaya*).",
+            "E": "Frasa bebas (*sepanjang hari*)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 6 no. 10"
+        },
+        {
+          "id": "snbt25-ppu-d6-12",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d6-t3",
+          "prompt": "Kata dalam bacaan tersebut yang mengacu pada makna yang sebenarnya adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "memainkan (kalimat 1)"
+            },
+            {
+              "key": "B",
+              "text": "mendorong (kalimat 3)"
+            },
+            {
+              "key": "C",
+              "text": "membawa (kalimat 4)"
+            },
+            {
+              "key": "D",
+              "text": "memperbesar (kalimat 5)"
+            },
+            {
+              "key": "E",
+              "text": "mengurangi (kalimat 7)"
+            }
+          ],
+          "answer": "E",
+          "explanation": "*Mengurangi biaya operasional* memakai makna sebenarnya (menjadikan jumlahnya lebih sedikit).",
+          "whyWrong": {
+            "A": "*Memainkan peran* bermakna kias.",
+            "B": "*Mendorong pertumbuhan* bermakna kias.",
+            "C": "*Membawa perubahan* bermakna kias.",
+            "D": "*Memperbesar efisiensi* bermakna kias; efisiensi tidak berukuran fisik."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 6 no. 12"
+        },
+        {
+          "id": "snbt25-ppu-d6-14",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d6-t4",
+          "prompt": "Ungkapan *kecenderungan peran guru lebih dilihat sebagai pengajar daripada pendidik* dapat disempurnakan menjadi …\n\n*Catatan: di modul, ungkapan ini disebut berada di kalimat (6); dalam teks, ungkapan itu ada di kalimat (8).*",
+          "options": [
+            {
+              "key": "A",
+              "text": "peran guru cenderung dilihat lebih sebagai pengajar daripada pendidik"
+            },
+            {
+              "key": "B",
+              "text": "guru cenderung berperan untuk dilihat sebagai pengajar daripada pendidik"
+            },
+            {
+              "key": "C",
+              "text": "pengajar daripada pendidik cenderung lebih dilihat sebagai peran guru"
+            },
+            {
+              "key": "D",
+              "text": "dilihatnya peran guru, lebih cenderung pengajar daripada pendidik"
+            },
+            {
+              "key": "E",
+              "text": "daripada pendidik, guru cenderung lebih dilihat berperan sebagai pengajar"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Ungkapan aslinya tidak berpredikat jelas karena diawali nomina *kecenderungan*. Pilihan A menjadikan *peran guru* subjek dan *cenderung dilihat* predikat, dengan perbandingan *lebih … daripada …* yang utuh.",
+          "whyWrong": {
+            "B": "Maknanya berubah (guru berperan agar dilihat).",
+            "C": "Susunan terbalik dan maknanya rancu.",
+            "D": "Tidak berpredikat jelas.",
+            "E": "Susunan *daripada pendidik* di depan janggal."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 6 no. 14"
+        },
+        {
+          "id": "snbt25-ppu-d6-15",
+          "subtest": "ppu",
+          "topic": "kelas-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d6-t4",
+          "prompt": "Frasa *membuka alam pikiran dan jiwa siswa, memupuk kasih sayang, dan pemahaman kebhinekaan* pada kalimat (3) dapat diperbaiki menjadi …",
+          "options": [
+            {
+              "key": "A",
+              "text": "kata *membuka* seharusnya *keterbukaan*"
+            },
+            {
+              "key": "B",
+              "text": "kata *memupuk* seharusnya *pemupukan*"
+            },
+            {
+              "key": "C",
+              "text": "kata *kebhinekaan* seharusnya *berbhineka*"
+            },
+            {
+              "key": "D",
+              "text": "kata *pikiran* seharusnya *pemikiran*"
+            },
+            {
+              "key": "E",
+              "text": "kata *pemahaman* seharusnya *memahami*"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Rincian harus sejajar: *membuka*, *memupuk*, lalu **memahami** (verba), bukan nomina *pemahaman*.",
+          "whyWrong": {
+            "A": "Merusak kesejajaran.",
+            "B": "Merusak kesejajaran.",
+            "C": "*Kebhinekaan* sudah tepat sebagai objek.",
+            "D": "*Alam pikiran* sudah tepat."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 6 no. 15"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-ppu-d7",
+      "title": "Day 7",
+      "questions": [
+        {
+          "id": "snbt25-ppu-d7-03",
+          "subtest": "ppu",
+          "topic": "analogi-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "Hubungan kata *cokelat* dan kata *kakao* sama dengan hubungan kata *mi* dan kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "tepung"
+            },
+            {
+              "key": "B",
+              "text": "bakso"
+            },
+            {
+              "key": "C",
+              "text": "masakan"
+            },
+            {
+              "key": "D",
+              "text": "kuah"
+            },
+            {
+              "key": "E",
+              "text": "goreng"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Cokelat dibuat dari kakao (produk–bahan baku). Mi dibuat dari tepung.",
+          "whyWrong": {
+            "B": "Bakso adalah pelengkap mi.",
+            "C": "Mi termasuk masakan (jenis–golongan).",
+            "D": "Kuah adalah pelengkap.",
+            "E": "Goreng adalah cara memasak."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 7 no. 3"
+        },
+        {
+          "id": "snbt25-ppu-d7-04",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d7-t1",
+          "prompt": "Kelompok kata *membuat hari menyenangkan* dalam kalimat (2) memiliki makna paling dekat dengan kelompok kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menginspirasi jiwa raga"
+            },
+            {
+              "key": "B",
+              "text": "menciptakan suasana ceria"
+            },
+            {
+              "key": "C",
+              "text": "menawarkan kebahagiaan hidup"
+            },
+            {
+              "key": "D",
+              "text": "membawa kesejukan hati"
+            },
+            {
+              "key": "E",
+              "text": "mendatangkan ketenangan pikiran"
+            }
+          ],
+          "answer": "B",
+          "explanation": "*Membuat hari menyenangkan* berarti menjadikan suasana hari itu gembira, yaitu *menciptakan suasana ceria*.",
+          "whyWrong": {
+            "A": "*Menginspirasi* bermakna memberi ilham.",
+            "C": "*Kebahagiaan hidup* terlalu luas untuk beberapa gigitan cokelat.",
+            "D": "*Kesejukan hati* bermakna ketenteraman.",
+            "E": "*Ketenangan pikiran* bermakna lain (tenang, bukan senang)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 7 no. 4"
+        },
+        {
+          "id": "snbt25-ppu-d7-06",
+          "subtest": "ppu",
+          "topic": "relasi-makna",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d7-t2",
+          "prompt": "Kata *krisis* pada kalimat (1) dalam bacaan tersebut paling dekat maknanya dengan kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "sistematik"
+            },
+            {
+              "key": "B",
+              "text": "kronis"
+            },
+            {
+              "key": "C",
+              "text": "akut"
+            },
+            {
+              "key": "D",
+              "text": "gawat"
+            },
+            {
+              "key": "E",
+              "text": "buruk"
+            }
+          ],
+          "answer": "D",
+          "explanation": "*Krisis* bermakna keadaan yang genting atau gawat. Kalimat (6) pun menyebut *gentingnya situasi*.",
+          "whyWrong": {
+            "A": "*Sistematik* bermakna teratur menurut sistem.",
+            "B": "*Kronis* bermakna berlangsung lama.",
+            "C": "*Akut* bermakna timbul mendadak dan parah (istilah penyakit).",
+            "E": "*Buruk* terlalu umum dan tidak memuat makna genting."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 7 no. 6"
+        },
+        {
+          "id": "snbt25-ppu-d7-08",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d7-t2",
+          "prompt": "Kalimat (6) dalam bacaan tersebut akan menjadi bermakna bila dilengkapi dengan kata-kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "sungguh; jiwa"
+            },
+            {
+              "key": "B",
+              "text": "betapa; mental"
+            },
+            {
+              "key": "C",
+              "text": "pasti; psikis"
+            },
+            {
+              "key": "D",
+              "text": "sangat; rohani"
+            },
+            {
+              "key": "E",
+              "text": "memang; fisik"
+            }
+          ],
+          "answer": "B",
+          "explanation": "“Berbagai kasus … menggambarkan **betapa** gentingnya situasi kesehatan **mental** generasi muda.” Pola *betapa + adjektiva-nya* lazim, dan topik bacaan adalah kesehatan mental.",
+          "whyWrong": {
+            "A": "*Menggambarkan sungguh gentingnya* tidak lazim.",
+            "C": "*Menggambarkan pasti gentingnya* tidak lazim.",
+            "D": "*Sangat gentingnya* tidak baku, dan *rohani* tidak sesuai topik.",
+            "E": "*Fisik* tidak sesuai topik kesehatan mental."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 7 no. 8"
+        },
+        {
+          "id": "snbt25-ppu-d7-09",
+          "subtest": "ppu",
+          "topic": "imbuhan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d7-t3",
+          "prompt": "Bentuk *pe-an* pada kata *penyaluran* dalam kalimat (3) mempunyai makna yang sama dengan bentuk *pe-an* pada kalimat …",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cahaya di ruangan ini membuat penglihatan menjadi kabur."
+            },
+            {
+              "key": "B",
+              "text": "Sampah rumah tangga biasanya dibuang di pembuangan akhir."
+            },
+            {
+              "key": "C",
+              "text": "Pembiakan tanaman anggrek memerlukan kesabaran dan ketelitian."
+            },
+            {
+              "key": "D",
+              "text": "Lahan ini telah mendapat izin untuk dijadikan pemakaman umum."
+            },
+            {
+              "key": "E",
+              "text": "Tidak boleh terjadi lagi banyak pengangguran di negeri tercinta ini."
+            }
+          ],
+          "answer": "C",
+          "explanation": "*Penyaluran sinyal* bermakna proses menyalurkan. *Pembiakan anggrek* juga bermakna proses membiakkan.\n\n*Catatan: pilihan E di modul tertulis “saringan pengangguran”; di sini dirapikan menjadi “pengangguran”.*",
+          "whyWrong": {
+            "A": "*Penglihatan* bermakna indra/kemampuan melihat.",
+            "B": "*Pembuangan* di sini bermakna tempat membuang.",
+            "D": "*Pemakaman* di sini bermakna tempat memakamkan.",
+            "E": "*Pengangguran* bermakna hal atau orang yang menganggur, bukan proses yang dilakukan terhadap sesuatu."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 7 no. 9"
+        },
+        {
+          "id": "snbt25-ppu-d7-10",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d7-t3",
+          "prompt": "Kelompok kata yang berpasangan tetap dalam bacaan tersebut adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "ranah digital (kalimat 1)"
+            },
+            {
+              "key": "B",
+              "text": "radio analog (kalimat 2)"
+            },
+            {
+              "key": "C",
+              "text": "angka biner (kalimat 3)"
+            },
+            {
+              "key": "D",
+              "text": "tumpang tindih (kalimat 6)"
+            },
+            {
+              "key": "E",
+              "text": "kecepatan pengiriman (kalimat 7)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "*Tumpang tindih* adalah kata majemuk tetap: unsurnya tidak dapat diganti atau dipisah, dan maknanya (bertumpuk tidak teratur) tidak sama dengan gabungan unsurnya.",
+          "whyWrong": {
+            "A": "Frasa bebas (*ranah publik*).",
+            "B": "Frasa bebas (*radio digital*).",
+            "C": "Istilah, tetapi unsurnya dapat diganti (*angka desimal*).",
+            "E": "Frasa bebas (*kecepatan unduh*)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 7 no. 10"
+        },
+        {
+          "id": "snbt25-ppu-d7-14",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d7-t4",
+          "prompt": "Ungkapan “keadaan bahwa bangsa sedang dijajah disadari oleh mereka” pada kalimat (2) dapat disempurnakan menjadi …",
+          "options": [
+            {
+              "key": "A",
+              "text": "mereka menyadari keadaan bahwa bangsa sedang dijajah"
+            },
+            {
+              "key": "B",
+              "text": "bangsa sedang dijajah adalah keadaan yang disadari oleh mereka"
+            },
+            {
+              "key": "C",
+              "text": "keadaan bangsa adalah keadaan yang disadari oleh mereka"
+            },
+            {
+              "key": "D",
+              "text": "bahwa keadaan bangsa dijajah disadari oleh mereka"
+            },
+            {
+              "key": "E",
+              "text": "kesadaran mereka terhadap keadaan bangsa yang sedang dijajah"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Anak kalimat *Setelah memperoleh pendidikan* menerangkan *mereka* (para tokoh), jadi induk kalimat harus bersubjek *mereka*: “Setelah memperoleh pendidikan, mereka menyadari keadaan bahwa bangsa sedang dijajah.”",
+          "whyWrong": {
+            "B": "Subjeknya *bangsa*, padahal yang memperoleh pendidikan adalah mereka.",
+            "C": "Informasi *sedang dijajah* hilang.",
+            "D": "Diawali *bahwa*, sehingga tidak berinduk kalimat.",
+            "E": "Tidak berpredikat (hanya frasa)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 7 no. 14"
+        },
+        {
+          "id": "snbt25-ppu-d7-15",
+          "subtest": "ppu",
+          "topic": "kelas-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d7-t4",
+          "prompt": "Frasa *perjuangan, pergerakan, dan berdirinya Budi Utomo* pada kalimat (3) dapat diperbaiki menjadi …",
+          "options": [
+            {
+              "key": "A",
+              "text": "kata *perjuangan* seharusnya *berjuang*"
+            },
+            {
+              "key": "B",
+              "text": "kata *pergerakan* seharusnya *bergerak*"
+            },
+            {
+              "key": "C",
+              "text": "kata *pergerakan* seharusnya *digerakkan*"
+            },
+            {
+              "key": "D",
+              "text": "kata *berdirinya* seharusnya *pendirian*"
+            },
+            {
+              "key": "E",
+              "text": "kata *perjuangan* seharusnya *perjuangnya*"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Rincian harus sejajar: *perjuangan*, *pergerakan*, dan **pendirian** (semuanya nomina berimbuhan *pe(r)-an*).",
+          "whyWrong": {
+            "A": "Merusak kesejajaran.",
+            "B": "Merusak kesejajaran.",
+            "C": "Merusak kesejajaran.",
+            "E": "*Perjuangnya* tidak baku."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 7 no. 15"
+        },
+        {
+          "id": "snbt25-ppu-d7-17",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d7-t5",
+          "prompt": "Kalimat *Kemarin paman datang dari luar kota untuk mengunjungi ayah* memiliki pola kalimat yang sama dengan kalimat …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(3)"
+            },
+            {
+              "key": "B",
+              "text": "(4)"
+            },
+            {
+              "key": "C",
+              "text": "(5)"
+            },
+            {
+              "key": "D",
+              "text": "(7)"
+            },
+            {
+              "key": "E",
+              "text": "(8)"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Kalimat contoh berpola K–S–P–K–K: *Kemarin* (K), *paman* (S), *datang* (P), *dari luar kota* (K), *untuk mengunjungi ayah* (K). Kalimat (8) sama: *Setelah terpasang di dasar laut* (K), *sebuah pelampung* (S), *ditempatkan* (P), *di permukaan* (K), *sebagai penanda …* (K).",
+          "whyWrong": {
+            "A": "(3) berpola S–P–Pel–K, tanpa keterangan pembuka.",
+            "B": "(4) memiliki dua predikat (*diikat … dan ditenggelamkan*).",
+            "C": "(5) berpola S–P–K, tanpa keterangan pembuka.",
+            "D": "(7) berpola S–P (predikat *harus bersih dan tidak berlumpur*)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 7 no. 17"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-ppu-d8",
+      "title": "Day 8",
+      "questions": [
+        {
+          "id": "snbt25-ppu-d8-02",
+          "subtest": "ppu",
+          "topic": "kata-hubung",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d8-t1",
+          "prompt": "Fungsi kata penghubung *ketika* dalam kalimat pertama bacaan adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menjelaskan sebab-akibat"
+            },
+            {
+              "key": "B",
+              "text": "menunjukkan alasan"
+            },
+            {
+              "key": "C",
+              "text": "menandai waktu"
+            },
+            {
+              "key": "D",
+              "text": "memerinci gagasan"
+            },
+            {
+              "key": "E",
+              "text": "menambah informasi"
+            }
+          ],
+          "answer": "C",
+          "explanation": "*… dapat ditelusuri kembali ke tahun 1960-an ketika para seniman mulai bereksperimen …*: *ketika* adalah konjungsi waktu.",
+          "whyWrong": {
+            "A": "Penanda sebab-akibat misalnya *sehingga*.",
+            "B": "Penanda alasan misalnya *karena*.",
+            "D": "Penanda rincian misalnya *yaitu*.",
+            "E": "Penanda tambahan misalnya *dan*, *serta*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 8 no. 2"
+        },
+        {
+          "id": "snbt25-ppu-d8-03",
+          "subtest": "ppu",
+          "topic": "analogi-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "Hubungan kata *seni* dan *fotografi* sama dengan hubungan kata *baju* dan kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "pakaian"
+            },
+            {
+              "key": "B",
+              "text": "cucian"
+            },
+            {
+              "key": "C",
+              "text": "kebaya"
+            },
+            {
+              "key": "D",
+              "text": "model"
+            },
+            {
+              "key": "E",
+              "text": "kancing"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Fotografi adalah salah satu jenis seni (golongan → anggota). Kebaya adalah salah satu jenis baju.",
+          "whyWrong": {
+            "A": "Baju termasuk pakaian (arah terbalik).",
+            "B": "Cucian adalah baju yang dicuci (keadaan).",
+            "D": "Model adalah bentuk/rancangan.",
+            "E": "Kancing adalah bagian baju."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 8 no. 3"
+        },
+        {
+          "id": "snbt25-ppu-d8-04",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d8-t1",
+          "prompt": "Kelompok kata *mengeksplorasi potensi* dalam kalimat (4) memiliki makna paling dekat dengan kelompok kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menginspirasi teknologi canggih"
+            },
+            {
+              "key": "B",
+              "text": "menjelajahi kemungkinan baru"
+            },
+            {
+              "key": "C",
+              "text": "memanfaatkan kesempatan terkini"
+            },
+            {
+              "key": "D",
+              "text": "mengembangkan aktivitas kreatif"
+            },
+            {
+              "key": "E",
+              "text": "melakukan inovasi mutakhir"
+            }
+          ],
+          "answer": "B",
+          "explanation": "*Mengeksplorasi* berarti menjelajahi atau menyelidiki, dan *potensi* berarti kemungkinan yang dapat dikembangkan. Jadi maknanya *menjelajahi kemungkinan baru*.",
+          "whyWrong": {
+            "A": "*Menginspirasi* bermakna memberi ilham.",
+            "C": "*Memanfaatkan* sudah memakai, bukan menjelajahi.",
+            "D": "*Mengembangkan* berbeda dengan menjelajahi.",
+            "E": "*Melakukan inovasi* berbeda dengan menjelajahi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 8 no. 4"
+        },
+        {
+          "id": "snbt25-ppu-d8-07",
+          "subtest": "ppu",
+          "topic": "makna-kata",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d8-t2",
+          "prompt": "Perumpamaan dalam bacaan tersebut dapat ditemukan pada kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menyebabkan (kalimat 1)"
+            },
+            {
+              "key": "B",
+              "text": "mengancam (kalimat 3)"
+            },
+            {
+              "key": "C",
+              "text": "berpikir (kalimat 4)"
+            },
+            {
+              "key": "D",
+              "text": "mencukupi (kalimat 5)"
+            },
+            {
+              "key": "E",
+              "text": "melayani (kalimat 6)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Pada (3), krisis *mengancam terwujudnya Indonesia Emas 2045*: keadaan diperlakukan seperti pelaku yang mengancam (makna kias). Kata lain dipakai dalam makna sebenarnya.",
+          "whyWrong": {
+            "A": "Makna sebenarnya.",
+            "C": "Makna sebenarnya.",
+            "D": "Makna sebenarnya.",
+            "E": "Makna sebenarnya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 8 no. 7"
+        },
+        {
+          "id": "snbt25-ppu-d8-11",
+          "subtest": "ppu",
+          "topic": "relasi-makna",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d8-t3",
+          "prompt": "Sesuai dengan konteks dalam bacaan tersebut, kata *kerap* (kalimat 5) memiliki makna yang berlawanan dengan kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "hampir"
+            },
+            {
+              "key": "B",
+              "text": "jarang"
+            },
+            {
+              "key": "C",
+              "text": "langka"
+            },
+            {
+              "key": "D",
+              "text": "renggang"
+            },
+            {
+              "key": "E",
+              "text": "jauh"
+            }
+          ],
+          "answer": "B",
+          "explanation": "*Kerap* berarti sering. Lawannya *jarang*.",
+          "whyWrong": {
+            "A": "*Hampir* bermakna nyaris.",
+            "C": "*Langka* bermakna sukar didapat (untuk benda), bukan frekuensi kejadian.",
+            "D": "*Renggang* lawan dari *rapat*.",
+            "E": "*Jauh* lawan dari *dekat*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 8 no. 11"
+        },
+        {
+          "id": "snbt25-ppu-d8-14",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d8-t4",
+          "prompt": "Ungkapan *semua pihak harus terlibat bersinergi dalam mencegah perundungan* pada kalimat (5) dapat disempurnakan menjadi …",
+          "options": [
+            {
+              "key": "A",
+              "text": "pencegahan perundungan harus melibatkan sinergi semua pihak"
+            },
+            {
+              "key": "B",
+              "text": "keterlibatan semua pihak harus disinergikan dalam mencegah perundungan"
+            },
+            {
+              "key": "C",
+              "text": "sinergi semua pihak harus dilibatkan dalam mencegah perundungan"
+            },
+            {
+              "key": "D",
+              "text": "keharusan bersinergi melibatkan semua pihak dalam mencegah perundungan"
+            },
+            {
+              "key": "E",
+              "text": "perundungan harus dicegah dengan melibatkan sinergi semua pihak"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Anak kalimat *Agar tidak terulang kembali* menerangkan **perundungan** (yang tidak boleh terulang), jadi induk kalimat harus bersubjek *perundungan*: “Agar tidak terulang kembali, perundungan harus dicegah dengan melibatkan sinergi semua pihak.”",
+          "whyWrong": {
+            "A": "Subjeknya *pencegahan perundungan*; yang tidak boleh terulang bukan pencegahannya.",
+            "B": "Subjeknya *keterlibatan semua pihak*.",
+            "C": "Subjeknya *sinergi*, dan *sinergi dilibatkan* janggal.",
+            "D": "Tidak berpredikat jelas."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 8 no. 14"
+        },
+        {
+          "id": "snbt25-ppu-d8-15",
+          "subtest": "ppu",
+          "topic": "kelas-kata",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d8-t4",
+          "prompt": "Frasa *mengembangkan budaya pertemanan yang positif, penegakan aturan sekolah, dan memahami perbedaan setiap individu di lingkungan sebaya* pada kalimat (3) dapat diperbaiki menjadi …",
+          "options": [
+            {
+              "key": "A",
+              "text": "kata *mengembangkan* seharusnya *pengembangan*"
+            },
+            {
+              "key": "B",
+              "text": "kata *pertemanan* seharusnya *berteman*"
+            },
+            {
+              "key": "C",
+              "text": "kata *penegakan* seharusnya *menegakkan*"
+            },
+            {
+              "key": "D",
+              "text": "kata *aturan* seharusnya *peraturan*"
+            },
+            {
+              "key": "E",
+              "text": "kata *memahami* seharusnya *pemahaman*"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Rincian harus sejajar: *mengembangkan*, **menegakkan**, *memahami* (semuanya verba), bukan nomina *penegakan*.",
+          "whyWrong": {
+            "A": "Merusak kesejajaran dua rincian lain.",
+            "B": "*Budaya pertemanan* sudah tepat.",
+            "D": "*Aturan sekolah* sudah tepat.",
+            "E": "Merusak kesejajaran."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 8 no. 15"
+        },
+        {
+          "id": "snbt25-ppu-d8-17",
+          "subtest": "ppu",
+          "topic": "frasa",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-ppu-d8-t5",
+          "prompt": "Kalimat “Pemilik usaha perjalanan akan menambah modal yang berupa harta bergerak” memiliki pola kalimat yang sama dengan kalimat …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(4)"
+            },
+            {
+              "key": "D",
+              "text": "(5)"
+            },
+            {
+              "key": "E",
+              "text": "(7)"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kalimat contoh berpola S–P–O: *Pemilik usaha perjalanan* (S), *akan menambah* (P), *modal yang berupa harta bergerak* (O, diperluas). Kalimat (1) sama: *Perencanaan reklamasi pantai* (S), *perlu mempertimbangkan* (P), *banyak aspek termasuk dampak negatif …* (O, diperluas).",
+          "whyWrong": {
+            "B": "(2) berpola S–P–O–K (ada keterangan tujuan *untuk menguji …*).",
+            "C": "(4) berpola S–P–K.",
+            "D": "(5) berpola S–P–Pel (*adalah melakukan …*).",
+            "E": "(7) berpola S–P–Pel (*adalah dengan pengujian …*)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 8 no. 17"
+        },
+        {
+          "id": "snbt25-ppu-d8-20",
+          "subtest": "ppu",
+          "topic": "bahasa-buatan",
+          "difficulty": 3,
+          "type": "mcq",
+          "prompt": "Perhatikan data berikut.\n\n| Bahasa Indonesia | Bahasa buatan |\n|---|---|\n| Paman menjaga panen | Rolisi ritoloto pikolo |\n| Kakak menangkap tikus | Jowuoth makolo jolokuo |\n| Tikus ditangkap Paman | Jopikiwuoth pikolo makolo |\n\nBagaimana mengatakan “Panen dijaga Kakak” dengan bahasa tersebut?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ropikilisi jolokuo ritoloto"
+            },
+            {
+              "key": "B",
+              "text": "Ropikilisi jolokuo makolo"
+            },
+            {
+              "key": "C",
+              "text": "Ropikilisi ritoloto jolokuo"
+            },
+            {
+              "key": "D",
+              "text": "Jopikiwuoth rolisi ritoloto"
+            },
+            {
+              "key": "E",
+              "text": "Jopikiwuoth pikolo rolisi"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kalimat 2 dan 3 sama-sama memuat *tikus* dan *menangkap*: *makolo* = tangkap dan *Jowuoth/Jopikiwuoth* = tikus, sehingga jolokuo = kakak. Kalimat 1 dan 3 sama-sama memuat *Paman*: pikolo = paman, sehingga Rolisi = panen dan ritoloto = jaga. Kalimat aktif berpola objek–verba–subjek; kalimat pasif berpola objek bersisipan *-piki-* + pelaku + verba. Jadi “Panen dijaga Kakak” = Ro**piki**lisi + jolokuo + ritoloto = **Ropikilisi jolokuo ritoloto**.",
+          "whyWrong": {
+            "B": "*Makolo* berarti tangkap.",
+            "C": "Urutan pasif adalah pelaku lalu verba, bukan sebaliknya.",
+            "D": "*Jopikiwuoth* berarti tikus (bentuk pasif).",
+            "E": "Diawali bentuk *tikus* dan memuat *pikolo* (Paman)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PPU Day 8 no. 20"
+        }
+      ]
+    }
+  ]
+}
