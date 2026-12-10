@@ -194,4 +194,109 @@ export const checks: Checks = {
   },
   "snbt25-pm-d3s2-17": () => pickv(0.45 * 0.45, 0.2015, 0.2025, 0.2045, 0.2105, 0.2205),
   "snbt25-pm-d3s2-18": () => pickv((8 * 42 + 9 * 8) / 100, 3.36, 3.48, 3.98, 4.02, 4.08),
+  // ---------- Day 4 Sesi 1 ----------
+  "snbt25-pm-d4s1-09": () => pickv((1.5 * 12) / 2, 7, 7.25, 8.25, 8.75, 9),
+  "snbt25-pm-d4s1-10": () => {
+    const d = (4.5 * (8 - 1.5)) / 1.5 - 12; // XQ
+    return pickv((12 - d) / d, 3 / 5, 4 / 5, 5 / 7, 5 / 4, 5 / 3);
+  },
+  "snbt25-pm-d4s1-11": () => pickv(9 - ((9 - 1.75) / 10) * 12, 0.6, 0.5, 0.4, 0.3, 0.2),
+  // ---------- Day 4 Sesi 2 ----------
+  "snbt25-pm-d4s2-01": () => pickv(11 * 10 * 9, 990, 900, 198, 189, 119),
+  "snbt25-pm-d4s2-02": () => pickv((nCr(11, 2) * 9) / nCr(20, 3), 11 / 76, 4 / 58, 33 / 76, 11 / 20, 3 / 5),
+  "snbt25-pm-d4s2-03": () => {
+    const g = range(0, 19).map((i) => (i < 11 ? "E" : "P"));
+    let ok = 0, all = 0;
+    for (const a of range(0, 19)) for (const b of range(0, 19)) for (const c of range(0, 19)) {
+      if (a === b || b === c || a === c) continue;
+      all++;
+      if ((g[a] === "E" && g[b] === "P" && g[c] === "P") || (g[a] === "P" && g[b] === "E" && g[c] === "E")) ok++;
+    }
+    return pickv(ok / all, 3 / 16, 89 / 380, 99 / 380, 5 / 16, 6 / 16);
+  },
+  "snbt25-pm-d4s2-04": () => {
+    const g = range(0, 19).map((i) => (i < 11 ? "E" : "P"));
+    let ok = 0, all = 0;
+    for (const a of range(0, 19)) for (const b of range(0, 19)) for (const c of range(0, 19)) {
+      if (a === b || b === c || a === c) continue;
+      all++;
+      if (g[a] === "P" && g[b] !== g[c]) ok++;
+    }
+    return pickv(ok / all, 11 / 20, 9 / 20, 33 / 95, 22 / 95, 11 / 95);
+  },
+  "snbt25-pm-d4s2-05": () => {
+    const J = [1]; for (let n = 2; n <= 12; n++) J.push(J[n - 2] + (n - 1));
+    const cands = [(n: number) => n * n / 2 + n - 0.5, (n: number) => n * n / 2 + 2 * n - 1.5, (n: number) => n * n / 2 - n / 2 + 1, (n: number) => -n * n / 2 + 3 * n - 1.5, (n: number) => -n * n / 2 + n / 2 + 1];
+    const ok = cands.map((f) => range(1, 12).every((n) => f(n) === J[n - 1]));
+    if (ok.filter(Boolean).length !== 1) throw new Error("opsi tidak tunggal");
+    return "ABCDE"[ok.indexOf(true)];
+  },
+  "snbt25-pm-d4s2-06": () => {
+    const J = (n: number) => (n * n - n) / 2 + 1;
+    return [J(8) === 29, range(1, 7).reduce((s, n) => s + J(n), 0) === 65, J(11) - J(6) === 40];
+  },
+  "snbt25-pm-d4s2-08": () => {
+    const J = (n: number) => (n * n - n) / 2 + 1;
+    let s = 0, n = 0;
+    while (s < 231) s += J(++n);
+    if (s !== 231) throw new Error("tidak tepat");
+    return pickv(n, 9, 10, 11, 12, 13);
+  },
+  "snbt25-pm-d4s2-09": () => pickv((12 * 3.6) / 1.8 - 3.6, 20.4, 20.8, 21.0, 22.0, 22.4),
+  "snbt25-pm-d4s2-11": () => pickv((7.2 - 1.8) / 7.2, 1 / 4, 1 / 3, 2 / 5, 2 / 3, 3 / 4),
+  "snbt25-pm-d4s2-12": () => pickv(10 - (36 * 10) / ((36 * 10) / (10 - 1) + 5), 3.0, 2.5, 2.0, 1.5, 1.2),
+  "snbt25-pm-d4s2-17": () => pickv(0.68 * 0.68, 0.4244, 0.4264, 0.4624, 46.24, 4624),
+  // ---------- Day 5 Sesi 1 ----------
+  "snbt25-pm-d5s1-01": () => pickv(10 * 12 * 11, 1320, 1080, 660, 540, 340),
+  "snbt25-pm-d5s1-02": () => pickv((12 * 10 * 9) / (22 * 21 * 20), 3 / 5, 9 / 55, 3 / 25, 9 / 77, 6 / 77),
+  "snbt25-pm-d5s1-03": () => pickv((12 * 11 * 10 + 12 * 10 * 9) / (22 * 21 * 20), 6 / 77, 5 / 22, 20 / 77, 6 / 22, 2 / 7),
+  "snbt25-pm-d5s1-04": () => {
+    const g = range(0, 21).map((i) => (i < 12 ? "H" : "K"));
+    let ok = 0, all = 0;
+    for (const a of range(0, 21)) for (const b of range(0, 21)) for (const c of range(0, 21)) {
+      if (a === b || b === c || a === c) continue;
+      all++;
+      if (g[b] === "K" && g[a] !== g[c]) ok++;
+    }
+    return pickv(ok / all, 18 / 77, 16 / 77, 12 / 77, 10 / 77, 9 / 77);
+  },
+  "snbt25-pm-d5s1-05": () => {
+    const N = (300 - 90) / 3, b = (n: number) => 3 + (N - n);
+    const cands = [(n: number) => 72 + n, (n: number) => 71 + n, (n: number) => 73 - n, (n: number) => 72 - n, (n: number) => 71 - n];
+    const ok = cands.map((f) => range(1, N).every((n) => f(n) === b(n)));
+    if (ok.filter(Boolean).length !== 1) throw new Error("opsi tidak tunggal");
+    return "ABCDE"[ok.indexOf(true)];
+  },
+  "snbt25-pm-d5s1-06": () => {
+    const b = (n: number) => 73 - n;
+    return [b(70 - 50 + 1) === 52, b(50) === 24, range(51, 70).reduce((s, n) => s + b(n), 0) === 750];
+  },
+  "snbt25-pm-d5s1-07": () => pickv((73 - 10) * 9, 36, 63, 108, 189, 567),
+  "snbt25-pm-d5s1-09": () => pickv((52.2 + 1.8) / 1.8 - 1, 30.4, 30.2, 30.0, 29.4, 29.0),
+  "snbt25-pm-d5s1-10": () => pickv(54 + (1.2 / 2) * 35, 76, 75, 74, 73, 72),
+  "snbt25-pm-d5s1-11": () => pickv(54 + (1.2 / 0.5) * 29.5, 124.8, 124.6, 124.3, 123.6, 123.5),
+  "snbt25-pm-d5s1-12": () => pickv(54 + (1.2 / 1.5) * 34, 82.0, 81.2, 79.4, 78.0, 76.0),
+  "snbt25-pm-d5s1-17": () => pickv(0.52 * 0.52, 0.2074, 0.2704, 20.74, 27.04, 2704),
+  "snbt25-pm-d5s1-18": () => {
+    const opts: [number, number][] = [[4.1, 2.48], [4.12, 2.48], [4.12, 2.6], [4.16, 2.48], [4.16, 2.6]];
+    const ok = opts.map(([a, b]) => Math.abs(a - 8 * 0.52) < 1e-9 && Math.abs(b - 5 * 0.52) < 1e-9);
+    return "ABCDE"[ok.indexOf(true)];
+  },
+  "snbt25-pm-d5s1-19": () => pickv(10.5 / (0.5 * 0.5), 50, 48, 45, 42, 40),
+  "snbt25-pm-d5s1-20": () => {
+    const n = range(1, 100).filter((k) => (k > 30 ? 0.9 : 1) * 55000 * k === 1980000);
+    if (n.length !== 1) throw new Error("tidak tunggal");
+    return pickv(n[0] * 0.2704, 11.236, 10.816, 10.2752, 9.8838, 9.7344);
+  },
+  // ---------- Day 5 Sesi 2 ----------
+  "snbt25-pm-d5s2-01": () => pickv(nCr(11, 2) * nCr(10, 2), 84, 100, 2310, 2475, 9900),
+  "snbt25-pm-d5s2-02": () => pickv((9 / 17) * (8 / 16) * (8 / 15), 27 / 170, 13 / 85, 12 / 85, 21 / 170, 6 / 85),
+  "snbt25-pm-d5s2-03": () => pickv((11 * nCr(10, 3) + nCr(11, 3) * 10) / nCr(21, 4), 81 / 133, 77 / 133, 70 / 133, 68 / 133, 66 / 133),
+  "snbt25-pm-d5s2-04": () => pickv((11 * 10 * 9 + 10 * 11 * 9) / (21 * 20 * 19), 42 / 133, 33 / 133, 30 / 133, 45 / 266, 33 / 266),
+  "snbt25-pm-d5s2-09": () => pickv((4 * 2.5) / (2.5 - 1), 25 / 3, 23 / 3, 22 / 3, 20 / 3, 19 / 3),
+  "snbt25-pm-d5s2-10": () => pickv(2 * (6 / (2.5 - 1)), 9, 8, 7, 6, 4),
+  "snbt25-pm-d5s2-12": () => {
+    const k = 5 / (5 - 3), s = 9 / (k - 1), A = k * s, kD = (A - 3) / s, h = 5 - 5 / kD;
+    return pickv(Math.round((3 - h) * 1000) / 10, 70, 60, 50, 45, 40);
+  },
 };

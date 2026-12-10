@@ -112,5 +112,71 @@
     "subtest": "pm",
     "title": "Teks 5",
     "body": "Agar tampak lebih estetis, Pak Tono bermaksud menambahkan sekat pada ruang tamu yang menyatu dengan ruang keluarga. Sekat berbentuk persegi panjang yang lebarnya setengah dari lebar ruangan dan tingginya sampai plafon. Sekat terbuat dari $x$ kaca-kaca persegi yang disatukan dengan bingkai kayu."
+  },
+  {
+    "id": "snbt25-pm-d4s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Dalam sebuah aula besar, terpasang sebuah lampu pada langit-langit dan cermin yang cukup besar pada salah satu dindingnya. Jarak lampu ke cermin 12 m. Setiap benda yang berada dalam aula memiliki dua bayangan, yaitu bayangan pertama diakibatkan oleh cahaya lampu dan bayangan kedua diakibatkan oleh pantulan cahaya lampu oleh cermin.\n\nMisalkan $P$ adalah titik pada lantai yang berada tepat di bawah lampu dan $Q$ adalah titik pada garis pertemuan cermin dan lantai sehingga $PQ$ tegak lurus garis tersebut.\n\nBagus berdiri di garis $PQ$ sehingga bayangan bahunya yang disebabkan oleh sinar lampu berada tepat pada titik $Q$."
+  },
+  {
+    "id": "snbt25-pm-d4s2-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Akan diadakan pemilihan kepala daerah dengan tiga calon, yaitu Sabar, Subur, dan Makmur. Sebelum dilaksanakan pemilihan, diadakan debat para calon. Pada debat pertama, panitia menyediakan 11 masalah kelompok ekonomi dan 9 masalah kelompok pendidikan. Masalah akan diberikan kepada para calon secara acak untuk dicari penyelesaiannya."
+  },
+  {
+    "id": "snbt25-pm-d4s2-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Cika mengendarai sepedanya pada jalan yang menurun. Pada detik ke-1, Cika menempuh jarak sejauh 1 m, detik ke-2 menempuh jarak 2 m, detik ke-3 menempuh jarak 4 m, detik ke-4 menempuh jarak 7 m, demikian seterusnya dengan pola yang sama sampai Cika mengakhiri perjalanannya di ujung jalan."
+  },
+  {
+    "id": "snbt25-pm-d4s2-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Pada salah satu sisi jalan raya yang lurus terdapat lampu penerangan jalan umum. Pada sisi yang lain, berdiri seorang anak bernama Kris. Tinggi badan Kris 180 cm, sedangkan panjang bayangannya 3,6 m."
+  },
+  {
+    "id": "snbt25-pm-d4s2-t5",
+    "subtest": "pm",
+    "title": "Teks 5",
+    "body": "Pada ruang pajang barang di suatu toko mainan, dinding bagian depannya dibuat dari $x$ kaca persegi, masing-masing berukuran 68 cm $\\times$ 68 cm, yang disusun membentuk persegi panjang."
+  },
+  {
+    "id": "snbt25-pm-d5s1-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Bu guru menyediakan 22 bacaan berbeda yang terdiri atas 12 bacaan tentang pahlawan dan 10 bacaan tentang kesehatan. Bu guru akan memberikan bacaan untuk dibaca oleh tiga siswa, yaitu Aisah, Banu, dan Candra; setiap siswa menerima satu bacaan yang berbeda. Setelah selesai membaca, siswa diminta membuat rangkuman isi bacaan. Bacaan yang diberikan kepada siswa dipilih secara acak."
+  },
+  {
+    "id": "snbt25-pm-d5s1-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Seorang pekerja pabrik baja ringan sedang menumpuk baja ringan. Produk baja ringan berbentuk balok dengan penampang persegi yang panjang sisinya 3 cm. Pekerja tersebut menumpuk baja ringan di atas meja yang tingginya 90 cm. Tinggi tumpukan baja ringan adalah 3 m dari lantai. Banyak baja ringan pada tiap tingkat selalu satu lebih sedikit daripada baja ringan pada tingkat di bawahnya. Pada tingkat paling atas terdapat 3 baja ringan. Tingkat ke-1 adalah tingkat paling bawah.\n\n*Catatan: modul menulis \"satu lebih banyak dari baja ringan pada tingkat di bawahnya\"; kalimat dibetulkan agar sesuai dengan tingkat teratas yang berisi 3 batang dan pilihan jawaban.*"
+  },
+  {
+    "id": "snbt25-pm-d5s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Toni berdiri di kantornya yang berada pada gedung bertingkat, yaitu Gedung A. Tinggi lantai kantor adalah 52,20 m di atas permukaan tanah. Pada saat berdiri, jarak mata Toni ke lantai kantor adalah 1,80 m. Kantor dilengkapi dengan jendela kaca setinggi 3 m yang dipasang menempel di atas lantai kantor (tepi bawah jendela setinggi lantai kantor). Di seberang jalan, berdiri gedung lain, yaitu Gedung B. Pandangan Toni ke luar hanya bisa melalui jendela itu."
+  },
+  {
+    "id": "snbt25-pm-d5s1-t5",
+    "subtest": "pm",
+    "title": "Teks 5",
+    "body": "Dinding bagian depan sebuah toko dipasangi jendela besar berbentuk persegi panjang berdiri yang dibuat dari $x$ panel kaca persegi, masing-masing berukuran 52 cm $\\times$ 52 cm."
+  },
+  {
+    "id": "snbt25-pm-d5s2-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Suatu kelurahan terdiri atas 21 RT yang terpisahkan oleh sebuah sungai. Di sebelah barat sungai terdapat 11 RT dan di sebelah timur sungai 10 RT. Setiap RT akan mendapatkan bantuan uang dari suatu perusahaan, masing-masing sebesar Rp10.000.000,00. Bantuan tidak diberikan sekaligus kepada semua RT, tetapi diberikan secara bertahap. Giliran RT yang akan mendapat bantuan ditentukan secara acak."
+  },
+  {
+    "id": "snbt25-pm-d5s2-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Pada suatu ruas jalan raya yang lurus terdapat lampu penerangan jalan umum yang ditempatkan pada median jalan (separator jalan, tepat di tengah lebar jalan). Di pinggir jalan terdapat dua tiang tegak yang sama tinggi. Jarak antarkedua tiang adalah 2 m. Titik $A$ dan $B$ adalah ujung bayangan kedua tiang oleh lampu tersebut. Jarak antara titik $A$ dan titik $B$ adalah 5 m."
   }
 ]
