@@ -3,13 +3,15 @@ import fs from "node:fs";
 import path from "node:path";
 import { cache } from "react";
 import matter from "gray-matter";
-import { getSubtest, type SubtestId } from "@/config/subtests";
+import { SUBTESTS, getSubtest, type SubtestId } from "@/config/subtests";
 import {
   questionFileSchema,
+  realBankSchema,
   stimulusFileSchema,
   topicFrontmatterSchema,
   tryoutSchema,
   type Question,
+  type RealBank,
   type Stimulus,
   type TopicFrontmatter,
   type Tryout,
@@ -106,4 +108,43 @@ export function clientBundle(questions: Question[]): QuestionBundle {
 export function clientTryout(t: Tryout): { tryout: Tryout; stimuli: Record<string, Stimulus> } {
   const { stimuli } = clientBundle(t.subtests.flatMap((s) => s.questions));
   return { tryout: { ...t, subtests: t.subtests.map((s) => ({ ...s, questions: s.questions.map(renderQuestion) })) }, stimuli };
+}
+
+/** Bank soal asli dari sumber luar (content/asli), urut subtes sesuai konfigurasi lalu nama file. */
+export const getRealBanks = cache((): RealBank[] => {
+  const order = SUBTESTS.map((s) => s.id as string);
+  return jsonFiles(path.join(CONTENT, "asli"))
+    .map((f) => realBankSchema.parse(JSON.parse(fs.readFileSync(f, "utf8"))))
+    .sort((a, b) => order.indexOf(a.subtest) - order.indexOf(b.subtest));
+});
+
+export function getRealBank(id: string): RealBank | undefined {
+  return getRealBanks().find((b) => b.id === id);
+}
+
+export function findRealSet(setId: string): { bank: RealBank; set: RealBank["sets"][number] } | undefined {
+  for (const bank of getRealBanks()) {
+    const set = bank.sets.find((s) => s.id === setId);
+    if (set) return { bank, set };
+  }
+  return undefined;
+}
+
+/** Ringkasan bank tanpa isi soal, untuk daftar dan untuk dikirim bersama bundel. */
+export interface RealBankInfo {
+  id: string;
+  subtest: SubtestId;
+  source: string;
+  title: string;
+  sets: { id: string; title: string; questionIds: string[] }[];
+}
+
+export function realBankInfo(b: RealBank): RealBankInfo {
+  return {
+    id: b.id,
+    subtest: b.subtest,
+    source: b.source,
+    title: b.title,
+    sets: b.sets.map((s) => ({ id: s.id, title: s.title, questionIds: s.questions.map((q) => q.id) })),
+  };
 }

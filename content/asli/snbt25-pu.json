@@ -1,0 +1,974 @@
+{
+  "id": "snbt25-pu",
+  "subtest": "pu",
+  "source": "mma-snbt-2025",
+  "title": "SNBT 2025 Penalaran Umum",
+  "sets": [
+    {
+      "id": "snbt25-pu-d1",
+      "title": "Day 1",
+      "questions": [
+        {
+          "id": "snbt25-pu-d1-01",
+          "subtest": "pu",
+          "topic": "kata-hubung-logika",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "Apabila tidak pernah menang dalam kompetisi tingkat daerah, atlet tidak boleh ikut audisi untuk pertandingan nasional. Hal ini berlaku bagi atlet badminton. Manakah simpulan berikut yang BENAR?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Atlet badminton diharapkan menang dalam kompetisi daerah agar dapat mengikuti kegiatan audisi nasional."
+            },
+            {
+              "key": "B",
+              "text": "Semua atlet boleh ikut audisi untuk pertandingan nasional jika pernah menang dalam kompetisi daerah."
+            },
+            {
+              "key": "C",
+              "text": "Para atlet boleh ikut audisi untuk pertandingan nasional meski tidak pernah menang di kompetisi daerah."
+            },
+            {
+              "key": "D",
+              "text": "Semua atlet pernah menang dalam kegiatan kompetisi di tingkat daerah, kecuali para pemain badminton."
+            },
+            {
+              "key": "E",
+              "text": "Atlet badminton tidak boleh mengikuti audisi pertandingan nasional jika tidak pernah menang di kompetisi daerah."
+            }
+          ],
+          "answer": "E",
+          "explanation": "Premis berbentuk implikasi: *jika tidak pernah menang di kompetisi daerah, maka tidak boleh ikut audisi nasional*, dan aturan itu berlaku untuk atlet badminton. Menerapkan aturan itu pada atlet badminton menghasilkan opsi E, yang hanya menyatakan ulang implikasinya.",
+          "whyWrong": {
+            "A": "\"Diharapkan menang\" adalah tafsiran tujuan, bukan simpulan logis dari premis.",
+            "B": "Ini konvers dari kontraposisinya (*pernah menang → boleh ikut*). Pernah menang adalah syarat perlu, belum tentu cukup.",
+            "C": "Bertentangan langsung dengan premis.",
+            "D": "Premis tidak membahas siapa yang pernah menang."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 1"
+        },
+        {
+          "id": "snbt25-pu-d1-02",
+          "subtest": "pu",
+          "topic": "silogisme",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Siswa Sekolah JKH yang menjadi juara nasional paduan suara mampu membuat lagu. Sebagian dari mereka juga mampu bermain teater musikal lebih baik dari siswa sekolah lain.\n\nBerdasarkan informasi di atas, manakah simpulan yang PALING TEPAT?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Semua siswa Sekolah JKH yang menjadi juara nasional lomba paduan suara mampu bermain teater musikal."
+            },
+            {
+              "key": "B",
+              "text": "Sebagian siswa yang kurang mahir dalam bermain teater bukan merupakan siswa dari Sekolah JKH."
+            },
+            {
+              "key": "C",
+              "text": "Siswa Sekolah JKH yang memenangkan juara nasional lomba paduan suara mampu membuat lagu dan bermain teater."
+            },
+            {
+              "key": "D",
+              "text": "Beberapa siswa Sekolah JKH mampu membuat lagu, tetapi tidak bisa membuat teater musikal."
+            },
+            {
+              "key": "E",
+              "text": "Beberapa siswa Sekolah JKH yang dapat membuat lagu juga dapat bermain teater musikal lebih baik dari sekolah lain."
+            }
+          ],
+          "answer": "E",
+          "explanation": "Semua siswa juara paduan suara mampu membuat lagu. *Sebagian dari mereka* (siswa juara itu) mampu bermain teater musikal lebih baik dari siswa sekolah lain. Jadi ada siswa JKH yang mampu membuat lagu **dan** bermain teater musikal lebih baik dari siswa sekolah lain: opsi E.",
+          "whyWrong": {
+            "A": "Hanya *sebagian* juara yang disebut mampu bermain teater musikal, bukan semua.",
+            "B": "Premis tidak membahas siswa yang kurang mahir bermain teater.",
+            "C": "Kemampuan bermain teater hanya berlaku untuk sebagian juara.",
+            "D": "Premis tidak menyebut ada siswa yang tidak bisa bermain teater musikal; \"sebagian\" tidak berarti sisanya pasti tidak bisa."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 2"
+        },
+        {
+          "id": "snbt25-pu-d1-03",
+          "subtest": "pu",
+          "topic": "kata-hubung-logika",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "Pada akhir pekan, SR akan menemani ibu arisan atau mengantar kakak bertemu temannya. Adiknya mengajaknya mengunjungi pameran buku. Karena lokasi pameran terlalu jauh, keduanya tidak jadi pergi ke pameran buku. Apa yang PALING MUNGKIN dilakukan SR pada akhir pekan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Menemani ibu arisan dan mengantar kakak bertemu temannya."
+            },
+            {
+              "key": "B",
+              "text": "Menikmati akhir minggu dengan bersantai bersama keluarga di rumah."
+            },
+            {
+              "key": "C",
+              "text": "Menemani ibu arisan atau mengantar kakak bertemu temannya."
+            },
+            {
+              "key": "D",
+              "text": "Menemani ibu arisan, tetapi tidak mengantar kakak bertemu temannya."
+            },
+            {
+              "key": "E",
+              "text": "Mengantar kakak bertemu temannya, tetapi tidak menemani ibu arisan."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Rencana awal SR berupa disjungsi: menemani ibu **atau** mengantar kakak. Ajakan ke pameran batal, jadi rencana awal tetap berlaku. Dari disjungsi tidak bisa dipastikan yang mana yang dilakukan, sehingga simpulan yang tepat tetap berbentuk \"atau\".",
+          "whyWrong": {
+            "A": "Disjungsi tidak menjamin keduanya dilakukan.",
+            "B": "Tidak ada informasi tentang bersantai di rumah; rencana awal SR tetap berlaku.",
+            "D": "Terlalu pasti: informasi tidak menentukan pilihan mana yang diambil.",
+            "E": "Terlalu pasti: informasi tidak menentukan pilihan mana yang diambil."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 3"
+        },
+        {
+          "id": "snbt25-pu-d1-04",
+          "subtest": "pu",
+          "topic": "generalisasi",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "Ketika festival seni tradisional diadakan di Pulau ABC, jumlah wisatawan meningkat dibandingkan ketika kegiatan tersebut tidak dilakukan. Hal serupa terjadi ketika pameran lukisan diadakan di Pulau ABC. Namun, ketika Pulau ABC mengadakan perayaan adat daerah, jumlah wisatawan yang datang tidak mengalami peningkatan.\n\nBerdasarkan informasi di atas, manakah dari pernyataan berikut yang PALING MUNGKIN BENAR?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Meskipun pameran lukisan diadakan di pulau lain, jumlah kunjungan wisatawan ke Pulau ABC tetap meningkat."
+            },
+            {
+              "key": "B",
+              "text": "Jumlah wisatawan akan mengalami penurunan ketika tidak diadakan kegiatan pameran lukisan di Pulau ABC."
+            },
+            {
+              "key": "C",
+              "text": "Mengadakan festival seni tradisional atau pameran lukisan di pulau lain akan menurunkan jumlah wisatawan di Pulau ABC."
+            },
+            {
+              "key": "D",
+              "text": "Mengadakan perayaan adat meningkatkan jumlah wisatawan dibandingkan dengan tidak mengadakannya."
+            },
+            {
+              "key": "E",
+              "text": "Mengadakan festival seni tradisional atau pameran lukisan di Pulau ABC meningkatkan jumlah kunjungan wisatawan."
+            }
+          ],
+          "answer": "E",
+          "explanation": "Data menunjukkan dua kegiatan (festival seni tradisional dan pameran lukisan) di Pulau ABC sama-sama diikuti kenaikan wisatawan. Generalisasi yang paling didukung: mengadakan salah satu kegiatan itu di Pulau ABC meningkatkan kunjungan wisatawan.",
+          "whyWrong": {
+            "A": "Informasi hanya tentang kegiatan di Pulau ABC, bukan di pulau lain.",
+            "B": "Yang dibandingkan adalah ada atau tidaknya kegiatan, bukan penurunan dari kondisi biasa.",
+            "C": "Tidak ada data tentang kegiatan di pulau lain.",
+            "D": "Bertentangan dengan informasi: perayaan adat tidak menaikkan jumlah wisatawan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 4"
+        },
+        {
+          "id": "snbt25-pu-d1-06",
+          "subtest": "pu",
+          "topic": "menilai-simpulan",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Listrik banyak digunakan orang untuk mendapatkan pencahayaan di dalam ruangan. Selain itu, listrik juga menjadi sarana untuk menggerakkan mesin di pabrik. Namun, penggunaan listrik yang berlebihan dapat menyebabkan dampak negatif bagi diri sendiri dan lingkungan. Penggunaan listrik yang berlebihan dapat membebani anggaran rumah tangga dan meningkatkan polusi udara.\n\nBerdasarkan informasi tersebut, manakah pernyataan berikut yang PASTI SALAH?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Polusi udara meningkat karena penggunaan listrik yang berlebihan."
+            },
+            {
+              "key": "B",
+              "text": "Anggaran rumah tangga meningkat karena penggunaan listrik."
+            },
+            {
+              "key": "C",
+              "text": "Listrik dapat menyebabkan orang dapat mengatur suhu ruangan."
+            },
+            {
+              "key": "D",
+              "text": "Pengguna peralatan elektronik mungkin tidak menggunakan listrik."
+            },
+            {
+              "key": "E",
+              "text": "Penggunaan listrik berlebihan tidak menyebabkan polusi udara dan air."
+            }
+          ],
+          "answer": "E",
+          "explanation": "Teks menyatakan penggunaan listrik berlebihan **meningkatkan polusi udara**. Opsi E menyangkal bahwa penggunaan berlebihan menyebabkan polusi udara, sehingga bertentangan langsung dengan teks dan pasti salah.",
+          "whyWrong": {
+            "A": "Sesuai dengan teks, jadi pasti benar.",
+            "B": "Sejalan dengan teks (membebani anggaran); paling tidak mungkin benar, bukan pasti salah.",
+            "C": "Tidak dibahas teks, jadi tidak dapat dipastikan salah.",
+            "D": "Tidak dibahas teks (misalnya alat bertenaga baterai atau tenaga surya), jadi tidak pasti salah."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 6"
+        },
+        {
+          "id": "snbt25-pu-d1-07",
+          "subtest": "pu",
+          "topic": "generalisasi",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Mengonsumsi sayuran mentah banyak dilakukan karena rasanya yang segar dan variasinya berbagai macam. Salah satu jenis sayuran mentah yang banyak dikonsumsi adalah sayuran jenis X yang warnanya cerah dan banyak mengandung air.\n\nBerdasarkan paparan tersebut, manakah simpulan yang PALING TEPAT?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Semua sayuran yang masih mentah banyak mengandung air."
+            },
+            {
+              "key": "B",
+              "text": "Sayuran mentah selain jenis X tidak memiliki warna yang cerah."
+            },
+            {
+              "key": "C",
+              "text": "Hanya sayuran mentah jenis X yang variasinya berbagai macam."
+            },
+            {
+              "key": "D",
+              "text": "Beberapa orang makan sayuran mentah jenis X karena menggugah selera."
+            },
+            {
+              "key": "E",
+              "text": "Sayuran mentah yang rasanya segar pasti warnanya cerah."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Sayuran mentah banyak dikonsumsi karena rasanya segar, dan jenis X termasuk yang banyak dikonsumsi. Simpulan yang wajar dan tidak berlebihan: ada orang yang memakan sayuran X karena menarik selera (segar, cerah). Opsi lain semuanya generalisasi berlebihan dengan kata *semua*, *hanya*, *tidak*, atau *pasti*.",
+          "whyWrong": {
+            "A": "Kandungan air hanya disebut untuk jenis X, bukan semua sayuran mentah.",
+            "B": "Tidak ada informasi tentang warna sayuran lain.",
+            "C": "Variasi yang beragam adalah sifat sayuran mentah secara umum, bukan hanya jenis X.",
+            "E": "Tidak ada hubungan pasti antara rasa segar dan warna cerah."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 7"
+        },
+        {
+          "id": "snbt25-pu-d1-08",
+          "subtest": "pu",
+          "topic": "modus-ponens-tollens",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "Saat ini hanya ada beberapa penjual asongan di stasiun kota karena stasiun kota sepi penumpang. Biasanya, jika jam kantor selesai, stasiun kota ramai dipenuhi penumpang.\n\nBerdasarkan pernyataan di atas, manakah simpulan yang BENAR?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Saat ini waktunya jam kantor selesai."
+            },
+            {
+              "key": "B",
+              "text": "Saat ini stasiun kota ramai oleh penumpang."
+            },
+            {
+              "key": "C",
+              "text": "Saat ini bukan waktunya jam kantor selesai."
+            },
+            {
+              "key": "D",
+              "text": "Saat ini stasiun kota ramai dengan pedagang asongan."
+            },
+            {
+              "key": "E",
+              "text": "Saat ini banyak penumpang kereta di stasiun kota."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Premis: *jika jam kantor selesai → stasiun ramai*. Fakta: stasiun sepi (tidak ramai). Dengan modus tollens, saat ini **bukan** waktu jam kantor selesai.",
+          "whyWrong": {
+            "A": "Bertentangan dengan hasil modus tollens.",
+            "B": "Bertentangan dengan fakta bahwa stasiun sepi.",
+            "D": "Teks menyebut hanya ada beberapa penjual asongan.",
+            "E": "Bertentangan dengan fakta bahwa stasiun sepi penumpang."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 8"
+        },
+        {
+          "id": "snbt25-pu-d1-09",
+          "subtest": "pu",
+          "topic": "sebab-akibat",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Siswa X menjuarai olimpiade matematika berkat dukungan keluarga dan dorongan dalam dirinya. Adanya dorongan dalam diri terlihat dari pengurangan waktu bermain dan intensitas mengikuti bimbingan di luar kelas. Selain itu, dukungan keluarga menyebabkan siswa lebih percaya diri yang ditunjukkan oleh sikapnya yang tenang saat menghadapi lomba dan optimis saat mengikuti kejuaraan.\n\nJika siswa X merasa optimis saat mengikuti kejuaraan, manakah kesimpulan di bawah ini yang PALING MUNGKIN BENAR?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Keluarganya memberikan dukungan penuh kepada siswa tersebut."
+            },
+            {
+              "key": "B",
+              "text": "Siswa tersebut secara konsisten mengurangi waktu bermainnya."
+            },
+            {
+              "key": "C",
+              "text": "Siswa X memiliki dorongan yang sangat kuat untuk menjadi juara."
+            },
+            {
+              "key": "D",
+              "text": "Siswa tersebut mengikuti bimbingan belajar dengan konsentrasi yang tinggi."
+            },
+            {
+              "key": "E",
+              "text": "Siswa tersebut sering menjuarai perlombaan olimpiade matematika."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Rantai sebab-akibat di teks: dukungan keluarga → percaya diri → tenang dan **optimis** saat kejuaraan. Jadi sikap optimis paling mungkin bersumber dari dukungan keluarga.",
+          "whyWrong": {
+            "B": "Pengurangan waktu bermain adalah tanda dorongan dalam diri, bukan sebab sikap optimis.",
+            "C": "Dorongan dalam diri ditandai hal lain (waktu bermain, bimbingan), bukan sikap optimis.",
+            "D": "Konsentrasi saat bimbingan tidak dibahas.",
+            "E": "Teks hanya menyebut satu kemenangan olimpiade."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 9"
+        },
+        {
+          "id": "snbt25-pu-d1-12",
+          "subtest": "pu",
+          "topic": "memperkuat-memperlemah",
+          "difficulty": 3,
+          "type": "mcq",
+          "prompt": "Ahli Pendidikan 1 menyatakan bahwa Sekolah O memiliki kualitas sebagai sekolah alam yang lebih baik dibandingkan dengan Sekolah P. Ahli Pendidikan 2 menyatakan bahwa Sekolah P menggunakan lebih banyak waktunya untuk belajar teori di ruangan kelas. Fakta menyatakan bahwa Sekolah P mendapat penghargaan adiwiyata, yaitu sekolah yang mengintegrasikan lingkungan ke dalam sekolah.\n\nManakah pernyataan yang PALING TEPAT berdasarkan fakta tersebut?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Memperkuat pernyataan Ahli Pendidikan 1."
+            },
+            {
+              "key": "B",
+              "text": "Memperlemah pernyataan Ahli Pendidikan 1."
+            },
+            {
+              "key": "C",
+              "text": "Memperkuat pernyataan Ahli Pendidikan 2."
+            },
+            {
+              "key": "D",
+              "text": "Memperlemah pernyataan Ahli Pendidikan 2."
+            },
+            {
+              "key": "E",
+              "text": "Tidak relevan dengan pernyataan Ahli Pendidikan 1 dan Ahli Pendidikan 2."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Penghargaan adiwiyata menunjukkan Sekolah P berhasil mengintegrasikan lingkungan ke dalam sekolah, ciri utama kualitas sekolah alam. Fakta ini langsung menyerang klaim Ahli 1 bahwa kualitas Sekolah P sebagai sekolah alam kalah dari Sekolah O. Klaim Ahli 2 menyangkut porsi waktu belajar teori di kelas; penghargaan itu tidak memberi data tentang porsi waktu, jadi hubungannya jauh lebih lemah.",
+          "whyWrong": {
+            "A": "Fakta justru menunjukkan Sekolah P unggul dalam aspek lingkungan.",
+            "C": "Penghargaan berbasis lingkungan tidak mendukung klaim bahwa P banyak belajar teori di kelas.",
+            "D": "Fakta tidak membahas porsi waktu belajar, jadi tidak langsung melemahkan Ahli 2; hubungannya dengan Ahli 1 jauh lebih langsung.",
+            "E": "Fakta relevan dengan kualitas sekolah alam yang dibahas Ahli 1."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 12"
+        },
+        {
+          "id": "snbt25-pu-d1-13",
+          "subtest": "pu",
+          "topic": "menilai-simpulan",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Melukis bermanfaat untuk meningkatkan kemampuan kecerdasan karena mengembangkan pemikiran abstrak. Selain itu, melukis juga melatih motorik halus dan mengembangkan kreativitas. Meskipun demikian, terlalu lama melukis dapat berdampak negatif, seperti memunculkan rasa bosan yang dapat menurunkan minat belajar.\n\nBerdasarkan informasi tersebut, manakah pernyataan berikut yang PASTI BENAR?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Beberapa orang yang memiliki minat belajar tinggi akan menyukai kegiatan melukis."
+            },
+            {
+              "key": "B",
+              "text": "Kegiatan melukis cenderung menurunkan minat belajar seseorang."
+            },
+            {
+              "key": "C",
+              "text": "Beberapa masalah terkait kejenuhan disebabkan melukis yang terlalu lama."
+            },
+            {
+              "key": "D",
+              "text": "Kurangnya daya kreativitas dapat diatasi dengan melakukan kegiatan melukis."
+            },
+            {
+              "key": "E",
+              "text": "Orang yang mengalami rasa bosan biasanya menghabiskan waktunya dengan melukis."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Teks menyatakan melukis terlalu lama dapat memunculkan rasa bosan (kejenuhan). Jadi ada masalah kejenuhan yang bersumber dari melukis terlalu lama: opsi C langsung didukung teks.",
+          "whyWrong": {
+            "A": "Hubungan minat belajar tinggi dengan menyukai melukis tidak dibahas.",
+            "B": "Yang menurunkan minat belajar adalah melukis *terlalu lama*, bukan melukis secara umum.",
+            "D": "Teks hanya menyebut melukis mengembangkan kreativitas; belum pasti mampu mengatasi kekurangan kreativitas.",
+            "E": "Arah sebab-akibatnya terbalik dan tidak dibahas teks."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 13"
+        },
+        {
+          "id": "snbt25-pu-d1-14",
+          "subtest": "pu",
+          "topic": "generalisasi",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Kota ZZ dikenal sebagai kota hijau yang mengutamakan kesehatan lingkungan. Hal ini terlihat dari berbagai program ramah lingkungan yang diterapkan, seperti penanaman pohon secara berkala di ruang umum. Selain itu, pemerintah kota juga memberikan insentif kepada RT yang berpartisipasi aktif dalam kegiatan pelestarian lingkungan. Berdasarkan data yang tercatat, setidaknya setiap tahun ada lima RT yang mendapatkan penghargaan.\n\nBerdasarkan paragraf di atas, manakah di bawah ini pernyataan yang PALING MUNGKIN BENAR mengenai Kota ZZ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Jumlah RT yang mendapatkan penghargaan akan meningkat setiap tahun."
+            },
+            {
+              "key": "B",
+              "text": "Kota ZZ hanya memberikan insentif kepada warga menanam pohon di ruang umum."
+            },
+            {
+              "key": "C",
+              "text": "Setiap tahun ada RT yang akan mendapatkan insentif dari Pemerintah Kota ZZ."
+            },
+            {
+              "key": "D",
+              "text": "Pemerintah Kota ZZ tidak memberikan insentif sebelum ada program ramah lingkungan."
+            },
+            {
+              "key": "E",
+              "text": "Sebelum ada penghargaan, tidak ada RT ikut dalam program ramah lingkungan."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Data mencatat setiap tahun setidaknya lima RT mendapat penghargaan atas partisipasi aktif. Pola yang konsisten ini paling mendukung dugaan bahwa setiap tahun ada RT yang menerima insentif dari pemerintah kota.",
+          "whyWrong": {
+            "A": "Data hanya menyebut \"setidaknya lima\", tidak ada tren kenaikan.",
+            "B": "Insentif diberikan kepada RT yang aktif dalam pelestarian lingkungan, bukan hanya penanam pohon; kata *hanya* berlebihan.",
+            "D": "Tidak ada informasi tentang masa sebelum program.",
+            "E": "Tidak ada informasi tentang masa sebelum penghargaan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 14"
+        },
+        {
+          "id": "snbt25-pu-d1-15",
+          "subtest": "pu",
+          "topic": "memperkuat-memperlemah",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "Seorang remaja hendak membeli sepatu yang nyaman untuk berlari. Sepatu X cocok dengan kebutuhannya, tetapi harganya mahal. Sepatu Y kurang cocok, tetapi harganya murah. Pelari tersebut akhirnya membeli sepatu X untuk memenuhi kebutuhannya sambil menghindari lecet kaki saat dipakai di lapangan.\n\nManakah yang PALING MEMPERKUAT keputusan remaja tersebut?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Remaja tersebut sering berolahraga dengan menggunakan sepatu tersebut."
+            },
+            {
+              "key": "B",
+              "text": "Remaja tersebut memiliki tabungan yang cukup untuk membeli sepatu."
+            },
+            {
+              "key": "C",
+              "text": "Kenyamanan sepatu bukan pertimbangan penting untuk berlari jarak jauh."
+            },
+            {
+              "key": "D",
+              "text": "Sepatu X banyak digunakan oleh para pelari jarak jauh profesional."
+            },
+            {
+              "key": "E",
+              "text": "Sepatu Y memiliki model yang menarik sehingga banyak dipakai remaja."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Satu-satunya kelemahan sepatu X adalah harganya mahal. Jika remaja itu punya tabungan cukup, kendala harga hilang, sehingga keputusan membeli X (yang cocok dengan kebutuhannya) makin kuat.",
+          "whyWrong": {
+            "A": "Sepatu belum dibeli saat keputusan dibuat; pernyataan ini tidak menjawab kendala harga.",
+            "C": "Justru memperlemah, karena alasan memilih X adalah kenyamanan.",
+            "D": "Bukan alasan yang dipakai remaja itu; tidak menjawab masalah harga.",
+            "E": "Mendukung pilihan Y, bukan X."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 15"
+        },
+        {
+          "id": "snbt25-pu-d1-16",
+          "subtest": "pu",
+          "topic": "memperkuat-memperlemah",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Kualitas suara gitar dinilai sebagai faktor yang paling dibutuhkan untuk mendukung keberhasilan pemusik saat di panggung. Peneliti berpendapat bahwa suara gitar merek X kurang jernih dibandingkan merek Y.\n\nManakah pernyataan di bawah ini yang PALING MEMPERLEMAH pendapat peneliti tersebut?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gitar merek Y sering dipakai oleh pemusik konser-konser besar."
+            },
+            {
+              "key": "B",
+              "text": "Gitar merek X lebih jarang digunakan pemusik profesional."
+            },
+            {
+              "key": "C",
+              "text": "Gitar merek Y sudah terkenal kualitasnya di kalangan pemusik."
+            },
+            {
+              "key": "D",
+              "text": "Kualitas lagu ditentukan oleh kreativitas pemusik."
+            },
+            {
+              "key": "E",
+              "text": "Gitar merek X dibuat dari bahan pilihan yang berkualitas."
+            }
+          ],
+          "answer": "E",
+          "explanation": "Pendapat peneliti: suara X kurang jernih dibanding Y. Bahan pilihan yang berkualitas adalah alasan untuk menduga suara X baik, sehingga hanya opsi E yang bergerak melawan pendapat tersebut.",
+          "whyWrong": {
+            "A": "Mengunggulkan Y, jadi memperkuat pendapat peneliti.",
+            "B": "Mengesankan X kurang diminati, cenderung memperkuat pendapat peneliti.",
+            "C": "Mengunggulkan Y, jadi memperkuat pendapat peneliti.",
+            "D": "Membahas kualitas lagu, bukan kejernihan suara gitar; tidak relevan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 16"
+        },
+        {
+          "id": "snbt25-pu-d1-17",
+          "subtest": "pu",
+          "topic": "memperkuat-memperlemah",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Manajer Keuangan PT X mengungkapkan bahwa tingkat pembelian bahan baku mengalami kenaikan yang berarti dalam dua semester ini. Hal ini disebabkan PT X berhasil menjalankan program promosi di akhir tahun.\n\nManakah pernyataan berikut yang jika benar akan MEMPERKUAT pernyataan Manajer Keuangan PT X?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Jumlah peserta program promosi di akhir tahun belakangan ini lebih banyak."
+            },
+            {
+              "key": "B",
+              "text": "Perusahaan-perusahaan lain tidak menjalankan program promosi di akhir tahun."
+            },
+            {
+              "key": "C",
+              "text": "Tidak semua pelanggan memanfaatkan program promosi di akhir tahun."
+            },
+            {
+              "key": "D",
+              "text": "Sejak dulu, pelanggan tertarik mengikuti program promosi di akhir tahun."
+            },
+            {
+              "key": "E",
+              "text": "Program promosi di akhir tahun fokus pada penjualan produk baru."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Klaim manajer: kenaikan pembelian disebabkan keberhasilan promosi akhir tahun. Bukti bahwa peserta promosi belakangan ini memang lebih banyak menunjukkan promosi itu berhasil dan sejalan waktunya dengan kenaikan, sehingga memperkuat hubungan sebab-akibatnya.",
+          "whyWrong": {
+            "B": "Tentang perusahaan lain; tidak menunjukkan promosi PT X yang menyebabkan kenaikan.",
+            "C": "Cenderung memperlemah, karena dampak promosi terbatas.",
+            "D": "Jika sejak dulu sama saja, promosi tidak menjelaskan kenaikan yang baru terjadi.",
+            "E": "Tidak menghubungkan promosi dengan kenaikan pembelian."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 17"
+        },
+        {
+          "id": "snbt25-pu-d1-18",
+          "subtest": "pu",
+          "topic": "pola-analogi",
+          "difficulty": 3,
+          "type": "mcq",
+          "prompt": "Sejak dahulu, masyarakat Desa XY melestarikan tradisi tarian ritual sakral yang mengandung nilai-nilai sosial yang tinggi untuk menyatukan masyarakat desa. Seperti halnya api unggun yang menghangatkan dan menyatukan orang-orang di malam yang dingin, tarian itu menjadi simbol keakraban dan kebersamaan masyarakat sehingga mempererat ikatan antargenerasi. Jika persatuan masyarakat memudar, rasa memiliki terhadap tradisi Desa XY akan berkurang dan kemungkinan konflik antarwarga akan meningkat.\n\nBerdasarkan paragraf tersebut, jika tarian ritual disamakan dengan api unggun, manakah di bawah ini simpulan yang PALING MUNGKIN BENAR?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tradisi api unggun yang tidak dilestarikan menurunkan rasa memiliki terhadap tradisi Desa XY."
+            },
+            {
+              "key": "B",
+              "text": "Jika tradisi tarian ritual sakral dilestarikan, konflik antarwarga dapat dicegah."
+            },
+            {
+              "key": "C",
+              "text": "Tingginya konflik antarwarga desa ditandai dengan seringnya terjadi ritual diadakan."
+            },
+            {
+              "key": "D",
+              "text": "Ikatan antargenerasi tidak akrab hanya jika tradisi tarian ritual tidak dilestarikan."
+            },
+            {
+              "key": "E",
+              "text": "Tradisi tarian ritual sakral seperti api unggun yang menyatukan masyarakat desa."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Seperti api unggun yang menyatukan orang, tarian ritual menjaga persatuan masyarakat. Teks menyebut memudarnya persatuan meningkatkan kemungkinan konflik. Maka, melestarikan tarian (yang menjaga persatuan) paling mungkin membantu mencegah konflik antarwarga.",
+          "whyWrong": {
+            "A": "Api unggun hanya perumpamaan, bukan tradisi Desa XY.",
+            "C": "Bertentangan dengan teks: ritual justru menyatukan, bukan penanda konflik.",
+            "D": "Kata *hanya jika* terlalu kuat; ada faktor lain yang bisa membuat ikatan tidak akrab.",
+            "E": "Hanya mengulang perumpamaan, bukan simpulan dari informasi teks."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 18"
+        },
+        {
+          "id": "snbt25-pu-d1-19",
+          "subtest": "pu",
+          "topic": "kata-hubung-logika",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Seorang atlet lari ingin meningkatkan performa tubuhnya untuk menghadapi kompetisi tingkat nasional. Karena harus menjaga asupan gizi dengan anggaran yang terbatas, ia harus memilih antara mengonsumsi makanan tinggi protein atau mengonsumsi makanan tinggi karbohidrat. Jika memilih makanan tinggi protein, ia dapat menghasilkan otot yang lebih kuat. Namun, jika memilih makanan tinggi karbohidrat, ia akan memiliki lebih banyak energi untuk latihan dan mengikuti kompetisi.\n\nBerdasarkan bacaan di atas, manakah dari pernyataan berikut yang PALING TEPAT menggambarkan keputusan atlet lari tersebut?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Jika memilih makanan tinggi protein, ia akan memiliki otot yang kuat maupun memiliki lebih banyak energi untuk latihan dan mengikuti kompetisi."
+            },
+            {
+              "key": "B",
+              "text": "Jika keduanya, ia akan memiliki otot yang kuat atau memiliki lebih banyak energi untuk latihan dan mengikuti kompetisi."
+            },
+            {
+              "key": "C",
+              "text": "Jika memilih salah satu jenis makanan, ia akan memiliki otot yang kuat atau memiliki lebih banyak energi untuk latihan dan mengikuti kompetisi."
+            },
+            {
+              "key": "D",
+              "text": "Jika memilih makanan tinggi karbohidrat, ia tidak akan memiliki otot yang kuat."
+            },
+            {
+              "key": "E",
+              "text": "Jika memilih salah satu jenis makanan, ia tidak akan memiliki otot yang kuat dan memiliki lebih banyak energi untuk latihan dan mengikuti kompetisi."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Atlet harus memilih **satu** dari dua jenis makanan. Protein → otot lebih kuat; karbohidrat → energi lebih banyak. Apa pun pilihannya, ia mendapat salah satu hasil: otot kuat **atau** energi lebih banyak (dilema konstruktif).",
+          "whyWrong": {
+            "A": "Protein hanya dikaitkan dengan otot, bukan energi.",
+            "B": "Anggaran terbatas membuatnya tidak bisa memilih keduanya.",
+            "D": "Teks tidak menyatakan karbohidrat membuat otot tidak kuat; itu kekeliruan menyangkal anteseden.",
+            "E": "Bertentangan dengan teks: tiap pilihan justru memberi salah satu manfaat."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 19"
+        },
+        {
+          "id": "snbt25-pu-d1-21",
+          "subtest": "pu",
+          "topic": "pola-bilangan",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Suatu turnamen olahraga dilaksanakan selama seminggu. Jumlah penonton turnamen olahraga tersebut dari hari ketiga sampai dengan hari ketujuh berturut-turut adalah 66, 73, 70, 77, dan 74. Jika pola perubahan jumlah penonton tersebut konstan sejak hari pertama, jumlah penonton turnamen olahraga di hari pertama adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "62"
+            },
+            {
+              "key": "B",
+              "text": "63"
+            },
+            {
+              "key": "C",
+              "text": "70"
+            },
+            {
+              "key": "D",
+              "text": "72"
+            },
+            {
+              "key": "E",
+              "text": "76"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Selisih berurutan: $73-66=+7$, $70-73=-3$, $77-70=+7$, $74-77=-3$. Polanya bergantian $+7, -3$. Karena perubahan hari ke-3 ke hari ke-4 adalah $+7$, perubahan hari ke-2 ke hari ke-3 adalah $-3$ dan hari ke-1 ke hari ke-2 adalah $+7$.\n\nHari ke-2 $= 66 + 3 = 69$, hari ke-1 $= 69 - 7 = 62$.\n\n*Catatan: soal asli menulis \"jumlah penonton ... bersifat konstan\"; maksudnya pola perubahannya tetap. Redaksi di sini diperjelas.*",
+          "whyWrong": {
+            "B": "Hasil jika langkah mundur keliru (misalnya hanya mengurangi 3).",
+            "C": "Hasil jika urutan $+7, -3$ dibalik saat mundur.",
+            "D": "Tidak sesuai pola selisih.",
+            "E": "Tidak sesuai pola selisih."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 21"
+        },
+        {
+          "id": "snbt25-pu-d1-22",
+          "subtest": "pu",
+          "topic": "perbandingan-persen",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "Di koloni Mars pada tahun 2100, oksigen, air, dan makanan diproduksi dengan rasio $5 : 4 : 3$ untuk mendukung kehidupan. Jika persediaan oksigen yang digunakan dalam sehari adalah 50 liter, berapa liter makanan yang dibutuhkan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "20 liter"
+            },
+            {
+              "key": "B",
+              "text": "25 liter"
+            },
+            {
+              "key": "C",
+              "text": "30 liter"
+            },
+            {
+              "key": "D",
+              "text": "35 liter"
+            },
+            {
+              "key": "E",
+              "text": "40 liter"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Oksigen : makanan $= 5 : 3$. Jika oksigen 50 liter, satu bagian $= 50 : 5 = 10$ liter, sehingga makanan $= 3 \\times 10 = 30$ liter.",
+          "whyWrong": {
+            "A": "Memakai 2 bagian.",
+            "B": "Setengah dari oksigen, bukan sesuai rasio.",
+            "D": "Tidak sesuai rasio.",
+            "E": "Itu kebutuhan air (4 bagian)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 22"
+        },
+        {
+          "id": "snbt25-pu-d1-25",
+          "subtest": "pu",
+          "topic": "tabel-grafik",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Data rekrutmen sebuah perusahaan (dibaca dari diagram garis pada soal asli):\n\n| Tahun | Diterima (orang) | Ditolak (orang) |\n|---|---|---|\n| 2019 | 20 | 5 |\n| 2020 | 25 | 15 |\n| 2021 | 15 | 10 |\n| 2022 | 25 | 20 |\n| 2023 | 30 | 15 |\n\nBerdasarkan data tersebut, pada tahun berapa perusahaan menerima pelamar dengan persentase PALING KECIL?",
+          "options": [
+            {
+              "key": "A",
+              "text": "2019"
+            },
+            {
+              "key": "B",
+              "text": "2020"
+            },
+            {
+              "key": "C",
+              "text": "2021"
+            },
+            {
+              "key": "D",
+              "text": "2022"
+            },
+            {
+              "key": "E",
+              "text": "2023"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Persentase diterima $= \\frac{\\text{diterima}}{\\text{diterima} + \\text{ditolak}}$.\n\n- 2019: $20/25 = 80\\%$\n- 2020: $25/40 = 62{,}5\\%$\n- 2021: $15/25 = 60\\%$\n- 2022: $25/45 \\approx 55{,}6\\%$\n- 2023: $30/45 \\approx 66{,}7\\%$\n\nPersentase terkecil pada 2022.\n\n*Catatan: diagram garis pada soal asli ditulis ulang sebagai tabel.*",
+          "whyWrong": {
+            "A": "Persentase tertinggi (80%).",
+            "B": "62,5%, bukan yang terkecil.",
+            "C": "Jumlah diterima paling sedikit, tetapi persentasenya 60%, masih di atas 2022.",
+            "E": "66,7%, bukan yang terkecil."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 25"
+        },
+        {
+          "id": "snbt25-pu-d1-26",
+          "subtest": "pu",
+          "topic": "tabel-grafik",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "Persentase peserta lomba senam di Desa A menurut RW (dibaca dari diagram lingkaran pada soal asli):\n\n| RW | Persentase |\n|---|---|\n| RW 1 | 13% |\n| RW 2 | 19% |\n| RW 3 | 23% |\n| RW 4 | 28% |\n| RW 5 | 17% |\n\nJika total peserta senam di Desa A adalah 200 orang, total jumlah peserta senam dari RW dengan persentase kehadiran kurang dari 20% adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "60"
+            },
+            {
+              "key": "B",
+              "text": "72"
+            },
+            {
+              "key": "C",
+              "text": "74"
+            },
+            {
+              "key": "D",
+              "text": "98"
+            },
+            {
+              "key": "E",
+              "text": "102"
+            }
+          ],
+          "answer": "D",
+          "explanation": "RW dengan persentase di bawah 20%: 13%, 19%, dan 17%. Jumlahnya $13 + 19 + 17 = 49\\%$, sehingga pesertanya $49\\% \\times 200 = 98$ orang.\n\n*Catatan: diagram lingkaran pada soal asli ditulis ulang sebagai tabel.*",
+          "whyWrong": {
+            "A": "Hanya menghitung 13% + 17%.",
+            "B": "Tidak sesuai penjumlahan persentase.",
+            "C": "Tidak sesuai penjumlahan persentase.",
+            "E": "Itu 51%, yaitu RW dengan persentase 20% ke atas."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 26"
+        },
+        {
+          "id": "snbt25-pu-d1-27",
+          "subtest": "pu",
+          "topic": "pola-bilangan",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Sebuah usaha kecil menengah pembuat roti membeli tepung terigu selama lima hari berturut-turut sebanyak 3, 5, 7, 9, dan 11 kg. Pengolahan tepung tersebut menghasilkan roti sebanyak 5, 8, 9, 12, dan 13 kg. Jika tren perubahan tersebut bersifat konstan, berapa kg roti yang dihasilkan pada hari ke-6?",
+          "options": [
+            {
+              "key": "A",
+              "text": "14"
+            },
+            {
+              "key": "B",
+              "text": "15"
+            },
+            {
+              "key": "C",
+              "text": "16"
+            },
+            {
+              "key": "D",
+              "text": "17"
+            },
+            {
+              "key": "E",
+              "text": "18"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Selisih hasil roti: $8-5=3$, $9-8=1$, $12-9=3$, $13-12=1$. Polanya bergantian $+3, +1$, sehingga hari ke-6 bertambah 3: $13 + 3 = 16$ kg.",
+          "whyWrong": {
+            "A": "Menambah 1, padahal giliran berikutnya $+3$.",
+            "B": "Menambah 2 (rata-rata selisih).",
+            "D": "Tidak sesuai pola.",
+            "E": "Tidak sesuai pola."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 27"
+        },
+        {
+          "id": "snbt25-pu-d1-28",
+          "subtest": "pu",
+          "topic": "perbandingan-persen",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "Jumlah penggunaan pupuk tahun lalu 20% lebih sedikit dibandingkan jumlah yang digunakan tahun ini. Jika jumlah pupuk yang digunakan tahun ini adalah 240 kg, berapakah jumlah pupuk yang digunakan tahun lalu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "180 kg"
+            },
+            {
+              "key": "B",
+              "text": "185 kg"
+            },
+            {
+              "key": "C",
+              "text": "190 kg"
+            },
+            {
+              "key": "D",
+              "text": "192 kg"
+            },
+            {
+              "key": "E",
+              "text": "200 kg"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Acuannya tahun ini. Tahun lalu $= 240 - 20\\% \\times 240 = 240 \\times 0{,}8 = 192$ kg.",
+          "whyWrong": {
+            "A": "Mengurangi 25%.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Hasil jika acuannya tahun lalu ($240 = 1{,}2 \\times 200$)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 28"
+        },
+        {
+          "id": "snbt25-pu-d1-29",
+          "subtest": "pu",
+          "topic": "perbandingan-persen",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Bacalah dua informasi berikut!\n\n(1) Dari total 1.500 siswa, sebanyak 900 siswa mengikuti kegiatan ekstrakurikuler.\n\n(2) Setiap kegiatan ekstrakurikuler diikuti oleh 30 hingga 60 siswa dengan beberapa siswa mengikuti lebih dari satu kegiatan.\n\nPilihlah informasi yang dapat digunakan untuk menjawab pertanyaan, \"Apakah lebih dari setengah jumlah siswa mengikuti setidaknya satu kegiatan ekstrakurikuler?\"",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cukup (1)."
+            },
+            {
+              "key": "B",
+              "text": "Cukup (2)."
+            },
+            {
+              "key": "C",
+              "text": "Informasi (1) dan (2)."
+            },
+            {
+              "key": "D",
+              "text": "Menggunakan (1) saja atau (2) saja."
+            },
+            {
+              "key": "E",
+              "text": "Kedua informasi tidak cukup."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Dari (1): $900/1.500 = 60\\% > 50\\%$, jadi pertanyaan terjawab (ya). Dari (2): jumlah kegiatan tidak diketahui dan ada siswa yang ikut lebih dari satu kegiatan, sehingga banyak siswa peserta tidak bisa ditentukan. Jadi cukup (1) saja.",
+          "whyWrong": {
+            "B": "Tanpa jumlah kegiatan dan besar irisan, (2) tidak memberi banyak siswa peserta.",
+            "C": "(1) saja sudah cukup.",
+            "D": "(2) saja tidak cukup.",
+            "E": "(1) saja sudah cukup."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 29"
+        },
+        {
+          "id": "snbt25-pu-d1-30",
+          "subtest": "pu",
+          "topic": "tabel-grafik",
+          "difficulty": 3,
+          "type": "mcq",
+          "prompt": "Keuntungan penjualan sayuran biasa $\\frac{1}{5}$ dari sayuran organik (per kg). Berikut data penjualan dari lima toko pada minggu ini.\n\n| Toko | Sayuran biasa (kg) | Sayuran organik (kg) |\n|---|---|---|\n| I | 35 | 45 |\n| II | 30 | 50 |\n| III | 40 | 45 |\n| IV | 25 | 50 |\n| V | 65 | 35 |\n\nToko manakah yang memiliki keuntungan TERBESAR?",
+          "options": [
+            {
+              "key": "A",
+              "text": "I"
+            },
+            {
+              "key": "B",
+              "text": "II"
+            },
+            {
+              "key": "C",
+              "text": "III"
+            },
+            {
+              "key": "D",
+              "text": "IV"
+            },
+            {
+              "key": "E",
+              "text": "V"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Misalkan keuntungan sayuran organik 5 satuan/kg, maka sayuran biasa 1 satuan/kg.\n\n- I: $35 + 45 \\times 5 = 260$\n- II: $30 + 50 \\times 5 = 280$\n- III: $40 + 45 \\times 5 = 265$\n- IV: $25 + 50 \\times 5 = 275$\n- V: $65 + 35 \\times 5 = 240$\n\nTerbesar Toko II.",
+          "whyWrong": {
+            "A": "260, di bawah Toko II.",
+            "C": "265, di bawah Toko II.",
+            "D": "275; organiknya sama dengan Toko II, tetapi sayuran biasanya lebih sedikit.",
+            "E": "Sayuran biasa terbanyak, tetapi keuntungannya terkecil (240)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PU Day 1 no. 30"
+        }
+      ]
+    }
+  ]
+}

@@ -54,6 +54,8 @@ content/<subtes>/materi/*.mdx        topik level UTBK
 content/<subtes>/soal/*.json         array Question untuk latihan topik/subtes
 content/stimulus/*.json              array Stimulus (teks/data yang dipakai beberapa soal)
 content/tryout/paket-01.json         paket tryout
+content/asli/<bank>.json             soal asli dari sumber luar, per subtes, dikelompokkan per sesi
+src/config/sources.ts                daftar sumber luar beserta kredit dan lisensinya
 ```
 
 ## Skema data
@@ -105,8 +107,12 @@ dengan folder dan dengan konfigurasi), `summary` opsional.
 
 ## Aturan konten (wajib)
 
-1. **Orisinal.** Semua materi, bacaan, dan soal ditulis sendiri. Jangan menyalin dari bimbel, buku,
-   situs berita, atau bank soal. Gaya, format, dan tingkat kesulitan boleh meniru UTBK.
+1. **Orisinal.** Semua materi, bacaan, soal latihan topik, dan tryout ditulis sendiri. Jangan menyalin dari bimbel,
+   buku, situs berita, atau bank soal. Gaya, format, dan tingkat kesulitan boleh meniru UTBK.
+   **Pengecualian (keputusan Fathir, 2026-12-10):** soal asli UTBK-SNBT 2025 dari Modul MMA SNBT 2025
+   (Tim Mangkuk Mi Ayam, https://linktr.ee/MangkukMieAyam, ketikan berlisensi CC BY-NC 4.0) boleh disalin ke
+   `content/asli/` dengan kredit (`source` + `sourceRef`). Web harus tetap nonkomersial. Pembahasan dan `whyWrong`
+   tetap ditulis sendiri; kunci dari modul tidak resmi, jadi selalu dicek ulang dan soal yang ragu dibuang.
 2. **Akurat.** Setiap mcq hanya punya satu jawaban benar. Untuk PK, PM, dan PU kuantitatif, hitung
    ulang jawaban dengan skrip Node sebelum disimpan. Soal logika: simpulan harus benar-benar mengikuti
    premis dan tidak ambigu. Kalau ragu, buang soalnya.
@@ -268,11 +274,25 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
   `ServiceWorker.tsx` hanya di produksi. Naikkan `VERSION` di `sw.js` kalau strategi cache berubah.
 - Panduan deploy Vercel dan pemasangan PWA ada di README.
 
+## Soal SNBT asli (bank sumber luar)
+
+- Format `content/asli/<id>.json`: `{ id, subtest, source, title, sets: [{ id, title, questions }] }` (`realBankSchema`).
+  ID bank `snbt25-<subtes>`, set `snbt25-<subtes>-d<hari>[s<sesi>]`, soal `<set>-NN` (nomor di sumber).
+  Setiap soal wajib `source` sama dengan bank dan `sourceRef` (mis. "PU Day 1 no. 5"); validasi menolak soal bersumber
+  luar di luar `content/asli`.
+- Soal tetap memakai topik dari `subtests.ts` (untuk hasil per topik), tetapi tidak masuk latihan topik, latihan
+  subtes, diagnostik, atau hitungan progres topik. Dikerjakan per set di `/soal-snbt/[set]`
+  (`RealSetPractice`, waktu sesuai rasio subtes). Data klien di `/data/asli/<bank>`; bank kesalahan mengenali awalan ID bank.
+- Kredit tampil di pembahasan setiap soal (`SourceCredit`), halaman `/soal-snbt`, dan halaman Tentang.
+- Teks disalin apa adanya (boleh merapikan ejaan/spasi hasil ekstraksi PDF). Soal yang kuncinya "?", tidak lengkap,
+  bergantung gambar yang tidak bisa dibuat ulang sebagai tabel/SVG, atau kuncinya tidak bisa dipastikan tunggal: dibuang.
+  Kalau kunci modul berbeda dengan hasil pengecekan, pakai kunci yang terbukti benar dan sebutkan di pembahasan.
+
 ## Halaman (target)
 
 `/`, `/subtes/[id]`, `/subtes/[id]/[topik]`, `/subtes/[id]/diagnostik`, `/latihan/[id]`,
 `/tryout`, `/tryout/[paket]`, `/tryout/[paket]/hasil`, `/rencana`, `/bank-kesalahan`,
-`/bookmark`, `/pengaturan`, `/tentang`.
+`/bookmark`, `/pengaturan`, `/tentang`, `/soal-snbt`, `/soal-snbt/[set]`.
 
 ## Desain
 

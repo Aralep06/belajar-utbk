@@ -11,6 +11,7 @@ import {
 import { MIN_EXAMPLES_PER_TOPIC, TOPIC_SECTIONS } from "@/config/topic-page";
 import {
   questionFileSchema,
+  realBankSchema,
   stimulusFileSchema,
   topicFrontmatterSchema,
   tryoutSchema,
@@ -25,7 +26,7 @@ export const DIFFICULTY_TARGET = { 1: 0.3, 2: 0.5, 3: 0.2 } as const;
 export interface ValidationReport {
   errors: string[];
   warnings: string[];
-  stats: { questions: number; stimuli: number; tryouts: number; topicPages: number };
+  stats: { questions: number; stimuli: number; tryouts: number; topicPages: number; realQuestions: number };
 }
 
 function formatZod(file: string, err: ZodError): string[] {
@@ -86,6 +87,7 @@ export function validateContent(
   const allQuestions: { q: Question; file: string; folderSubtest?: SubtestId }[] = [];
   let topicPages = 0;
   let tryouts = 0;
+  let realQuestions = 0;
 
   // 1. Stimulus
   for (const file of listFiles(path.join(root, "stimulus"), ".json")) {
@@ -175,6 +177,34 @@ export function validateContent(
     }
   }
 
+  // 3b. Bank soal asli dari sumber luar
+  for (const file of listFiles(path.join(root, "asli"), ".json")) {
+    const data = readJson(file, errors);
+    if (data === undefined) continue;
+    const parsed = realBankSchema.safeParse(data);
+    if (!parsed.success) {
+      errors.push(...formatZod(rel(file), parsed.error));
+      continue;
+    }
+    const bank = parsed.data;
+    if (path.basename(file, ".json") !== bank.id) errors.push(`${rel(file)}: nama file harus sama dengan id bank "${bank.id}"`);
+    if (!subtests.some((s) => s.id === bank.subtest)) errors.push(`${rel(file)}: subtes "${bank.subtest}" tidak ada di konfigurasi`);
+    const setIds = new Set<string>();
+    for (const set of bank.sets) {
+      if (!set.id.startsWith(`${bank.id}-`)) errors.push(`${rel(file)}: set "${set.id}" harus berawalan "${bank.id}-"`);
+      if (setIds.has(set.id)) errors.push(`${rel(file)}: set "${set.id}" duplikat`);
+      setIds.add(set.id);
+      for (const q of set.questions) {
+        realQuestions++;
+        if (!q.id.startsWith(`${set.id}-`)) errors.push(`${rel(file)}: soal ${q.id} harus berawalan "${set.id}-"`);
+        if (q.subtest !== bank.subtest) errors.push(`${rel(file)}: soal ${q.id} bersubtes ${q.subtest}, bank ${bank.subtest}`);
+        if (q.source !== bank.source) errors.push(`${rel(file)}: soal ${q.id} harus memakai source "${bank.source}"`);
+        if (!q.sourceRef) errors.push(`${rel(file)}: soal ${q.id} belum punya sourceRef (letak soal di sumber)`);
+        allQuestions.push({ q, file: rel(file) });
+      }
+    }
+  }
+
   // 4. Pemeriksaan lintas file
   const known = new Set<string>(subtests.map((s) => s.id));
   for (const { q, file, folderSubtest } of allQuestions) {
@@ -191,6 +221,8 @@ export function validateContent(
     const def = subtests.find((s) => s.id === q.subtest)!;
     const topic = def.topics.find((t) => t.slug === q.topic);
     if (!topic) errors.push(`${file}: soal ${q.id} memakai topik "${q.topic}" yang tidak terdaftar di ${q.subtest}`);
+
+    if (q.source && !file.startsWith("asli")) errors.push(`${file}: soal ${q.id} bersumber luar harus disimpan di content/asli`);
 
     if (q.stimulusId) {
       usedStimuli.add(q.stimulusId);
@@ -235,7 +267,7 @@ export function validateContent(
   // Folder subtes yang tidak dikenal
   if (fs.existsSync(root)) {
     for (const entry of fs.readdirSync(root, { withFileTypes: true })) {
-      if (!entry.isDirectory() || entry.name === "stimulus" || entry.name === "tryout") continue;
+      if (!entry.isDirectory() || entry.name === "stimulus" || entry.name === "tryout" || entry.name === "asli") continue;
       if (!known.has(entry.name))
         errors.push(`folder content/${entry.name} bukan subtes di konfigurasi (${[...known].join(", ")})`);
     }
@@ -246,6 +278,6 @@ export function validateContent(
   return {
     errors,
     warnings,
-    stats: { questions: allQuestions.length, stimuli: stimuli.size, tryouts, topicPages },
+    stats: { questions: allQuestions.length, stimuli: stimuli.size, tryouts, topicPages, realQuestions },
   };
 }

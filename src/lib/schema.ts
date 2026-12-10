@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { SOURCE_IDS } from "@/config/sources";
 import { SUBTEST_IDS, TOPIC_KINDS } from "@/config/subtests";
 
 export const OPTION_KEYS = ["A", "B", "C", "D", "E"] as const;
@@ -30,6 +31,10 @@ export const questionSchema = z
     answer: z.union([z.string(), z.array(z.string()), z.number()]).optional(),
     explanation: nonEmpty,
     whyWrong: z.record(z.string(), nonEmpty).optional(),
+    /** soal dari pihak luar (lihat `src/config/sources.ts`); kosong = ditulis sendiri */
+    source: z.enum(SOURCE_IDS).optional(),
+    /** letak soal di sumber, mis. "PU Day 1 no. 5" */
+    sourceRef: nonEmpty.optional(),
   })
   .strict()
   .superRefine((q, ctx) => {
@@ -129,3 +134,18 @@ export const topicFrontmatterSchema = z
   })
   .strict();
 export type TopicFrontmatter = z.infer<typeof topicFrontmatterSchema>;
+
+/**
+ * Bank soal asli dari sumber luar (`content/asli/*.json`): satu file per subtes dan sumber,
+ * dikelompokkan per sesi ujian. ID set berawalan ID bank, ID soal berawalan ID set.
+ */
+export const realBankSchema = z
+  .object({
+    id: idPattern,
+    subtest: subtestId,
+    source: z.enum(SOURCE_IDS),
+    title: nonEmpty,
+    sets: z.array(z.object({ id: idPattern, title: nonEmpty, questions: z.array(questionSchema).min(1) }).strict()).min(1),
+  })
+  .strict();
+export type RealBank = z.infer<typeof realBankSchema>;

@@ -23,6 +23,10 @@ function getJson<T>(url: string): Promise<T> {
 }
 
 export const fetchSubtestBundle = (subtest: string) => getJson<ClientBundle>(`/data/soal/${subtest}`);
+export interface RealBankBundle extends ClientBundle {
+  bank: { id: string; subtest: string; source: string; title: string; sets: { id: string; title: string; questionIds: string[] }[] };
+}
+export const fetchRealBank = (bank: string) => getJson<RealBankBundle>(`/data/asli/${bank}`);
 export const fetchTryout = (paket: string) =>
   getJson<{ tryout: Tryout; stimuli: Record<string, Stimulus> }>(`/data/tryout/${paket}`);
 

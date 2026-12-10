@@ -1,4 +1,6 @@
+import Link from "next/link";
 import { SITE_NAME } from "@/config/site";
+import { SOURCES } from "@/config/sources";
 import { SUBTESTS, formatMinutes, totalMinutes, totalQuestions } from "@/config/subtests";
 
 export const metadata = { title: "Tentang" };
@@ -22,10 +24,22 @@ export default function Page() {
       </p>
       <h2>Tentang soal dan skor</h2>
       <p>
-        Semua materi, teks bacaan, dan soal ditulis khusus untuk web ini. Gaya dan tingkat kesulitannya meniru UTBK,
-        tetapi bukan soal asli UTBK. Skor yang ditampilkan adalah persentase benar dan estimasi sederhana, bukan skor
-        IRT resmi UTBK.
+        Materi, teks bacaan, soal latihan per topik, dan paket tryout ditulis khusus untuk web ini. Gaya dan tingkat
+        kesulitannya meniru UTBK, tetapi bukan soal asli UTBK. Skor yang ditampilkan adalah persentase benar dan estimasi
+        sederhana, bukan skor IRT resmi UTBK.
       </p>
+      <p>
+        Halaman <Link href="/soal-snbt">Soal SNBT</Link> berisi soal UTBK-SNBT tahun sebelumnya yang dikumpulkan ulang peserta.
+        Pembahasannya ditulis untuk web ini. Sumbernya:
+      </p>
+      <ul>
+        {SOURCES.map((s) => (
+          <li key={s.id}>
+            <strong>{s.title}</strong>, disusun <a href={s.url}>{s.author}</a> ({s.license}). {s.note}
+          </li>
+        ))}
+      </ul>
+      <p>Web ini nonkomersial: tidak dijual, tidak berbayar, dan tidak memasang iklan.</p>
       <h2>Data kamu</h2>
       <p>
         Tidak ada akun dan tidak ada server. Progres hanya tersimpan di browser yang kamu pakai. Gunakan menu

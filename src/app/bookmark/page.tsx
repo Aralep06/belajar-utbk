@@ -1,5 +1,5 @@
 import { QuestionCollection } from "@/components/ujian/QuestionCollection";
-import { getTryouts } from "@/lib/content/load";
+import { getRealBanks, getTryouts } from "@/lib/content/load";
 
 export const metadata = { title: "Bookmark" };
 
@@ -10,7 +10,7 @@ export default function Page() {
         <h1 className="text-3xl font-bold">Bookmark</h1>
         <p className="text-lg text-muted">Soal yang kamu tandai dengan ☆ Tandai, terbaru di atas.</p>
       </div>
-      <QuestionCollection kind="bookmark" tryoutIds={getTryouts().map((t) => t.id)} />
+      <QuestionCollection kind="bookmark" tryoutIds={getTryouts().map((t) => t.id)} realBankIds={getRealBanks().map((b) => b.id)} />
     </div>
   );
 }
