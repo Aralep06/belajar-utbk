@@ -86,7 +86,7 @@ export const checks: Checks = {
     return pickv(ok / all, 4 / 35, 6 / 35, 105 / 506, 115 / 506, 125 / 506);
   },
   "snbt25-pm-d2s1-05": () => {
-    const white = (n: number) => (n === 64 ? 1 : white(n + 1) + 3);
+    const white = (n: number): number => (n === 64 ? 1 : white(n + 1) + 3);
     const cands = [(n: number) => 193 - 3 * n, (n: number) => 193 + 3 * n, (n: number) => 193 - n, (n: number) => 192 - n, (n: number) => 192 + n];
     const ok = cands.map((f) => range(1, 64).every((n) => f(n) === white(n)));
     if (ok.filter(Boolean).length !== 1) throw new Error("opsi tidak tunggal");
@@ -409,5 +409,47 @@ export const checks: Checks = {
     const notYet = (s: number) => xs.filter((x) => !(x > m + s / 4)).length / xs.length;
     if (notYet(sd) !== notYet(sdS)) throw new Error("bergantung jenis simpangan baku");
     return pickv(notYet(sd) * 100, 70, 45, 40, 30, 15);
+  },
+  // ---------- Day 8 Sesi 1 ----------
+  "snbt25-pm-d8s1-05": () => {
+    const data = [2600, 3200, 3900, 4700];
+    const cands = [[750, 1800], [850, 1700], [650, 1900], [550, 2000], [450, 2100]];
+    const ok = cands.map(([b, c]) => data.every((v, i) => 50 * (i + 1) ** 2 + b * (i + 1) + c === v));
+    if (ok.filter(Boolean).length !== 1) throw new Error("opsi tidak tunggal");
+    return "ABCDE"[ok.indexOf(true)];
+  },
+  "snbt25-pm-d8s1-07": () => {
+    const B = (n: number) => 50 * n * n + 450 * n + 2100;
+    return pickv(Math.round((range(1, 10).reduce((s, n) => s + B(n), 0) + 85000) * 1.12), 150000, 155000, 166000, 168000, 180000);
+  },
+  "snbt25-pm-d8s1-09": () => pickv((3 * (5 + 7.5)) / 7.5, 7.5, 6.0, 5.5, 5.0, 4.5),
+  "snbt25-pm-d8s1-12": () => {
+    const h = (s: number) => (4.5 * s) / (2 + s), sI = (2 * 1.5) / (4.5 - 1.5);
+    return pickv(h(sI + 0.25) - 1.5, 6 / 13, 5 / 13, 4 / 13, 3 / 13, 2 / 13);
+  },
+  "snbt25-pm-d8s1-17": () => {
+    const f = (x: number) => ((4 * 65 + 5 * 8) / 100) * ((65 * x + 8 * (x + 1)) / 100);
+    const cands = [[0.219, 0.024], [2.19, 0.24], [2.22, 0.24], [21.9, 2.4], [22.2, 2.4]];
+    const ok = cands.map(([a, b]) => range(1, 10).every((x) => Math.abs(a * x + b - f(x)) < 1e-9));
+    return "ABCDE"[ok.indexOf(true)];
+  },
+  "snbt25-pm-d8s1-18": () => {
+    const side = (n: number) => Math.round(65 * n + 8 * (n + 1)) / 100, k = Math.sqrt(24 / 6);
+    const opts: [number, number][] = [[2.27, 4.46], [2.27, 5.92], [3.0, 4.46], [3.0, 5.92], [4.46, 5.92]];
+    const ok = opts.map(([a, b]) => Math.abs(a - side(2 * k)) < 1e-9 && Math.abs(b - side(3 * k)) < 1e-9);
+    return "ABCDE"[ok.indexOf(true)];
+  },
+  "snbt25-pm-d8s1-19": () => {
+    const c = range(1, 20).find((n) => 65 * n + 8 * (n + 1) === 300)!;
+    return pickv(c * (5 / 2) * c, 10, 20, 40, 60, 90);
+  },
+  "snbt25-pm-d8s1-20": () => {
+    const cells = (800 / 400) / 0.25, side = (n: number) => (50 * n + 8 * (n + 1)) / 100;
+    const arr = range(1, cells).filter((r) => cells % r === 0).map((r) => side(r) * side(cells / r));
+    const best = Math.min(...arr);
+    const opts: [number, number][] = [[0.66, 4.72], [1.0, 2.0], [1.24, 2.4], [1.82, 2.24], [2.0, 3.0]];
+    const ok = opts.map(([a, b]) => Math.abs(a * b - best) < 1e-9 && range(1, cells).some((r) => Math.abs(side(r) - a) < 1e-9 && Math.abs(side(cells / r) - b) < 1e-9));
+    if (ok.filter(Boolean).length !== 1) throw new Error("tidak tunggal");
+    return "ABCDE"[ok.indexOf(true)];
   },
 };

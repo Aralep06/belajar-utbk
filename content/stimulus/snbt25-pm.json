@@ -250,5 +250,23 @@
     "subtest": "pm",
     "title": "Teks 4",
     "body": "Pak Dedi, guru matematika kelas X di suatu SMA, memberikan ulangan geometri. Di kelas tersebut terdapat dua kelompok belajar (kelompok A dan kelompok B). Nilai ulangan geometri kedua kelompok disajikan pada tabel frekuensi berikut.\n\n| Nilai | 5 | 6 | 7 | 8 | 9 |\n|---|---|---|---|---|---|\n| Kelompok A | 2 | 3 | 2 | 2 | 1 |\n| Kelompok B | 0 | 2 | 5 | 1 | 2 |\n\n*Catatan: diagram batang pada soal asli disajikan sebagai tabel.*"
+  },
+  {
+    "id": "snbt25-pm-d8s1-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Biaya pemakaian air minum suatu daerah untuk 1 m³ pertama sebesar Rp2.600,00 dan tarifnya meningkat tiap m³-nya. Biaya untuk pemakaian 1 m³ kedua sebesar Rp3.200,00, untuk 1 m³ ketiga sebesar Rp3.900,00, untuk 1 m³ keempat sebesar Rp4.700,00, dan seterusnya dengan pola yang sama hingga pemakaian 20 m³. Setelah pemakaian ke-20, tarif tetap. Biaya layanan per bulan tetap sebesar Rp85.000,00."
+  },
+  {
+    "id": "snbt25-pm-d8s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Di titik $L$ di pinggir sebuah jalan terdapat lampu penerangan jalan umum (PJU). Di titik $D$ yang jaraknya 5 m dari lampu PJU terdapat tiang yang tingginya 3 m. Bayangan dibentuk oleh sinar lampu PJU di puncak tiangnya pada tanah yang datar."
+  },
+  {
+    "id": "snbt25-pm-d8s1-t4",
+    "subtest": "pm",
+    "title": "Teks 4",
+    "body": "Suatu panel surya berbentuk persegi panjang yang terdiri atas sel-sel surya dalam baris dan kolom. Tiap sel surya berukuran 65 cm $\\times$ 65 cm. Sel-sel surya dirangkai dengan suatu rangka dengan lebar 8 cm (rangka ada di antara sel dan di sekeliling tepi panel)."
   }
 ]

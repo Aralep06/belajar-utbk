@@ -5748,6 +5748,340 @@
           "sourceRef": "PM Day 7 Sesi 2 no. 16"
         }
       ]
+    },
+    {
+      "id": "snbt25-pm-d8s1",
+      "title": "Day 8 Sesi 1",
+      "questions": [
+        {
+          "id": "snbt25-pm-d8s1-05",
+          "subtest": "pm",
+          "topic": "barisan-deret-kontekstual",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d8s1-t2",
+          "prompt": "Jika $B_n$ menyatakan biaya pemakaian air minum yang harus dibayar pelanggan untuk pemakaian 1 m³ ke-$n$, $B_n = $ ... rupiah.",
+          "options": [
+            {
+              "key": "A",
+              "text": "$50n^2 + 750n + 1.800$, $n = 1, 2, \\ldots, 20$"
+            },
+            {
+              "key": "B",
+              "text": "$50n^2 + 850n + 1.700$, $n = 1, 2, \\ldots, 20$"
+            },
+            {
+              "key": "C",
+              "text": "$50n^2 + 650n + 1.900$, $n = 1, 2, \\ldots, 20$"
+            },
+            {
+              "key": "D",
+              "text": "$50n^2 + 550n + 2.000$, $n = 1, 2, \\ldots, 20$"
+            },
+            {
+              "key": "E",
+              "text": "$50n^2 + 450n + 2.100$, $n = 1, 2, \\ldots, 20$"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Selisih tarif 600, 700, 800 (selisih tingkat kedua 100), jadi $B_n$ berbentuk kuadrat dengan koefisien $n^2$ sebesar $\\frac{100}{2} = 50$. Dari $B_1 = 2.600$ dan $B_2 = 3.200$: $B_n = 50n^2 + 450n + 2.100$. Cek: $B_3 = 450 + 1.350 + 2.100 = 3.900$.",
+          "whyWrong": {
+            "A": "$B_1 = 2.600$, tetapi $B_2 = 3.500$.",
+            "B": "$B_1 = 2.600$, tetapi $B_2 = 3.600$.",
+            "C": "$B_1 = 2.600$, tetapi $B_2 = 3.400$.",
+            "D": "$B_1 = 2.600$, tetapi $B_2 = 3.300$."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 8 Sesi 1 no. 5"
+        },
+        {
+          "id": "snbt25-pm-d8s1-07",
+          "subtest": "pm",
+          "topic": "persen-rasio-skala",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d8s1-t2",
+          "prompt": "Jika setiap pembayaran tagihan dikenakan pajak sebesar 12%, biaya yang harus dibayarkan pelanggan untuk pemakaian air minum sebanyak 10 m³ pada bulan tertentu (termasuk biaya layanan) adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Rp150.000,00"
+            },
+            {
+              "key": "B",
+              "text": "Rp155.000,00"
+            },
+            {
+              "key": "C",
+              "text": "Rp166.000,00"
+            },
+            {
+              "key": "D",
+              "text": "Rp168.000,00"
+            },
+            {
+              "key": "E",
+              "text": "Rp180.000,00"
+            }
+          ],
+          "answer": "D",
+          "explanation": "$\\sum_{n=1}^{10} B_n = 50 \\cdot 385 + 450 \\cdot 55 + 2.100 \\cdot 10 = 65.000$. Ditambah biaya layanan: $150.000$. Dengan pajak 12%: $150.000 \\times 1{,}12 = 168.000$.",
+          "whyWrong": {
+            "A": "Belum ditambah pajak.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 8 Sesi 1 no. 7"
+        },
+        {
+          "id": "snbt25-pm-d8s1-09",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d8s1-t3",
+          "prompt": "Jika panjang bayangan tiang di titik $D$ adalah 7,5 m, tinggi tiang lampu PJU adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "7,5"
+            },
+            {
+              "key": "B",
+              "text": "6,0"
+            },
+            {
+              "key": "C",
+              "text": "5,5"
+            },
+            {
+              "key": "D",
+              "text": "5,0"
+            },
+            {
+              "key": "E",
+              "text": "4,5"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Ujung bayangan berjarak $5 + 7{,}5 = 12{,}5$ m dari lampu. $\\frac{t}{12{,}5} = \\frac{3}{7{,}5}$, jadi $t = 5$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 8 Sesi 1 no. 9"
+        },
+        {
+          "id": "snbt25-pm-d8s1-12",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d8s1-t3",
+          "prompt": "Misalkan tinggi tiang lampu adalah 4,5 m. Dodi dan Ibnu berdiri 2 m dari lampu. Jika tinggi Ibnu adalah 150 cm dan panjang bayangan Dodi lebih panjang 25 cm dibanding bayangan Ibnu, selisih tinggi mereka adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{6}{13}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{5}{13}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{4}{13}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{3}{13}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{2}{13}$"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Bayangan orang setinggi $h$ yang berdiri 2 m dari lampu: $\\frac{2h}{4{,}5 - h}$. Ibnu: $\\frac{3}{3} = 1$ m. Dodi: $\\frac{2h}{4{,}5 - h} = 1{,}25$, jadi $3{,}25h = 5{,}625$ dan $h = \\frac{22{,}5}{13}$. Selisihnya $\\frac{22{,}5 - 19{,}5}{13} = \\frac{3}{13}$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 8 Sesi 1 no. 12"
+        },
+        {
+          "id": "snbt25-pm-d8s1-17",
+          "subtest": "pm",
+          "topic": "aljabar-kontekstual",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d8s1-t4",
+          "prompt": "Misalkan banyaknya kolom sel surya adalah 4 buah dan terdapat $x$ sel dalam satu kolom. Jika $f$ adalah fungsi yang menyatakan luas permukaan panel surya (dalam m²), maka $f(x) = $ ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$0{,}219x + 0{,}024$"
+            },
+            {
+              "key": "B",
+              "text": "$2{,}19x + 0{,}24$"
+            },
+            {
+              "key": "C",
+              "text": "$2{,}22x + 0{,}24$"
+            },
+            {
+              "key": "D",
+              "text": "$21{,}9x + 2{,}4$"
+            },
+            {
+              "key": "E",
+              "text": "$22{,}2x + 2{,}4$"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Lebar: 4 sel dan 5 rangka, $4 \\times 65 + 5 \\times 8 = 300$ cm $= 3$ m. Panjang: $x$ sel dan $x + 1$ rangka, $73x + 8$ cm $= 0{,}73x + 0{,}08$ m. Luas $= 3(0{,}73x + 0{,}08) = 2{,}19x + 0{,}24$.",
+          "whyWrong": {
+            "A": "Salah satuan.",
+            "C": "Memakai 74 cm per sel dan rangka.",
+            "D": "Salah satuan.",
+            "E": "Salah satuan dan salah hitung."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 8 Sesi 1 no. 17"
+        },
+        {
+          "id": "snbt25-pm-d8s1-18",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d8s1-t4",
+          "prompt": "Jika perbandingan banyaknya baris dan kolom sel surya adalah $3 : 2$ dan terdapat 24 sel surya, luas panel surya adalah ... m².",
+          "options": [
+            {
+              "key": "A",
+              "text": "$2{,}27 \\times 4{,}46$"
+            },
+            {
+              "key": "B",
+              "text": "$2{,}27 \\times 5{,}92$"
+            },
+            {
+              "key": "C",
+              "text": "$3{,}00 \\times 4{,}46$"
+            },
+            {
+              "key": "D",
+              "text": "$3{,}00 \\times 5{,}92$"
+            },
+            {
+              "key": "E",
+              "text": "$4{,}46 \\times 5{,}92$"
+            }
+          ],
+          "answer": "C",
+          "explanation": "$3k \\times 2k = 24$ memberi $k = 2$: 6 baris dan 4 kolom. Sisi 4 sel: $4 \\times 65 + 5 \\times 8 = 300$ cm; sisi 6 sel: $6 \\times 65 + 7 \\times 8 = 446$ cm. Jadi $3{,}00 \\times 4{,}46$.",
+          "whyWrong": {
+            "A": "Sisi 4 sel salah hitung.",
+            "B": "Tidak sesuai hitungan.",
+            "D": "Sisi 6 sel salah hitung.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 8 Sesi 1 no. 18"
+        },
+        {
+          "id": "snbt25-pm-d8s1-19",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d8s1-t4",
+          "prompt": "Jika perbandingan banyaknya baris dan kolom sel surya adalah $5 : 2$ dan lebar panel surya (sisi yang memuat kolom-kolom) adalah 3 m, banyaknya sel surya yang termuat dalam panel adalah ... buah.",
+          "options": [
+            {
+              "key": "A",
+              "text": "10"
+            },
+            {
+              "key": "B",
+              "text": "20"
+            },
+            {
+              "key": "C",
+              "text": "40"
+            },
+            {
+              "key": "D",
+              "text": "60"
+            },
+            {
+              "key": "E",
+              "text": "90"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Lebar 300 cm $= 65c + 8(c + 1)$ memberi $c = 4$ kolom. Baris $= \\frac{5}{2} \\times 4 = 10$. Banyak sel $10 \\times 4 = 40$.",
+          "whyWrong": {
+            "A": "Itu banyak baris.",
+            "B": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 8 Sesi 1 no. 19"
+        },
+        {
+          "id": "snbt25-pm-d8s1-20",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d8s1-t4",
+          "prompt": "Berdasarkan lokasi dan efisiensi panel surya diperoleh data bahwa sel-sel dengan total luas 1 m² akan menghasilkan 400 watt listrik. Jika sel-sel surya yang digunakan diganti dengan sel berukuran 50 cm $\\times$ 50 cm (rangka tetap 8 cm), untuk menghasilkan 800 watt listrik diperlukan panel surya dengan luas minimal ... m².",
+          "options": [
+            {
+              "key": "A",
+              "text": "$0{,}66 \\times 4{,}72$"
+            },
+            {
+              "key": "B",
+              "text": "$1{,}00 \\times 2{,}00$"
+            },
+            {
+              "key": "C",
+              "text": "$1{,}24 \\times 2{,}40$"
+            },
+            {
+              "key": "D",
+              "text": "$1{,}82 \\times 2{,}24$"
+            },
+            {
+              "key": "E",
+              "text": "$2{,}00 \\times 3{,}00$"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Perlu 2 m² sel, yaitu $\\frac{2}{0{,}25} = 8$ sel. Susunan $1 \\times 8$: $0{,}66 \\times 4{,}72 \\approx 3{,}12$ m². Susunan $2 \\times 4$: $(2 \\times 50 + 3 \\times 8) \\times (4 \\times 50 + 5 \\times 8) = 1{,}24 \\times 2{,}40 \\approx 2{,}98$ m². Yang minimal $1{,}24 \\times 2{,}40$.",
+          "whyWrong": {
+            "A": "Susunan $1 \\times 8$, luasnya lebih besar.",
+            "B": "Belum memperhitungkan rangka.",
+            "D": "Tidak sesuai susunan sel mana pun.",
+            "E": "Tidak sesuai susunan sel mana pun."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 8 Sesi 1 no. 20"
+        }
+      ]
     }
   ]
 }
