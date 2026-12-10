@@ -1,0 +1,2451 @@
+{
+  "id": "snbt25-pbm",
+  "subtest": "pbm",
+  "source": "mma-snbt-2025",
+  "title": "SNBT 2025 Pemahaman Bacaan dan Menulis",
+  "sets": [
+    {
+      "id": "snbt25-pbm-d1s1",
+      "title": "Day 1 Sesi 1",
+      "questions": [
+        {
+          "id": "snbt25-pbm-d1s1-03",
+          "subtest": "pbm",
+          "topic": "eyd-tanda-baca",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d1s1-t1",
+          "prompt": "Penggunaan tanda koma yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(2)"
+            },
+            {
+              "key": "B",
+              "text": "(4)"
+            },
+            {
+              "key": "C",
+              "text": "(6)"
+            },
+            {
+              "key": "D",
+              "text": "(7)"
+            },
+            {
+              "key": "E",
+              "text": "(8)"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kalimat (2) “Deforestasi berdampak negatif pada lingkungan, karena berkontribusi …” memakai koma sebelum *karena*. Menurut EYD V, anak kalimat yang mengikuti induk kalimat tidak didahului koma. Seharusnya: “… pada lingkungan karena berkontribusi …”.",
+          "whyWrong": {
+            "B": "Koma di (4) memisahkan anak kalimat yang mendahului induk kalimat; itu benar (masalah kalimat (4) adalah pasangan *meskipun … tetapi*, bukan komanya).",
+            "C": "Koma sebelum *misalnya* benar.",
+            "D": "Koma setelah keterangan pembuka dan pengapit keterangan tambahan *seperti minyak jelantah (minyak goreng sisa)* benar.",
+            "E": "Koma setelah ungkapan penghubung *Untuk itu* benar."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 1 Sesi 1 no. 3"
+        },
+        {
+          "id": "snbt25-pbm-d1s1-05",
+          "subtest": "pbm",
+          "topic": "eyd-huruf-kapital",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "(1) Dalam rangka memperingati Hari Pahlawan, banyak kegiatan yang dilakukan. (2) Pemuda Kecamatan Jagir Surabaya mengadakan lokakarya yang diikuti pemuda dari dua puluh negara. (3) Kegiatan Lokakarya Internasional tersebut membahas peran pemuda dalam mencegah pencemaran. (4) Hadir dalam kegiatan tersebut Menteri Pemuda dan Olahraga Republik Indonesia. (5) Dalam sambutannya Menpora menegaskan pentingnya pemuda sebagai penggerak bangsa.\n\nPenulisan huruf kapital yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(5)"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Pada (3), *lokakarya internasional* bukan nama resmi suatu kegiatan, melainkan sebutan umum (“lokakarya yang diikuti pemuda dari dua puluh negara”). Jadi seharusnya ditulis dengan huruf kecil: “Kegiatan lokakarya internasional tersebut …”.",
+          "whyWrong": {
+            "A": "*Hari Pahlawan* adalah nama hari besar, ditulis kapital.",
+            "B": "*Pemuda* di awal kalimat dan nama wilayah *Kecamatan Jagir* ditulis kapital.",
+            "D": "Nama jabatan yang diikuti nama instansi (*Menteri Pemuda dan Olahraga Republik Indonesia*) ditulis kapital.",
+            "E": "*Menpora* adalah singkatan nama jabatan, ditulis kapital di awal."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 1 Sesi 1 no. 5"
+        },
+        {
+          "id": "snbt25-pbm-d1s1-06",
+          "subtest": "pbm",
+          "topic": "diksi-mubazir",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d1s1-t2",
+          "prompt": "Kata yang harus dihilangkan pada kalimat (5) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "dari"
+            },
+            {
+              "key": "B",
+              "text": "dinilai"
+            },
+            {
+              "key": "C",
+              "text": "dengan"
+            },
+            {
+              "key": "D",
+              "text": "untuk"
+            },
+            {
+              "key": "E",
+              "text": "setara"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Frasa *institusi dari pendidikan formal* memakai kata depan *dari* yang tidak perlu. Bentuk yang hemat: “institusi pendidikan formal”.",
+          "whyWrong": {
+            "B": "*Dinilai* adalah predikat kalimat; tanpa kata itu kalimat kehilangan makna penilaian.",
+            "C": "*Membekali … dengan* adalah pasangan yang tepat.",
+            "D": "*Untuk* menandai tujuan (modal untuk mengembangkan diri); diperlukan.",
+            "E": "Kata *setara* tidak terdapat di kalimat (5)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 1 Sesi 1 no. 6"
+        },
+        {
+          "id": "snbt25-pbm-d1s1-08",
+          "subtest": "pbm",
+          "topic": "diksi-mubazir",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d1s1-t2",
+          "prompt": "Kalimat (2) perlu disempurnakan dengan cara …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menambahkan kata *pada* sebelum *saat*"
+            },
+            {
+              "key": "B",
+              "text": "menghilangkan kata *yang*"
+            },
+            {
+              "key": "C",
+              "text": "mengganti kata *dengan* dengan *secara*"
+            },
+            {
+              "key": "D",
+              "text": "menghilangkan kata *pada*"
+            },
+            {
+              "key": "E",
+              "text": "menyingkat kata *tidak* menjadi *tak*"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Verba transitif *memicu* langsung diikuti objek: “memicu perubahan”, bukan “memicu pada perubahan”. Kata *pada* harus dihilangkan.",
+          "whyWrong": {
+            "A": "*Pada saat ini* tidak memperbaiki kesalahan *memicu pada*.",
+            "B": "*Yang* diperlukan untuk menerangkan *teknologi*.",
+            "C": "*Berkembang dengan pesat* sudah benar.",
+            "E": "*Tidak terduga* sudah baku; menyingkatnya tidak memperbaiki apa pun."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 1 Sesi 1 no. 8"
+        },
+        {
+          "id": "snbt25-pbm-d1s1-10",
+          "subtest": "pbm",
+          "topic": "kata-baku",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "(1) **Kerja sama** sekolah satu dengan sekolah lainnya menjadi hal yang sangat penting. (2) Apalagi untuk mengelola kegiatan **ekstra kurikuler** yang sangat beragam. (3) Sekolah harus menyiapkan **infrastruktur** yang sangat banyak karena banyaknya kegiatan. (4) Dengan cara itu, **tanggung jawab** pengadaannya menjadi lebih ringan. (5) Jadi, hubungan **antarsekolah** harus terjalin baik.\n\nPenulisan kata bercetak tebal yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(5)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "*Ekstra-* adalah bentuk terikat, sehingga ditulis serangkai dengan kata yang mengikutinya: **ekstrakurikuler**.",
+          "whyWrong": {
+            "A": "*Kerja sama* adalah gabungan kata yang ditulis terpisah; benar.",
+            "C": "*Infrastruktur* sudah baku.",
+            "D": "*Tanggung jawab* ditulis terpisah; benar.",
+            "E": "*Antar-* bentuk terikat, ditulis serangkai: *antarsekolah*; benar."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 1 Sesi 1 no. 10"
+        },
+        {
+          "id": "snbt25-pbm-d1s1-12",
+          "subtest": "pbm",
+          "topic": "menyusun-kalimat",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d1s1-t3",
+          "prompt": "Pernyataan yang paling tepat untuk melengkapi kalimat (3) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "perubahan iklim"
+            },
+            {
+              "key": "B",
+              "text": "peningkatan suhu"
+            },
+            {
+              "key": "C",
+              "text": "sistem saraf"
+            },
+            {
+              "key": "D",
+              "text": "ekspresi gen"
+            },
+            {
+              "key": "E",
+              "text": "pembentukan neuron"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Bagian rumpang adalah butir pertama dari daftar dampak perubahan iklim (sejajar dengan *perubahan musim yang singkat* dan *asam laut*). Kalimat (4)–(6) lalu membahas suhu tinggi, jadi butir yang tepat adalah *peningkatan suhu*.",
+          "whyWrong": {
+            "A": "Perubahan iklim adalah payung dari semua butir, bukan salah satu butirnya.",
+            "C": "Sistem saraf adalah yang terkena dampak, bukan penyebab.",
+            "D": "Ekspresi gen adalah yang terkena dampak.",
+            "E": "Pembentukan neuron adalah yang terkena dampak."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 1 Sesi 1 no. 12"
+        },
+        {
+          "id": "snbt25-pbm-d1s1-17",
+          "subtest": "pbm",
+          "topic": "kepaduan-paragraf",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d1s1-t4",
+          "prompt": "Kata penghubung yang paling tepat untuk melengkapi kalimat (5) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "selain itu"
+            },
+            {
+              "key": "B",
+              "text": "selanjutnya"
+            },
+            {
+              "key": "C",
+              "text": "bahkan"
+            },
+            {
+              "key": "D",
+              "text": "untuk itu"
+            },
+            {
+              "key": "E",
+              "text": "namun"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Kalimat (4) menyatakan teknologi berhasil diakses satu miliar anak, sedangkan (5) menyatakan teknologi gagal menjangkau setengah miliar anak. Hubungannya pertentangan, jadi dipakai *Namun*.",
+          "whyWrong": {
+            "A": "Menyatakan penambahan, bukan pertentangan.",
+            "B": "Menyatakan urutan.",
+            "C": "Menyatakan penguatan, bukan pertentangan.",
+            "D": "Menyatakan akibat/tujuan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 1 Sesi 1 no. 17"
+        },
+        {
+          "id": "snbt25-pbm-d1s1-20",
+          "subtest": "pbm",
+          "topic": "menyusun-kalimat",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Perhatikan kalimat berikut.\n\n(1) Penemuan antibiotik dan vaksin meningkatkan usia harapan hidup manusia dari hanya 30–40 tahun hingga sekarang mencapai lebih dari 70 tahun.\n\n(2) Berkat teknologi, manusia meninggalkan cara hidup berburu-meramu dan mengalami Revolusi Pertanian pada 10.000 tahun silam.\n\n(3) Tidak diragukan bahwa teknologi membuat manusia lebih sehat, makmur, dan sejahtera.\n\n(4) Selanjutnya, teknologi pembuatan kapal dan pemanfaatan kompas penunjuk arah juga membantu orang mulai menjelajah samudra pada lebih dari 500 tahun silam.\n\n(5) Revolusi ini terjadi karena ada teknologi pengairan, pengolahan hasil panen, dan pengembangbiakan hewan.\n\nJika lima kalimat tersebut disusun menjadi paragraf, urutan kalimat yang tepat adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "3, 2, 5, 1, 4"
+            },
+            {
+              "key": "B",
+              "text": "3, 2, 5, 4, 1"
+            },
+            {
+              "key": "C",
+              "text": "3, 2, 4, 5, 1"
+            },
+            {
+              "key": "D",
+              "text": "3, 2, 1, 4, 5"
+            },
+            {
+              "key": "E",
+              "text": "3, 2, 4, 1, 5"
+            }
+          ],
+          "answer": "B",
+          "explanation": "(3) gagasan utama. (2) contoh tertua: Revolusi Pertanian 10.000 tahun silam. (5) “Revolusi ini” merujuk ke (2), jadi langsung menyusul. (4) “Selanjutnya”, 500 tahun silam. (1) masa paling akhir (antibiotik dan vaksin). Urutan: 3, 2, 5, 4, 1.",
+          "whyWrong": {
+            "A": "(1) adalah peristiwa termuda, tidak mendahului (4) yang ditandai *Selanjutnya* dan berlatar 500 tahun silam.",
+            "C": "(5) “Revolusi ini” harus langsung setelah (2).",
+            "D": "(5) harus langsung setelah (2).",
+            "E": "(5) harus langsung setelah (2)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 1 Sesi 1 no. 20"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-pbm-d3s1",
+      "title": "Day 3 Sesi 1",
+      "questions": [
+        {
+          "id": "snbt25-pbm-d3s1-01",
+          "subtest": "pbm",
+          "topic": "diksi-mubazir",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d3s1-t1",
+          "prompt": "Penggunaan kata bercetak tebal yang tidak tepat terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(6)"
+            },
+            {
+              "key": "D",
+              "text": "(7)"
+            },
+            {
+              "key": "E",
+              "text": "(8)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kalimat (2) “… akibat produksi emisi karbon perusahaan **menyumbang** emisi karbon” tidak logis: kata *menyumbang* membuat kalimat seolah-olah produksi emisi menyumbang emisi. Kata itu salah pakai (maksudnya: pulau terancam tenggelam akibat emisi karbon dari produksi perusahaan).",
+          "whyWrong": {
+            "A": "*Terdampak* adalah kata baku (KBBI) dan tepat untuk “terkena dampak”.",
+            "C": "*Memprihatinkan* tepat untuk menerangkan fakta yang menimbulkan rasa prihatin.",
+            "D": "*Segenerasi* (satu generasi) tepat dan dikontraskan dengan *lintas generasi*.",
+            "E": "*Pemenuhan hak* tepat."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 1"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-02",
+          "subtest": "pbm",
+          "topic": "menyusun-kalimat",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d3s1-t1",
+          "prompt": "Kalimat berikut perlu dimasukkan dalam bacaan tersebut.\n\n> Lebih dari itu, tingginya kepedulian generasi muda terhadap isu lingkungan menunjukkan bahwa isu lingkungan dan keadilan ekologis harus diprioritaskan.\n\nKalimat tersebut paling tepat ditempatkan setelah kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(4)"
+            },
+            {
+              "key": "B",
+              "text": "(5)"
+            },
+            {
+              "key": "C",
+              "text": "(6)"
+            },
+            {
+              "key": "D",
+              "text": "(7)"
+            },
+            {
+              "key": "E",
+              "text": "(8)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kalimat (7) berakhir dengan “terutama generasi muda”. Kalimat sisipan melanjutkan topik generasi muda dengan *Lebih dari itu*, lalu (8) “Di samping itu, hak atas lingkungan hidup …” beralih ke alasan berikutnya.",
+          "whyWrong": {
+            "A": "Generasi muda belum disebut pada (4).",
+            "B": "(5) belum menyinggung generasi muda.",
+            "C": "(6) belum menyinggung generasi muda.",
+            "E": "Setelah (8) topik sudah beralih ke hak asasi; sisipan memutus hubungan (8) dan (9)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 2"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-03",
+          "subtest": "pbm",
+          "topic": "eyd-tanda-baca",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d3s1-t1",
+          "prompt": "Penggunaan tanda koma yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(3)"
+            },
+            {
+              "key": "B",
+              "text": "(6)"
+            },
+            {
+              "key": "C",
+              "text": "(7)"
+            },
+            {
+              "key": "D",
+              "text": "(8)"
+            },
+            {
+              "key": "E",
+              "text": "(9)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kalimat (6) “Fakta itu memprihatinkan, karena …”: anak kalimat *karena …* mengikuti induk kalimat, jadi tidak didahului koma.",
+          "whyWrong": {
+            "A": "Koma sebelum *tetapi* (pertentangan) benar.",
+            "C": "Kalimat (7) tidak memakai koma.",
+            "D": "Koma setelah *Di samping itu* benar.",
+            "E": "Koma setelah anak kalimat yang mendahului induk kalimat (*Karena …, pemerintah …*) benar."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 3"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-04",
+          "subtest": "pbm",
+          "topic": "kalimat-efektif",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d3s1-t1",
+          "prompt": "Kalimat manakah yang merupakan kalimat efektif dari kalimat (5)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Melihat fakta bahwa keadilan ekologis dan hak atas lingkungan hidup di Indonesia belum terpenuhi adalah kenyataan miris."
+            },
+            {
+              "key": "B",
+              "text": "Fakta keadilan ekologis dan hak atas lingkungan hidup di Indonesia belum terpenuhi merupakan kenyataan miris."
+            },
+            {
+              "key": "C",
+              "text": "Fakta bahwa keadilan ekologis dan hak atas lingkungan hidup di Indonesia belum terpenuhi merupakan kenyataan miris."
+            },
+            {
+              "key": "D",
+              "text": "Melihat fakta keadilan ekologis dan hak atas lingkungan hidup di Indonesia belum terpenuhi adalah kenyataan miris."
+            },
+            {
+              "key": "E",
+              "text": "Melihat keadilan ekologis dan hak atas lingkungan hidup di Indonesia belum terpenuhi merupakan kenyataan miris."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kalimat (5) rancu karena diawali *Melihat*, sehingga subjeknya tidak jelas (yang miris adalah faktanya, bukan kegiatan melihat). Hilangkan *Melihat*: “Fakta bahwa … belum terpenuhi merupakan kenyataan miris.” Kata *bahwa* tetap diperlukan untuk mengantar isi fakta.",
+          "whyWrong": {
+            "A": "Masih diawali *Melihat*.",
+            "B": "Tanpa *bahwa*, frasa *fakta keadilan ekologis* terbaca seolah-olah keadilan ekologis itu faktanya.",
+            "D": "Masih diawali *Melihat*.",
+            "E": "Masih diawali *Melihat*, dan kata *fakta* hilang."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 4"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-05",
+          "subtest": "pbm",
+          "topic": "eyd-huruf-kapital",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "(1) Dalam rangka memperingati Hari Lingkungan Hidup, kegiatan memupuk jiwa cinta lingkungan perlu dilakukan. (2) Hal itu diungkap oleh Menteri Pemuda dan Olahraga dalam sambutannya. (3) Salah satu kegiatan yang ingin dilakukan adalah Seminar Nasional tentang kecintaan lingkungan. (4) Di Jakarta, seminar dilakukan dengan judul Mencintai Sungai Bersih bagi Generasi Z. (5) Seminar tersebut menghadirkan tokoh nasional, Dr. Subhan Efendi, Ph.D.\n\nPenulisan huruf kapital yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(5)"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Pada (3), *seminar nasional* hanyalah jenis kegiatan, bukan nama resmi (judulnya baru disebut di kalimat (4)). Seharusnya huruf kecil: “… adalah seminar nasional tentang kecintaan lingkungan.”",
+          "whyWrong": {
+            "A": "*Hari Lingkungan Hidup* nama hari peringatan, ditulis kapital.",
+            "B": "Nama jabatan lengkap *Menteri Pemuda dan Olahraga* ditulis kapital.",
+            "D": "Judul ditulis kapital tiap kata kecuali kata tugas (*bagi*); sudah benar.",
+            "E": "Nama dan gelar *Dr. … Ph.D.* ditulis benar."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 5"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-06",
+          "subtest": "pbm",
+          "topic": "diksi-mubazir",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d3s1-t2",
+          "prompt": "Kata yang harus dihilangkan pada kalimat (5) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "pada"
+            },
+            {
+              "key": "B",
+              "text": "dapat"
+            },
+            {
+              "key": "C",
+              "text": "antara"
+            },
+            {
+              "key": "D",
+              "text": "yang"
+            },
+            {
+              "key": "E",
+              "text": "lebih"
+            }
+          ],
+          "answer": "A",
+          "explanation": "*Berdasarkan* sudah bermakna “menjadikan sebagai dasar”, sehingga tidak perlu diikuti *pada*. Bentuk yang hemat: “pendidikan karakter berdasarkan budaya”.",
+          "whyWrong": {
+            "B": "*Dapat* menyatakan kemungkinan; diperlukan.",
+            "C": "*Antara … dan …* pasangan yang tepat.",
+            "D": "*Yang* diperlukan untuk menerangkan *lingkungan belajar*.",
+            "E": "*Lebih* menyatakan perbandingan; diperlukan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 6"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-08",
+          "subtest": "pbm",
+          "topic": "kalimat-efektif",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d3s1-t2",
+          "prompt": "Kalimat (6) perlu disempurnakan dengan cara …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menghilangkan kata *proses*"
+            },
+            {
+              "key": "B",
+              "text": "menghilangkan kata *maka*"
+            },
+            {
+              "key": "C",
+              "text": "mengganti kata *agar* dengan *supaya*"
+            },
+            {
+              "key": "D",
+              "text": "menghilangkan kata *benar-benar*"
+            },
+            {
+              "key": "E",
+              "text": "mengganti kata *pembentukan* dengan *pendidikan*"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kalimat yang diawali konjungsi *agar* (anak kalimat) tidak boleh disambung *maka* pada induk kalimat. Hilangkan *maka*: “Agar …, pendidikan karakter harus dianut …”.",
+          "whyWrong": {
+            "A": "*Proses pembentukan karakter* tidak salah.",
+            "C": "*Agar* dan *supaya* sama saja; kesalahan *maka* tetap ada.",
+            "D": "*Benar-benar* memberi penegasan; tidak salah.",
+            "E": "Mengubah makna dan tidak memperbaiki kesalahan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 8"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-10",
+          "subtest": "pbm",
+          "topic": "kata-baku",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "(1) Guru sebagai **sumber daya** di sekolah memiliki peran yang sangat penting. (2) Sebagai akademisi, guru seharusnya tidak bertindak dengan pola **supra natural**. (3) Kegiatan guru harus dapat **dipertanggungjawabkan** secara akademik. (4) Untuk itu, **kerja sama** sesama guru perlu terus ditingkatkan. (5) **Antarsiswa** juga harus saling belajar.\n\nPenulisan kata bercetak tebal yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(5)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "*Supra-* adalah bentuk terikat, sehingga ditulis serangkai: **supranatural**.",
+          "whyWrong": {
+            "A": "*Sumber daya* ditulis terpisah; benar.",
+            "C": "Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai: *dipertanggungjawabkan*; benar.",
+            "D": "*Kerja sama* ditulis terpisah; benar.",
+            "E": "*Antar-* ditulis serangkai, dan huruf awal kapital karena di awal kalimat; benar."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 10"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-12",
+          "subtest": "pbm",
+          "topic": "menyusun-kalimat",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d3s1-t3",
+          "prompt": "Pernyataan yang paling tepat untuk melengkapi kalimat (4) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "bernilai ekonomis"
+            },
+            {
+              "key": "B",
+              "text": "menghasilkan oksigen"
+            },
+            {
+              "key": "C",
+              "text": "dapat menyerap karbon"
+            },
+            {
+              "key": "D",
+              "text": "cepat berkembang biak"
+            },
+            {
+              "key": "E",
+              "text": "mudah pemeliharaannya"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kalimat (4) menyebut biota seperti ikan, kepiting, dan udang dengan keterangan “(manfaat untuk *livelihood*)”, yaitu mata pencaharian. Jadi biotanya *bernilai ekonomis*.",
+          "whyWrong": {
+            "B": "Tidak berkaitan dengan manfaat mata pencaharian.",
+            "C": "Penyerapan karbon adalah fungsi mangrove, bukan biotanya.",
+            "D": "Tidak didukung keterangan *livelihood*.",
+            "E": "Tidak didukung bacaan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 12"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-13",
+          "subtest": "pbm",
+          "topic": "struktur-paragraf",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d3s1-t3",
+          "prompt": "Apa judul yang paling tepat untuk teks tersebut?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Keberadaan Mangrove di Kawasan Pesisir"
+            },
+            {
+              "key": "B",
+              "text": "Pengaruh Perubahan Iklim terhadap Mangrove"
+            },
+            {
+              "key": "C",
+              "text": "Mangrove untuk Mitigasi Perubahan Iklim"
+            },
+            {
+              "key": "D",
+              "text": "Upaya Pelestarian Mangrove di Indonesia"
+            },
+            {
+              "key": "E",
+              "text": "Keterkaitan Mangrove dengan Perubahan Iklim"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Kalimat utama (1): “Ekosistem mangrove memiliki keterkaitan erat dengan perubahan iklim.” Kalimat berikutnya merinci keterkaitan itu ke dua arah: fungsi adaptasi dan mitigasi, serta dampak perubahan iklim terhadap mangrove.",
+          "whyWrong": {
+            "A": "Terlalu umum dan tidak menyebut perubahan iklim.",
+            "B": "Hanya satu arah (kalimat 5).",
+            "C": "Hanya fungsi mitigasi (kalimat 3).",
+            "D": "Hanya kalimat (7)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 13"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-14",
+          "subtest": "pbm",
+          "topic": "kalimat-efektif",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d3s1-t3",
+          "prompt": "Kalimat manakah yang paling efektif sebagai hasil penggabungan kalimat (6) dan (7)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Upaya pelestarian mangrove di Indonesia sebagai negara dengan hutan mangrove terluas di dunia menjadi fokus utama program perubahan iklim dunia."
+            },
+            {
+              "key": "B",
+              "text": "Sebagai negara dengan hutan mangrove terluas di dunia menyebabkan pelestarian mangrove di Indonesia menjadi fokus utama program perubahan iklim dunia."
+            },
+            {
+              "key": "C",
+              "text": "Indonesia merupakan negara dengan hutan mangrove terluas di dunia, bahkan upaya pelestarian mangrove di Indonesia menjadi fokus utama program perubahan iklim dunia."
+            },
+            {
+              "key": "D",
+              "text": "Indonesia merupakan negara dengan hutan mangrove terluas di dunia karena pelestarian mangrove di Indonesia menjadi fokus utama program perubahan iklim dunia."
+            },
+            {
+              "key": "E",
+              "text": "Upaya pelestarian mangrove di Indonesia menjadi fokus utama program perubahan iklim dunia karena Indonesia merupakan negara dengan hutan mangrove terluas di dunia."
+            }
+          ],
+          "answer": "E",
+          "explanation": "Hubungan logis kedua kalimat adalah sebab-akibat: karena hutan mangrove Indonesia terluas, pelestariannya menjadi fokus dunia. Pilihan E menyatakannya dengan subjek jelas dan konjungsi *karena* yang tepat arah.",
+          "whyWrong": {
+            "A": "Hubungan sebab-akibat hilang; frasa *sebagai negara …* menggantung pada *Indonesia* di dalam keterangan.",
+            "B": "Tidak bersubjek (diawali *Sebagai …* lalu *menyebabkan*).",
+            "C": "*Bahkan* menyatakan penguatan, bukan sebab.",
+            "D": "Arah sebab-akibat terbalik."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 14"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-16",
+          "subtest": "pbm",
+          "topic": "kata-baku",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d3s1-t4",
+          "prompt": "Penulisan kata bercetak tebal yang salah pada teks tersebut terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(4)"
+            },
+            {
+              "key": "C",
+              "text": "(5)"
+            },
+            {
+              "key": "D",
+              "text": "(6)"
+            },
+            {
+              "key": "E",
+              "text": "(7)"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Bentuk baku menurut KBBI adalah **merespons** (dari *respons*), bukan *merespon*.",
+          "whyWrong": {
+            "A": "*Signifikan* baku.",
+            "B": "*Kreativitas* baku.",
+            "C": "*Hologram* baku.",
+            "D": "*Otomatis* baku."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 16"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-17",
+          "subtest": "pbm",
+          "topic": "kepaduan-paragraf",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d3s1-t4",
+          "prompt": "Kata penghubung yang paling tepat untuk melengkapi kalimat (4) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "selain itu"
+            },
+            {
+              "key": "B",
+              "text": "akan tetapi"
+            },
+            {
+              "key": "C",
+              "text": "oleh karena itu"
+            },
+            {
+              "key": "D",
+              "text": "sebaliknya"
+            },
+            {
+              "key": "E",
+              "text": "dengan demikian"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kalimat (4) menambahkan manfaat lain teknologi (media sosial untuk berkreasi) setelah manfaat komunikasi di (3). Hubungannya penambahan: *Selain itu*.",
+          "whyWrong": {
+            "B": "Tidak ada pertentangan.",
+            "C": "(4) bukan akibat dari (3).",
+            "D": "Tidak ada hal yang berlawanan.",
+            "E": "(4) bukan simpulan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 17"
+        },
+        {
+          "id": "snbt25-pbm-d3s1-20",
+          "subtest": "pbm",
+          "topic": "menyusun-kalimat",
+          "difficulty": 2,
+          "type": "mcq",
+          "prompt": "Perhatikan kalimat berikut.\n\n(1) Sejak 2018, Perusahaan X telah mendukung penerapan 61 AI (*artificial intelligence*) dalam aksi-aksi kemanusiaan di 20 negara.\n\n(2) Oleh karena itu, tidak mengherankan jika pemanfaatan AI dan dampaknya bagi kemanusiaan menjadi topik bahasan penting.\n\n(3) Misalnya, AI digunakan dalam upaya mengatasi bencana serta menangani isu pengungsi dan hak asasi.\n\n(4) AI juga digunakan untuk merespons kebutuhan perlindungan wanita dan anak melalui hibah, donasi teknologi, dan dukungan data sains.\n\n(5) Bahkan, penerapan AI juga sangat bermanfaat bagi penanggulangan krisis pangan dunia akibat perubahan iklim.\n\nJika lima kalimat tersebut disusun menjadi paragraf, urutan kalimat yang tepat adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "1, 4, 2, 5, 3"
+            },
+            {
+              "key": "B",
+              "text": "1, 3, 2, 5, 4"
+            },
+            {
+              "key": "C",
+              "text": "1, 3, 4, 5, 2"
+            },
+            {
+              "key": "D",
+              "text": "1, 2, 3, 4, 5"
+            },
+            {
+              "key": "E",
+              "text": "1, 2, 4, 3, 5"
+            }
+          ],
+          "answer": "C",
+          "explanation": "(1) pernyataan umum. (3) *Misalnya* memberi contoh pertama. (4) *juga* contoh kedua. (5) *Bahkan* contoh paling kuat. (2) *Oleh karena itu* menyimpulkan semuanya. Urutan: 1, 3, 4, 5, 2.",
+          "whyWrong": {
+            "A": "(4) memakai *juga*, jadi harus setelah contoh pertama (3); (2) simpulan tidak di tengah.",
+            "B": "Simpulan (2) tidak di tengah rangkaian contoh.",
+            "D": "Simpulan (2) muncul sebelum contoh-contohnya.",
+            "E": "Simpulan (2) muncul sebelum contoh, dan *juga* di (4) mendahului contoh pertama."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 3 Sesi 1 no. 20"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-pbm-d4s2",
+      "title": "Day 4 Sesi 2",
+      "questions": [
+        {
+          "id": "snbt25-pbm-d4s2-01",
+          "subtest": "pbm",
+          "topic": "diksi-mubazir",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d4s2-t1",
+          "prompt": "Penggunaan kata bercetak tebal yang tidak tepat terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(6)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Verba *berhadapan* memerlukan kata depan *dengan*: “berhadapan **dengan** praktik jahat”. Tanpa *dengan*, penggunaannya tidak tepat.",
+          "whyWrong": {
+            "A": "*Keanekaragaman hayati* tepat.",
+            "C": "*Berkurangnya satwa* tepat.",
+            "D": "*Tergolong tindak pidana* tepat.",
+            "E": "*Diperdagangkan* tepat."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 4 Sesi 2 no. 1"
+        },
+        {
+          "id": "snbt25-pbm-d4s2-03",
+          "subtest": "pbm",
+          "topic": "eyd-tanda-baca",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d4s2-t1",
+          "prompt": "Penggunaan tanda koma yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(2)"
+            },
+            {
+              "key": "B",
+              "text": "(3)"
+            },
+            {
+              "key": "C",
+              "text": "(4)"
+            },
+            {
+              "key": "D",
+              "text": "(6)"
+            },
+            {
+              "key": "E",
+              "text": "(7)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Pada (6), koma setelah *pasar burung* memisahkan subjek panjang (*lebih dari 80 persen satwa yang diperdagangkan …*) dari predikatnya (*merupakan*). Subjek dan predikat tidak boleh dipisah koma.",
+          "whyWrong": {
+            "A": "Koma setelah konjungsi antarkalimat *Namun* benar.",
+            "B": "Koma sebelum keterangan tambahan *selain terjadinya …* dapat diterima.",
+            "C": "Koma pengapit keterangan *khususnya …* benar.",
+            "E": "Koma setelah anak kalimat yang mendahului induk kalimat benar (kesalahan (7) ada pada *maka*, bukan komanya)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 4 Sesi 2 no. 3"
+        },
+        {
+          "id": "snbt25-pbm-d4s2-04",
+          "subtest": "pbm",
+          "topic": "kalimat-efektif",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d4s2-t1",
+          "prompt": "Kalimat manakah yang merupakan kalimat efektif dari kalimat (7)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Apabila perburuan satwa liar terus berlangsung, maka dapat memicu fenomena dari hutan tanpa satwa."
+            },
+            {
+              "key": "B",
+              "text": "Apabila perburuan satwa liar terus berlangsung, hal ini dapat memicu fenomena dari hutan tanpa satwa."
+            },
+            {
+              "key": "C",
+              "text": "Apabila terus berlangsung, maka perburuan satwa liar dapat memicu fenomena hutan tanpa satwa."
+            },
+            {
+              "key": "D",
+              "text": "Apabila terus berlangsung, perburuan satwa liar dapat memicu fenomena dari hutan tanpa satwa liar."
+            },
+            {
+              "key": "E",
+              "text": "Apabila terus berlangsung, perburuan satwa liar dapat memicu fenomena hutan tanpa satwa."
+            }
+          ],
+          "answer": "E",
+          "explanation": "Kalimat (7) punya tiga masalah: pasangan *apabila … maka*, kata *hal ini* yang berlebihan, dan *dari* yang mubazir dalam *fenomena dari hutan*. Pilihan E memperbaiki ketiganya dan subjek *perburuan satwa liar* menjadi jelas.",
+          "whyWrong": {
+            "A": "Masih memakai *maka* dan *dari*, serta induk kalimat tak bersubjek.",
+            "B": "Masih memakai *dari*, dan *hal ini* berlebihan.",
+            "C": "Masih memakai *maka*.",
+            "D": "Masih memakai *dari*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 4 Sesi 2 no. 4"
+        },
+        {
+          "id": "snbt25-pbm-d4s2-05",
+          "subtest": "pbm",
+          "topic": "eyd-huruf-kapital",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "(1) Yayasan Borneo Orangutan Survival (BOS) merupakan salah satu lembaga pemerhati lingkungan. (2) Cakupan kerja yayasan tersebut adalah seluruh Wilayah Provinsi di Kalimantan. (3) Salah satu kegiatan yayasan tersebut adalah pelestarian orangutan di Bukit Soeharto. (4) Yayasan tersebut juga menyelenggarakan lokakarya yang berjudul Teknik Pelestarian Orangutan. (5) Kegiatan tersebut mendapat apresiasi Bupati Kabupaten Kutai Kartanegara.\n\nPenulisan huruf kapital yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(5)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Pada (2), *wilayah provinsi* tidak diikuti nama tertentu, jadi bukan nama diri dan ditulis huruf kecil: “seluruh wilayah provinsi di Kalimantan”.",
+          "whyWrong": {
+            "A": "Nama lembaga ditulis kapital.",
+            "C": "*Bukit Soeharto* nama geografi, ditulis kapital.",
+            "D": "Judul lokakarya ditulis kapital tiap katanya.",
+            "E": "Jabatan yang diikuti nama wilayah (*Bupati Kabupaten Kutai Kartanegara*) ditulis kapital."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 4 Sesi 2 no. 5"
+        },
+        {
+          "id": "snbt25-pbm-d4s2-10",
+          "subtest": "pbm",
+          "topic": "kata-baku",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "(1) Pendidikan **prasekolah** merupakan hal yang sangat esensial. (2) Pendidikan tersebut akan terbawa saat **bekerja sama** sesama siswa di sekolah. (3) Bahkan, pendidikan tersebut akan terbawa saat **pascasekolah**. (4) Oleh karena itu, **orangtua** perlu berhati-hati saat memilih pendidikan usia dini. (5) Pendidikan itu juga akan berbekas pada **hati nurani** anak.\n\nPenulisan kata bercetak tebal yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(5)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "*Orang tua* adalah gabungan kata yang ditulis terpisah (KBBI): **orang tua**.",
+          "whyWrong": {
+            "A": "*Pra-* bentuk terikat, ditulis serangkai: *prasekolah*; benar.",
+            "B": "*Bekerja sama* ditulis terpisah; benar.",
+            "C": "*Pasca-* bentuk terikat, ditulis serangkai: *pascasekolah*; benar.",
+            "E": "*Hati nurani* ditulis terpisah; benar."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 4 Sesi 2 no. 10"
+        },
+        {
+          "id": "snbt25-pbm-d4s2-11",
+          "subtest": "pbm",
+          "topic": "diksi-mubazir",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d4s2-t3",
+          "prompt": "Kata yang paling tepat menggantikan *rentan* dalam kalimat (1) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "sensitif"
+            },
+            {
+              "key": "B",
+              "text": "lemah"
+            },
+            {
+              "key": "C",
+              "text": "peka"
+            },
+            {
+              "key": "D",
+              "text": "rawan"
+            },
+            {
+              "key": "E",
+              "text": "kritis"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Dalam frasa *daerah-daerah yang rentan* (terhadap malaria), *rentan* berarti mudah terkena bahaya. Padanan yang lazim untuk daerah adalah *rawan* (daerah rawan malaria).",
+          "whyWrong": {
+            "A": "*Sensitif* lazim untuk perasaan atau alat ukur, bukan daerah.",
+            "B": "*Lemah* bermakna tidak kuat, tidak tepat untuk daerah.",
+            "C": "*Peka* lazim untuk perasaan atau indra.",
+            "E": "*Kritis* bermakna genting, maknanya bergeser."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 4 Sesi 2 no. 11"
+        },
+        {
+          "id": "snbt25-pbm-d4s2-12",
+          "subtest": "pbm",
+          "topic": "menyusun-kalimat",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d4s2-t3",
+          "prompt": "Pernyataan yang paling tepat untuk melengkapi kalimat (4) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "daerah rentan"
+            },
+            {
+              "key": "B",
+              "text": "laju pemanasan"
+            },
+            {
+              "key": "C",
+              "text": "penularan malaria"
+            },
+            {
+              "key": "D",
+              "text": "dunia kesehatan"
+            },
+            {
+              "key": "E",
+              "text": "negara tropis"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Bacaan membahas risiko perubahan iklim terhadap pemberantasan malaria, dan (7) menyinggung kematian terkait malaria. Data dampak jangka panjang perubahan iklim yang masih sedikit adalah data terhadap *penularan malaria*.",
+          "whyWrong": {
+            "A": "Daerah rentan adalah tempat, bukan hal yang terkena dampak yang dibahas.",
+            "B": "Laju pemanasan adalah bagian dari perubahan iklim itu sendiri.",
+            "D": "Terlalu umum.",
+            "E": "Negara tropis baru dibahas di (6) sebagai tempat tindakan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 4 Sesi 2 no. 12"
+        },
+        {
+          "id": "snbt25-pbm-d4s2-13",
+          "subtest": "pbm",
+          "topic": "struktur-paragraf",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d4s2-t3",
+          "prompt": "Apa judul yang paling tepat untuk teks tersebut?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dampak Perubahan Iklim terhadap Perkembangbiakan Nyamuk"
+            },
+            {
+              "key": "B",
+              "text": "Mitigasi Perubahan Iklim untuk Mencegah Malaria"
+            },
+            {
+              "key": "C",
+              "text": "Urgensi Pemberantasan Malaria Akibat Perubahan Iklim"
+            },
+            {
+              "key": "D",
+              "text": "Dampak Perubahan Iklim di Negara Tropis"
+            },
+            {
+              "key": "E",
+              "text": "Dampak Jangka Panjang Perubahan Iklim"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Teks membuka dengan risiko perubahan iklim terhadap pemberantasan malaria, lalu menekankan respons dan tindakan yang mendesak, dan ditutup dengan kondisi yang diperburuk pandemi. Inti teksnya adalah pentingnya (urgensi) pemberantasan malaria di tengah perubahan iklim.",
+          "whyWrong": {
+            "A": "Perkembangbiakan nyamuk tidak dibahas.",
+            "B": "Mitigasi hanya salah satu tindakan (kalimat 3).",
+            "D": "Negara tropis hanya disebut di (6), dan malaria tidak muncul di judul.",
+            "E": "Terlalu luas; malaria tidak disebut."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 4 Sesi 2 no. 13"
+        },
+        {
+          "id": "snbt25-pbm-d4s2-15",
+          "subtest": "pbm",
+          "topic": "unsur-kalimat",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d4s2-t3",
+          "prompt": "Apa informasi utama kalimat (3)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tindakan penting dan mendesak untuk segera dilakukan adalah memperlambat dan mengurangi laju dampak pemanasan."
+            },
+            {
+              "key": "B",
+              "text": "Tindakan yang mendesak untuk segera dilakukan adalah memperlambat laju dan mengurangi pemanasan."
+            },
+            {
+              "key": "C",
+              "text": "Tindakan penting untuk segera dilakukan adalah memperlambat dan mengurangi laju pemanasan global."
+            },
+            {
+              "key": "D",
+              "text": "Tindakan penting yang mendesak untuk dilakukan adalah memperlambat laju dan mengurangi dampak pemanasan global."
+            },
+            {
+              "key": "E",
+              "text": "Tindakan penting mendesak untuk dilakukan memperlambat dan mengurangi laju dampak pemanasan."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kalimat (3): tindakan penting yang mendesak adalah (a) memperlambat **laju** pemanasan global dan (b) mengurangi **dampaknya**. Hanya D yang mempertahankan pasangan *laju–memperlambat* dan *dampak–mengurangi*.",
+          "whyWrong": {
+            "A": "*Mengurangi laju dampak* mengubah makna; *global* hilang.",
+            "B": "*Mengurangi pemanasan* menggantikan *mengurangi dampaknya*; makna berubah.",
+            "C": "*Mengurangi laju pemanasan* menghilangkan informasi tentang dampak.",
+            "E": "Tanpa *adalah* dan *laju dampak* mengubah makna."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 4 Sesi 2 no. 15"
+        },
+        {
+          "id": "snbt25-pbm-d4s2-16",
+          "subtest": "pbm",
+          "topic": "kata-baku",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d4s2-t4",
+          "prompt": "Penulisan kata bercetak tebal yang salah pada teks tersebut terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(6)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Bentuk baku menurut KBBI adalah **risiko**, bukan *resiko*.",
+          "whyWrong": {
+            "A": "*Kompleksitas* baku.",
+            "B": "*Menganalisis* baku.",
+            "C": "*Sistem* baku.",
+            "E": "*Respons* baku."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 4 Sesi 2 no. 16"
+        },
+        {
+          "id": "snbt25-pbm-d4s2-17",
+          "subtest": "pbm",
+          "topic": "kepaduan-paragraf",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d4s2-t4",
+          "prompt": "Kata penghubung yang paling tepat untuk melengkapi kalimat (4) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "untuk itu"
+            },
+            {
+              "key": "B",
+              "text": "sementara itu"
+            },
+            {
+              "key": "C",
+              "text": "selain itu"
+            },
+            {
+              "key": "D",
+              "text": "sebaliknya"
+            },
+            {
+              "key": "E",
+              "text": "selanjutnya"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kalimat (2)–(3) membahas kemampuan AI mendeteksi serangan; (4) menambahkan kemampuan lain, yaitu mengotomatisasi pencegahan. Hubungannya penambahan: *Selain itu*.",
+          "whyWrong": {
+            "A": "(4) bukan akibat atau tujuan dari (3).",
+            "B": "Menandai hal lain yang terjadi bersamaan atau perbandingan.",
+            "D": "Tidak ada pertentangan.",
+            "E": "Bukan urutan langkah."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 4 Sesi 2 no. 17"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-pbm-d5",
+      "title": "Day 5",
+      "questions": [
+        {
+          "id": "snbt25-pbm-d5-03",
+          "subtest": "pbm",
+          "topic": "eyd-tanda-baca",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d5-t1",
+          "prompt": "Penggunaan tanda koma yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(6)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kalimat (2) memuat dua koma yang salah: sebelum *karena* (anak kalimat yang mengikuti induk kalimat tidak didahului koma) dan sebelum *dan* yang hanya menghubungkan dua unsur (*memulihkan kesuburan tanah dan meningkatkan kualitas lingkungan*).",
+          "whyWrong": {
+            "A": "Koma sebelum *terutama* (keterangan tambahan) benar.",
+            "C": "Koma sebelum *misalnya* benar.",
+            "D": "Koma pengapit contoh *misalnya pohon* benar.",
+            "E": "Koma setelah anak kalimat pembuka *Tanpa …* benar."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 5 no. 3"
+        },
+        {
+          "id": "snbt25-pbm-d5-04",
+          "subtest": "pbm",
+          "topic": "kalimat-efektif",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d5-t1",
+          "prompt": "Kalimat manakah yang merupakan kalimat efektif dari kalimat (5)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mengoptimalkan kemiri sunan dalam sistem agroforestri dapat diperoleh manfaat produksi biodiesel dan kesehatan lingkungan secara bersamaan."
+            },
+            {
+              "key": "B",
+              "text": "Untuk mengoptimalkan kemiri sunan dalam sistem agroforestri dapat memperoleh manfaat produksi biodiesel dan kesehatan lingkungan secara bersamaan."
+            },
+            {
+              "key": "C",
+              "text": "Dengan mengoptimalkan kemiri sunan dalam sistem agroforestri dapat diperoleh manfaat produksi biodiesel dan kesehatan lingkungan secara bersamaan."
+            },
+            {
+              "key": "D",
+              "text": "Mengoptimalkan kemiri sunan dalam sistem agroforestri dapat memperoleh banyak manfaat produksi biodiesel dan kesehatan lingkungan secara bersamaan."
+            },
+            {
+              "key": "E",
+              "text": "Mengoptimalkan kemiri sunan dalam sistem agroforestri dapat memperoleh manfaat produksi biodiesel dan kesehatan lingkungan secara bersamaan."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kalimat (5) tidak bersubjek: *Dengan mengoptimalkan …* adalah keterangan, lalu *dapat memperoleh* tidak punya pelaku. Pilihan C mengubah predikat menjadi pasif *dapat diperoleh* sehingga *manfaat produksi biodiesel dan kesehatan lingkungan* menjadi subjek dan kalimatnya utuh.",
+          "whyWrong": {
+            "A": "*Mengoptimalkan …* sebagai subjek tidak cocok dengan predikat pasif *dapat diperoleh* (kegiatan tidak “diperoleh”).",
+            "B": "*Untuk …* adalah keterangan, sehingga kalimat tetap tanpa subjek.",
+            "D": "Kegiatan *mengoptimalkan* tidak dapat menjadi pelaku *memperoleh*; *banyak* juga menambah makna.",
+            "E": "Kegiatan *mengoptimalkan* tidak dapat menjadi pelaku *memperoleh*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 5 no. 4"
+        },
+        {
+          "id": "snbt25-pbm-d5-05",
+          "subtest": "pbm",
+          "topic": "eyd-huruf-kapital",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "(1) Hari Lingkungan Hidup Sedunia diperingati setiap tanggal 5 Juni. (2) Penetapan tersebut dilakukan oleh Majelis Umum Perserikatan Bangsa-Bangsa. (3) Dalam peringatan tersebut banyak aktivitas yang dilakukan Organisasi Pemuda. (4) Komite Nasional Pemuda Indonesia (KNPI) melakukan aksi bersih-bersih sungai. (5) Salah satu sungai yang dibersihkan adalah Kali Brantas di Surabaya.\n\nPenulisan huruf kapital yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(5)"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Pada (3), *organisasi pemuda* adalah sebutan umum, bukan nama organisasi tertentu. Seharusnya huruf kecil: “… dilakukan organisasi pemuda.”",
+          "whyWrong": {
+            "A": "Nama hari peringatan dan nama bulan ditulis kapital.",
+            "B": "Nama badan *Majelis Umum Perserikatan Bangsa-Bangsa* ditulis kapital, termasuk unsur ulangnya.",
+            "D": "Nama organisasi resmi beserta singkatannya ditulis kapital.",
+            "E": "Nama geografi *Kali Brantas* dan *Surabaya* ditulis kapital."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 5 no. 5"
+        },
+        {
+          "id": "snbt25-pbm-d5-06",
+          "subtest": "pbm",
+          "topic": "diksi-mubazir",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d5-t2",
+          "prompt": "Kata yang harus dihilangkan pada kalimat (2) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "yang"
+            },
+            {
+              "key": "B",
+              "text": "setelah"
+            },
+            {
+              "key": "C",
+              "text": "pada"
+            },
+            {
+              "key": "D",
+              "text": "maka"
+            },
+            {
+              "key": "E",
+              "text": "ilmu"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Anak kalimat yang diawali konjungsi *setelah* tidak boleh disambung *maka* pada induk kalimat. Hilangkan *maka*: “… setelah Revolusi Renaisans pada abad ke-14, Eropa mengembangkan …”.",
+          "whyWrong": {
+            "A": "*Seperti yang terjadi* wajar; *yang* tidak salah.",
+            "B": "*Setelah* menyatakan hubungan waktu yang diperlukan.",
+            "C": "*Pada abad ke-14* keterangan waktu yang benar.",
+            "E": "*Ilmu pengetahuan* frasa yang utuh."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 5 no. 6"
+        },
+        {
+          "id": "snbt25-pbm-d5-08",
+          "subtest": "pbm",
+          "topic": "penulisan-di",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d5-t2",
+          "prompt": "Kalimat (5) perlu disempurnakan dengan cara …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menghilangkan kata *dengan*"
+            },
+            {
+              "key": "B",
+              "text": "menghilangkan kata *di*"
+            },
+            {
+              "key": "C",
+              "text": "menghilangkan kata *yang*"
+            },
+            {
+              "key": "D",
+              "text": "mengganti kata *peran* dengan *fungsi*"
+            },
+            {
+              "key": "E",
+              "text": "menambahkan kata *upaya* setelah *dalam*"
+            }
+          ],
+          "answer": "B",
+          "explanation": "*Di dalam* menunjukkan tempat atau ruang, sedangkan *menciptakan individu* adalah kegiatan. Yang tepat cukup *dalam*: “peran penting dalam menciptakan individu …”.",
+          "whyWrong": {
+            "A": "*Sesuai dengan* adalah pasangan yang tepat.",
+            "C": "*Yang memiliki keterampilan* diperlukan untuk menerangkan *individu*.",
+            "D": "*Peran penting* sudah tepat.",
+            "E": "Menambah *upaya* tidak memperbaiki *di dalam*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 5 no. 8"
+        },
+        {
+          "id": "snbt25-pbm-d5-10",
+          "subtest": "pbm",
+          "topic": "kata-baku",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "(1) **Sumberdaya** menjadi faktor penentu keberhasilan pendidikan. (2) Keberhasilan pendidikan juga ditentukan oleh faktor **infrastruktur** sekolah. (3) Di samping itu, faktor **prasarana** juga ikut menentukan. (4) Keberhasilan pendidikan tersebut baru diketahui **pascapendidikan**. (5) Keberhasilan pendidikan **antarsekolah** bisa berbeda karena faktor tersebut.\n\nPenulisan kata bercetak tebal yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(5)"
+            }
+          ],
+          "answer": "A",
+          "explanation": "*Sumber daya* adalah gabungan kata yang ditulis terpisah, bukan *sumberdaya*.",
+          "whyWrong": {
+            "B": "*Infrastruktur* ditulis serangkai; benar.",
+            "C": "*Prasarana* ditulis serangkai; benar.",
+            "D": "*Pasca-* bentuk terikat, ditulis serangkai; benar.",
+            "E": "*Antar-* bentuk terikat, ditulis serangkai; benar."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 5 no. 10"
+        },
+        {
+          "id": "snbt25-pbm-d5-11",
+          "subtest": "pbm",
+          "topic": "diksi-mubazir",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d5-t3",
+          "prompt": "Kata yang paling tepat menggantikan *meninjau* dalam kalimat (2) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "membaca"
+            },
+            {
+              "key": "B",
+              "text": "meneliti"
+            },
+            {
+              "key": "C",
+              "text": "mengamati"
+            },
+            {
+              "key": "D",
+              "text": "menelaah"
+            },
+            {
+              "key": "E",
+              "text": "melihat"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Dalam konteks peneliti yang memeriksa 42.693 artikel, *meninjau* berarti mempelajari dan memeriksa isinya. Padanan yang paling dekat adalah *menelaah* (mempelajari, menyelidiki, menilik).",
+          "whyWrong": {
+            "A": "*Membaca* belum mencakup kegiatan memeriksa dan menilai.",
+            "B": "*Meneliti* lazim untuk objek penelitian langsung, bukan mengkaji pustaka.",
+            "C": "*Mengamati* lebih cocok untuk objek yang dilihat.",
+            "E": "*Melihat* terlalu umum."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 5 no. 11"
+        },
+        {
+          "id": "snbt25-pbm-d5-12",
+          "subtest": "pbm",
+          "topic": "menyusun-kalimat",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d5-t3",
+          "prompt": "Pernyataan yang paling tepat untuk melengkapi kalimat (3) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "berbagai dampak"
+            },
+            {
+              "key": "B",
+              "text": "penyakit yang muncul sebagai akibat"
+            },
+            {
+              "key": "C",
+              "text": "penyakit tropis"
+            },
+            {
+              "key": "D",
+              "text": "kebutuhan mendesak"
+            },
+            {
+              "key": "E",
+              "text": "berbagai akibat fatal"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Pola kalimatnya “pemahaman tentang [...] dari perubahan pola iklim … terhadap malaria dan NTD”. Yang cocok dengan *dari … terhadap …* adalah *berbagai dampak*, sesuai topik bacaan (dampak perubahan iklim terhadap malaria dan NTD).",
+          "whyWrong": {
+            "B": "Menjadi rancu dengan *terhadap malaria dan NTD*.",
+            "C": "Malaria dan NTD sudah disebut; kalimat menjadi berulang.",
+            "D": "Tidak cocok dengan pola *dari … terhadap*.",
+            "E": "*Fatal* tidak didukung bacaan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 5 no. 12"
+        },
+        {
+          "id": "snbt25-pbm-d5-14",
+          "subtest": "pbm",
+          "topic": "kalimat-efektif",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d5-t3",
+          "prompt": "Kalimat manakah yang paling efektif sebagai hasil penggabungan kalimat (4) dan (5)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Temuan itu menyoroti pergeseran dalam prevalensi, kejadian, jangkauan, dan intensitas malaria dan sejumlah NTD yang mungkin terparah pada masyarakat terdampak perubahan iklim secara tidak proporsional."
+            },
+            {
+              "key": "B",
+              "text": "Temuan itu menyoroti pergeseran dalam prevalensi, kejadian, jangkauan, dan intensitas malaria dan sejumlah NTD mungkin terparah pada masyarakat terdampak perubahan iklim secara tidak proporsional."
+            },
+            {
+              "key": "C",
+              "text": "Temuan itu menyoroti pergeseran dalam prevalensi, kejadian, jangkauan, dan intensitas malaria dan sejumlah NTD mungkin yang terparah pada masyarakat terdampak perubahan iklim secara tidak proporsional."
+            },
+            {
+              "key": "D",
+              "text": "Temuan itu menyoroti pergeseran dalam prevalensi, kejadian, jangkauan, dan intensitas malaria dan sejumlah NTD pada masyarakat terdampak perubahan iklim secara tidak proporsional yang mungkin terparah."
+            },
+            {
+              "key": "E",
+              "text": "Temuan itu menyoroti pergeseran dalam prevalensi, kejadian, jangkauan, dan intensitas malaria dan sejumlah NTD masyarakat terdampak perubahan iklim secara tidak proporsional mungkin yang terparah."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kalimat (5) menerangkan pergeseran pada (4), jadi digabung dengan konjungsi *yang* tepat setelah objek: “… sejumlah NTD yang mungkin terparah pada masyarakat …”.",
+          "whyWrong": {
+            "B": "Tanpa *yang*, keterangan *mungkin terparah* tidak tersambung.",
+            "C": "Urutan *mungkin yang* janggal dan tidak menyambung ke objek.",
+            "D": "*Yang mungkin terparah* kini menerangkan masyarakat, sehingga makna berubah.",
+            "E": "Kata depan *pada* hilang dan urutannya rancu."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 5 no. 14"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-pbm-d6",
+      "title": "Day 6",
+      "questions": [
+        {
+          "id": "snbt25-pbm-d6-01",
+          "subtest": "pbm",
+          "topic": "unsur-kalimat",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d6-t1",
+          "prompt": "Kelompok kata dalam bacaan tersebut yang memiliki pola makna sama dengan *baju seragam* adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "aksara tradisional (kalimat 1)"
+            },
+            {
+              "key": "B",
+              "text": "jenis tumbuhan (kalimat 2)"
+            },
+            {
+              "key": "C",
+              "text": "leluhur Bugis (kalimat 4)"
+            },
+            {
+              "key": "D",
+              "text": "empat tanda (kalimat 6)"
+            },
+            {
+              "key": "E",
+              "text": "relasi bisnis (kalimat 9)"
+            }
+          ],
+          "answer": "A",
+          "explanation": "*Baju seragam* berpola benda + sifat yang menerangkan keadaannya (baju yang seragam). *Aksara tradisional* berpola sama: aksara yang tradisional.",
+          "whyWrong": {
+            "B": "*Jenis tumbuhan*: bagian/jenis dari sesuatu (jenis dari tumbuhan).",
+            "C": "*Leluhur Bugis*: menyatakan asal atau kepemilikan (leluhur orang Bugis).",
+            "D": "*Empat tanda*: menyatakan jumlah.",
+            "E": "*Relasi bisnis*: menyatakan bidang (relasi dalam bisnis)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 6 no. 1"
+        },
+        {
+          "id": "snbt25-pbm-d6-02",
+          "subtest": "pbm",
+          "topic": "kepaduan-paragraf",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d6-t1",
+          "prompt": "Fungsi kata *sebelum* dalam kalimat (4) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menjelaskan hubungan sebab-akibat"
+            },
+            {
+              "key": "B",
+              "text": "menunjukkan alasan"
+            },
+            {
+              "key": "C",
+              "text": "memerinci gagasan"
+            },
+            {
+              "key": "D",
+              "text": "menjelaskan hubungan waktu"
+            },
+            {
+              "key": "E",
+              "text": "menyatakan pilihan"
+            }
+          ],
+          "answer": "D",
+          "explanation": "*Sebelum* adalah konjungsi waktu: nasihat diberikan pada waktu sebelum anak cucu pergi merantau.",
+          "whyWrong": {
+            "A": "Penanda sebab-akibat misalnya *karena* atau *sehingga*.",
+            "B": "Penanda alasan misalnya *sebab*.",
+            "C": "Penanda rincian misalnya *yaitu*.",
+            "E": "Penanda pilihan misalnya *atau*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 6 no. 2"
+        },
+        {
+          "id": "snbt25-pbm-d6-04",
+          "subtest": "pbm",
+          "topic": "diksi-mubazir",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d6-t1",
+          "prompt": "Kelompok kata *meninggalkan kampung halaman* dalam kalimat (6) memiliki makna paling dekat dengan kelompok kata …",
+          "options": [
+            {
+              "key": "A",
+              "text": "berangkat ke tujuan baru"
+            },
+            {
+              "key": "B",
+              "text": "pergi dari daerah asal"
+            },
+            {
+              "key": "C",
+              "text": "melepaskan masa lalu"
+            },
+            {
+              "key": "D",
+              "text": "mencari pengalaman hidup"
+            },
+            {
+              "key": "E",
+              "text": "mencari kekayaan tambahan"
+            }
+          ],
+          "answer": "B",
+          "explanation": "*Kampung halaman* berarti daerah asal, dan *meninggalkan* berarti pergi dari. Jadi maknanya *pergi dari daerah asal*.",
+          "whyWrong": {
+            "A": "Menekankan tujuan, bukan tempat yang ditinggalkan.",
+            "C": "Makna kiasan, tidak sesuai konteks merantau.",
+            "D": "Itu tujuan merantau, bukan makna frasanya.",
+            "E": "Itu tujuan, bukan makna frasanya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 6 no. 4"
+        },
+        {
+          "id": "snbt25-pbm-d6-05",
+          "subtest": "pbm",
+          "topic": "diksi-mubazir",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d6-t2",
+          "prompt": "Kata yang memiliki makna lebih luas dari kata *gelas* dalam kalimat (3) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "botol"
+            },
+            {
+              "key": "B",
+              "text": "wadah"
+            },
+            {
+              "key": "C",
+              "text": "fasilitas"
+            },
+            {
+              "key": "D",
+              "text": "pecah"
+            },
+            {
+              "key": "E",
+              "text": "cangkir"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Gelas adalah salah satu jenis wadah; *wadah* adalah hipernim (kata yang maknanya lebih luas) dari *gelas*.",
+          "whyWrong": {
+            "A": "*Botol* setingkat dengan *gelas* (sama-sama jenis wadah).",
+            "C": "*Fasilitas* tidak membawahkan *gelas* secara langsung.",
+            "D": "*Pecah* adalah keadaan, bukan golongan.",
+            "E": "*Cangkir* setingkat dengan *gelas*."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 6 no. 5"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-pbm-d8",
+      "title": "Day 8",
+      "questions": [
+        {
+          "id": "snbt25-pbm-d8-02",
+          "subtest": "pbm",
+          "topic": "menyusun-kalimat",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d8-t1",
+          "prompt": "Kalimat berikut perlu dimasukkan dalam bacaan tersebut.\n\n> Hal tersebut berdampak pada mata pencaharian masyarakat pesisir.\n\nKalimat tersebut paling tepat ditempatkan setelah kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(6)"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Kalimat (6) menyatakan lahan tambak tidak dapat dimanfaatkan untuk kepentingan produktif. *Hal tersebut* merujuk ke keadaan itu, dan dampaknya pada mata pencaharian menjembatani ke (7) yang membahas perubahan fungsi lahan mata pencaharian.",
+          "whyWrong": {
+            "A": "(1) membahas penyebab penurunan tanah, belum menyinggung lahan usaha.",
+            "B": "(2) belum menyinggung lahan usaha.",
+            "C": "(3) membahas kota tenggelam; sisipan memutus alur.",
+            "D": "(4) hanya contoh angka penurunan tanah."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 2"
+        },
+        {
+          "id": "snbt25-pbm-d8-03",
+          "subtest": "pbm",
+          "topic": "eyd-tanda-baca",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d8-t1",
+          "prompt": "Penggunaan tanda koma yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(2)"
+            },
+            {
+              "key": "B",
+              "text": "(4)"
+            },
+            {
+              "key": "C",
+              "text": "(6)"
+            },
+            {
+              "key": "D",
+              "text": "(7)"
+            },
+            {
+              "key": "E",
+              "text": "(8)"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Pada (6), koma sebelum *sehingga* salah: *sehingga* adalah konjungsi intrakalimat yang menghubungkan induk dan anak kalimat akibat, jadi tidak didahului koma.",
+          "whyWrong": {
+            "A": "Koma setelah anak kalimat *Apabila …* benar.",
+            "B": "Koma pengapit *sebagai contoh* benar.",
+            "D": "Koma setelah anak kalimat pembuka *Selain …* benar.",
+            "E": "Koma setelah anak kalimat *Jika …* benar."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 3"
+        },
+        {
+          "id": "snbt25-pbm-d8-04",
+          "subtest": "pbm",
+          "topic": "kalimat-efektif",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d8-t1",
+          "prompt": "Kalimat manakah yang merupakan kalimat efektif dari kalimat (5)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dengan menurunnya permukaan tanah, maka menyebabkan permukaan dari air laut menjadi lebih tinggi daripada sebelumnya."
+            },
+            {
+              "key": "B",
+              "text": "Dengan menurunnya permukaan tanah menyebabkan permukaan dari air laut menjadi lebih tinggi daripada sebelumnya."
+            },
+            {
+              "key": "C",
+              "text": "Karena menurunnya permukaan tanah menyebabkan permukaan air laut menjadi lebih tinggi daripada sebelumnya."
+            },
+            {
+              "key": "D",
+              "text": "Karena penurunan permukaan tanah menyebabkan permukaan dari air laut menjadi lebih tinggi daripada sebelumnya."
+            },
+            {
+              "key": "E",
+              "text": "Penurunan permukaan tanah menyebabkan permukaan air laut menjadi lebih tinggi daripada sebelumnya."
+            }
+          ],
+          "answer": "E",
+          "explanation": "Kalimat (5) tidak bersubjek karena diawali kata depan *Dengan*. Pilihan E menjadikan *Penurunan permukaan tanah* sebagai subjek bagi predikat *menyebabkan*.",
+          "whyWrong": {
+            "A": "Diawali *Dengan* dan memakai *maka*, *dari* juga mubazir.",
+            "B": "Diawali *Dengan* sehingga tanpa subjek; *dari* mubazir.",
+            "C": "Diawali *Karena* sehingga tanpa subjek.",
+            "D": "Diawali *Karena* sehingga tanpa subjek; *dari* mubazir."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 4"
+        },
+        {
+          "id": "snbt25-pbm-d8-05",
+          "subtest": "pbm",
+          "topic": "eyd-huruf-kapital",
+          "difficulty": 1,
+          "type": "mcq",
+          "prompt": "(1) Pencemaran sungai, termasuk Sungai Kapuas di Kalimantan, merupakan persoalan pelik. (2) Peliknya persoalan tersebut karena melibatkan beberapa Kementerian di Indonesia. (3) Kementerian yang paling berperan adalah Kementerian Lingkungan Hidup. (4) Kementerian itu perlu melibatkan beberapa organisasi masyarakat, misalnya Wahana Lingkungan Hidup Indonesia. (5) Nama organisasi tersebut sering disingkat dengan Walhi.\n\nPenulisan huruf kapital yang salah terdapat pada kalimat nomor …",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1)"
+            },
+            {
+              "key": "B",
+              "text": "(2)"
+            },
+            {
+              "key": "C",
+              "text": "(3)"
+            },
+            {
+              "key": "D",
+              "text": "(4)"
+            },
+            {
+              "key": "E",
+              "text": "(5)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Pada (2), *kementerian* tidak diikuti nama tertentu (*beberapa kementerian*), jadi ditulis huruf kecil.",
+          "whyWrong": {
+            "A": "*Sungai Kapuas* dan *Kalimantan* nama geografi, ditulis kapital.",
+            "C": "*Kementerian* di awal kalimat dan nama resmi *Kementerian Lingkungan Hidup* ditulis kapital.",
+            "D": "Nama organisasi resmi ditulis kapital.",
+            "E": "*Walhi* akronim nama diri, huruf awalnya kapital."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 5"
+        },
+        {
+          "id": "snbt25-pbm-d8-06",
+          "subtest": "pbm",
+          "topic": "diksi-mubazir",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d8-t2",
+          "prompt": "Kata yang harus dihilangkan pada kalimat (2) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "seperti"
+            },
+            {
+              "key": "B",
+              "text": "terutama"
+            },
+            {
+              "key": "C",
+              "text": "untuk"
+            },
+            {
+              "key": "D",
+              "text": "dengan"
+            },
+            {
+              "key": "E",
+              "text": "bagi"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Frasa yang tepat (sesuai Pembukaan UUD 1945) adalah *mencerdaskan kehidupan bangsa*. Kata *bagi* mubazir.",
+          "whyWrong": {
+            "A": "*Seperti* mengantar contoh tantangan; diperlukan.",
+            "B": "*Terutama* memberi penekanan; diperlukan.",
+            "C": "*Untuk* menyatakan tujuan; diperlukan.",
+            "D": "*Sesuai dengan* pasangan yang tepat."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 6"
+        },
+        {
+          "id": "snbt25-pbm-d8-07",
+          "subtest": "pbm",
+          "topic": "diksi-mubazir",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d8-t2",
+          "prompt": "Kata *jalur* dalam kalimat (1) seharusnya …",
+          "options": [
+            {
+              "key": "A",
+              "text": "dibiarkan saja (sudah benar)"
+            },
+            {
+              "key": "B",
+              "text": "didahului kata *sebuah*"
+            },
+            {
+              "key": "C",
+              "text": "diikuti kata *tentang*"
+            },
+            {
+              "key": "D",
+              "text": "dihilangkan"
+            },
+            {
+              "key": "E",
+              "text": "diganti kata *akses*"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Yang dibuat menjadi prioritas karena luas wilayah dan tantangan geografis adalah kesempatan masyarakat untuk memperoleh pendidikan secara adil, yaitu *akses pendidikan yang adil*, sejalan dengan pembahasan pemerataan di kalimat berikutnya. *Jalur pendidikan* berarti jenis jalurnya (formal, nonformal), tidak sesuai konteks.",
+          "whyWrong": {
+            "A": "*Jalur pendidikan* tidak sesuai konteks pemerataan.",
+            "B": "Tidak memperbaiki makna.",
+            "C": "*Jalur tentang pendidikan* tidak bermakna.",
+            "D": "*Pendidikan yang adil menjadi sebuah prioritas* menghilangkan gagasan kesempatan memperoleh pendidikan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 7"
+        },
+        {
+          "id": "snbt25-pbm-d8-08",
+          "subtest": "pbm",
+          "topic": "kalimat-efektif",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d8-t2",
+          "prompt": "Kalimat (4) perlu disempurnakan dengan cara …",
+          "options": [
+            {
+              "key": "A",
+              "text": "menghilangkan kata *dalam*"
+            },
+            {
+              "key": "B",
+              "text": "mengganti kata *dalam* dengan *menurut*"
+            },
+            {
+              "key": "C",
+              "text": "menghilangkan kata *setiap*"
+            },
+            {
+              "key": "D",
+              "text": "menambahkan kata *untuk* sesudah *berhak*"
+            },
+            {
+              "key": "E",
+              "text": "menghilangkan kata *yang*"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kalimat (4) tidak bersubjek karena *Dalam Pasal 31 UUD 1945* adalah keterangan, sedangkan predikatnya *menegaskan*. Dengan menghilangkan *dalam*, *Pasal 31 UUD 1945* menjadi subjek: “Pasal 31 UUD 1945 menegaskan bahwa …”.",
+          "whyWrong": {
+            "B": "*Menurut … menegaskan* tetap tanpa subjek.",
+            "C": "*Setiap warga negara* sudah tepat.",
+            "D": "*Berhak mendapatkan* sudah tepat tanpa *untuk*.",
+            "E": "*Yang layak* diperlukan untuk menerangkan pendidikan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 8"
+        },
+        {
+          "id": "snbt25-pbm-d8-09",
+          "subtest": "pbm",
+          "topic": "menyusun-kalimat",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d8-t2",
+          "prompt": "Agar sesuai dengan konteks bacaan, pernyataan yang paling tepat untuk melengkapi kalimat (7) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "kesadaran siswa untuk menempuh pendidikan"
+            },
+            {
+              "key": "B",
+              "text": "keinginan siswa untuk menikmati pendidikan"
+            },
+            {
+              "key": "C",
+              "text": "kualitas pendidikan yang diterima siswa"
+            },
+            {
+              "key": "D",
+              "text": "semangat setiap siswa untuk belajar"
+            },
+            {
+              "key": "E",
+              "text": "keengganan orang tua menyekolahkan anak"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kalimat (6): sekolah di daerah terpencil kekurangan pengajar dan fasilitas. Dampak langsungnya adalah *kualitas pendidikan yang diterima siswa*, sejalan dengan kesenjangan kualitas di kalimat (3).",
+          "whyWrong": {
+            "A": "Kesadaran siswa tidak dibahas.",
+            "B": "Keinginan siswa tidak dibahas.",
+            "D": "Semangat siswa tidak dibahas.",
+            "E": "Sikap orang tua tidak dibahas."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 9"
+        },
+        {
+          "id": "snbt25-pbm-d8-12",
+          "subtest": "pbm",
+          "topic": "menyusun-kalimat",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d8-t3",
+          "prompt": "Pernyataan yang paling tepat untuk melengkapi kalimat (2) adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "sungai mengering dengan cepat"
+            },
+            {
+              "key": "B",
+              "text": "atmosfer mengalami perubahan"
+            },
+            {
+              "key": "C",
+              "text": "curah hujan ekstrem"
+            },
+            {
+              "key": "D",
+              "text": "suhu bumi meningkat"
+            },
+            {
+              "key": "E",
+              "text": "terjadi penguapan"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kalimat (3) menyebut “atmosfer yang lebih hangat”. Jadi penyebab siklus hidrologi menjadi lebih cepat adalah *suhu bumi meningkat*.",
+          "whyWrong": {
+            "A": "Itu akibat, bukan penyebab.",
+            "B": "Terlalu umum; tidak menyebut pemanasan.",
+            "C": "Curah hujan lebat adalah akibat (kalimat 4).",
+            "E": "Penguapan bagian dari siklus, bukan penyebab percepatannya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 12"
+        },
+        {
+          "id": "snbt25-pbm-d8-14",
+          "subtest": "pbm",
+          "topic": "kalimat-efektif",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d8-t3",
+          "prompt": "Kalimat manakah yang paling efektif sebagai hasil penggabungan kalimat (3) dan (4)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Atmosfer yang lebih hangat menahan lebih banyak uap air menimbulkan curah hujan turun sangat lebat."
+            },
+            {
+              "key": "B",
+              "text": "Atmosfer yang lebih hangat menahan lebih banyak uap air dan curah hujan turun sangat lebat."
+            },
+            {
+              "key": "C",
+              "text": "Atmosfer yang lebih hangat menahan lebih banyak uap air ketika curah hujan turun sangat lebat."
+            },
+            {
+              "key": "D",
+              "text": "Atmosfer yang lebih hangat menahan lebih banyak uap air menjadikan curah hujan turun sangat lebat."
+            },
+            {
+              "key": "E",
+              "text": "Atmosfer yang lebih hangat menahan lebih banyak uap air sehingga curah hujan turun sangat lebat."
+            }
+          ],
+          "answer": "E",
+          "explanation": "Kalimat (4) diawali *Akibatnya*, jadi hubungannya sebab-akibat. Konjungsi yang tepat untuk menggabungkan adalah *sehingga*.",
+          "whyWrong": {
+            "A": "Dua predikat (*menahan*, *menimbulkan*) tanpa konjungsi.",
+            "B": "*Dan* menyatakan penambahan, bukan akibat.",
+            "C": "*Ketika* menyatakan waktu, bukan akibat.",
+            "D": "Dua predikat tanpa konjungsi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 14"
+        },
+        {
+          "id": "snbt25-pbm-d8-18",
+          "subtest": "pbm",
+          "topic": "kalimat-efektif",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d8-t4",
+          "prompt": "Kalimat manakah yang merupakan perbaikan kalimat (3)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "McKinsey melaporkan tentang perusahaan yang memanfaatkan AI akan mengalami progres pertumbuhan 2,5 kali lebih tinggi dibandingkan perusahaan yang tidak melakukannya."
+            },
+            {
+              "key": "B",
+              "text": "McKinsey melaporkan bahwa perusahaan yang memanfaatkan AI akan mengalami progres pertumbuhan 2,5 kali lebih tinggi dibandingkan perusahaan yang tidak melakukannya."
+            },
+            {
+              "key": "C",
+              "text": "McKinsey melaporkan di mana perusahaan yang memanfaatkan AI akan mengalami progres pertumbuhan 2,5 kali lebih tinggi dibandingkan perusahaan yang tidak melakukannya."
+            },
+            {
+              "key": "D",
+              "text": "McKinsey melaporkan tentang perusahaan yang memanfaatkan AI akan mengalami progres pertumbuhan 2,5 kali lebih tinggi dibandingkan perusahaan yang tidak melakukannya."
+            },
+            {
+              "key": "E",
+              "text": "McKinsey melaporkan berkait dengan perusahaan yang memanfaatkan AI akan mengalami progres pertumbuhan 2,5 kali lebih tinggi dibandingkan perusahaan yang tidak melakukannya."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kesalahan kalimat (3) adalah koma di antara predikat *melaporkan* dan objek klausa *bahwa …*. Perbaikannya: “McKinsey melaporkan bahwa …” tanpa koma.",
+          "whyWrong": {
+            "A": "*Melaporkan tentang …* mengubah objek menjadi topik dan membuat klausa berikutnya menggantung.",
+            "C": "*Di mana* tidak tepat sebagai penghubung isi laporan.",
+            "D": "Sama dengan A: *tentang* membuat klausa menggantung.",
+            "E": "*Berkait dengan* tidak baku dan membuat klausa menggantung."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 18"
+        },
+        {
+          "id": "snbt25-pbm-d8-20",
+          "subtest": "pbm",
+          "topic": "menyusun-kalimat",
+          "difficulty": 3,
+          "type": "mcq",
+          "prompt": "Perhatikan kalimat berikut.\n\n(1) Beberapa studi empiris pada tahun 1980-an dan awal 1990-an tidak menemukan relevansi antara kenaikan produktivitas dengan investasi teknologi informasi.\n\n(2) Dalam konteks Indonesia, adopsi teknologi informasi belum dapat memberikan kontribusi signifikan terhadap kinerja usaha mikro kecil dan menengah (UMKM).\n\n(3) Dampak implementasi teknologi khususnya teknologi informasi dan komunikasi tetap belum jelas.\n\n(4) Mengingat adopsi teknologi membutuhkan investasi jangka panjang yang besar, tidak banyak pelaku UMKM yang melakukannya.\n\n(5) Selain faktor biaya, kurangnya kemampuan untuk menemukan solusi teknologi yang tepat guna merupakan penyebab utama rendahnya adopsi teknologi di sektor ini.\n\nJika lima kalimat tersebut disusun menjadi paragraf, urutan kalimat yang tepat adalah …",
+          "options": [
+            {
+              "key": "A",
+              "text": "3, 1, 2, 4, 5"
+            },
+            {
+              "key": "B",
+              "text": "3, 2, 4, 5, 1"
+            },
+            {
+              "key": "C",
+              "text": "3, 2, 1, 4, 5"
+            },
+            {
+              "key": "D",
+              "text": "3, 4, 1, 2, 5"
+            },
+            {
+              "key": "E",
+              "text": "3, 5, 2, 1, 4"
+            }
+          ],
+          "answer": "A",
+          "explanation": "(3) gagasan umum: dampak teknologi belum jelas. (1) bukti dari studi global. (2) konteks Indonesia (UMKM). (4) alasan pertama: biaya investasi. (5) *Selain faktor biaya* alasan kedua. Urutan: 3, 1, 2, 4, 5.",
+          "whyWrong": {
+            "B": "Studi global (1) tidak tepat di akhir setelah pembahasan UMKM.",
+            "C": "(1) memutus hubungan (2) dengan (4), padahal keduanya membahas UMKM.",
+            "D": "(4) membahas UMKM sebelum UMKM diperkenalkan di (2).",
+            "E": "(5) *Selain faktor biaya* harus setelah (4) yang menyebut biaya."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 20"
+        },
+        {
+          "id": "snbt25-pbm-d8-22",
+          "subtest": "pbm",
+          "topic": "kalimat-efektif",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pbm-d8-t5",
+          "prompt": "Kalimat manakah yang isinya sama dengan kalimat (2)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Teknologi digital dapat digunakan guru berkomunikasi dengan lebih banyak peserta didik dan membantu mereka memproduksi bahan pelajaran."
+            },
+            {
+              "key": "B",
+              "text": "Untuk membantu guru memproduksi bahan pelajaran dan memungkinkan mereka berinteraksi lebih banyak dengan peserta didik, teknologi digital dapat digunakan."
+            },
+            {
+              "key": "C",
+              "text": "Untuk membantu guru, teknologi digital digunakan menerbitkan bahan pelajaran dan memungkinkan mereka berkomunikasi lebih banyak dengan peserta didik."
+            },
+            {
+              "key": "D",
+              "text": "Teknologi digital dapat membantu guru memperbanyak bahan pelajaran dan memungkinkan mereka berinteraksi lebih sering dengan peserta didik."
+            },
+            {
+              "key": "E",
+              "text": "Teknologi digital membuat guru lebih produktif dalam pembelajaran dan memungkinkan mereka berinteraksi lebih sering dengan peserta didik."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kalimat (2) memuat dua manfaat teknologi digital: membantu guru memproduksi bahan pelajaran dan memungkinkan guru berinteraksi lebih banyak dengan peserta didik. Pilihan B mempertahankan kedua isi itu tanpa mengubah kata kuncinya; hanya susunannya yang dibalik.",
+          "whyWrong": {
+            "A": "*Berkomunikasi dengan lebih banyak peserta didik* (jumlah siswa) berbeda dengan *berinteraksi lebih banyak* (intensitas).",
+            "C": "*Menerbitkan* berbeda dengan *memproduksi*.",
+            "D": "*Memperbanyak* berbeda dengan *memproduksi*.",
+            "E": "*Lebih produktif dalam pembelajaran* mengubah isi."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PBM Day 8 no. 22"
+        }
+      ]
+    }
+  ]
+}
