@@ -287,6 +287,13 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - Teks disalin apa adanya (boleh merapikan ejaan/spasi hasil ekstraksi PDF). Soal yang kuncinya "?", tidak lengkap,
   bergantung gambar yang tidak bisa dibuat ulang sebagai tabel/SVG, atau kuncinya tidak bisa dipastikan tunggal: dibuang.
   Kalau kunci modul berbeda dengan hasil pengecekan, pakai kunci yang terbukti benar dan sebutkan di pembahasan.
+- Bank yang ada: PU 141, PK 156, PM 133, LBE 87, LBI 143, PBM 55, PPU 63 soal. Kunci PK/PM dihitung ulang di
+  `scripts/checks/asli-pk.ts` dan `asli-pm.ts`. Modul hanya punya kunci PU dan pembahasan PK/PM; kunci LBE, LBI, PBM,
+  dan PPU ditentukan sendiri, jadi soal yang jawabannya bisa diperdebatkan (judul, informasi utama, sinonim yang
+  bersaing, "kalimat tidak logis", pandangan penulis) sengaja dibuang.
+- PBM: kata bercetak tebal ditandai `**…**` di stimulus atau soal; soal "kata bercetak tebal" di Day 8 dibuang karena
+  modul tidak mencetak tebal katanya. PBM Day 6 di modul sebenarnya soal PPU (sama dengan PPU Day 6), jadi hanya masuk bank PPU.
+- Day 5 di modul banyak mengulang Day 4 (PU, LBE, LBI, PBM); salinan ganda dibuang.
 
 ## Halaman (target)
 
