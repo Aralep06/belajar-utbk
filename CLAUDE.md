@@ -142,7 +142,7 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - **Fase 2 (selesai):** konten lengkap PU (standar kualitas).
 - **Fase 3 (selesai):** konten subtes lain, satu per satu: LBE → PK → PM → LBI → PBM → PPU.
 - **Fase 4 (selesai):** latihan berwaktu, diagnostik, tryout, hasil, bank kesalahan, rencana belajar.
-- **Fase 5 (selesai, menunggu review):** dark mode, aksesibilitas, performa, PWA, panduan deploy Vercel di README.
+- **Fase 5 (selesai):** dark mode, aksesibilitas, performa, PWA, panduan deploy Vercel di README.
 
 ## Catatan Fase 1
 
