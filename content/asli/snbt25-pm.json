@@ -1,0 +1,825 @@
+{
+  "id": "snbt25-pm",
+  "subtest": "pm",
+  "source": "mma-snbt-2025",
+  "title": "SNBT 2025 Penalaran Matematika",
+  "sets": [
+    {
+      "id": "snbt25-pm-d1s1",
+      "title": "Day 1 Sesi 1",
+      "questions": [
+        {
+          "id": "snbt25-pm-d1s1-01",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t1",
+          "prompt": "Banyak cara terpilihnya pengurus dengan sekretaris perempuan adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "5.400"
+            },
+            {
+              "key": "B",
+              "text": "5.520"
+            },
+            {
+              "key": "C",
+              "text": "5.750"
+            },
+            {
+              "key": "D",
+              "text": "5.760"
+            },
+            {
+              "key": "E",
+              "text": "6.000"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Jabatan berbeda, jadi urutan diperhatikan. Sekretaris dipilih dari 10 perempuan, lalu ketua dari 24 orang sisa dan bendahara dari 23 orang sisa: $10 \\times 24 \\times 23 = 5.520$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Memakai $10 \\times 24 \\times 24$.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 1"
+        },
+        {
+          "id": "snbt25-pm-d1s1-02",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t1",
+          "prompt": "Untuk memeriahkan suasana pertemuan, dipilih empat orang untuk menyanyi. Peluang yang terpilih keempatnya perempuan adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{16}{1.265}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{4}{25}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{21}{1.265}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{4}{15}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{10}{25}$"
+            }
+          ],
+          "answer": "C",
+          "explanation": "$\\frac{C(10, 4)}{C(25, 4)} = \\frac{210}{12.650} = \\frac{21}{1.265}$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Itu peluang satu orang terpilih perempuan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 2"
+        },
+        {
+          "id": "snbt25-pm-d1s1-03",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t1",
+          "prompt": "Pada pertemuan tersebut juga dipilih tiga orang untuk mewakili RT dalam suatu kegiatan pada tingkat RW. Peluang terpilihnya satu laki-laki dua perempuan atau dua laki-laki satu perempuan adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{3}{4}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{2}{3}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{21}{46}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{27}{92}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{52}{92}$"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Total $C(25, 3) = 2.300$. Satu laki-laki dua perempuan: $15 \\times 45 = 675$; dua laki-laki satu perempuan: $105 \\times 10 = 1.050$. Peluangnya $\\frac{1.725}{2.300} = \\frac{3}{4}$.",
+          "whyWrong": {
+            "B": "Tidak sesuai hitungan.",
+            "C": "Itu peluang dua laki-laki satu perempuan saja.",
+            "D": "Itu peluang satu laki-laki dua perempuan saja.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 3"
+        },
+        {
+          "id": "snbt25-pm-d1s1-04",
+          "subtest": "pm",
+          "topic": "peluang-pencacahan",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t1",
+          "prompt": "Peluang terpilihnya sekretaris perempuan dengan ketua dan bendahara berjenis kelamin berbeda adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{2}{75}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{2}{25}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{9}{92}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{4}{25}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{9}{46}$"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Total susunan $25 \\times 24 \\times 23 = 13.800$. Sekretaris perempuan: 10 cara; sisanya 15 laki-laki dan 9 perempuan, dan ketua-bendahara berbeda jenis kelamin: $15 \\times 9 \\times 2 = 270$. Peluangnya $\\frac{2.700}{13.800} = \\frac{9}{46}$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Lupa mengalikan 2 (ketua laki-laki atau ketua perempuan).",
+            "D": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 4"
+        },
+        {
+          "id": "snbt25-pm-d1s1-05",
+          "subtest": "pm",
+          "topic": "barisan-deret-kontekstual",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t2",
+          "prompt": "Jika $K_n$ menyatakan bilangan pada petak pertama baris ke-$n$, maka $K_n = $ ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$2^{n-1}$, $n = 1, 2, \\ldots, 8$"
+            },
+            {
+              "key": "B",
+              "text": "$2^{8n-1}$, $n = 1, 2, \\ldots, 8$"
+            },
+            {
+              "key": "C",
+              "text": "$2n - 1$, $n = 1, 2, \\ldots, 8$"
+            },
+            {
+              "key": "D",
+              "text": "$2^{8n-8}$, $n = 1, 2, \\ldots, 8$"
+            },
+            {
+              "key": "E",
+              "text": "$2n^2 - 3n + 2$, $n = 1, 2, \\ldots, 8$"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Setiap petak berikutnya dua kali petak sebelumnya, dan satu baris berisi 8 petak. Petak pertama baris ke-$n$ adalah petak ke-$(8(n - 1) + 1)$ secara berurutan, jadi nilainya $2^{8(n-1)} = 2^{8n-8}$ (cek: $K_1 = 1$, $K_2 = 256$).",
+          "whyWrong": {
+            "A": "Itu nilai petak ke-$n$ pada baris pertama.",
+            "B": "$K_1$ akan bernilai 128.",
+            "C": "Bukan pola perpangkatan 2.",
+            "E": "$K_2 = 4$, bukan 256."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 5"
+        },
+        {
+          "id": "snbt25-pm-d1s1-06",
+          "subtest": "pm",
+          "topic": "barisan-deret-kontekstual",
+          "difficulty": 2,
+          "type": "true-false",
+          "stimulusId": "snbt25-pm-d1s1-t2",
+          "prompt": "Tentukan apakah setiap pernyataan berikut sesuai.",
+          "statements": [
+            {
+              "text": "Bilangan pada petak ke-3 baris ke-2 adalah 512.",
+              "correct": false
+            },
+            {
+              "text": "Jumlah bilangan pada petak pertama sampai ke-5 baris pertama adalah 31.",
+              "correct": true
+            },
+            {
+              "text": "Bilangan pada baris ke-8 petak ke-8 adalah $2^{64}$.",
+              "correct": false
+            }
+          ],
+          "explanation": "Petak ke-$k$ baris ke-$n$ bernilai $2^{8(n-1) + k - 1}$.\n\n- Petak ke-3 baris ke-2: $2^{10} = 1.024$, bukan 512.\n- Petak pertama sampai ke-5 baris pertama: $1 + 2 + 4 + 8 + 16 = 31$. Sesuai.\n- Baris ke-8 petak ke-8: $2^{63}$, bukan $2^{64}$.",
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 6"
+        },
+        {
+          "id": "snbt25-pm-d1s1-07",
+          "subtest": "pm",
+          "topic": "barisan-deret-kontekstual",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t2",
+          "prompt": "Hasil bagi bilangan pada petak pertama baris ketiga dengan bilangan pada petak kelima baris kedua adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "4"
+            },
+            {
+              "key": "B",
+              "text": "8"
+            },
+            {
+              "key": "C",
+              "text": "16"
+            },
+            {
+              "key": "D",
+              "text": "32"
+            },
+            {
+              "key": "E",
+              "text": "64"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Petak pertama baris ketiga $= 2^{16}$; petak kelima baris kedua $= 2^{8 + 4} = 2^{12}$. Hasil baginya $2^4 = 16$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "D": "Memakai $2^{11}$ untuk petak kelima.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 7"
+        },
+        {
+          "id": "snbt25-pm-d1s1-08",
+          "subtest": "pm",
+          "topic": "barisan-deret-kontekstual",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t2",
+          "prompt": "Jika bilangan pada petak ke-$n$ baris pertama dibagi dengan $2^{2n-2}$, untuk $n = 1, 2, 3, \\ldots, 8$, jumlah bilangan pada baris pertama adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{255}{256}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{255}{128}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{127}{256}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{127}{128}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{127}{64}$"
+            }
+          ],
+          "answer": "B",
+          "explanation": "$\\frac{2^{n-1}}{2^{2n-2}} = \\frac{1}{2^{n-1}}$. Jumlahnya $1 + \\frac{1}{2} + \\cdots + \\frac{1}{128} = 2 - \\frac{1}{128} = \\frac{255}{128}$.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Lupa suku pertama (1).",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 8"
+        },
+        {
+          "id": "snbt25-pm-d1s1-09",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t3",
+          "prompt": "Tinggi meja adalah ... meter.",
+          "options": [
+            {
+              "key": "A",
+              "text": "1"
+            },
+            {
+              "key": "B",
+              "text": "1,4"
+            },
+            {
+              "key": "C",
+              "text": "1,5"
+            },
+            {
+              "key": "D",
+              "text": "1,6"
+            },
+            {
+              "key": "E",
+              "text": "2"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Bayangan dibentuk dari lampu setinggi 4 m, jadi perbandingan bayangan terhadap benda pada ketinggian $t$ adalah $\\frac{4}{4 - t}$. Dari $\\frac{4}{4 - t} = \\frac{5}{3}$: $12 = 20 - 5t$, jadi $t = 1{,}6$.",
+          "whyWrong": {
+            "A": "Perbandingannya menjadi $\\frac{4}{3}$.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Perbandingannya menjadi 2."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 9"
+        },
+        {
+          "id": "snbt25-pm-d1s1-10",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t3",
+          "prompt": "Jika luas meja adalah 0,5 m², luas bayangan meja di lantai adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$1\\frac{5}{18}$"
+            },
+            {
+              "key": "B",
+              "text": "$1\\frac{6}{18}$"
+            },
+            {
+              "key": "C",
+              "text": "$1\\frac{7}{18}$"
+            },
+            {
+              "key": "D",
+              "text": "$1\\frac{8}{18}$"
+            },
+            {
+              "key": "E",
+              "text": "$1\\frac{9}{18}$"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Semua ukuran panjang diperbesar $\\frac{5}{3}$ kali, jadi luas diperbesar $\\frac{25}{9}$ kali: $0{,}5 \\times \\frac{25}{9} = \\frac{25}{18} = 1\\frac{7}{18}$ m².",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 10"
+        },
+        {
+          "id": "snbt25-pm-d1s1-11",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t3",
+          "prompt": "Di depan lampu tersebut, seekor belalang terbang lurus sejajar dengan dinding dan lantai pada ketinggian 2 m dari lantai. Jika bayangan belalang di lantai menempuh jarak 4 m dalam waktu 10 detik, jarak sebenarnya yang ditempuh oleh belalang dalam waktu 5 detik adalah ... meter.",
+          "options": [
+            {
+              "key": "A",
+              "text": "1"
+            },
+            {
+              "key": "B",
+              "text": "1,25"
+            },
+            {
+              "key": "C",
+              "text": "1,5"
+            },
+            {
+              "key": "D",
+              "text": "1,75"
+            },
+            {
+              "key": "E",
+              "text": "2"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Pada ketinggian 2 m, perbandingan bayangan terhadap benda $= \\frac{4}{4 - 2} = 2$. Dalam 10 detik belalang menempuh $\\frac{4}{2} = 2$ m, jadi dalam 5 detik 1 m.",
+          "whyWrong": {
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Itu jarak dalam 10 detik."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 11"
+        },
+        {
+          "id": "snbt25-pm-d1s1-12",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t3",
+          "prompt": "Alas patung ditempatkan di depan lampu dengan jarak 2 meter dari dinding. Tinggi alas patung tersebut 1 meter. Sebuah patung setinggi 1,5 meter diletakkan di atas alas tersebut. Panjang bayangan patung adalah ... meter.",
+          "options": [
+            {
+              "key": "A",
+              "text": "$\\frac{14}{6}$"
+            },
+            {
+              "key": "B",
+              "text": "$\\frac{15}{6}$"
+            },
+            {
+              "key": "C",
+              "text": "$\\frac{16}{6}$"
+            },
+            {
+              "key": "D",
+              "text": "$\\frac{17}{6}$"
+            },
+            {
+              "key": "E",
+              "text": "$\\frac{18}{6}$"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Titik setinggi $t$ yang berjarak 2 m dari dinding berbayang di lantai sejauh $\\frac{2 \\times 4}{4 - t}$ dari dinding. Kaki patung ($t = 1$): $\\frac{8}{3}$. Puncak patung ($t = 2{,}5$): $\\frac{8}{1{,}5} = \\frac{16}{3}$. Panjang bayangan patung $= \\frac{16}{3} - \\frac{8}{3} = \\frac{8}{3} = \\frac{16}{6}$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 12"
+        },
+        {
+          "id": "snbt25-pm-d1s1-17",
+          "subtest": "pm",
+          "topic": "satuan-konversi",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t5",
+          "prompt": "Jika $f$ adalah fungsi yang menyatakan luas sawah (dalam hm²), $f(x) = $ ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "$36x$"
+            },
+            {
+              "key": "B",
+              "text": "$3{,}6x$"
+            },
+            {
+              "key": "C",
+              "text": "$0{,}36x$"
+            },
+            {
+              "key": "D",
+              "text": "$0{,}0036x$"
+            },
+            {
+              "key": "E",
+              "text": "$0{,}000036x$"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Luas $= 36x$ m². Karena 1 hm² $= 10.000$ m², luasnya $\\frac{36x}{10.000} = 0{,}0036x$ hm².",
+          "whyWrong": {
+            "A": "Masih dalam m².",
+            "B": "Membagi 10.",
+            "C": "Membagi 100 (konversi m ke hm, bukan m² ke hm²).",
+            "E": "Membagi 1.000.000 (konversi ke km²)."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 17"
+        },
+        {
+          "id": "snbt25-pm-d1s1-18",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t5",
+          "prompt": "Jika jumlah petak kecil sebanyak 36 petak dan panjang sisi depan sawah 12 m, panjang sisi samping sawah adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "72"
+            },
+            {
+              "key": "B",
+              "text": "78"
+            },
+            {
+              "key": "C",
+              "text": "90"
+            },
+            {
+              "key": "D",
+              "text": "96"
+            },
+            {
+              "key": "E",
+              "text": "108"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Luas sawah $= 36 \\times 36 = 1.296$ m². Sisi samping $= \\frac{1.296}{12} = 108$ m (2 petak ke depan, 18 petak ke samping).",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 18"
+        },
+        {
+          "id": "snbt25-pm-d1s1-19",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t5",
+          "prompt": "Untuk keperluan pengairan tanaman, sawah dilengkapi parit yang letaknya di antara tiap-tiap petak kecil. Jika terdapat dua baris petak sawah, masing-masing terdiri atas 18 petak dan lebar parit 0,5 m, luas sawah beserta parit yang ada di dalamnya adalah ... m².",
+          "options": [
+            {
+              "key": "A",
+              "text": "$12{,}5 \\times 116{,}5$"
+            },
+            {
+              "key": "B",
+              "text": "$12{,}5 \\times 115{,}5$"
+            },
+            {
+              "key": "C",
+              "text": "$12{,}5 \\times 112{,}5$"
+            },
+            {
+              "key": "D",
+              "text": "$12{,}5 \\times 110{,}5$"
+            },
+            {
+              "key": "E",
+              "text": "$12{,}5 \\times 109{,}5$"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Lebar: 2 petak dan 1 parit di antaranya, $2 \\times 6 + 0{,}5 = 12{,}5$ m. Panjang: 18 petak dan 17 parit, $108 + 8{,}5 = 116{,}5$ m. Luasnya $12{,}5 \\times 116{,}5$ m².\n\n*Catatan: pada modul pilihan (a)–(c) tercetak $1{,}25 \\times \\ldots$; pembahasan modul sendiri memberi $12{,}5 \\times 116{,}5$.*",
+          "whyWrong": {
+            "B": "Parit dihitung 16.",
+            "C": "Parit dihitung 9.",
+            "D": "Parit dihitung 5.",
+            "E": "Parit dihitung 3."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 19"
+        },
+        {
+          "id": "snbt25-pm-d1s1-20",
+          "subtest": "pm",
+          "topic": "aljabar-kontekstual",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s1-t5",
+          "prompt": "Petak-petak kecil pada sawah ditanami padi. Biaya pemeliharaan tanaman padi tersebut, mulai dari tanam sampai panen, sebesar Rp650.000,00 per petak. Jika biaya pemeliharaan tanaman padi seluruhnya sebesar Rp26.000.000,00, luas daerah yang ditanami padi adalah ... m².",
+          "options": [
+            {
+              "key": "A",
+              "text": "1.340"
+            },
+            {
+              "key": "B",
+              "text": "1.440"
+            },
+            {
+              "key": "C",
+              "text": "1.460"
+            },
+            {
+              "key": "D",
+              "text": "1.540"
+            },
+            {
+              "key": "E",
+              "text": "1.560"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Banyak petak $= \\frac{26.000.000}{650.000} = 40$. Luasnya $40 \\times 36 = 1.440$ m².",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 1 no. 20"
+        }
+      ]
+    },
+    {
+      "id": "snbt25-pm-d1s2",
+      "title": "Day 1 Sesi 2",
+      "questions": [
+        {
+          "id": "snbt25-pm-d1s2-09",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s2-t3",
+          "prompt": "Jika $OA' = 1{,}5$ m, tinggi gedung tersebut adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "46,1"
+            },
+            {
+              "key": "B",
+              "text": "46,2"
+            },
+            {
+              "key": "C",
+              "text": "46,3"
+            },
+            {
+              "key": "D",
+              "text": "46,4"
+            },
+            {
+              "key": "E",
+              "text": "46,5"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Pantulan membentuk dua segitiga sebangun: $\\frac{\\text{tinggi gedung}}{A'D} = \\frac{1{,}8}{OA'}$. Dengan $OA' = 1{,}5$, $A'D = 38{,}5$: tinggi $= \\frac{1{,}8 \\times 38{,}5}{1{,}5} = 46{,}2$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 2 no. 9"
+        },
+        {
+          "id": "snbt25-pm-d1s2-10",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s2-t3",
+          "prompt": "Jika tinggi gedung adalah 34,2 m, jarak Pak Budi ke titik $B'$ adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "2,4"
+            },
+            {
+              "key": "B",
+              "text": "2,5"
+            },
+            {
+              "key": "C",
+              "text": "3,0"
+            },
+            {
+              "key": "D",
+              "text": "3,2"
+            },
+            {
+              "key": "E",
+              "text": "3,3"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Titik $B$ berada tepat di atas $C$, dengan $OC = \\sqrt{40^2 + 30^2} = 50$ m. Misalkan $OB' = x$: $\\frac{1{,}8}{x} = \\frac{34{,}2}{50 - x}$, jadi $90 - 1{,}8x = 34{,}2x$ dan $x = 2{,}5$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "D": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 2 no. 10"
+        },
+        {
+          "id": "snbt25-pm-d1s2-11",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s2-t3",
+          "prompt": "Suatu menara komunikasi ditempatkan di puncak gedung di titik $B$. Misalkan $M$ adalah titik puncak menara tersebut dan bayangannya di genangan air adalah $M'$ yang berjarak 1,5 m dari titik $O$. Jika tinggi gedung adalah 34,2 m, tinggi menara komunikasi tersebut, yaitu $BM$, adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "18"
+            },
+            {
+              "key": "B",
+              "text": "19"
+            },
+            {
+              "key": "C",
+              "text": "21"
+            },
+            {
+              "key": "D",
+              "text": "24"
+            },
+            {
+              "key": "E",
+              "text": "25"
+            }
+          ],
+          "answer": "D",
+          "explanation": "$M$ tepat di atas $C$, jadi $M'$ pada ruas $OC$ dengan $CM' = 50 - 1{,}5 = 48{,}5$ m. Tinggi $M$ dari lantai $= \\frac{1{,}8 \\times 48{,}5}{1{,}5} = 58{,}2$ m, sehingga $BM = 58{,}2 - 34{,}2 = 24$ m.",
+          "whyWrong": {
+            "A": "Tidak sesuai hitungan.",
+            "B": "Tidak sesuai hitungan.",
+            "C": "Tidak sesuai hitungan.",
+            "E": "Tidak sesuai hitungan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 2 no. 11"
+        },
+        {
+          "id": "snbt25-pm-d1s2-12",
+          "subtest": "pm",
+          "topic": "geometri-pengukuran",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "snbt25-pm-d1s2-t3",
+          "prompt": "Di titik $G$ pada dinding gedung terdapat noda yang terlihat jelas oleh seorang pengawas yang berdiri di titik $P$ yang berjarak $DP = 10$ m dari gedung. Tinggi mata pengawas tersebut adalah 2 m dari lantai. Dari posisi di titik $P$, pengawas melihat bayangan titik $G$ di genangan air di lantai pada titik $H$. Namun, jika posisinya di titik $H$, bayangan titik $G$ berubah menjadi titik $Q$ dengan $QH = \\frac{8}{5}$ m. Tinggi titik $G$ dari lantai adalah ... m.",
+          "options": [
+            {
+              "key": "A",
+              "text": "6"
+            },
+            {
+              "key": "B",
+              "text": "6,8"
+            },
+            {
+              "key": "C",
+              "text": "7"
+            },
+            {
+              "key": "D",
+              "text": "8"
+            },
+            {
+              "key": "E",
+              "text": "8,2"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Misalkan tinggi $G$ adalah $g$ dan $DH = d$. Dari $P$: $\\frac{g}{d} = \\frac{2}{10 - d}$. Dari $H$: $\\frac{g}{d - 1{,}6} = \\frac{2}{1{,}6}$, jadi $g = 1{,}25(d - 1{,}6)$.\n\nSubstitusi: $1{,}25(d - 1{,}6)(10 - d) = 2d$, yang menjadi $d^2 - 10d + 16 = 0$, sehingga $d = 2$ atau $d = 8$. Hasilnya $g = 0{,}5$ atau $g = 8$. Di antara pilihan hanya 8 yang mungkin.",
+          "whyWrong": {
+            "A": "Tidak memenuhi kedua persamaan pantulan.",
+            "B": "Tidak memenuhi kedua persamaan pantulan.",
+            "C": "Tidak memenuhi kedua persamaan pantulan.",
+            "E": "Tidak memenuhi kedua persamaan pantulan."
+          },
+          "source": "mma-snbt-2025",
+          "sourceRef": "PM Day 1 Sesi 2 no. 12"
+        }
+      ]
+    }
+  ]
+}

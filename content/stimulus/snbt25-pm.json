@@ -1,0 +1,32 @@
+[
+  {
+    "id": "snbt25-pm-d1s1-t1",
+    "subtest": "pm",
+    "title": "Teks 1",
+    "body": "Pertemuan keluarga RT IX dihadiri oleh 15 laki-laki dan 10 perempuan. Pada pertemuan ini setiap keluarga diwakili satu orang. Salah satu agenda pertemuan tersebut adalah memilih pengurus RT baru yang terdiri atas ketua, bendahara, dan sekretaris. Tiga calon diambil di antara yang hadir. Pemilihan dilakukan secara acak."
+  },
+  {
+    "id": "snbt25-pm-d1s1-t2",
+    "subtest": "pm",
+    "title": "Teks 2",
+    "body": "Kertas berpetak memiliki ukuran $8 \\times 8$ petak. Pada baris pertama, petak pertama, yaitu paling kiri, ditulis bilangan 1, petak kedua bilangan 2, petak ketiga bilangan 4, petak keempat bilangan 8, demikian seterusnya sampai petak kedelapan ditulis bilangan 128. Pola baris kedua mengikuti pola baris pertama yang dimulai dengan bilangan 256 dan seterusnya sampai baris ke-8."
+  },
+  {
+    "id": "snbt25-pm-d1s1-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Pada dinding suatu ruangan dipasang lampu dengan ketinggian 4 m dari lantai ruangan. Sebuah meja berbentuk segitiga $ABC$ (permukaannya mendatar) ditempatkan di bawah lampu dengan titik $A$ dan $B$ menempel pada dinding. Panjang sisi $AB$ adalah 1 meter dan bayangannya di lantai adalah $A'B'$ dengan panjang $\\frac{5}{3}$ m.\n\n*Catatan: gambar pada soal asli menunjukkan lampu di dinding, meja $ABC$, dan bayangannya $A'B'C'$ di lantai; bayangan dibentuk oleh garis lurus dari lampu.*"
+  },
+  {
+    "id": "snbt25-pm-d1s1-t5",
+    "subtest": "pm",
+    "title": "Teks 5",
+    "body": "Sepetak sawah terdiri atas $x$ petak-petak kecil lahan untuk ditanami tanaman pertanian dengan masing-masing petak berukuran $6 \\times 6$ m²."
+  },
+  {
+    "id": "snbt25-pm-d1s2-t3",
+    "subtest": "pm",
+    "title": "Teks 3",
+    "body": "Pak Budi yang posisi matanya 1,80 m dari lantai berdiri di depan suatu gedung berbentuk balok. Rusuk tegak depan gedung adalah $AD$ (titik $D$ di lantai, $A$ di puncak) dan rusuk tegak sampingnya adalah $BC$ (titik $C$ di lantai, $B$ di puncak), dengan lebar $AB = DC = 30$ m dan $DC$ tegak lurus $OD$. Tepat di depan Pak Budi yang berdiri di titik $O$ terdapat genangan air sehingga Pak Budi dapat melihat bayangan titik $A$ dan $B$ di permukaannya, yaitu $A'$ (pada ruas $OD$) dan $B'$ (pada ruas $OC$). Jarak Pak Budi dari gedung adalah $OD = 40$ m dan jaraknya dengan $A'$ adalah $OA' = 2$ m.\n\nGenangan air berlaku sebagai cermin datar: sudut datang sama dengan sudut pantul.\n\n*Catatan: gambar pada soal asli dideskripsikan dalam teks.*"
+  }
+]
