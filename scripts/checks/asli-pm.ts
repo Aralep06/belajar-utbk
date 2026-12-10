@@ -71,4 +71,127 @@ export const checks: Checks = {
     if (hit.filter(Boolean).length !== 1) throw new Error("tidak tunggal");
     return "ABCDE"[hit.indexOf(true)];
   },
+  // ---------- Day 2 Sesi 1 ----------
+  "snbt25-pm-d2s1-01": () => pickv(10 * 23 * 22, 1260, 3600, 5060, 6280, 6900),
+  "snbt25-pm-d2s1-02": () => pickv(nCr(10, 4) / nCr(24, 4), 5 / 253, 7 / 253, 10 / 253, 10 / 24, 10 / 14),
+  "snbt25-pm-d2s1-03": () => pickv((nCr(10, 3) + nCr(14, 3)) / nCr(24, 3), 1 / 12, 61 / 506, 1 / 8, 6 / 35, 11 / 46),
+  "snbt25-pm-d2s1-04": () => {
+    const side = range(0, 23).map((i) => (i < 10 ? "U" : "S"));
+    let ok = 0, all = 0;
+    for (const k of range(0, 23)) for (const b of range(0, 23)) for (const s of range(0, 23)) {
+      if (k === b || b === s || k === s) continue;
+      all++;
+      if (side[k] === "U" && side[b] !== side[s]) ok++;
+    }
+    return pickv(ok / all, 4 / 35, 6 / 35, 105 / 506, 115 / 506, 125 / 506);
+  },
+  "snbt25-pm-d2s1-05": () => {
+    const white = (n: number) => (n === 64 ? 1 : white(n + 1) + 3);
+    const cands = [(n: number) => 193 - 3 * n, (n: number) => 193 + 3 * n, (n: number) => 193 - n, (n: number) => 192 - n, (n: number) => 192 + n];
+    const ok = cands.map((f) => range(1, 64).every((n) => f(n) === white(n)));
+    if (ok.filter(Boolean).length !== 1) throw new Error("opsi tidak tunggal");
+    return "ABCDE"[ok.indexOf(true)];
+  },
+  "snbt25-pm-d2s1-06": () => {
+    const red = (n: number) => 2 * n - 1, white = (n: number) => 193 - 3 * n;
+    return [red(64) + white(64) === 128, white(4) === 181, Math.abs(red(11) - white(11)) === 141];
+  },
+  "snbt25-pm-d2s1-07": () => pickv(range(1, 4).reduce((s, n) => s + (2 * n - 1) + (193 - 3 * n), 0), 731, 750, 758, 819, 823),
+  "snbt25-pm-d2s1-08": () => pickv(range(5, 7).reduce((s, n) => s + (2 * n - 1) + (193 - 3 * n) + 2 * n, 0), 590, 591, 592, 593, 594),
+  "snbt25-pm-d2s1-09": () => pickv((1.5 * (15 + 5)) / 5, 5.8, 5.9, 6.0, 6.2, 6.5),
+  "snbt25-pm-d2s1-10": () => pickv((10 * 9) / 1.8 - 9, 42, 41, 40, 39, 38),
+  "snbt25-pm-d2s1-11": () => pickv((5 * 10) / (10 - 8), 16, 18, 20, 24, 25),
+  "snbt25-pm-d2s1-12": () => {
+    const sh = (h: number) => (5 * 10) / (10 - h);
+    return pickv(sh(8) - sh(5), 14, 14.2, 14.5, 14.7, 15);
+  },
+  "snbt25-pm-d2s1-17": () => {
+    const f = [3364, 116, 33.64, 1.16, 0.3364], x = 9;
+    return "ABCDE"[f.findIndex((c) => Math.abs(c * x - 0.58 * 0.58 * x) < 1e-9)];
+  },
+  "snbt25-pm-d2s1-18": () => pickv((15 / Math.round(1.74 / 0.58)) * 0.58, 2.0, 2.9, 3.1, 3.2, 3.3),
+  "snbt25-pm-d2s1-20": () => pickv((2250000 / 150000) * (0.58 + 0.04) ** 2, 5.046, 5.4, 5.766, 5.846, 6.144),
+  // ---------- Day 2 Sesi 2 ----------
+  "snbt25-pm-d2s2-01": () => pickv(8 * 12 * 18 * 17, 13824, 17280, 27648, 29376, 31104),
+  "snbt25-pm-d2s2-02": () => pickv(nCr(8, 4) / nCr(20, 4), 14 / 969, 29 / 969, 56 / 969, 1 / 6, 1 / 3),
+  "snbt25-pm-d2s2-03": () => pickv((8 * nCr(12, 2) + nCr(12, 3)) / nCr(20, 3), 55 / 285, 139 / 285, 19 / 76, 187 / 285, 55 / 76),
+  "snbt25-pm-d2s2-04": () => {
+    const side = range(0, 19).map((i) => (i < 8 ? "U" : "S"));
+    let ok = 0, all = 0;
+    for (const k of range(0, 19)) for (const w of range(0, 19)) for (const b of range(0, 19)) for (const s of range(0, 19)) {
+      if (new Set([k, w, b, s]).size < 4) continue;
+      all++;
+      if (side[k] !== side[w] && side[b] === "S" && side[s] === "S") ok++;
+    }
+    return pickv(ok / all, 88 / 969, 132 / 969, 176 / 969, 220 / 969, 264 / 969);
+  },
+  "snbt25-pm-d2s2-06": () => {
+    const box = (n: number) => ({ color: n % 2 ? "biru" : "hijau", count: 2 ** (n - 1) });
+    return [box(7).color === "biru" && box(7).count === 64, box(12).color === "hijau" && box(12).count === 2048, Math.abs(box(6).count - box(9).count) === 216];
+  },
+  "snbt25-pm-d2s2-07": () => {
+    const blue = range(1, 12).filter((n) => n % 2).slice(-4), green = range(1, 12).filter((n) => n % 2 === 0).slice(0, 4);
+    const s = (xs: number[]) => xs.reduce((a, n) => a + 2 ** (n - 1), 0);
+    return pickv(s(blue) - s(green), 1110, 1190, 1360, 2275, 2730);
+  },
+  "snbt25-pm-d2s2-08": () => pickv(2 ** 6 + 10 + 3 * (12 - 7), 31, 45, 75, 89, 156),
+  "snbt25-pm-d2s2-09": () => pickv(0.5 + ((1.75 - 0.5) / 1) * 21, 25, 25.5, 27.75, 26.5, 26.75),
+  "snbt25-pm-d2s2-10": () => pickv(1 * 1.8 * (21 / 14) ** 2, 4.05, 4.1, 4.15, 4.2, 4.35),
+  "snbt25-pm-d2s2-11": () => pickv((2 * 21) / 20, 2.05, 2.1, 2.21, 2.24, 2.25),
+  "snbt25-pm-d2s2-12": () => {
+    const d = (h: number) => (20 * h) / (21 - h);
+    return pickv(d(3) - d(1), 2.25, 7 / 3, 2.5, 10 / 3, 3.5);
+  },
+  // ---------- Day 3 Sesi 1 ----------
+  "snbt25-pm-d3s1-05": () => {
+    const K = [2]; for (let n = 2; n <= 10; n++) K.push(K[n - 2] + (n - 1));
+    const cands = [(n: number) => n * n / 2 + 2 * n - 0.5, (n: number) => n * n / 2 + 3 * n - 1.5, (n: number) => n * n / 2 - n / 2 + 2, (n: number) => -n * n / 2 + 4 * n - 1.5, (n: number) => -n * n / 2 + n / 2 + 2];
+    const ok = cands.map((f) => range(1, 10).every((n) => f(n) === K[n - 1]));
+    if (ok.filter(Boolean).length !== 1) throw new Error("opsi tidak tunggal");
+    return "ABCDE"[ok.indexOf(true)];
+  },
+  "snbt25-pm-d3s1-09": () => pickv((2.5 * 0.8) / (2.5 - 1.5), 1.5, 1.8, 2.0, 2.4, 2.5),
+  "snbt25-pm-d3s1-10": () => {
+    const h = 2.5 - 2.5 / (5 / 3), k = (2.5 - h) / (2.5 - h - 0.1);
+    return pickv(k * k, (15 / 13) ** 2, (15 / 14) ** 2, (16 / 15) ** 2, (16 / 14) ** 2, (16 / 13) ** 2);
+  },
+  "snbt25-pm-d3s1-11": () => {
+    const k = 2.5 / (2.5 - 1.5), A = [3, 0], B = [3, 4]; // P di (0,0), PA = 3, AB tegak lurus PA, PB = 5
+    if (Math.hypot(B[0], B[1]) !== 5) throw new Error("PB");
+    return pickv(Math.hypot(k * B[0] - k * A[0], k * B[1] - k * A[1]), 9, 9.5, 10, 10.5, 11);
+  },
+  "snbt25-pm-d3s1-17": () => {
+    const f = [0.3364, 1.16, 33.64, 116, 3364];
+    return "ABCDE"[f.findIndex((c) => Math.abs(c - 0.58 * 0.58) < 1e-12)];
+  },
+  "snbt25-pm-d3s1-18": () => pickv(Math.sqrt(49) * 0.58, 4.02, 4.03, 4.06, 4.1, 4.2),
+  "snbt25-pm-d3s1-19": () => pickv(Math.sqrt(64) * (0.58 + 0.04), 4.2, 4.34, 4.64, 4.8, 4.96),
+  // ---------- Day 3 Sesi 2 ----------
+  "snbt25-pm-d3s2-01": () => pickv(10 * 21 * 20, 4400, 4200, 4000, 1320, 1230),
+  "snbt25-pm-d3s2-03": () => pickv((12 * nCr(10, 2) + nCr(10, 3)) / nCr(22, 3), 5 / 6, 3 / 7, 4 / 11, 5 / 22, 2 / 11),
+  "snbt25-pm-d3s2-05": () => {
+    const T = [150, 214, 262, 298, 325];
+    const cands = [(n: number) => 150 + 64 * (3 / 4) ** (n - 1) - 18, (n: number) => 150 + (64 * (1 - (3 / 4) ** (n - 1))) / (1 - 3 / 4)];
+    const ok = cands.map((f) => T.every((t, i) => Math.abs(f(i + 1) - t) < 1e-9));
+    // A, B, C tidak cocok dengan data (dicek manual: A memberi T2 = 214, T3 = 280; C memberi T3 = 198)
+    const tA = [150]; for (let n = 1; n < 5; n++) tA.push(tA[n - 1] + 2 * (n - 1) + 64);
+    const tC = (n: number) => 150 + 64 * (3 / 4) ** (n - 2);
+    if (tA.every((t, i) => t === T[i]) || [2, 3, 4, 5].every((n) => Math.abs(tC(n) - T[n - 1]) < 1e-9)) throw new Error("A/C cocok");
+    if (!ok[1] || ok[0]) throw new Error("opsi");
+    return "E";
+  },
+  "snbt25-pm-d3s2-06": () => {
+    const inc = (k: number) => 64 * (3 / 4) ** (k - 1), T = (n: number) => 150 + range(1, n - 1).reduce((s, k) => s + inc(k), 0);
+    return [inc(5) === 20.25, T(6) === 346.25, inc(2) / inc(1) === 0.75 && inc(3) / inc(2) === 0.75];
+  },
+  "snbt25-pm-d3s2-07": () => pickv(150 + 64 / (1 - 3 / 4), 366, 388, 392, 406, 412),
+  "snbt25-pm-d3s2-08": () => pickv((4 / 5) * 325 + range(1, 4).reduce((s, k) => s + 64 * (3 / 4) ** (k - 1), 0), 420, 425, 430, 435, 440),
+  "snbt25-pm-d3s2-09": () => pickv(((6 * 3) / 10) * 100, 165, 170, 175, 180, 185),
+  "snbt25-pm-d3s2-10": () => {
+    const h = (6 * 3) / 10, k = 6 / (6 - h), tipX = 7 * k; // jarak tegak lurus ujung bayangan dari P
+    if (Math.abs(tipX - 10) > 1e-9) throw new Error("tidak tepat di dinding");
+    return pickv(0, 0, 3, 4, 5, 8);
+  },
+  "snbt25-pm-d3s2-17": () => pickv(0.45 * 0.45, 0.2015, 0.2025, 0.2045, 0.2105, 0.2205),
+  "snbt25-pm-d3s2-18": () => pickv((8 * 42 + 9 * 8) / 100, 3.36, 3.48, 3.98, 4.02, 4.08),
 };
