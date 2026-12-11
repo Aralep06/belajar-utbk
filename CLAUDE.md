@@ -333,6 +333,15 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
 - **Service worker:** `/api`, `/akun`, `/masuk`, `/daftar` tidak pernah di-cache.
 - **Pengujian lokal:** Postgres lokal (`service postgresql start`, DB `belajar_utbk`), `.env.local` berisi
   `BETTER_AUTH_URL=http://localhost:3000`; jalankan dev di port 3000 (origin lain ditolak `INVALID_ORIGIN`).
+- **Fase B (email+password):** validasi Zod di klien (formulir) dan di server (hook `before` di `server.ts`, galat
+  `VALIDATION_ERROR` berpesan Indonesia). Kode error Better Auth dipetakan ke pesan Indonesia di `src/auth/errors.ts`
+  (email/password salah selalu "Email atau password salah"). `customSession` membuang `token`, `ipAddress`, dan
+  `userAgent` dari respons sesi ke klien. `src/auth/redirect.ts` (`safeNext`) hanya menerima path internal dan menolak
+  `/masuk`, `/daftar`, `/api`. `session.ts` (server-only): `getSession`, `requireUser(next)`, `getViewer`.
+  Komponen di `src/auth/components/` (`SignInForm`, `SignUpForm`, `SignOutButton`, `UserMenu` di header, membaca sesi
+  di klien supaya halaman belajar tetap statis). Setelah masuk/daftar/keluar dipakai navigasi penuh
+  (`window.location`). Halaman `/masuk`, `/daftar`, `/akun` dinamis, `noindex`, `Cache-Control: no-store`
+  (`next.config.ts`). Middleware sementara hanya melindungi `/akun`; halaman belajar menyusul di Fase D.
 - Rencana lanjutan (disetujui): progres format v2 (attempt punya UUID, settings punya `updatedAt`), kunci
   localStorage per mode `belajar-utbk:progress:guest` / `belajar-utbk:progress:user:<id>` (data lama
   `belajar-utbk:v1` pindah ke kunci tamu), tabel `progress_attempt`, `progress_tryout`, `progress_bookmark`,

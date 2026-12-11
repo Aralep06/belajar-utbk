@@ -2,6 +2,7 @@ import Link from "next/link";
 import { SITE_NAME } from "@/config/site";
 import { SUBTESTS } from "@/config/subtests";
 import { NavLink } from "@/components/NavLink";
+import { UserMenu } from "@/auth/components/UserMenu";
 
 const MAIN_NAV = [
   { href: "/", label: "Beranda" },
@@ -53,6 +54,7 @@ export function SiteHeader() {
             </ul>
           </nav>
         </details>
+        <UserMenu />
       </div>
       <nav aria-label="Subtes" className="mx-auto max-w-5xl overflow-x-auto px-4 pb-2">
         <ul className="flex gap-1.5 text-sm">

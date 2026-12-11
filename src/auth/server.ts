@@ -1,10 +1,12 @@
 import { betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
+import { APIError, createAuthMiddleware } from "better-auth/api";
 import { nextCookies } from "better-auth/next-js";
+import { customSession } from "better-auth/plugins";
 import { PRODUCTION_URL } from "@/config/site";
 import { db } from "@/db";
 import * as schema from "@/db/schema";
-import { PASSWORD_MAX, PASSWORD_MIN } from "./schemas";
+import { PASSWORD_MAX, PASSWORD_MIN, signInSchema, signUpBodySchema } from "./schemas";
 
 const DAY = 60 * 60 * 24;
 
@@ -68,8 +70,29 @@ export const auth = betterAuth({
     useSecureCookies: process.env.NODE_ENV === "production",
   },
   telemetry: { enabled: false },
-  // nextCookies harus plugin terakhir.
-  plugins: [nextCookies()],
+  hooks: {
+    // Validasi ulang input di server dengan skema Zod yang sama dengan formulir.
+    before: createAuthMiddleware(async (ctx) => {
+      const schema =
+        ctx.path === "/sign-up/email" ? signUpBodySchema : ctx.path === "/sign-in/email" ? signInSchema : null;
+      if (!schema) return;
+      const parsed = schema.safeParse(ctx.body);
+      if (!parsed.success) {
+        throw new APIError("BAD_REQUEST", { code: "VALIDATION_ERROR", message: parsed.error.issues[0].message });
+      }
+      return { context: { ...ctx, body: { ...ctx.body, ...parsed.data } } };
+    }),
+  },
+  plugins: [
+    // Respons sesi ke klien tanpa token: token hanya ada di cookie httpOnly.
+    customSession(async ({ user, session }) => {
+      // eslint-disable-next-line @typescript-eslint/no-unused-vars
+      const { token, ipAddress, userAgent, ...safeSession } = session;
+      return { user, session: safeSession };
+    }),
+    // nextCookies harus plugin terakhir.
+    nextCookies(),
+  ],
 });
 
 export type Session = typeof auth.$Infer.Session;
