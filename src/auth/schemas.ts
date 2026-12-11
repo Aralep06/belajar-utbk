@@ -21,17 +21,28 @@ export const signInSchema = z.object({
   password: z.string().min(1, "Password wajib diisi.").max(PASSWORD_MAX, "Email atau password salah."),
 });
 
+const name = z.string().trim().min(1, "Nama wajib diisi.").max(80, "Nama maksimal 80 karakter.");
+
+/** Body yang dikirim ke server saat daftar (dicek lagi di hook server). */
+export const signUpBodySchema = z.object({ name, email, password });
+
+/** Formulir daftar di klien: ditambah konfirmasi password. */
 export const signUpSchema = z
-  .object({
-    name: z.string().trim().min(1, "Nama wajib diisi.").max(80, "Nama maksimal 80 karakter."),
-    email,
-    password,
-    confirmPassword: z.string(),
-  })
+  .object({ name, email, password, confirmPassword: z.string() })
   .refine((v) => v.password === v.confirmPassword, {
     path: ["confirmPassword"],
     message: "Konfirmasi password tidak sama.",
   });
+
+/** Pesan galat pertama per field, untuk ditampilkan di bawah input. */
+export function fieldErrors(error: z.ZodError): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const issue of error.issues) {
+    const key = String(issue.path[0] ?? "_");
+    out[key] ??= issue.message;
+  }
+  return out;
+}
 
 export type SignInInput = z.infer<typeof signInSchema>;
 export type SignUpInput = z.infer<typeof signUpSchema>;
