@@ -3,11 +3,13 @@
  * - Aset /_next/static (nama berisi hash, tidak pernah berubah): cache dulu.
  * - Halaman dan data soal: jaringan dulu, salinan cache hanya dipakai kalau offline,
  *   jadi konten baru setelah deploy langsung terpakai.
+ * - Autentikasi, API, dan halaman akun tidak pernah lewat cache (selalu jaringan).
  * Ganti VERSION untuk membuang cache lama.
  */
-const VERSION = "v1";
+const VERSION = "v2";
 const STATIC = `static-${VERSION}`;
 const PAGES = `pages-${VERSION}`;
+const NO_CACHE = ["/api", "/akun", "/masuk", "/daftar"];
 
 self.addEventListener("install", () => self.skipWaiting());
 
@@ -51,6 +53,8 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
   // Payload RSC untuk navigasi di klien punya varian per header; biarkan lewat jaringan saja.
   if (request.headers.get("RSC") || url.searchParams.has("_rsc")) return;
+  // Jangan pernah menyimpan respons yang bergantung pada sesi.
+  if (NO_CACHE.some((p) => url.pathname === p || url.pathname.startsWith(p + "/"))) return;
   if (url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/icons/")) {
     event.respondWith(cacheFirst(request));
   } else {
