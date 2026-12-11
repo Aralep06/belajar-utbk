@@ -9,8 +9,12 @@ Nama web ada di `src/config/site.ts` (`SITE_NAME`). Jangan menulis nama web di t
 ## Teknologi
 
 Next.js 15 (App Router) + TypeScript + Tailwind CSS 4, materi MDX, soal JSON divalidasi Zod 4,
-KaTeX untuk rumus, Vitest untuk tes. Tanpa backend, tanpa login; progres di localStorage
-(selalu dibungkus try/catch) plus ekspor/impor JSON. Target deploy: Vercel.
+KaTeX untuk rumus, Vitest untuk tes. Target deploy: Vercel.
+
+**Perubahan keputusan (Fathir, 2026-12-11):** web tidak lagi "tanpa backend, tanpa login". Ada akun
+(Better Auth + Postgres Neon + Drizzle ORM) dan mode tamu. Progres tetap local-first di localStorage
+(selalu dibungkus try/catch, plus ekspor/impor JSON); untuk pengguna yang masuk, progres disinkronkan ke
+database. Lihat bagian **Autentikasi** di bawah dan `docs/setup-auth.md`.
 
 ## Perintah
 
@@ -22,6 +26,10 @@ KaTeX untuk rumus, Vitest untuk tes. Tanpa backend, tanpa login; progres di loca
 | `npm run verify` | hitung ulang kunci soal hitungan dan penalaran analitik (`scripts/checks/<subtes>.ts`) |
 | `npm test` | tes Vitest |
 | `npm run typecheck` / `npm run lint` | cek tipe / ESLint |
+| `npm run db:generate` | buat file migrasi di `drizzle/` setelah `src/db/schema.ts` diubah |
+| `npm run db:migrate` | terapkan migrasi ke database `DATABASE_URL` (membaca `.env.local`) |
+| `npm run db:studio` | lihat isi database (Drizzle Studio) |
+| `npm run auth:generate` | buat ulang `src/db/auth-schema.ts` dari konfigurasi Better Auth |
 
 Di akhir setiap fase: jalankan build, validate, dan tes; perbaiki semua error; commit;
 tulis ringkasan; lalu **berhenti dan tunggu konfirmasi pengguna**.
@@ -56,6 +64,10 @@ content/stimulus/*.json              array Stimulus (teks/data yang dipakai bebe
 content/tryout/paket-01.json         paket tryout
 content/asli/<bank>.json             soal asli dari sumber luar, per subtes, dikelompokkan per sesi
 src/config/sources.ts                daftar sumber luar beserta kredit dan lisensinya
+src/auth/                   semua kode autentikasi (Better Auth)
+src/db/                     koneksi Drizzle + skema database
+drizzle/                    file migrasi SQL
+docs/setup-auth.md          panduan Neon, rahasia, Google OAuth, migrasi, Vercel
 ```
 
 ## Skema data
@@ -295,11 +307,42 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
   modul tidak mencetak tebal katanya. PBM Day 6 di modul sebenarnya soal PPU (sama dengan PPU Day 6), jadi hanya masuk bank PPU.
 - Day 5 di modul banyak mengulang Day 4 (PU, LBE, LBI, PBM); salinan ganda dibuang.
 
+## Autentikasi (proyek 2026-12-11, dikerjakan per fase A–F)
+
+Spesifikasi: pesan Fathir 2026-12-11. Fase: A fondasi → B email+password → C Google → D mode tamu →
+E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, commit, ringkasan, lalu berhenti.
+
+- **Library:** Better Auth 1.7 (bukan NextAuth/Auth.js). Jangan menulis sendiri kriptografi, hashing password,
+  atau alur OAuth; pakai API Better Auth versi terpasang dan cek dokumentasinya (better-auth.com/docs/*.md).
+- **Kode:** semua kode auth di `src/auth/` (`server.ts` konfigurasi `betterAuth`, `client.ts` `createAuthClient`,
+  `schemas.ts` Zod input). Route handler `src/app/api/auth/[...all]/route.ts`. Database di `src/db/`
+  (`index.ts` Pool `pg` + Drizzle, `schema.ts` tabel progres, `auth-schema.ts` hasil `npm run auth:generate`,
+  jangan diubah manual). Migrasi SQL di `drizzle/` (commit), konfigurasi `drizzle.config.ts`.
+- **Sesi:** tersimpan di tabel `session` (keluar = sesi dicabut), 30 hari, diperpanjang tiap 1 hari
+  (`updateAge`). `cookieCache` strategi `jwt` (HS256, `BETTER_AUTH_SECRET`), 5 menit. Cookie httpOnly,
+  SameSite=Lax, Secure di production. Token tidak pernah disimpan di localStorage.
+- **Rate limit:** disimpan di database (tabel `rate_limit`, serverless). Masuk 5/menit, daftar 3/menit per IP.
+- **Google:** aktif hanya kalau `GOOGLE_CLIENT_ID` dan `GOOGLE_CLIENT_SECRET` terisi; `prompt: "select_account"`.
+  `accountLinking.disableImplicitLinking: true`: Google tidak otomatis menempel ke akun email+password;
+  penautan dari halaman Akun setelah masuk dengan password.
+- **trustedOrigins:** `PRODUCTION_URL` di `src/config/site.ts` dan `http://localhost:3000`.
+- **Rahasia:** hanya di `.env.local` dan Environment Variables Vercel; `.env*` diabaikan git kecuali
+  `.env.example` (tanpa nilai). Jangan pernah me-log password, token, atau isi cookie.
+- **Middleware:** Next 15.5 memakai `src/middleware.ts` dengan `runtime: "nodejs"` (bukan `proxy.ts` milik Next 16).
+  Halaman akun dan API progres tetap memeriksa sesi sendiri; jangan hanya mengandalkan middleware.
+- **Service worker:** `/api`, `/akun`, `/masuk`, `/daftar` tidak pernah di-cache.
+- **Pengujian lokal:** Postgres lokal (`service postgresql start`, DB `belajar_utbk`), `.env.local` berisi
+  `BETTER_AUTH_URL=http://localhost:3000`; jalankan dev di port 3000 (origin lain ditolak `INVALID_ORIGIN`).
+- Rencana lanjutan (disetujui): progres format v2 (attempt punya UUID, settings punya `updatedAt`), kunci
+  localStorage per mode `belajar-utbk:progress:guest` / `belajar-utbk:progress:user:<id>` (data lama
+  `belajar-utbk:v1` pindah ke kunci tamu), tabel `progress_attempt`, `progress_tryout`, `progress_bookmark`,
+  `progress_settings`, `progress_misc` (sudah ada di skema), API `GET/POST /api/progres`.
+
 ## Halaman (target)
 
 `/`, `/subtes/[id]`, `/subtes/[id]/[topik]`, `/subtes/[id]/diagnostik`, `/latihan/[id]`,
 `/tryout`, `/tryout/[paket]`, `/tryout/[paket]/hasil`, `/rencana`, `/bank-kesalahan`,
-`/bookmark`, `/pengaturan`, `/tentang`, `/soal-snbt`, `/soal-snbt/[set]`.
+`/bookmark`, `/pengaturan`, `/tentang`, `/soal-snbt`, `/soal-snbt/[set]`, `/masuk`, `/daftar`, `/akun`.
 
 ## Desain
 
