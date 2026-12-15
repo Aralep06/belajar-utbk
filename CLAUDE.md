@@ -342,6 +342,13 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
   di klien supaya halaman belajar tetap statis). Setelah masuk/daftar/keluar dipakai navigasi penuh
   (`window.location`). Halaman `/masuk`, `/daftar`, `/akun` dinamis, `noindex`, `Cache-Control: no-store`
   (`next.config.ts`). Middleware sementara hanya melindungi `/akun`; halaman belajar menyusul di Fase D.
+- **Fase C (Google):** `GoogleButton` (`authClient.signIn.social`, `callbackURL`/`newUserCallbackURL` = `next`,
+  `errorCallbackURL` = halaman asal) tampil di `/masuk` dan `/daftar` hanya kalau `googleEnabled`. Galat OAuth datang
+  sebagai `?error=<kode>` (mis. `access_denied` saat batal, `account_not_linked` karena `disableImplicitLinking`,
+  `email_does_not_match` saat menautkan) dan dipetakan di `src/auth/oauth-errors.ts`; kode tak dikenal → pesan umum.
+  `onAPIError.errorURL = "/masuk"` untuk galat tanpa `errorCallbackURL`. Halaman Akun: `LinkGoogleButton`
+  (`linkSocial`, email Google harus sama) dan `UnlinkGoogleButton` (hanya kalau masih ada password; butuh sesi segar,
+  `SESSION_NOT_FRESH`). Logo Google digambar sebagai SVG inline.
 - Rencana lanjutan (disetujui): progres format v2 (attempt punya UUID, settings punya `updatedAt`), kunci
   localStorage per mode `belajar-utbk:progress:guest` / `belajar-utbk:progress:user:<id>` (data lama
   `belajar-utbk:v1` pindah ke kunci tamu), tabel `progress_attempt`, `progress_tryout`, `progress_bookmark`,

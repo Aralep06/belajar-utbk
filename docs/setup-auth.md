@@ -79,6 +79,15 @@ dan login email + password tetap jalan.
    `.env.local`. Client secret hanya ditampilkan penuh saat dibuat; kalau hilang, buat secret baru di
    halaman client tersebut.
 
+Setelah `.env.local` diisi, jalankan ulang `npm run dev`; tombol **Masuk dengan Google** muncul di `/masuk` dan
+`/daftar`, dan bagian **Google** muncul di halaman Akun.
+
+Cara kerja penautan:
+- Email yang belum pernah terdaftar: masuk dengan Google langsung membuat akun baru.
+- Email yang sudah terdaftar dengan password: Google **tidak** otomatis ditautkan (demi keamanan, karena email
+  akun password belum diverifikasi). Masuk dengan password dulu, lalu buka **Akun → Tautkan Google** dan pilih
+  akun Google dengan email yang sama.
+
 Alamat redirect harus sama persis (http/https, tanpa garis miring di akhir). Kesalahan
 `redirect_uri_mismatch` hampir selalu berarti alamat di Google berbeda dengan `BETTER_AUTH_URL`.
 

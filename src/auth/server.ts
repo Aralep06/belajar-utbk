@@ -70,6 +70,8 @@ export const auth = betterAuth({
     useSecureCookies: process.env.NODE_ENV === "production",
   },
   telemetry: { enabled: false },
+  // Galat OAuth tanpa errorCallbackURL (mis. state kedaluwarsa) diarahkan ke halaman masuk, bukan halaman bawaan.
+  onAPIError: { errorURL: "/masuk" },
   hooks: {
     // Validasi ulang input di server dengan skema Zod yang sama dengan formulir.
     before: createAuthMiddleware(async (ctx) => {
