@@ -47,3 +47,17 @@ describe("authErrorMessage", () => {
     expect(authErrorMessage({ status: 429 }, 42)).toContain("42 detik");
   });
 });
+
+describe("oauthErrorMessage", () => {
+  it("memberi pesan ramah untuk batal dan akun belum ditautkan", async () => {
+    const { oauthErrorMessage } = await import("@/auth/oauth-errors");
+    expect(oauthErrorMessage("access_denied")).toContain("dibatalkan");
+    expect(oauthErrorMessage("account_not_linked")).toContain("tautkan Google di halaman Akun");
+    expect(oauthErrorMessage(["email_does_not_match"])).toContain("email lain");
+  });
+  it("tidak menampilkan kode mentah yang tidak dikenal", async () => {
+    const { oauthErrorMessage, OAUTH_GENERIC } = await import("@/auth/oauth-errors");
+    expect(oauthErrorMessage("<script>")).toBe(OAUTH_GENERIC);
+    expect(oauthErrorMessage(undefined)).toBeNull();
+  });
+});

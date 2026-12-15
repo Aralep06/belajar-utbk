@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import { headers } from "next/headers";
+import { LinkGoogleButton } from "@/auth/components/LinkGoogleButton";
 import { SignOutButton } from "@/auth/components/SignOutButton";
-import { auth } from "@/auth/server";
+import { UnlinkGoogleButton } from "@/auth/components/UnlinkGoogleButton";
+import { oauthErrorMessage } from "@/auth/oauth-errors";
+import { auth, googleEnabled } from "@/auth/server";
 import { requireUser } from "@/auth/session";
 
 export const metadata: Metadata = { title: "Akun", robots: { index: false } };
@@ -9,11 +12,17 @@ export const dynamic = "force-dynamic";
 
 const PROVIDER_LABEL: Record<string, string> = { credential: "Email dan password", google: "Google" };
 
-export default async function Page() {
+export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | string[]>> }) {
+  const sp = await searchParams;
   // Periksa sesi di sini juga; jangan hanya mengandalkan middleware.
   const user = await requireUser("/akun");
   const accounts = await auth.api.listUserAccounts({ headers: await headers() }).catch(() => []);
   const methods = accounts.map((a) => PROVIDER_LABEL[a.providerId] ?? a.providerId);
+  const googleAccount = accounts.find((a) => a.providerId === "google");
+  const hasGoogle = Boolean(googleAccount);
+  const hasPassword = accounts.some((a) => a.providerId === "credential");
+  const linkError = oauthErrorMessage(sp.error);
+  const justLinked = sp.tertaut === "google" && hasGoogle;
   const joined = new Intl.DateTimeFormat("id-ID", { dateStyle: "long" }).format(new Date(user.createdAt));
 
   return (
@@ -32,6 +41,40 @@ export default async function Page() {
           <dd>{methods.length ? methods.join(", ") : "-"}</dd>
         </dl>
       </section>
+      {(googleEnabled || hasGoogle) && (
+        <section className="space-y-3 rounded-2xl border border-line bg-surface p-5">
+          <h2 className="text-lg font-bold">Google</h2>
+          {linkError && (
+            <p role="alert" className="rounded-lg bg-bad-soft p-3 font-semibold text-bad">
+              {linkError}
+            </p>
+          )}
+          {justLinked && (
+            <p role="status" className="rounded-lg bg-ok-soft p-3 font-semibold text-ok">
+              Google berhasil ditautkan. Sekarang kamu bisa masuk dengan Google.
+            </p>
+          )}
+          {hasGoogle ? (
+            <>
+              <p className="text-sm text-muted">Akun Google sudah tertaut. Kamu bisa masuk dengan Google.</p>
+              {hasPassword && googleAccount && (
+                <div className="flex flex-wrap items-center gap-3">
+                  <UnlinkGoogleButton accountId={googleAccount.id} />
+                </div>
+              )}
+            </>
+          ) : (
+            <>
+              <p className="text-sm text-muted">
+                Tautkan akun Google dengan email yang sama ({user.email}) supaya bisa masuk dengan Google.
+              </p>
+              <div className="flex flex-wrap items-center gap-3">
+                <LinkGoogleButton />
+              </div>
+            </>
+          )}
+        </section>
+      )}
       <section className="space-y-3 rounded-2xl border border-line bg-surface p-5">
         <h2 className="text-lg font-bold">Keluar</h2>
         <p className="text-sm text-muted">Keluar dari akun di perangkat ini. Sesi di server langsung dicabut.</p>
