@@ -136,6 +136,44 @@ describe("mergeProgress", () => {
   });
 });
 
+describe("mergeProgress: kasus tambahan", () => {
+  it("menggabung dengan progres kosong tidak mengubah isi", () => {
+    let p = recordAttempt(defaultProgress(), "q1", ok, "topik", at(1));
+    p = toggleBookmark(updateSettings(p, { targetPtn: "UI" }, at(1)), "q1");
+    expect(mergeProgress(p, defaultProgress())).toEqual(p);
+    expect(mergeProgress(defaultProgress(), p)).toEqual(p);
+  });
+
+  it("isi attempt, tryout, bookmark, dan hari aktif sama apa pun urutannya", () => {
+    let a = recordAttempt(defaultProgress(), "q1", ok, "topik", at(1));
+    a = toggleBookmark(addTryoutResult(a, tryout("r1", "2026-12-01T00:00:00.000Z")), "q1");
+    let b = recordAttempt(defaultProgress(), "q1", ok, "ulang", at(2));
+    b = toggleBookmark(addTryoutResult(b, tryout("r2", "2026-12-02T00:00:00.000Z")), "q2");
+    const ab = mergeProgress(a, b);
+    const ba = mergeProgress(b, a);
+    expect(ab.attempts).toEqual(ba.attempts);
+    expect(ab.tryouts).toEqual(ba.tryouts);
+    expect([...ab.bookmarks].sort()).toEqual([...ba.bookmarks].sort());
+    expect(ab.activeDays).toEqual(ba.activeDays);
+    expect(ab.attempts.q1.map((x) => x.mode)).toEqual(["topik", "ulang"]); // urut waktu
+  });
+
+  it("pengaturan yang belum pernah diubah tidak menimpa pengaturan akun", () => {
+    const account = updateSettings(defaultProgress(), { targetPtn: "UNAIR" }, at(1));
+    const guest = recordAttempt(defaultProgress(), "q1", ok, "topik", at(5));
+    expect(guest.settings.updatedAt).toBe(EPOCH);
+    expect(mergeProgress(account, guest).settings.targetPtn).toBe("UNAIR");
+  });
+
+  it("menggabung data tamu hasil migrasi v1 dua kali tetap tanpa duplikat", () => {
+    const guest = normalizeStored(v1);
+    const account = recordAttempt(defaultProgress(), "q2", ok, "topik", at(3));
+    const once = mergeProgress(account, guest);
+    expect(mergeProgress(once, normalizeStored(v1))).toEqual(once);
+    expect(once.attempts.q1).toHaveLength(2);
+  });
+});
+
 describe("kunci penyimpanan per mode", () => {
   it("memisahkan tamu dan akun", () => {
     expect(progressKey("guest")).toBe("belajar-utbk:progress:guest");

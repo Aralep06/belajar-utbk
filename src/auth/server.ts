@@ -98,3 +98,12 @@ export const auth = betterAuth({
 });
 
 export type Session = typeof auth.$Infer.Session;
+
+// Better Auth menyiapkan konteksnya sebagai promise saat modul dimuat. Kalau konfigurasi belum lengkap
+// (mis. BETTER_AUTH_SECRET belum diisi di Vercel), promise itu ditolak. Tanpa penangan, penolakan itu
+// menjadi unhandledRejection yang menjatuhkan middleware sehingga SEMUA halaman error 500.
+// Dengan penangan ini, halaman publik dan mode tamu tetap jalan; endpoint auth tetap gagal dengan jelas.
+auth.$context.catch((error: unknown) => {
+  const message = error instanceof Error ? error.message : String(error);
+  console.error(`[auth] Konfigurasi Better Auth belum lengkap: ${message} Lihat docs/setup-auth.md.`);
+});
