@@ -367,8 +367,24 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
     selama isi data tamu sama). Keluar akun menghapus data mode akun dari perangkat.
   - Middleware melindungi semua halaman kecuali /masuk, /daftar, /tentang, `/api`, `/data`, dan aset. Halaman belajar:
     sesi atau cookie tamu; /akun: hanya sesi. Tanpa cookie sesi, middleware tidak memanggil server auth.
-- Rencana lanjutan (Fase E): tabel `progress_attempt`, `progress_tryout`, `progress_bookmark`, `progress_settings`,
-  `progress_misc` (sudah ada di skema), API `GET/POST /api/progres`, kirim tertunda sebelum keluar.
+- **Fase E (sinkronisasi):**
+  - Fungsi murni di `src/lib/progress/sync-model.ts` (dites di `tests/sync.test.ts` dengan server tiruan dua perangkat):
+    `SyncState` = yang diketahui klien sudah ada di server (ID attempt/tryout, bookmark, `settingsUpdatedAt`, topik
+    dibaca, hari aktif, waktu diagnostik). `computePush` = selisih lokal terhadap state, dipotong `SYNC_LIMITS`
+    (500 attempt, 5 tryout per kiriman); `afterPush` memperbarui state; `applyServer` menggabung snapshot server tanpa
+    menimpa perubahan lokal yang belum terkirim (bookmark/topik yang ditambah atau dilepas). Skema Zod kiriman
+    `pushPayloadSchema` (strict, ID soal `^[a-z0-9-]+$`) dipakai klien dan server.
+  - API `src/app/api/progres/route.ts`: GET snapshot, POST kiriman. Selalu `auth.api.getSession` (cookie tamu tidak
+    berlaku), cek Origin untuk POST, batas body 1 MB (413), validasi Zod (400), `Cache-Control: private, no-store`.
+    Penyimpanan di `src/db/progress.ts`: attempt dan tryout `onConflictDoNothing` (tidak berubah), bookmark dan
+    pengaturan upsert dengan `setWhere updatedAt` lebih baru, misc (topik dibaca, hari aktif, diagnostik) dibaca
+    `FOR UPDATE` lalu digabung `mergeMisc`. Riwayat tryout di GET maksimal `MAX_TRYOUT_HISTORY` terbaru.
+  - Mesin klien `src/lib/progress/sync.ts`: `startSync(uid)` (dipanggil `AuthSync`) menarik server sekali per tab
+    (dan lagi kalau tab aktif kembali setelah >5 menit), lalu mengirim perubahan dengan debounce 3 detik; kirim segera
+    saat tab disembunyikan (`keepalive`) dan saat kembali online. Satu proses sinkronisasi pada satu waktu.
+    State disimpan di `belajar-utbk:sinkron:<uid>`. `flushSync()` dipanggil `SignOutButton` sebelum keluar; kalau gagal
+    (offline), dialog memperingatkan bahwa progres yang belum terkirim akan hilang. `useSyncStatus` +
+    `SyncStatusText` menampilkan status di Pengaturan dan Akun.
 
 ## Halaman (target)
 

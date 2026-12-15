@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { LinkGoogleButton } from "@/auth/components/LinkGoogleButton";
 import { SignOutButton } from "@/auth/components/SignOutButton";
+import { SyncStatusText } from "@/auth/components/SyncStatusText";
 import { UnlinkGoogleButton } from "@/auth/components/UnlinkGoogleButton";
 import { oauthErrorMessage } from "@/auth/oauth-errors";
 import { auth, googleEnabled } from "@/auth/server";
@@ -40,6 +41,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
           <dt className="text-muted">Cara masuk</dt>
           <dd>{methods.length ? methods.join(", ") : "-"}</dd>
         </dl>
+        <SyncStatusText />
       </section>
       {(googleEnabled || hasGoogle) && (
         <section className="space-y-3 rounded-2xl border border-line bg-surface p-5">
