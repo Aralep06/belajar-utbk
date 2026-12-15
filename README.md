@@ -34,8 +34,9 @@ Service worker (mode offline) hanya aktif di build produksi, jadi cobalah lewat 
 ## Deploy ke Vercel
 
 Halaman belajar dirender statis saat build. Fitur akun butuh database Neon dan lima variabel lingkungan;
-ikuti [docs/setup-auth.md](docs/setup-auth.md) (langkah 1–5). Tanpa variabel itu build tetap berhasil,
-tetapi daftar/masuk tidak berfungsi.
+ikuti [docs/setup-auth.md](docs/setup-auth.md) (langkah 1–5). Tanpa variabel itu build tetap berhasil dan
+halaman belajar tetap bisa dipakai lewat mode tamu, tetapi daftar/masuk tidak berfungsi. Setelah deploy, jalankan
+checklist [docs/uji-manual.md](docs/uji-manual.md).
 
 1. Push repo ini ke GitHub (repo privat juga bisa).
 2. Masuk ke [vercel.com](https://vercel.com) dengan akun GitHub, lalu pilih **Add New… → Project**.
@@ -56,8 +57,9 @@ Kalau ingin Vercel ikut menolak konten yang tidak valid, ubah Build Command menj
 **Domain sendiri (opsional):** di proyek Vercel buka **Settings → Domains**, tambahkan domain, lalu ikuti
 petunjuk DNS yang ditampilkan.
 
-**Catatan progres pengguna:** progres disimpan per browser dan per domain. Kalau alamat web berubah
-(misalnya pindah ke domain sendiri), pengguna perlu ekspor progres dari alamat lama lalu impor di alamat baru.
+**Catatan progres pengguna:** progres tamu disimpan per browser dan per domain. Kalau alamat web berubah
+(misalnya pindah ke domain sendiri), tamu perlu ekspor progres dari alamat lama lalu impor di alamat baru.
+Pengguna yang masuk cukup masuk lagi di alamat baru; progresnya ditarik dari server.
 
 ## Memasang sebagai aplikasi (PWA)
 

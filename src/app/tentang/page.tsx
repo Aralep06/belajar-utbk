@@ -42,8 +42,10 @@ export default function Page() {
       <p>Web ini nonkomersial: tidak dijual, tidak berbayar, dan tidak memasang iklan.</p>
       <h2>Data kamu</h2>
       <p>
-        Tidak ada akun dan tidak ada server. Progres hanya tersimpan di browser yang kamu pakai. Gunakan menu
-        Pengaturan untuk mengekspor cadangan.
+        Kamu bisa belajar sebagai tamu atau dengan akun. Sebagai tamu, progres hanya tersimpan di browser yang kamu
+        pakai. Dengan akun, progres juga disimpan di server supaya bisa dibuka di perangkat lain. Akun hanya menyimpan
+        nama, email, dan progres belajar; password disimpan dalam bentuk hash, dan tidak ada data yang dijual atau
+        dibagikan. Menu Pengaturan juga bisa mengekspor cadangan progres.
       </p>
     </div>
   );
