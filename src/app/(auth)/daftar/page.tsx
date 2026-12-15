@@ -3,6 +3,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { SignUpForm } from "@/auth/components/SignUpForm";
 import { GoogleButton } from "@/auth/components/GoogleButton";
+import { GuestButton } from "@/auth/components/GuestButton";
 import { OrDivider } from "@/auth/components/OrDivider";
 import { oauthErrorMessage } from "@/auth/oauth-errors";
 import { safeNext } from "@/auth/redirect";
@@ -36,6 +37,8 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
         </>
       )}
       <SignUpForm next={next} />
+      <OrDivider />
+      <GuestButton next={next} />
       <p className="text-center text-sm">
         Sudah punya akun?{" "}
         <Link href={masuk} className="font-semibold text-brand underline underline-offset-4">

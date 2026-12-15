@@ -9,3 +9,11 @@ export const GUEST_MAX_AGE = 60 * 60 * 24 * 365; // 1 tahun
 export function isGuestValue(value: string | undefined | null): boolean {
   return value === GUEST_VALUE;
 }
+
+/** Baca cookie mode tamu di browser (cookie ini sengaja tidak httpOnly). */
+export function hasGuestCookie(cookieString: string): boolean {
+  return cookieString.split(";").some((part) => {
+    const [k, ...v] = part.trim().split("=");
+    return k === GUEST_COOKIE && isGuestValue(v.join("="));
+  });
+}

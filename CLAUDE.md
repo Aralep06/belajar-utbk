@@ -165,7 +165,7 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - Di MDX, daftar opsi A–E dipisah baris kosong (baris berturutan akan digabung jadi satu paragraf).
 - Teks soal (Markdown + LaTeX) dirender menjadi HTML saat build (lihat Catatan Fase 5).
 - Progres: `src/lib/progress/model.ts` (fungsi murni + skema Zod, dites), `store.ts` (localStorage dengan
-  try/catch, `useSyncExternalStore`), kunci `belajar-utbk:v1` di `keys.ts`. Setiap jawaban dicatat per ID soal
+  try/catch, `useSyncExternalStore`), kunci per mode di `keys.ts` (lihat Fase D autentikasi). Setiap jawaban dicatat per ID soal
   beserta mode (`topik`, `subtes`, `tryout`, `diagnostik`, `ulang`), jadi bank kesalahan dan bookmark di Fase 4
   tinggal membaca data yang sudah ada.
 - Progres topik = (materi ditandai dibaca + soal yang pernah benar) / (1 + jumlah soal).
@@ -341,7 +341,7 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
   Komponen di `src/auth/components/` (`SignInForm`, `SignUpForm`, `SignOutButton`, `UserMenu` di header, membaca sesi
   di klien supaya halaman belajar tetap statis). Setelah masuk/daftar/keluar dipakai navigasi penuh
   (`window.location`). Halaman `/masuk`, `/daftar`, `/akun` dinamis, `noindex`, `Cache-Control: no-store`
-  (`next.config.ts`). Middleware sementara hanya melindungi `/akun`; halaman belajar menyusul di Fase D.
+  (`next.config.ts`).
 - **Fase C (Google):** `GoogleButton` (`authClient.signIn.social`, `callbackURL`/`newUserCallbackURL` = `next`,
   `errorCallbackURL` = halaman asal) tampil di `/masuk` dan `/daftar` hanya kalau `googleEnabled`. Galat OAuth datang
   sebagai `?error=<kode>` (mis. `access_denied` saat batal, `account_not_linked` karena `disableImplicitLinking`,
@@ -349,10 +349,26 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
   `onAPIError.errorURL = "/masuk"` untuk galat tanpa `errorCallbackURL`. Halaman Akun: `LinkGoogleButton`
   (`linkSocial`, email Google harus sama) dan `UnlinkGoogleButton` (hanya kalau masih ada password; butuh sesi segar,
   `SESSION_NOT_FRESH`). Logo Google digambar sebagai SVG inline.
-- Rencana lanjutan (disetujui): progres format v2 (attempt punya UUID, settings punya `updatedAt`), kunci
-  localStorage per mode `belajar-utbk:progress:guest` / `belajar-utbk:progress:user:<id>` (data lama
-  `belajar-utbk:v1` pindah ke kunci tamu), tabel `progress_attempt`, `progress_tryout`, `progress_bookmark`,
-  `progress_settings`, `progress_misc` (sudah ada di skema), API `GET/POST /api/progres`.
+- **Fase D (mode tamu):**
+  - Progres format v2 (`PROGRESS_VERSION = 2`): attempt punya `id` (UUID dari `newId()`; data v1 dapat ID stabil
+    `legacyAttemptId`), pengaturan punya `updatedAt` (`EPOCH` = belum pernah diubah). `migrateV1` dipakai
+    `normalizeStored` dan `importProgress`. `mergeProgress(base, incoming)` menggabung tanpa duplikat (attempt per ID,
+    tryout per runId, union bookmark/topik/hari aktif, diagnostik dan pengaturan terbaru menang); idempoten.
+  - localStorage per mode (`src/lib/progress/keys.ts`): `belajar-utbk:progress:guest`, `belajar-utbk:progress:user:<id>`,
+    mode aktif di `belajar-utbk:scope`; sesi ujian `belajar-utbk:sesi:<scope>:<nama>`. Data lama `belajar-utbk:v1`
+    disalin ke kunci tamu lalu dihapus (hanya setelah salinan tersimpan). `store.ts`: `getScope/setScope/useScope`,
+    `readProgressOf/writeProgressOf`, `clearScopeData`. `themeInitScript` membaca progres mode aktif.
+  - Cookie `belajar_mode=guest` (1 tahun, tidak httpOnly supaya banner bisa membacanya; bukan pengaman) dipasang/dihapus
+    lewat server action `src/auth/guest-actions.ts`. `useViewer()` (klien) = user/guest/none/loading.
+  - Komponen: `GuestButton` (di /masuk dan /daftar), `GuestBanner` (di layout), `LeaveGuestButton` (dialog simpan/hapus
+    data, lalu ke /masuk), `AccountPrompt`/`AccountCard` (fitur khusus akun; dipakai di Pengaturan), `AuthSync`
+    (di layout: ganti mode saat masuk/keluar, hapus cookie tamu setelah masuk, munculkan `MergeProgressDialog`),
+    `MergeProgressDialog` (Gabungkan → gabung lokal ke kunci akun lalu hapus data tamu; Jangan → tidak ditanya lagi
+    selama isi data tamu sama). Keluar akun menghapus data mode akun dari perangkat.
+  - Middleware melindungi semua halaman kecuali /masuk, /daftar, /tentang, `/api`, `/data`, dan aset. Halaman belajar:
+    sesi atau cookie tamu; /akun: hanya sesi. Tanpa cookie sesi, middleware tidak memanggil server auth.
+- Rencana lanjutan (Fase E): tabel `progress_attempt`, `progress_tryout`, `progress_bookmark`, `progress_settings`,
+  `progress_misc` (sudah ada di skema), API `GET/POST /api/progres`, kirim tertunda sebelum keluar.
 
 ## Halaman (target)
 

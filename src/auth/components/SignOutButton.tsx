@@ -2,10 +2,12 @@
 
 import { useState } from "react";
 import { authClient } from "../client";
+import { GUEST_SCOPE } from "@/lib/progress/keys";
+import { clearScopeData, getScope, setScope } from "@/lib/progress/store";
 
 /**
- * Keluar: Better Auth menghapus sesi di database dan cookie-nya, lalu pindah ke /masuk.
- * (Fase E menambahkan: kirim perubahan progres yang tertunda dan hapus data akun dari perangkat.)
+ * Keluar: Better Auth menghapus sesi di database dan cookie-nya, data progres akun di perangkat ini dihapus,
+ * lalu pindah ke /masuk. (Fase E menambahkan: kirim perubahan progres yang tertunda sebelum keluar.)
  */
 export function SignOutButton({ className }: { className?: string }) {
   const [pending, setPending] = useState(false);
@@ -20,6 +22,9 @@ export function SignOutButton({ className }: { className?: string }) {
       setFailed(true);
       return;
     }
+    const scope = getScope();
+    if (scope !== GUEST_SCOPE) clearScopeData(scope);
+    setScope(GUEST_SCOPE);
     window.location.replace("/masuk");
   }
 

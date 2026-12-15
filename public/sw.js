@@ -6,7 +6,7 @@
  * - Autentikasi, API, dan halaman akun tidak pernah lewat cache (selalu jaringan).
  * Ganti VERSION untuk membuang cache lama.
  */
-const VERSION = "v2";
+const VERSION = "v3";
 const STATIC = `static-${VERSION}`;
 const PAGES = `pages-${VERSION}`;
 const NO_CACHE = ["/api", "/akun", "/masuk", "/daftar"];
@@ -33,7 +33,8 @@ async function cacheFirst(request) {
 async function networkFirst(request) {
   try {
     const res = await fetch(request);
-    if (res.ok) (await caches.open(PAGES)).put(request, res.clone());
+    // Respons hasil pengalihan (mis. ke /masuk karena belum memilih mode) tidak disimpan atas nama halaman asal.
+    if (res.ok && !res.redirected) (await caches.open(PAGES)).put(request, res.clone());
     return res;
   } catch (err) {
     const hit = await caches.match(request);
