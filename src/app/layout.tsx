@@ -7,6 +7,8 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { ThemeSync } from "@/components/ThemeSync";
 import { ServiceWorker } from "@/components/ServiceWorker";
 import { themeInitScript } from "@/lib/progress/keys";
+import { AuthSync } from "@/auth/components/AuthSync";
+import { GuestBanner } from "@/auth/components/GuestBanner";
 
 const ui = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-ui", display: "swap" });
 const read = Literata({ subsets: ["latin"], variable: "--font-read", display: "swap" });
@@ -36,6 +38,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <ThemeSync />
         <ServiceWorker />
         <SiteHeader />
+        <GuestBanner />
+        <AuthSync />
         <main id="konten" className="mx-auto w-full max-w-5xl flex-1 px-4 py-8">
           {children}
         </main>

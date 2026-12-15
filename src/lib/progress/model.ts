@@ -7,7 +7,27 @@ import { DEFAULT_FOCUS_SUBTESTS, SUBTEST_IDS } from "@/config/subtests";
 import { DEFAULT_UTBK_DATE } from "@/config/site";
 import type { GradeResult } from "@/lib/grading";
 
-export const PROGRESS_VERSION = 1;
+/**
+ * Versi 2 (2026-12-15): setiap attempt punya `id` unik dan pengaturan punya `updatedAt`, supaya progres dari
+ * dua sumber (perangkat tamu, akun, server) bisa digabung tanpa duplikat. Data versi 1 dimigrasikan otomatis.
+ */
+export const PROGRESS_VERSION = 2;
+
+/** ID acak (UUID v4). Memakai crypto.getRandomValues kalau randomUUID tidak ada (halaman non-HTTPS). */
+export function newId(): string {
+  const c = globalThis.crypto;
+  if (c?.randomUUID) return c.randomUUID();
+  const b = new Uint8Array(16);
+  if (c?.getRandomValues) c.getRandomValues(b);
+  else for (let i = 0; i < 16; i++) b[i] = Math.floor(Math.random() * 256);
+  b[6] = (b[6] & 0x0f) | 0x40;
+  b[8] = (b[8] & 0x3f) | 0x80;
+  const h = Array.from(b, (x) => x.toString(16).padStart(2, "0")).join("");
+  return `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
+}
+
+/** Waktu "tidak pernah diubah" untuk pengaturan bawaan: versi mana pun yang pernah diubah akan menang. */
+export const EPOCH = "1970-01-01T00:00:00.000Z";
 
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Format tanggal YYYY-MM-DD");
 
@@ -15,6 +35,8 @@ export const ATTEMPT_MODES = ["topik", "subtes", "tryout", "diagnostik", "ulang"
 export type AttemptMode = (typeof ATTEMPT_MODES)[number];
 
 export const attemptSchema = z.object({
+  /** ID unik attempt (UUID buatan klien; data lama memakai ID turunan yang stabil) */
+  id: z.string().min(1).max(200),
   at: z.string(),
   mode: z.enum(ATTEMPT_MODES),
   answered: z.boolean(),
@@ -75,6 +97,8 @@ export const settingsSchema = z.object({
   targetProdi: z.string().max(120),
   targetScore: z.number().min(0).max(1000).nullable(),
   theme: z.enum(THEMES),
+  /** kapan pengaturan terakhir diubah (ISO); dipakai untuk memilih versi terbaru saat digabung */
+  updatedAt: z.string(),
 });
 export type Settings = z.infer<typeof settingsSchema>;
 
@@ -105,6 +129,7 @@ export function defaultProgress(): Progress {
       targetProdi: "",
       targetScore: null,
       theme: "system",
+      updatedAt: EPOCH,
     },
     attempts: {},
     topicsRead: {},
@@ -137,6 +162,7 @@ export function recordAttempt(
   timeMs?: number,
 ): Progress {
   const attempt: Attempt = {
+    id: newId(),
     at: now.toISOString(),
     mode,
     answered: result.answered,
@@ -182,8 +208,8 @@ export function setDiagnostic(p: Progress, subtest: string, result: DiagnosticRe
   return { ...p, diagnostics: { ...p.diagnostics, [subtest]: result } };
 }
 
-export function updateSettings(p: Progress, patch: Partial<Settings>): Progress {
-  return { ...p, settings: { ...p.settings, ...patch } };
+export function updateSettings(p: Progress, patch: Partial<Omit<Settings, "updatedAt">>, now = new Date()): Progress {
+  return { ...p, settings: { ...p.settings, ...patch, updatedAt: now.toISOString() } };
 }
 
 function addDays(date: string, days: number): string {
@@ -233,7 +259,7 @@ export function importProgress(json: string): ImportResult {
   } catch {
     return { ok: false, error: "File bukan JSON yang valid." };
   }
-  const parsed = progressSchema.safeParse(data);
+  const parsed = progressSchema.safeParse(migrateV1(data));
   if (!parsed.success) {
     const first = parsed.error.issues[0];
     return {
@@ -244,9 +270,57 @@ export function importProgress(json: string): ImportResult {
   return { ok: true, progress: parsed.data };
 }
 
-/** Isi data tersimpan yang mungkin kurang lengkap dengan nilai bawaan. */
-export function normalizeStored(data: unknown): Progress {
+/** ID stabil untuk attempt data lama, supaya migrasi berulang tidak membuat duplikat saat digabung. */
+export function legacyAttemptId(questionId: string, at: string, index: number): string {
+  return `v1:${questionId}:${at}:${index}`;
+}
+
+/**
+ * Migrasi data versi 1 ke versi 2: beri ID pada attempt dan `updatedAt` pada pengaturan.
+ * Data yang bukan versi 1 dikembalikan apa adanya.
+ */
+export function migrateV1(data: unknown): unknown {
+  if (!data || typeof data !== "object") return data;
+  const d = data as Record<string, unknown>;
+  if (d.version !== 1) return data;
+  const attempts: Record<string, unknown> = {};
+  if (d.attempts && typeof d.attempts === "object") {
+    for (const [qid, list] of Object.entries(d.attempts as Record<string, unknown>)) {
+      attempts[qid] = Array.isArray(list)
+        ? list.map((a, i) =>
+            a && typeof a === "object" && !("id" in a)
+              ? { id: legacyAttemptId(qid, String((a as { at?: unknown }).at ?? ""), i), ...a }
+              : a,
+          )
+        : list;
+    }
+  }
+  const settings = d.settings && typeof d.settings === "object" ? (d.settings as Record<string, unknown>) : undefined;
+  const defaults = defaultProgress().settings as Record<string, unknown>;
+  const touched =
+    settings &&
+    Object.entries(settings).some(([k, v]) => k !== "updatedAt" && JSON.stringify(v) !== JSON.stringify(defaults[k]));
+  return {
+    ...d,
+    version: PROGRESS_VERSION,
+    ...(d.attempts && typeof d.attempts === "object" ? { attempts } : {}),
+    // Pengaturan lama dianggap diubah "sekarang" agar tidak kalah oleh pengaturan bawaan saat digabung.
+    ...(settings
+      ? {
+          settings: {
+            ...settings,
+            updatedAt:
+              typeof settings.updatedAt === "string" ? settings.updatedAt : touched ? new Date().toISOString() : EPOCH,
+          },
+        }
+      : {}),
+  };
+}
+
+/** Isi data tersimpan yang mungkin kurang lengkap dengan nilai bawaan (termasuk migrasi versi 1). */
+export function normalizeStored(input: unknown): Progress {
   const base = defaultProgress();
+  const data = migrateV1(input);
   if (!data || typeof data !== "object") return base;
   const raw = data as { settings?: object; tryouts?: unknown; diagnostics?: unknown };
   const merged = {
@@ -264,4 +338,61 @@ export function normalizeStored(data: unknown): Progress {
   };
   const parsed = progressSchema.safeParse(merged);
   return parsed.success ? parsed.data : base;
+}
+
+/** true kalau progres berisi sesuatu yang layak disimpan (bukan hanya nilai bawaan). */
+export function hasProgress(p: Progress): boolean {
+  return (
+    Object.values(p.attempts).some((list) => list.length > 0) ||
+    Object.keys(p.topicsRead).length > 0 ||
+    p.bookmarks.length > 0 ||
+    p.tryouts.length > 0 ||
+    Object.keys(p.diagnostics).length > 0 ||
+    p.settings.updatedAt !== EPOCH
+  );
+}
+
+/**
+ * Gabungkan dua progres tanpa duplikat (dipakai saat progres tamu digabung ke akun, dan saat sinkronisasi):
+ * - attempt digabung per ID (urut waktu), tryout per runId (urut selesai, maksimal riwayat tetap berlaku);
+ * - bookmark, topik dibaca, dan hari aktif digabung (union);
+ * - diagnostik per subtes dan pengaturan: versi yang lebih baru menang (seri: `base`).
+ */
+export function mergeProgress(base: Progress, incoming: Progress): Progress {
+  const attempts: Record<string, Attempt[]> = {};
+  for (const qid of new Set([...Object.keys(base.attempts), ...Object.keys(incoming.attempts)])) {
+    const byId = new Map<string, Attempt>();
+    for (const a of [...(base.attempts[qid] ?? []), ...(incoming.attempts[qid] ?? [])]) if (!byId.has(a.id)) byId.set(a.id, a);
+    attempts[qid] = [...byId.values()].sort((a, b) => a.at.localeCompare(b.at));
+  }
+  const tryoutsById = new Map<string, TryoutResult>();
+  for (const t of [...base.tryouts, ...incoming.tryouts]) if (!tryoutsById.has(t.runId)) tryoutsById.set(t.runId, t);
+  const tryouts = [...tryoutsById.values()]
+    .sort((a, b) => a.finishedAt.localeCompare(b.finishedAt))
+    .slice(-MAX_TRYOUT_HISTORY);
+  const topicsRead = { ...incoming.topicsRead, ...base.topicsRead };
+  const diagnostics = { ...base.diagnostics };
+  for (const [sub, d] of Object.entries(incoming.diagnostics)) {
+    if (!diagnostics[sub] || d.at > diagnostics[sub].at) diagnostics[sub] = d;
+  }
+  return {
+    version: PROGRESS_VERSION,
+    settings: incoming.settings.updatedAt > base.settings.updatedAt ? incoming.settings : base.settings,
+    attempts,
+    topicsRead,
+    bookmarks: [...new Set([...base.bookmarks, ...incoming.bookmarks])],
+    activeDays: [...new Set([...base.activeDays, ...incoming.activeDays])].sort(),
+    tryouts,
+    diagnostics,
+  };
+}
+
+/** Ringkasan isi progres (untuk ditampilkan di dialog gabung dan sebagai sidik sederhana). */
+export function progressSummary(p: Progress) {
+  return {
+    attempts: Object.values(p.attempts).reduce((n, list) => n + list.length, 0),
+    tryouts: p.tryouts.length,
+    bookmarks: p.bookmarks.length,
+    topicsRead: Object.keys(p.topicsRead).length,
+  };
 }
