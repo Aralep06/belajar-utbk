@@ -7,11 +7,12 @@ import { authClient } from "../client";
 import { hasProgress, type Progress } from "@/lib/progress/model";
 import { GUEST_SCOPE, userScope } from "@/lib/progress/keys";
 import { getScope, readProgressOf, setScope } from "@/lib/progress/store";
+import { startSync, stopSync } from "@/lib/progress/sync";
 import { MergeProgressDialog, guestFingerprint, mergeDeclinedKey } from "./MergeProgressDialog";
 
 /**
  * Menyelaraskan penyimpanan progres dengan sesi:
- * - masuk  → progres memakai kunci akun; tawarkan gabung progres tamu; cookie tamu dihapus;
+ * - masuk  → progres memakai kunci akun dan mulai disinkronkan; tawarkan gabung progres tamu; cookie tamu dihapus;
  * - sesi habis/keluar di tab lain → kembali ke kunci tamu (data akun tidak dihapus di sini).
  */
 export function AuthSync() {
@@ -22,10 +23,13 @@ export function AuthSync() {
   useEffect(() => {
     if (isPending) return;
     if (!userId) {
+      stopSync();
       if (getScope() !== GUEST_SCOPE) setScope(GUEST_SCOPE);
       return;
     }
     setScope(userScope(userId));
+    // Tarik progres akun dari server dan kirim perubahan lokal yang tertunda.
+    startSync(userId);
     if (hasGuestCookie(document.cookie)) leaveGuestMode().catch(() => {});
     const guest = readProgressOf(GUEST_SCOPE);
     let declined: string | null = null;

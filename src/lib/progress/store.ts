@@ -156,6 +156,16 @@ function subscribe(listener: () => void): () => void {
   };
 }
 
+/**
+ * Dengarkan perubahan progres mode aktif di tab ini (dipakai mesin sinkronisasi).
+ * Tidak dipanggil untuk perubahan dari tab lain; tab itu menyinkronkan sendiri.
+ */
+export function subscribeProgress(listener: () => void): () => void {
+  const wrapped = () => listener();
+  listeners.add(wrapped);
+  return () => listeners.delete(wrapped);
+}
+
 /** Progres mode aktif. Saat render di server (dan render pertama di klien) bernilai bawaan. */
 export function useProgress(): Progress {
   return useSyncExternalStore(subscribe, getProgress, () => SERVER_SNAPSHOT);
