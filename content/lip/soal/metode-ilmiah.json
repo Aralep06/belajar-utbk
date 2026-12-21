@@ -1,0 +1,382 @@
+[
+  {
+    "id": "lip-metode-ilmiah-001",
+    "subtest": "lip",
+    "topic": "metode-ilmiah",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Sinta ingin mengetahui pengaruh lama penyinaran terhadap tinggi tanaman kacang hijau. Ia menyinari tanaman selama 4, 8, dan 12 jam sehari, lalu mengukur tinggi tanaman setelah dua pekan. Variabel bebas dalam percobaan ini adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "lama penyinaran per hari"
+      },
+      {
+        "key": "B",
+        "text": "tinggi tanaman setelah dua pekan"
+      },
+      {
+        "key": "C",
+        "text": "jenis tanaman kacang hijau"
+      },
+      {
+        "key": "D",
+        "text": "jumlah air siraman"
+      },
+      {
+        "key": "E",
+        "text": "lama percobaan dua pekan"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Variabel bebas adalah yang sengaja diubah peneliti, yaitu lama penyinaran (4, 8, 12 jam). Tinggi tanaman adalah variabel terikat.",
+    "whyWrong": {
+      "B": "Tinggi tanaman adalah yang diukur (variabel terikat).",
+      "C": "Jenis tanaman dibuat sama (variabel kontrol).",
+      "D": "Jumlah air seharusnya dibuat sama (variabel kontrol).",
+      "E": "Lama percobaan sama untuk semua tanaman (variabel kontrol)."
+    }
+  },
+  {
+    "id": "lip-metode-ilmiah-002",
+    "subtest": "lip",
+    "topic": "metode-ilmiah",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Pernyataan berikut yang merupakan **hipotesis** adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bagaimana pengaruh garam terhadap perkecambahan?"
+      },
+      {
+        "key": "B",
+        "text": "Jika kadar garam air makin tinggi, maka biji kacang hijau yang berkecambah makin sedikit."
+      },
+      {
+        "key": "C",
+        "text": "Biji kacang hijau berwarna hijau."
+      },
+      {
+        "key": "D",
+        "text": "Percobaan dilakukan di laboratorium sekolah."
+      },
+      {
+        "key": "E",
+        "text": "Siapkan 50 biji kacang hijau untuk setiap gelas."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Hipotesis adalah dugaan sementara yang dapat diuji, biasanya berbentuk hubungan antara variabel bebas dan variabel terikat.",
+    "whyWrong": {
+      "A": "Ini rumusan masalah (pertanyaan), bukan dugaan jawaban.",
+      "C": "Ini pernyataan pengamatan, bukan dugaan yang diuji.",
+      "D": "Ini keterangan tempat.",
+      "E": "Ini langkah kerja."
+    }
+  },
+  {
+    "id": "lip-metode-ilmiah-003",
+    "subtest": "lip",
+    "topic": "metode-ilmiah",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Dalam percobaan pengaruh pupuk organik terhadap hasil tomat, kelompok kontrol yang tepat adalah tanaman tomat yang ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "diberi pupuk organik dua kali lipat"
+      },
+      {
+        "key": "B",
+        "text": "ditanam di tempat yang lebih teduh"
+      },
+      {
+        "key": "C",
+        "text": "diberi pupuk kimia"
+      },
+      {
+        "key": "D",
+        "text": "ditanam dengan cara sama tetapi tanpa diberi pupuk organik"
+      },
+      {
+        "key": "E",
+        "text": "tidak disiram selama percobaan"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kelompok kontrol diperlakukan sama dengan kelompok perlakuan kecuali pada variabel bebas (pupuk organik).",
+    "whyWrong": {
+      "A": "Itu perlakuan lain, bukan kontrol.",
+      "B": "Tempat berbeda menambah variabel lain.",
+      "C": "Itu perlakuan pembanding lain, bukan kontrol tanpa perlakuan.",
+      "E": "Mengubah penyiraman menambah variabel lain."
+    }
+  },
+  {
+    "id": "lip-metode-ilmiah-004",
+    "subtest": "lip",
+    "topic": "metode-ilmiah",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Pertanyaan berikut yang **paling dapat diuji** melalui percobaan sederhana di sekolah adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Apakah suhu air memengaruhi waktu larutnya gula batu?"
+      },
+      {
+        "key": "B",
+        "text": "Apakah gula batu lebih indah daripada gula pasir?"
+      },
+      {
+        "key": "C",
+        "text": "Mengapa nenek moyang kita suka teh manis?"
+      },
+      {
+        "key": "D",
+        "text": "Apakah gula batu sebaiknya dijual lebih mahal?"
+      },
+      {
+        "key": "E",
+        "text": "Siapa penemu gula batu?"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pertanyaan yang dapat diuji memiliki variabel yang dapat diubah (suhu air) dan hasil yang dapat diukur (waktu larut).",
+    "whyWrong": {
+      "B": "\"Lebih indah\" adalah penilaian selera, tidak dapat diukur secara objektif.",
+      "C": "Tidak dapat diuji dengan percobaan.",
+      "D": "Ini pertanyaan nilai/kebijakan.",
+      "E": "Ini pertanyaan sejarah, bukan percobaan."
+    }
+  },
+  {
+    "id": "lip-metode-ilmiah-005",
+    "subtest": "lip",
+    "topic": "metode-ilmiah",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Andi menguji apakah warna gelas memengaruhi seberapa cepat es mencair. Ia memakai gelas hitam berisi 3 es batu dan gelas putih berisi 5 es batu, lalu meletakkannya di bawah matahari. Kelemahan utama percobaan ini adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Percobaan dilakukan di bawah matahari."
+      },
+      {
+        "key": "B",
+        "text": "Gelas yang dipakai hanya dua warna."
+      },
+      {
+        "key": "C",
+        "text": "Es batu terbuat dari air."
+      },
+      {
+        "key": "D",
+        "text": "Andi mengamati es mencair."
+      },
+      {
+        "key": "E",
+        "text": "Jumlah es batu di kedua gelas berbeda, sehingga hasilnya tidak dapat dikaitkan hanya dengan warna gelas."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Dalam percobaan yang adil, hanya variabel bebas (warna gelas) yang dibedakan. Jumlah es harus sama.",
+    "whyWrong": {
+      "A": "Matahari diperlukan untuk menguji pengaruh warna.",
+      "B": "Dua warna sudah cukup untuk perbandingan sederhana.",
+      "C": "Ini bukan kelemahan.",
+      "D": "Mengamati waktu mencair memang yang diukur."
+    }
+  },
+  {
+    "id": "lip-metode-ilmiah-006",
+    "subtest": "lip",
+    "topic": "metode-ilmiah",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Mengapa peneliti biasanya mengulang setiap perlakuan beberapa kali?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Agar hasilnya pasti sesuai hipotesis."
+      },
+      {
+        "key": "B",
+        "text": "Agar percobaan berlangsung lebih lama."
+      },
+      {
+        "key": "C",
+        "text": "Untuk mengurangi pengaruh kebetulan sehingga hasilnya lebih dapat dipercaya."
+      },
+      {
+        "key": "D",
+        "text": "Agar variabel bebas tidak perlu diubah."
+      },
+      {
+        "key": "E",
+        "text": "Agar kelompok kontrol tidak diperlukan."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Satu kali pengamatan bisa dipengaruhi kebetulan, misalnya satu biji yang memang rusak. Dengan ulangan, hasil rata-rata lebih mewakili.",
+    "whyWrong": {
+      "A": "Ulangan tidak memaksa hasil sesuai hipotesis.",
+      "B": "Lamanya percobaan bukan tujuan.",
+      "D": "Variabel bebas tetap diubah antarperlakuan.",
+      "E": "Ulangan tidak menggantikan kelompok kontrol."
+    }
+  },
+  {
+    "id": "lip-metode-ilmiah-007",
+    "subtest": "lip",
+    "topic": "metode-ilmiah",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Seorang siswa mengamati bahwa roti di dalam lemari lebih lambat berjamur daripada roti di atas meja dapur. Hipotesis yang paling sesuai untuk diuji adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua roti pasti berjamur dalam tiga hari."
+      },
+      {
+        "key": "B",
+        "text": "Lemari adalah tempat terbaik untuk menyimpan semua makanan."
+      },
+      {
+        "key": "C",
+        "text": "Jamur roti berwarna hijau."
+      },
+      {
+        "key": "D",
+        "text": "Roti yang disimpan di tempat lebih kering dan sejuk lebih lambat berjamur."
+      },
+      {
+        "key": "E",
+        "text": "Roti di meja dapur lebih enak."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Hipotesis yang baik menghubungkan faktor yang berbeda di kedua tempat (kelembapan, suhu) dengan hasil yang diamati (cepat lambatnya berjamur), dan dapat diuji.",
+    "whyWrong": {
+      "A": "Ini klaim umum yang tidak menjelaskan perbedaan pengamatan.",
+      "B": "Terlalu luas dan bukan dugaan tentang jamur roti.",
+      "C": "Ini pengamatan, bukan hipotesis tentang perbedaan.",
+      "E": "Rasa tidak berkaitan dengan pertanyaan."
+    }
+  },
+  {
+    "id": "lip-metode-ilmiah-008",
+    "subtest": "lip",
+    "topic": "metode-ilmiah",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Dalam percobaan tentang pengaruh jenis kain masker terhadap jumlah partikel debu yang tertahan, variabel yang **harus dibuat sama** adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "jenis kain masker"
+      },
+      {
+        "key": "B",
+        "text": "ukuran potongan kain dan jumlah debu yang ditiupkan"
+      },
+      {
+        "key": "C",
+        "text": "jumlah partikel yang tertahan"
+      },
+      {
+        "key": "D",
+        "text": "warna setiap kain"
+      },
+      {
+        "key": "E",
+        "text": "nama merek masker"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Variabel kontrol adalah faktor lain yang dapat memengaruhi hasil, sehingga dibuat sama: ukuran kain dan jumlah debu.",
+    "whyWrong": {
+      "A": "Jenis kain adalah variabel bebas yang sengaja dibedakan.",
+      "C": "Ini hasil yang diukur.",
+      "D": "Warna boleh berbeda karena mengikuti jenis kain dan tidak memengaruhi penyaringan secara langsung; yang penting ukuran dan jumlah debu.",
+      "E": "Merek tidak memengaruhi pengukuran secara langsung."
+    }
+  },
+  {
+    "id": "lip-metode-ilmiah-009",
+    "subtest": "lip",
+    "topic": "metode-ilmiah",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Seorang peneliti menguji obat batuk herbal. Kelompok pertama minum sirup herbal, sedangkan kelompok kedua minum sirup dengan rasa dan warna sama tetapi tanpa bahan herbal. Peserta tidak tahu sirup mana yang mereka minum. Tujuan utama cara ini adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghemat bahan herbal."
+      },
+      {
+        "key": "B",
+        "text": "Membuat kedua kelompok sembuh bersamaan."
+      },
+      {
+        "key": "C",
+        "text": "Memastikan semua peserta menyukai rasa sirup."
+      },
+      {
+        "key": "D",
+        "text": "Memastikan perbaikan yang terjadi bukan hanya karena peserta yakin sedang diobati."
+      },
+      {
+        "key": "E",
+        "text": "Mengganti kelompok kontrol dengan kelompok perlakuan."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Sirup tanpa bahan aktif (plasebo) dan peserta yang tidak tahu kelompoknya mencegah efek keyakinan. Jika kelompok herbal membaik lebih banyak, perbedaannya dapat dikaitkan dengan bahan herbal.",
+    "whyWrong": {
+      "A": "Penghematan bukan tujuan rancangan ini.",
+      "B": "Peneliti justru ingin melihat perbedaan.",
+      "C": "Rasa disamakan agar peserta tidak dapat membedakan, bukan agar disukai.",
+      "E": "Kelompok kedua adalah kelompok kontrol."
+    }
+  },
+  {
+    "id": "lip-metode-ilmiah-010",
+    "subtest": "lip",
+    "topic": "metode-ilmiah",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Hasil percobaan Lala tidak sesuai dengan hipotesisnya. Sikap ilmiah yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Melaporkan hasil apa adanya, memeriksa kemungkinan kesalahan, dan menyusun ulang hipotesis jika perlu."
+      },
+      {
+        "key": "B",
+        "text": "Mengubah data agar sesuai hipotesis."
+      },
+      {
+        "key": "C",
+        "text": "Menghapus percobaan dan tidak melaporkannya."
+      },
+      {
+        "key": "D",
+        "text": "Menyimpulkan bahwa hipotesisnya pasti benar."
+      },
+      {
+        "key": "E",
+        "text": "Mengulang percobaan sampai hasilnya sesuai lalu hanya melaporkan percobaan itu."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Dalam sains, hipotesis bisa salah. Hasil dilaporkan jujur; percobaan boleh diulang, tetapi semua hasil dilaporkan.",
+    "whyWrong": {
+      "B": "Mengubah data adalah pelanggaran etika ilmiah.",
+      "C": "Hasil yang tidak sesuai tetap informasi penting.",
+      "D": "Data tidak mendukung simpulan itu.",
+      "E": "Memilih hasil yang cocok saja membuat laporan menyesatkan."
+    }
+  }
+]

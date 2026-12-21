@@ -331,7 +331,7 @@ export default function Page() {
       </table>
       {diff.removed.length > 0 || diff.added.length > 0 ? (
         <p className="rounded-xl border-l-4 border-accent bg-accent-soft p-4 font-sans">
-          Latihan dan tryout di {SITE_NAME} masih memakai format UTBK-SNBT 2026.
+          Latihan dan tryout di {SITE_NAME} belum sepenuhnya mengikuti komposisi ini.
           {diff.removed.length > 0 && diff.added.length > 0 ? (
             <>
               {" "}
@@ -340,7 +340,12 @@ export default function Page() {
             </>
           ) : null}
         </p>
-      ) : null}
+      ) : (
+        <p className="rounded-xl border-l-4 border-accent bg-accent-soft p-4 font-sans">
+          Latihan dan tryout di {SITE_NAME} sudah memakai komposisi ini, termasuk subtes baru Literasi Ilmu Pengetahuan.
+          SNPMB belum mengumumkan waktu per subtes, jadi waktunya memakai pembagian tahun sebelumnya.
+        </p>
+      )}
 
       <h2 id="kontak">Kontak resmi SNPMB</h2>
       <ul>

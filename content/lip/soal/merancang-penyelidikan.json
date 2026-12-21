@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lip-merancang-penyelidikan-001",
+    "subtest": "lip",
+    "topic": "merancang-penyelidikan",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-biopori",
+    "prompt": "Dalam percobaan klub sains, hal yang sengaja **dibuat berbeda** antarpetak adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "jumlah air yang dituang ke setiap petak"
+      },
+      {
+        "key": "B",
+        "text": "waktu sampai genangan hilang"
+      },
+      {
+        "key": "C",
+        "text": "ukuran setiap petak"
+      },
+      {
+        "key": "D",
+        "text": "jenis tanah di setiap petak"
+      },
+      {
+        "key": "E",
+        "text": "perlakuan pada petak: tanpa lubang, lubang kosong, atau lubang berisi sampah organik"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Variabel bebas adalah hal yang sengaja diubah peneliti. Di sini yang dibedakan adalah perlakuan petak (A tanpa lubang, B lubang kosong, C lubang berisi sampah). Ukuran petak, jenis tanah, dan jumlah air dibuat sama, sedangkan waktu genangan hilang adalah yang diukur.",
+    "whyWrong": {
+      "A": "Jumlah air dibuat sama (40 liter) agar perbandingan adil; ini variabel kontrol.",
+      "B": "Ini hasil yang diukur (variabel terikat), bukan yang sengaja dibedakan.",
+      "C": "Paragraf 2 menyebut petak berukuran sama.",
+      "D": "Paragraf 2 menyebut tanahnya sejenis."
+    }
+  },
+  {
+    "id": "lip-merancang-penyelidikan-002",
+    "subtest": "lip",
+    "topic": "merancang-penyelidikan",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-kendi",
+    "prompt": "Apa fungsi kendi yang dicat kedap air dalam percobaan Rina?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Membuktikan bahwa cat dapat mendinginkan air."
+      },
+      {
+        "key": "B",
+        "text": "Membuat volume air di setiap wadah berbeda."
+      },
+      {
+        "key": "C",
+        "text": "Menguji apakah pendinginan terjadi karena rembesan dan penguapan air melalui pori dinding, bukan karena bahan tanah liatnya saja."
+      },
+      {
+        "key": "D",
+        "text": "Menggantikan termometer untuk mengukur suhu."
+      },
+      {
+        "key": "E",
+        "text": "Mempercepat penguapan di gudang yang lembap."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kendi yang dicat dan kendi polos sama-sama terbuat dari tanah liat. Bedanya hanya pori yang tertutup cat. Karena kendi bercat tetap 29,5 °C seperti botol kaca, terbukti bahwa yang mendinginkan adalah rembesan dan penguapan, bukan bahan tanah liatnya.",
+    "whyWrong": {
+      "A": "Kendi yang dicat justru tidak menjadi sejuk (29,5 °C).",
+      "B": "Ketiga wadah bervolume sama.",
+      "D": "Kendi yang dicat adalah salah satu wadah uji, bukan alat ukur.",
+      "E": "Cat kedap air justru menutup pori sehingga penguapan dari dinding terhalang."
+    }
+  },
+  {
+    "id": "lip-merancang-penyelidikan-003",
+    "subtest": "lip",
+    "topic": "merancang-penyelidikan",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-sirih",
+    "prompt": "Apa tujuan penggunaan air suling tanpa ekstrak dalam pengujian?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengencerkan bakteri agar tumbuh lebih cepat."
+      },
+      {
+        "key": "B",
+        "text": "Memastikan bahwa zona hambat muncul karena ekstrak sirih, bukan karena kertas cakram atau cairannya sendiri."
+      },
+      {
+        "key": "C",
+        "text": "Membuktikan bahwa air suling adalah antibakteri yang kuat."
+      },
+      {
+        "key": "D",
+        "text": "Menggantikan antibiotik pembanding."
+      },
+      {
+        "key": "E",
+        "text": "Menambah jumlah ulangan menjadi tiga cawan."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Air suling adalah kontrol negatif. Karena zona hambatnya 0 mm, peneliti yakin bahwa cakram dan cairan pelarut tidak menghambat bakteri, sehingga zona hambat pada larutan lain berasal dari ekstrak sirih.",
+    "whyWrong": {
+      "A": "Air suling dipakai pada cakram, bukan untuk menumbuhkan bakteri.",
+      "C": "Air suling tidak menghasilkan zona hambat (0 mm).",
+      "D": "Antibiotik pembanding tetap diuji tersendiri.",
+      "E": "Ulangan tiga cawan berlaku untuk setiap larutan, bukan fungsi air suling."
+    }
+  },
+  {
+    "id": "lip-merancang-penyelidikan-004",
+    "subtest": "lip",
+    "topic": "merancang-penyelidikan",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-atap",
+    "prompt": "Mengapa kedua model diletakkan berdampingan di lapangan terbuka?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Agar siswa dapat mengukur suhu udara luar dengan satu termometer saja."
+      },
+      {
+        "key": "B",
+        "text": "Agar keduanya mendapat sinar matahari dan keadaan udara yang sama, sehingga perbedaan suhu dapat dikaitkan dengan warna atap."
+      },
+      {
+        "key": "C",
+        "text": "Agar debu menempel lebih cepat pada atap putih."
+      },
+      {
+        "key": "D",
+        "text": "Agar model kayu tidak rusak terkena hujan."
+      },
+      {
+        "key": "E",
+        "text": "Agar warna atap kedua model terlihat sama."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Dalam percobaan yang adil, hanya variabel bebas (warna atap) yang dibedakan. Dengan meletakkan model berdampingan, sinar matahari, angin, dan suhu udara di sekitarnya menjadi sama.",
+    "whyWrong": {
+      "A": "Tujuan utamanya adalah menyamakan keadaan kedua model, bukan menghemat termometer.",
+      "C": "Debu adalah keterbatasan yang dicatat, bukan tujuan rancangan.",
+      "D": "Lapangan terbuka tidak melindungi dari hujan.",
+      "E": "Warna atap justru sengaja dibuat berbeda."
+    }
+  },
+  {
+    "id": "lip-merancang-penyelidikan-005",
+    "subtest": "lip",
+    "topic": "merancang-penyelidikan",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-jentik",
+    "prompt": "Apa fungsi data RW 05 dalam laporan puskesmas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagai bukti bahwa RW 05 tidak memiliki wadah air."
+      },
+      {
+        "key": "B",
+        "text": "Untuk menunjukkan bahwa program gagal di RW 03."
+      },
+      {
+        "key": "C",
+        "text": "Untuk menambah jumlah kader pemeriksa."
+      },
+      {
+        "key": "D",
+        "text": "Sebagai pengganti data RW 03 yang hilang."
+      },
+      {
+        "key": "E",
+        "text": "Sebagai pembanding untuk melihat perubahan yang terjadi tanpa program pada musim yang sama."
+      }
+    ],
+    "answer": "E",
+    "explanation": "RW 05 berperan seperti kelompok kontrol. Karena keduanya mengalami musim hujan yang sama, perbedaan perubahan antara RW 03 dan RW 05 lebih mungkin dikaitkan dengan program.",
+    "whyWrong": {
+      "A": "RW 05 tetap memiliki rumah berjentik 28–33%.",
+      "B": "Data RW 03 justru membaik.",
+      "C": "Data RW 05 tidak berkaitan dengan jumlah kader.",
+      "D": "Data RW 03 lengkap."
+    }
+  },
+  {
+    "id": "lip-merancang-penyelidikan-006",
+    "subtest": "lip",
+    "topic": "merancang-penyelidikan",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lip-pasar",
+    "prompt": "Para mahasiswa ingin mengetahui tempat belanja yang menerima **uang paling banyak** dari rumah tangga. Perubahan survei yang paling diperlukan adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menambah pilihan jenis barang dalam pertanyaan"
+      },
+      {
+        "key": "B",
+        "text": "menanyakan jumlah rupiah yang dibelanjakan di setiap tempat dalam sebulan"
+      },
+      {
+        "key": "C",
+        "text": "menanyakan alasan memilih tempat belanja"
+      },
+      {
+        "key": "D",
+        "text": "menanyakan tempat yang paling sering dipakai"
+      },
+      {
+        "key": "E",
+        "text": "mengurangi jumlah responden menjadi 100 rumah tangga"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Paragraf 4 mencatat bahwa survei hanya menanyakan tempat yang paling sering dipakai, bukan berapa rupiah yang dibelanjakan. Untuk menjawab pertanyaan tentang uang, yang diukur harus jumlah rupiah.",
+    "whyWrong": {
+      "A": "Menambah jenis barang tetap tidak mengukur besar belanja.",
+      "C": "Alasan sudah ditanyakan dan tidak mengukur jumlah uang.",
+      "D": "Itulah pertanyaan yang sudah dipakai; frekuensi tidak sama dengan jumlah uang.",
+      "E": "Responden lebih sedikit tidak membantu, malah melemahkan data."
+    }
+  },
+  {
+    "id": "lip-merancang-penyelidikan-007",
+    "subtest": "lip",
+    "topic": "merancang-penyelidikan",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lip-bahasa-ibu",
+    "prompt": "Komunitas ingin memastikan bahwa kebiasaan orang tua berbahasa daerah di rumah **menyebabkan** anak lebih sering memakai bahasa daerah dengan teman. Kelemahan data yang ada untuk tujuan itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Jumlah responden 300 pelajar terlalu banyak."
+      },
+      {
+        "key": "B",
+        "text": "Angket tidak menanyakan penggunaan bahasa dengan teman sebaya."
+      },
+      {
+        "key": "C",
+        "text": "Persentase 61% dan 18% tidak dapat dibandingkan."
+      },
+      {
+        "key": "D",
+        "text": "Data hanya menunjukkan hubungan; kedua kelompok pelajar bisa berbeda dalam hal lain, misalnya lingkungan tempat tinggal."
+      },
+      {
+        "key": "E",
+        "text": "Data tidak membedakan pelajar berdasarkan kebiasaan orang tuanya."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Perbandingan 61% dan 18% menunjukkan hubungan, bukan sebab-akibat. Pelajar dari keluarga yang berbahasa daerah mungkin juga tinggal di desa atau bergaul dengan teman yang berbahasa daerah. Faktor lain itu bisa ikut menjelaskan perbedaan.",
+    "whyWrong": {
+      "A": "Jumlah responden yang banyak bukan kelemahan.",
+      "B": "Angket menanyakannya (35%).",
+      "C": "Keduanya persentase dalam kelompok masing-masing dan dapat dibandingkan.",
+      "E": "Paragraf 3 justru membandingkan dua kelompok itu."
+    }
+  },
+  {
+    "id": "lip-merancang-penyelidikan-008",
+    "subtest": "lip",
+    "topic": "merancang-penyelidikan",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-merantau",
+    "prompt": "Seorang mahasiswa ingin mengetahui apakah pola dalam tabel terjadi setiap tahun. Data tambahan yang paling diperlukan adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "jumlah penduduk kota tujuan perantau"
+      },
+      {
+        "key": "B",
+        "text": "catatan jumlah perantau per periode dari beberapa tahun yang berbeda di desa yang sama"
+      },
+      {
+        "key": "C",
+        "text": "harga pupuk pada tahun ini saja"
+      },
+      {
+        "key": "D",
+        "text": "pendapat kepala desa tentang gotong royong"
+      },
+      {
+        "key": "E",
+        "text": "jumlah perantau dari desa lain pada satu bulan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Untuk mengetahui apakah pola berulang setiap tahun, perlu data yang sama (jumlah perantau per periode) dari beberapa tahun.",
+    "whyWrong": {
+      "A": "Data kota tidak menunjukkan apakah pola desa berulang.",
+      "C": "Data satu tahun tidak menjawab pertanyaan tentang tahun-tahun lain.",
+      "D": "Pendapat tidak menunjukkan pola jumlah perantau.",
+      "E": "Data desa lain pada satu bulan tidak menunjukkan pola tahunan desa ini."
+    }
+  },
+  {
+    "id": "lip-merancang-penyelidikan-009",
+    "subtest": "lip",
+    "topic": "merancang-penyelidikan",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-uang-saku",
+    "prompt": "Guru ingin menguji apakah pelatihan mencatat keuangan benar-benar **meningkatkan** tabungan siswa. Rancangan yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Membagi siswa kelas 10 secara acak menjadi kelompok yang ikut pelatihan dan yang belum, lalu membandingkan perubahan tabungan keduanya."
+      },
+      {
+        "key": "B",
+        "text": "Melatih semua siswa, lalu menanyakan apakah mereka merasa lebih hemat."
+      },
+      {
+        "key": "C",
+        "text": "Membandingkan lagi siswa yang mencatat dan tidak mencatat tanpa pelatihan."
+      },
+      {
+        "key": "D",
+        "text": "Hanya melatih siswa yang sudah mencatat pengeluaran."
+      },
+      {
+        "key": "E",
+        "text": "Mengukur tabungan siswa kelas 12 yang tidak ikut pelatihan."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pembagian acak membuat kedua kelompok setara dalam hal lain, termasuk cara pemberian uang saku. Jika kelompok yang dilatih menabung lebih banyak, perbedaan itu dapat dikaitkan dengan pelatihan.",
+    "whyWrong": {
+      "B": "Tanpa pembanding dan hanya berdasarkan perasaan, hasilnya lemah.",
+      "C": "Itu mengulang survei; tetap hanya hubungan.",
+      "D": "Kelompok itu sudah menabung lebih banyak; hasilnya bias.",
+      "E": "Tidak ada perbandingan antara yang dilatih dan tidak dilatih pada kelompok setara."
+    }
+  },
+  {
+    "id": "lip-merancang-penyelidikan-010",
+    "subtest": "lip",
+    "topic": "merancang-penyelidikan",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-subak",
+    "prompt": "Untuk menguji apakah tanam serentak benar-benar menurunkan hama, perbandingan yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "jumlah wereng di satu sawah sebelum dan sesudah upacara"
+      },
+      {
+        "key": "B",
+        "text": "jumlah wereng di wilayah yang menanam serentak dan wilayah sejenis yang waktu tanamnya berbeda-beda, pada musim yang sama"
+      },
+      {
+        "key": "C",
+        "text": "luas sawah subak pada 2005 dan 2025"
+      },
+      {
+        "key": "D",
+        "text": "jumlah anggota subak di beberapa kabupaten"
+      },
+      {
+        "key": "E",
+        "text": "jumlah wereng di Bali pada musim hujan dan di Jawa pada musim kemarau"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Variabel yang diuji adalah pola tanam (serentak atau tidak). Dua wilayah sejenis pada musim yang sama membuat faktor lain setara, sehingga perbedaan jumlah wereng dapat dikaitkan dengan pola tanam.",
+    "whyWrong": {
+      "A": "Upacara bukan variabel yang diuji.",
+      "C": "Luas sawah tidak berkaitan dengan jumlah hama.",
+      "D": "Jumlah anggota tidak mengukur hama.",
+      "E": "Tempat dan musim berbeda membuat perbandingan tidak adil."
+    }
+  }
+]

@@ -65,7 +65,13 @@ describe("model progres", () => {
     expect(r).toEqual({ ok: true, progress: p });
     expect(importProgress("bukan json").ok).toBe(false);
     expect(importProgress(JSON.stringify({ version: 1 })).ok).toBe(false);
-    expect(importProgress(JSON.stringify({ ...p, settings: { ...p.settings, focus: ["xx"] } })).ok).toBe(false);
+    expect(importProgress(JSON.stringify({ ...p, settings: { ...p.settings, focus: 5 } })).ok).toBe(false);
+  });
+
+  it("subtes fokus yang sudah tidak ada (LBI sebelum format 2027) dibuang tanpa menolak progres", () => {
+    const p = updateSettings(defaultProgress(), { focus: ["pu", "lbe"] });
+    const r = importProgress(JSON.stringify({ ...p, settings: { ...p.settings, focus: ["pu", "lbi", "lbe"] } }));
+    expect(r.ok && r.progress.settings.focus).toEqual(["pu", "lbe"]);
   });
 
   it("melengkapi data tersimpan yang kurang dan membuang data rusak", () => {

@@ -8,6 +8,7 @@ import { pickers, sufficiency, range, lcm, sum, mean, median, nPr, nCr, roots, f
 const pu = pickers("pu");
 const pk = pickers("pk");
 const pm = pickers("pm");
+const lip = pickers("lip");
 const id = (n: number) => n.toLocaleString("id-ID");
 const near = (a: number, b: number) => Math.abs(a - b) < 1e-9;
 
@@ -174,4 +175,21 @@ export const checks: Checks = {
     return pm.pickText("paket-01-pm-019", `$C = ${id(slope)}x + ${id(intercept)}$`);
   },
   "paket-01-pm-020": () => findOne(range(1, 100), (x) => taksi(x) === 98000),
+  // ---------- LIP: hitungan dari tabel ----------
+  "paket-01-lip-011": () => lip.pick("paket-01-lip-011", ((12.0 - 10.2) / 12.0) * 100),
+  "paket-01-lip-015": () => lip.pickText("paket-01-lip-015", `${id(Math.round((12.0 - 8.4) * 10) / 10)} kWh`),
+  "paket-01-lip-016": () => lip.pick("paket-01-lip-016", 40000 - 37000),
+  "paket-01-lip-021": () => {
+    const v = [20, 65, 72];
+    const naik = [v[1] - v[0], v[2] - v[1]];
+    if (naik[0] <= naik[1]) throw new Error("kenaikan terbesar bukan 2022 ke 2023");
+    return lip.pickText("paket-01-lip-021", `2022 ke 2023, sebesar ${naik[0]} poin persen`);
+  },
+  "paket-01-lip-026": () =>
+    lip.pickText("paket-01-lip-026", `sekitar ${id(Math.round(((36000 - 28000) / 28000) * 1000) / 10)}%`),
+  "paket-01-lip-030": () => {
+    const kg = 800, upah = 100000;
+    const bersih = kg * 36000 - 15 * upah - (kg * 28000 - 10 * upah);
+    return lip.pickText("paket-01-lip-030", `Rp${id(bersih)} lebih besar jika menjual ke koperasi`);
+  },
 };

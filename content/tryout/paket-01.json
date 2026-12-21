@@ -3290,1126 +3290,1146 @@
       ]
     },
     {
-      "subtest": "lbi",
+      "subtest": "lip",
       "questions": [
         {
-          "id": "paket-01-lbi-001",
-          "subtest": "lbi",
-          "topic": "gagasan-utama",
+          "id": "paket-01-lip-001",
+          "subtest": "lip",
+          "topic": "menafsirkan-data",
           "difficulty": 1,
           "type": "mcq",
-          "stimulusId": "to01-lbi-kelulut",
-          "prompt": "Gagasan utama paragraf (3) adalah ....",
+          "stimulusId": "to01-lip-tempe",
+          "prompt": "Berdasarkan tabel, tempe paling cepat jadi pada suhu ....",
           "options": [
             {
               "key": "A",
-              "text": "Beternak kelulut menuntut kesabaran karena hasil madunya sedikit dan lingkungannya harus dijaga."
+              "text": "20 °C"
             },
             {
               "key": "B",
-              "text": "Lebah madu biasa lebih menguntungkan daripada kelulut."
+              "text": "40 °C"
             },
             {
               "key": "C",
-              "text": "Madu kelulut disukai pembeli di kota."
+              "text": "30 °C"
             },
             {
               "key": "D",
-              "text": "Hutan di sekitar desa memiliki banyak pohon berbunga."
+              "text": "20 °C dan 30 °C sama cepat"
             },
             {
               "key": "E",
-              "text": "Kelulut membantu penyerbukan rambutan."
-            }
-          ],
-          "answer": "A",
-          "explanation": "Kalimat utama paragraf (3) ada di awal: *beternak kelulut menuntut kesabaran*. Dua kalimat berikutnya menjelaskan alasannya: madu sedikit dan hutan harus dijaga.",
-          "whyWrong": {
-            "B": "Paragraf hanya membandingkan jumlah madu, tidak menilai keuntungan secara keseluruhan.",
-            "C": "Ini isi paragraf (1).",
-            "D": "Paragraf menyebut hutan *harus dijaga* agar tetap berbunga, bukan bahwa hutan sudah demikian.",
-            "E": "Ini isi paragraf (2)."
-          }
-        },
-        {
-          "id": "paket-01-lbi-002",
-          "subtest": "lbi",
-          "topic": "tersurat-tersirat",
-          "difficulty": 1,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-kelulut",
-          "prompt": "Menurut paragraf (1), kelulut dapat dipelihara di dekat rumah karena ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "pekarangan sekolah cukup luas"
-            },
-            {
-              "key": "B",
-              "text": "lebah ini tidak menyengat"
-            },
-            {
-              "key": "C",
-              "text": "madunya rasanya sedikit asam"
-            },
-            {
-              "key": "D",
-              "text": "lebah ini membantu penyerbukan"
-            },
-            {
-              "key": "E",
-              "text": "pembeli di kota menyukai madunya"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Kalimat terakhir paragraf (1) menyatakan secara tersurat: *Karena tidak menyengat, kelulut dapat dipelihara di dekat rumah*.",
-          "whyWrong": {
-            "A": "Luas pekarangan tidak disebutkan.",
-            "C": "Rasa madu tidak berkaitan dengan tempat memelihara.",
-            "D": "Penyerbukan dibahas di paragraf (2) dan tidak dijadikan alasan.",
-            "E": "Ini alasan madunya laku, bukan alasan tempat memelihara."
-          }
-        },
-        {
-          "id": "paket-01-lbi-003",
-          "subtest": "lbi",
-          "topic": "simpulan-inferensi",
-          "difficulty": 2,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-kelulut",
-          "prompt": "Simpulan yang paling tepat dari paragraf (2) adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "Petani rambutan tidak memercayai manfaat kelulut."
-            },
-            {
-              "key": "B",
-              "text": "Kelulut hanya menyerbuki pohon rambutan."
-            },
-            {
-              "key": "C",
-              "text": "Kelulut berpotensi meningkatkan hasil buah, tetapi buktinya belum diuji secara ilmiah."
-            },
-            {
-              "key": "D",
-              "text": "Pohon rambutan tidak dapat berbuah tanpa kelulut."
-            },
-            {
-              "key": "E",
-              "text": "Penelitian telah membuktikan bahwa kelulut melipatgandakan hasil rambutan."
+              "text": "semakin tinggi suhu, semakin cepat"
             }
           ],
           "answer": "C",
-          "explanation": "Paragraf (2) menyajikan laporan petani yang mendukung manfaat penyerbukan, tetapi penulis menegaskan laporan itu belum diuji secara terkendali. Simpulan yang tepat tetap hati-hati: berpotensi, belum terbukti.",
+          "explanation": "Pada 30 °C kedelai padat dalam 36 jam, paling cepat di antara ketiga suhu.",
           "whyWrong": {
-            "A": "Petani justru melaporkan manfaatnya.",
-            "B": "Teks menyebut *tanaman di sekitarnya*, rambutan hanya contoh.",
-            "D": "Pohon yang jauh dari kotak kelulut tetap berbuah, hanya kurang lebat.",
-            "E": "Teks justru menyatakan laporan itu belum diuji dengan penelitian terkendali."
+            "A": "Pada 20 °C butuh 60 jam, lebih lama.",
+            "B": "Pada 40 °C tempe tidak jadi.",
+            "D": "60 jam dan 36 jam tidak sama.",
+            "E": "Pada 40 °C tempe justru gagal."
           }
         },
         {
-          "id": "paket-01-lbi-004",
-          "subtest": "lbi",
-          "topic": "fakta-opini",
-          "difficulty": 2,
+          "id": "paket-01-lip-002",
+          "subtest": "lip",
+          "topic": "menjelaskan-fenomena",
+          "difficulty": 1,
           "type": "mcq",
-          "stimulusId": "to01-lbi-kelulut",
-          "prompt": "Kalimat yang merupakan opini adalah ....",
+          "stimulusId": "to01-lip-tempe",
+          "prompt": "Mengapa pembungkus tempe biasanya diberi lubang kecil-kecil?",
           "options": [
             {
               "key": "A",
-              "text": "Kelulut adalah sejenis lebah tanpa sengat."
+              "text": "Kapang *Rhizopus* memerlukan oksigen untuk tumbuh."
             },
             {
               "key": "B",
-              "text": "Warga di sejumlah desa mulai memelihara lebah kelulut."
+              "text": "Agar air rebusan kedelai cepat keluar."
             },
             {
               "key": "C",
-              "text": "Petani melaporkan bahwa pohon yang dekat dengan kotak kelulut berbuah lebih lebat."
+              "text": "Agar bakteri pembuat lendir dapat masuk."
             },
             {
               "key": "D",
-              "text": "Pemerintah daerah sebaiknya memasukkan budi daya kelulut ke dalam program desa wisata."
+              "text": "Agar tempe lebih cepat dingin."
             },
             {
               "key": "E",
-              "text": "Satu koloni hanya menghasilkan sekitar satu kilogram madu dalam setahun."
+              "text": "Agar spora kapang keluar dari bungkus."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Paragraf 1: kapang memerlukan oksigen, sehingga pembungkus dilubangi.",
+          "whyWrong": {
+            "B": "Teks tidak menyebut fungsi itu.",
+            "C": "Bakteri pembuat lendir justru tidak diharapkan.",
+            "D": "Teks tidak menyebut pendinginan.",
+            "E": "Spora harus tetap tumbuh di kedelai."
+          }
+        },
+        {
+          "id": "paket-01-lip-003",
+          "subtest": "lip",
+          "topic": "merancang-penyelidikan",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "to01-lip-tempe",
+          "prompt": "Dalam percobaan ini, mengapa setiap suhu diuji pada tiga bungkus?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Agar tempe yang dihasilkan cukup untuk dimakan seluruh kelas."
+            },
+            {
+              "key": "B",
+              "text": "Agar suhu penyimpanan berbeda di setiap bungkus."
+            },
+            {
+              "key": "C",
+              "text": "Agar jumlah ragi tiap bungkus berbeda."
+            },
+            {
+              "key": "D",
+              "text": "Agar hasilnya tidak bergantung pada kebetulan satu bungkus saja."
+            },
+            {
+              "key": "E",
+              "text": "Agar tidak perlu mencatat waktu."
             }
           ],
           "answer": "D",
-          "explanation": "Kalimat dengan *sebaiknya* yang diawali *Menurut saya* berisi saran atau pendapat pribadi penulis, sehingga termasuk opini.",
+          "explanation": "Tiga bungkus untuk setiap suhu adalah ulangan. Rata-ratanya lebih dapat dipercaya daripada satu bungkus.",
           "whyWrong": {
-            "A": "Ini informasi yang dapat dibuktikan.",
-            "B": "Peristiwa ini dapat diperiksa kebenarannya.",
-            "C": "Isi laporannya fakta bahwa petani melaporkan hal itu.",
-            "E": "Data jumlah madu dapat diukur dan diperiksa."
+            "A": "Tujuan percobaan bukan jumlah tempe.",
+            "B": "Bungkus dengan suhu yang sama tetap bersuhu sama.",
+            "C": "Jumlah ragi dibuat sama.",
+            "E": "Waktu tetap dicatat."
           }
         },
         {
-          "id": "paket-01-lbi-005",
-          "subtest": "lbi",
-          "topic": "tujuan-sikap-penulis",
-          "difficulty": 3,
+          "id": "paket-01-lip-004",
+          "subtest": "lip",
+          "topic": "simpulan-bukti",
+          "difficulty": 2,
           "type": "mcq",
-          "stimulusId": "to01-lbi-kelulut",
-          "prompt": "Sikap penulis terhadap budi daya kelulut adalah ....",
+          "stimulusId": "to01-lip-tempe",
+          "prompt": "Simpulan yang paling sesuai dengan hasil percobaan adalah ....",
           "options": [
             {
               "key": "A",
-              "text": "mendukung tanpa melihat kekurangannya"
+              "text": "Makin tinggi suhu, makin cepat tempe jadi."
             },
             {
               "key": "B",
-              "text": "netral karena hanya menyajikan data"
+              "text": "Di antara suhu yang diuji, 30 °C paling cocok untuk membuat tempe, sedangkan 40 °C terlalu panas."
             },
             {
               "key": "C",
-              "text": "ragu karena manfaatnya belum diteliti"
+              "text": "Tempe hanya dapat dibuat pada suhu tepat 30 °C."
             },
             {
               "key": "D",
-              "text": "menolak karena hasil madunya sedikit"
+              "text": "Suhu tidak memengaruhi pembuatan tempe."
             },
             {
               "key": "E",
-              "text": "mendukung, dengan tetap menyadari tantangannya"
+              "text": "Bakteri adalah penyebab kedelai menjadi padat."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Hasil: 30 °C paling cepat dengan miselium terbaik, 20 °C lebih lambat, 40 °C gagal. Simpulan dibatasi pada tiga suhu yang diuji.",
+          "whyWrong": {
+            "A": "40 °C justru gagal.",
+            "C": "Tempe juga jadi pada 20 °C, hanya lebih lama.",
+            "D": "Waktu dan hasil berbeda pada tiap suhu.",
+            "E": "Yang mengikat kedelai adalah miselium kapang."
+          }
+        },
+        {
+          "id": "paket-01-lip-005",
+          "subtest": "lip",
+          "topic": "menerapkan-konteks",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "to01-lip-tempe",
+          "prompt": "Seorang perajin di daerah pegunungan bersuhu sekitar 20 °C sering kehabisan tempe sebelum pasar buka. Berdasarkan teks, saran yang paling tepat adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Menyimpan kedelai beragi di dekat tungku yang sangat panas."
+            },
+            {
+              "key": "B",
+              "text": "Menutup bungkus rapat tanpa lubang."
+            },
+            {
+              "key": "C",
+              "text": "Mengurangi ragi agar kapang tumbuh lebih cepat."
+            },
+            {
+              "key": "D",
+              "text": "Menyimpan kedelai di lemari pendingin."
+            },
+            {
+              "key": "E",
+              "text": "Memulai pembuatan lebih awal, atau menyimpan kedelai beragi di ruang yang lebih hangat tetapi tidak sampai 40 °C."
             }
           ],
           "answer": "E",
-          "explanation": "Penulis memaparkan manfaat (paragraf 2), mengakui tantangan (paragraf 3), lalu mengusulkan dukungan pemerintah (paragraf 4). Sikapnya mendukung secara realistis.",
+          "explanation": "Pada 20 °C tempe tetap jadi, tetapi butuh 60 jam. Solusinya menambah waktu atau menaikkan suhu ke sekitar 30 °C, tanpa melewati batas yang membuat bakteri berkembang.",
           "whyWrong": {
-            "A": "Paragraf (3) membahas kekurangan dan tuntutan beternak kelulut.",
-            "B": "Paragraf (4) memuat pendapat pribadi penulis.",
-            "C": "Keraguan soal penelitian hanya menyangkut penyerbukan, dan penulis tetap mendukung.",
-            "D": "Penulis justru mengusulkan kelulut masuk program desa wisata."
+            "A": "Suhu terlalu tinggi justru membuat tempe gagal.",
+            "B": "Kapang memerlukan oksigen.",
+            "C": "Teks tidak mendukung pengurangan ragi.",
+            "D": "Suhu rendah memperlambat pertumbuhan kapang."
           }
         },
         {
-          "id": "paket-01-lbi-006",
-          "subtest": "lbi",
-          "topic": "hubungan-antarparagraf",
-          "difficulty": 2,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-kelulut",
-          "prompt": "Hubungan paragraf (3) dengan paragraf (2) adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "Paragraf (3) memaparkan tantangan setelah paragraf (2) memaparkan manfaat."
-            },
-            {
-              "key": "B",
-              "text": "Paragraf (3) memberi contoh untuk paragraf (2)."
-            },
-            {
-              "key": "C",
-              "text": "Paragraf (3) menyimpulkan seluruh isi paragraf (2)."
-            },
-            {
-              "key": "D",
-              "text": "Paragraf (3) menjelaskan penyebab hal di paragraf (2)."
-            },
-            {
-              "key": "E",
-              "text": "Paragraf (3) mengulang isi paragraf (2) dengan kata lain."
-            }
-          ],
-          "answer": "A",
-          "explanation": "*Meskipun demikian* di awal paragraf (3) menandai peralihan dari manfaat (paragraf 2) ke tantangan beternak kelulut.",
-          "whyWrong": {
-            "B": "Paragraf (3) tidak berisi contoh manfaat penyerbukan.",
-            "C": "Simpulan dan usulan ada di paragraf (4).",
-            "D": "Paragraf (3) tidak menerangkan mengapa kelulut menyerbuki tanaman.",
-            "E": "Isinya berbeda: manfaat lawan tantangan."
-          }
-        },
-        {
-          "id": "paket-01-lbi-007",
-          "subtest": "lbi",
-          "topic": "makna-kontekstual",
+          "id": "paket-01-lip-006",
+          "subtest": "lip",
+          "topic": "menjelaskan-fenomena",
           "difficulty": 1,
           "type": "mcq",
-          "stimulusId": "to01-lbi-pedagang-daring",
-          "prompt": "Kata *menyiasatinya* pada paragraf (3) bermakna ....",
+          "stimulusId": "to01-lip-ikan-asin",
+          "prompt": "Menurut teks, bagaimana garam membuat ikan lebih awet?",
           "options": [
             {
               "key": "A",
-              "text": "menipunya dengan licik"
+              "text": "Garam memberi warna yang menutupi bau busuk."
             },
             {
               "key": "B",
-              "text": "mencari cara untuk mengatasinya"
+              "text": "Garam menambah air ke dalam daging ikan."
             },
             {
               "key": "C",
-              "text": "membiarkannya begitu saja"
+              "text": "Garam membuat suhu ikan turun di bawah 0 °C."
             },
             {
               "key": "D",
-              "text": "melaporkannya kepada pihak berwenang"
+              "text": "Garam menarik air keluar dari daging ikan dan sel bakteri sehingga bakteri sulit tumbuh."
             },
             {
               "key": "E",
-              "text": "menghindarinya sama sekali"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Kalimat berikutnya menjelaskan pedagang berbagi tugas dengan karang taruna. Jadi *menyiasati* berarti mencari cara untuk mengatasi beban pekerjaan tambahan.",
-          "whyWrong": {
-            "A": "*Siasat* di sini bukan tipu daya.",
-            "C": "Pedagang justru mengambil tindakan.",
-            "D": "Tidak ada pelaporan dalam teks.",
-            "E": "Pedagang tidak menghindari berjualan daring."
-          }
-        },
-        {
-          "id": "paket-01-lbi-008",
-          "subtest": "lbi",
-          "topic": "kesesuaian-isi",
-          "difficulty": 2,
-          "type": "true-false",
-          "stimulusId": "to01-lbi-pedagang-daring",
-          "prompt": "Berdasarkan teks, tentukan apakah setiap pernyataan berikut sesuai (Benar) atau tidak sesuai (Salah) dengan isi teks.",
-          "statements": [
-            {
-              "text": "Penjualan Bu Narti pada hari kerja naik hampir dua kali lipat.",
-              "correct": true
-            },
-            {
-              "text": "Lokapasar memotong lebih dari 25 persen dari setiap transaksi.",
-              "correct": false
-            },
-            {
-              "text": "Anggota karang taruna membantu pedagang tanpa imbalan apa pun.",
-              "correct": false
-            },
-            {
-              "text": "Pedagang yang bekerja seorang diri merasa terbebani oleh pekerjaan tambahan.",
-              "correct": true
-            }
-          ],
-          "explanation": "1. Tersurat di paragraf (1). **Benar**.\n2. Potongannya sekitar 15–20 persen. **Salah**.\n3. Mereka mendapat imbalan kecil. **Salah**.\n4. Paragraf (2): pekerjaan tambahan *cukup melelahkan* bagi pedagang yang bekerja sendiri. **Benar**."
-        },
-        {
-          "id": "paket-01-lbi-009",
-          "subtest": "lbi",
-          "topic": "gagasan-utama",
-          "difficulty": 2,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-pedagang-daring",
-          "prompt": "Gagasan utama teks secara keseluruhan adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "Lokapasar mengambil keuntungan terlalu besar dari pedagang kecil."
-            },
-            {
-              "key": "B",
-              "text": "Karang taruna berhasil membuka usaha baru di kampung."
-            },
-            {
-              "key": "C",
-              "text": "Berjualan daring menguntungkan pedagang kecil jika disertai kerja sama dan perhitungan biaya."
-            },
-            {
-              "key": "D",
-              "text": "Pedagang kecil sebaiknya tidak berjualan daring."
-            },
-            {
-              "key": "E",
-              "text": "Penjualan serabi Bu Narti meningkat berkat pesanan kantor."
-            }
-          ],
-          "answer": "C",
-          "explanation": "Paragraf (1)–(3) membahas manfaat, biaya, dan siasat; paragraf (4) merangkumnya: teknologi bermanfaat jika disertai kerja sama dan perhitungan biaya.",
-          "whyWrong": {
-            "A": "Potongan biaya hanya salah satu bagian pembahasan.",
-            "B": "Peran karang taruna hanya contoh siasat pedagang.",
-            "D": "Teks tidak menolak penjualan daring.",
-            "E": "Ini contoh di paragraf (1), bukan gagasan seluruh teks."
-          }
-        },
-        {
-          "id": "paket-01-lbi-010",
-          "subtest": "lbi",
-          "topic": "tujuan-sikap-penulis",
-          "difficulty": 2,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-pedagang-daring",
-          "prompt": "Tujuan penulis menulis teks tersebut adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "mengkritik karang taruna yang meminta imbalan"
-            },
-            {
-              "key": "B",
-              "text": "menjelaskan cara membuka toko di lokapasar"
-            },
-            {
-              "key": "C",
-              "text": "mengajak pembaca membeli serabi Bu Narti"
-            },
-            {
-              "key": "D",
-              "text": "menunjukkan peluang dan tantangan berjualan daring bagi pedagang kecil"
-            },
-            {
-              "key": "E",
-              "text": "membuktikan bahwa teknologi selalu membawa sukses"
+              "text": "Garam menjadi makanan bagi bakteri baik."
             }
           ],
           "answer": "D",
-          "explanation": "Teks menyajikan keuntungan (paragraf 1), biaya (paragraf 2), cara mengatasinya (paragraf 3), dan pelajaran (paragraf 4). Tujuannya memaparkan peluang sekaligus tantangan.",
+          "explanation": "Paragraf 1: melalui osmosis, garam menarik air keluar dari sel daging dan sel bakteri. Daging yang lebih kering membuat bakteri sulit tumbuh.",
           "whyWrong": {
-            "A": "Peran karang taruna digambarkan positif.",
-            "B": "Teks tidak berisi langkah-langkah membuka toko.",
-            "C": "Bu Narti hanya contoh, bukan sasaran promosi.",
-            "E": "Penulis justru menyatakan teknologi bukan jalan pintas menuju sukses."
+            "A": "Teks tidak menyebut warna atau menutupi bau.",
+            "B": "Garam justru menarik air keluar.",
+            "C": "Teks tidak membahas pendinginan.",
+            "E": "Teks tidak menyebut bakteri baik."
           }
         },
         {
-          "id": "paket-01-lbi-011",
-          "subtest": "lbi",
-          "topic": "struktur-paragraf",
-          "difficulty": 1,
+          "id": "paket-01-lip-007",
+          "subtest": "lip",
+          "topic": "merancang-penyelidikan",
+          "difficulty": 2,
           "type": "mcq",
-          "stimulusId": "to01-lbi-pedagang-daring",
-          "prompt": "Kalimat utama paragraf (2) adalah ....",
+          "stimulusId": "to01-lip-ikan-asin",
+          "prompt": "Mengapa simpulan para siswa bahwa \"kadar garam yang lebih tinggi membuat ikan lebih awet\" belum dapat dipastikan dari perlakuan ketiga?",
           "options": [
             {
               "key": "A",
-              "text": "Lokapasar mengenakan potongan sekitar 15–20 persen dari setiap transaksi."
+              "text": "Perlakuan ketiga memakai jenis ikan yang berbeda."
             },
             {
               "key": "B",
-              "text": "Pedagang juga harus meluangkan waktu untuk membalas pesan, memotret dagangan, dan mengatur jadwal kurir."
+              "text": "Perlakuan pertama tidak memakai garam."
             },
             {
               "key": "C",
-              "text": "Penjualannya pada hari kerja naik hampir dua kali lipat."
+              "text": "Lama bertahan diukur dalam hari."
             },
             {
               "key": "D",
-              "text": "Bagi pedagang yang bekerja seorang diri, pekerjaan tambahan ini cukup melelahkan."
+              "text": "Ikan disimpan pada suhu ruang."
             },
             {
               "key": "E",
-              "text": "Kenaikan itu tidak datang tanpa biaya."
+              "text": "Perlakuan ketiga berbeda dalam dua hal sekaligus, yaitu kadar garam dan penjemuran."
             }
           ],
           "answer": "E",
-          "explanation": "Kalimat pertama menyatakan gagasan umum (ada biaya), lalu kalimat-kalimat berikutnya merinci biaya tersebut. Paragraf deduktif.",
+          "explanation": "Untuk menguji pengaruh kadar garam saja, perlakuan harus berbeda hanya pada kadar garam. Perlakuan ketiga juga dijemur, jadi lama bertahan 30 hari bisa karena garam, penjemuran, atau keduanya.",
           "whyWrong": {
-            "A": "Kalimat ini merinci salah satu biaya.",
-            "B": "Kalimat ini rincian biaya berupa waktu.",
-            "C": "Kalimat ini berada di paragraf (1).",
-            "D": "Kalimat ini rincian dampak."
+            "A": "Semua perlakuan memakai ikan kembung.",
+            "B": "Perlakuan tanpa garam justru berguna sebagai kontrol.",
+            "C": "Satuan hari tidak membuat simpulan meragukan.",
+            "D": "Suhu ruang sama untuk semua perlakuan."
           }
         },
         {
-          "id": "paket-01-lbi-012",
-          "subtest": "lbi",
-          "topic": "simpulan-inferensi",
-          "difficulty": 3,
+          "id": "paket-01-lip-008",
+          "subtest": "lip",
+          "topic": "merancang-penyelidikan",
+          "difficulty": 2,
           "type": "mcq",
-          "stimulusId": "to01-lbi-pedagang-daring",
-          "prompt": "Berdasarkan teks, pedagang yang paling mungkin justru merugi jika berjualan melalui lokapasar adalah pedagang yang ....",
+          "stimulusId": "to01-lip-ikan-asin",
+          "prompt": "Perlakuan tambahan yang paling tepat untuk memisahkan pengaruh garam 20% dari pengaruh penjemuran adalah ....",
           "options": [
             {
               "key": "A",
-              "text": "bekerja seorang diri dan keuntungan per porsinya kurang dari 15 persen"
+              "text": "tanpa garam dan tanpa dijemur"
             },
             {
               "key": "B",
-              "text": "menerima banyak pesanan dari kantor"
+              "text": "direndam larutan garam 10% tanpa dijemur"
             },
             {
               "key": "C",
-              "text": "keuntungan per porsinya sekitar 40 persen"
+              "text": "direndam larutan garam 20% tanpa dijemur"
             },
             {
               "key": "D",
-              "text": "hanya berjualan langsung di pasar"
+              "text": "direndam larutan garam 30% lalu dijemur 2 hari"
             },
             {
               "key": "E",
-              "text": "dibantu anggota karang taruna mengelola akun"
-            }
-          ],
-          "answer": "A",
-          "explanation": "Potongan 15–20 persen akan menghabiskan keuntungan yang lebih kecil dari itu, dan pedagang yang bekerja sendiri juga menanggung beban waktu. Gabungan keduanya paling berisiko merugi.",
-          "whyWrong": {
-            "B": "Pesanan banyak menaikkan penjualan.",
-            "C": "Keuntungan ini masih tersisa setelah potongan 15–20 persen.",
-            "D": "Pedagang ini tidak membayar potongan lokapasar.",
-            "E": "Bantuan justru mengurangi beban pedagang."
-          }
-        },
-        {
-          "id": "paket-01-lbi-013",
-          "subtest": "lbi",
-          "topic": "kata-hubung-antarkalimat",
-          "difficulty": 1,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-tenun",
-          "prompt": "Kata *Akibatnya* pada paragraf (3) menyatakan hubungan ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "pemberian contoh"
-            },
-            {
-              "key": "B",
-              "text": "sebab-akibat"
-            },
-            {
-              "key": "C",
-              "text": "pertentangan"
-            },
-            {
-              "key": "D",
-              "text": "penambahan informasi"
-            },
-            {
-              "key": "E",
-              "text": "urutan waktu"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Peralihan ke pewarna sintetis (sebab) membuat harga kain lebih terjangkau dan menimbulkan kekhawatiran (akibat).",
-          "whyWrong": {
-            "A": "Tidak ada contoh yang diberikan.",
-            "C": "Kalimat itu tidak membantah kalimat sebelumnya.",
-            "D": "Kalimat itu menyatakan hasil dari peralihan ke pewarna sintetis.",
-            "E": "Yang ditekankan adalah dampak, bukan urutan kejadian."
-          }
-        },
-        {
-          "id": "paket-01-lbi-014",
-          "subtest": "lbi",
-          "topic": "makna-kontekstual",
-          "difficulty": 1,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-tenun",
-          "prompt": "Kata *kerap* pada paragraf (2) bermakna ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "baru"
-            },
-            {
-              "key": "B",
-              "text": "jarang"
-            },
-            {
-              "key": "C",
-              "text": "sering"
-            },
-            {
-              "key": "D",
-              "text": "wajib"
-            },
-            {
-              "key": "E",
-              "text": "pernah"
+              "text": "direndam air tawar lalu disimpan di lemari pendingin"
             }
           ],
           "answer": "C",
-          "explanation": "*Kerap* berarti sering. Kain tenun sering dipakai dalam upacara adat karena motifnya bermakna.",
+          "explanation": "Dengan perlakuan garam 20% tanpa jemur, lama bertahannya dapat dibandingkan dengan garam 10% tanpa jemur (pengaruh kadar garam) dan dengan garam 20% dijemur (pengaruh penjemuran).",
           "whyWrong": {
-            "A": "Tidak berkaitan dengan waktu kebaruan.",
-            "B": "Lawan makna *kerap*.",
-            "D": "Teks tidak menyatakan kewajiban.",
-            "E": "*Pernah* berarti setidaknya sekali, bukan berulang."
+            "A": "Perlakuan ini sudah ada.",
+            "B": "Perlakuan ini sudah ada.",
+            "D": "Tetap mencampur dua faktor.",
+            "E": "Menambah faktor baru, yaitu suhu dingin."
           }
         },
         {
-          "id": "paket-01-lbi-015",
-          "subtest": "lbi",
-          "topic": "tersurat-tersirat",
-          "difficulty": 2,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-tenun",
-          "prompt": "Informasi tersirat dari paragraf (3) adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "Harga kain menjadi lebih terjangkau."
-            },
-            {
-              "key": "B",
-              "text": "Sebagian penenun beralih ke pewarna sintetis."
-            },
-            {
-              "key": "C",
-              "text": "Permintaan kain tenun dari luar daerah meningkat."
-            },
-            {
-              "key": "D",
-              "text": "Para tetua adat menganggap pengetahuan meracik pewarna alami penting untuk dilestarikan."
-            },
-            {
-              "key": "E",
-              "text": "Pewarna sintetis lebih murah daripada pewarna alami."
-            }
-          ],
-          "answer": "D",
-          "explanation": "Teks hanya menyebut tetua adat *khawatir* pengetahuan itu hilang. Kekhawatiran itu menyiratkan bahwa mereka menganggap pengetahuan tersebut berharga dan perlu dijaga.",
-          "whyWrong": {
-            "A": "Ini tersurat.",
-            "B": "Ini tersurat.",
-            "C": "Ini tersurat.",
-            "E": "Teks tidak membandingkan harga kedua jenis pewarna."
-          }
-        },
-        {
-          "id": "paket-01-lbi-016",
-          "subtest": "lbi",
-          "topic": "hubungan-antarparagraf",
-          "difficulty": 2,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-tenun",
-          "prompt": "Hubungan paragraf (4) dengan paragraf (3) adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "Paragraf (4) mengulang proses pembuatan kain pada paragraf (3)."
-            },
-            {
-              "key": "B",
-              "text": "Paragraf (4) membantah bahwa pewarna sintetis dipakai."
-            },
-            {
-              "key": "C",
-              "text": "Paragraf (4) menjelaskan penyebab meningkatnya permintaan kain."
-            },
-            {
-              "key": "D",
-              "text": "Paragraf (4) memberi contoh motif yang disebut paragraf (3)."
-            },
-            {
-              "key": "E",
-              "text": "Paragraf (4) menyajikan upaya menanggapi kekhawatiran pada paragraf (3)."
-            }
-          ],
-          "answer": "E",
-          "explanation": "Paragraf (3) diakhiri kekhawatiran hilangnya pengetahuan pewarna alami. Paragraf (4) menyajikan kelas tenun bagi remaja sebagai upaya menjaga pengetahuan itu.",
-          "whyWrong": {
-            "A": "Proses pembuatan ada di paragraf (1).",
-            "B": "Paragraf (4) tidak membantah apa pun.",
-            "C": "Penyebab permintaan tidak dibahas.",
-            "D": "Paragraf (3) tidak membahas motif."
-          }
-        },
-        {
-          "id": "paket-01-lbi-017",
-          "subtest": "lbi",
-          "topic": "kesesuaian-isi",
-          "difficulty": 2,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-tenun",
-          "prompt": "Pernyataan yang **tidak** sesuai dengan isi teks adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "Motif udang melambangkan kehormatan dan kepahlawanan."
-            },
-            {
-              "key": "B",
-              "text": "Remaja di sanggar belajar memahami makna motif."
-            },
-            {
-              "key": "C",
-              "text": "Proses ikat dan celup diulang beberapa kali."
-            },
-            {
-              "key": "D",
-              "text": "Kain tenun kerap dipakai dalam upacara pernikahan."
-            },
-            {
-              "key": "E",
-              "text": "Pewarna alami tenun dibuat dari akar mengkudu dan daun nila."
-            }
-          ],
-          "answer": "A",
-          "explanation": "Menurut paragraf (2), kehormatan dan kepahlawanan dilambangkan motif kuda. Motif udang dikaitkan dengan kehidupan yang terus berlanjut.",
-          "whyWrong": {
-            "B": "Sesuai dengan paragraf (4).",
-            "C": "Sesuai dengan paragraf (1).",
-            "D": "Sesuai dengan paragraf (2).",
-            "E": "Sesuai dengan paragraf (1)."
-          }
-        },
-        {
-          "id": "paket-01-lbi-018",
-          "subtest": "lbi",
-          "topic": "jenis-teks",
-          "difficulty": 2,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-tenun",
-          "prompt": "Teks tersebut termasuk jenis teks ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "cerpen"
-            },
-            {
-              "key": "B",
-              "text": "eksposisi"
-            },
-            {
-              "key": "C",
-              "text": "narasi"
-            },
-            {
-              "key": "D",
-              "text": "prosedur"
-            },
-            {
-              "key": "E",
-              "text": "persuasi"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Teks memaparkan informasi tentang tenun ikat Sumba (proses, makna motif, perubahan, dan upaya pelestarian) secara objektif. Inilah ciri teks eksposisi.",
-          "whyWrong": {
-            "A": "Teks bukan karya fiksi.",
-            "C": "Tidak ada tokoh dan alur cerita.",
-            "D": "Hanya paragraf (1) yang menyinggung tahapan; teks tidak berisi petunjuk langkah demi langkah.",
-            "E": "Teks tidak mengajak pembaca melakukan sesuatu."
-          }
-        },
-        {
-          "id": "paket-01-lbi-019",
-          "subtest": "lbi",
-          "topic": "simpulan-inferensi",
-          "difficulty": 2,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-peron",
-          "prompt": "Perasaan Laras pada paragraf (2) yang paling tepat adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "marah kepada penjual pecel"
-            },
-            {
-              "key": "B",
-              "text": "bangga pada tabungan ibunya"
-            },
-            {
-              "key": "C",
-              "text": "sedih dan merasa bersalah kepada ibunya"
-            },
-            {
-              "key": "D",
-              "text": "lega karena tidak jadi berangkat"
-            },
-            {
-              "key": "E",
-              "text": "takut kepada perempuan yang menyapanya"
-            }
-          ],
-          "answer": "C",
-          "explanation": "Laras hanya mengangguk dan tidak sanggup menjelaskan bahwa tiketnya dibeli dari tabungan ibunya selama tiga bulan. Ini menunjukkan kesedihan dan rasa bersalah.",
-          "whyWrong": {
-            "A": "Laras tidak menunjukkan kemarahan.",
-            "B": "Ia *tidak sanggup menjelaskan*, tanda sedih, bukan bangga.",
-            "D": "Laras justru membutuhkan keberangkatan itu.",
-            "E": "Tidak ada tanda takut."
-          }
-        },
-        {
-          "id": "paket-01-lbi-020",
-          "subtest": "lbi",
-          "topic": "makna-kontekstual",
-          "difficulty": 3,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-peron",
-          "prompt": "Makna ucapan \"Ketinggalan sekali, tapi ndak ketinggalan selamanya\" pada paragraf (3) adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "Anak penjual pecel sering ketinggalan kereta."
-            },
-            {
-              "key": "B",
-              "text": "Orang yang terlambat pasti akan gagal."
-            },
-            {
-              "key": "C",
-              "text": "Kereta ke Jakarta hanya berangkat sekali sehari."
-            },
-            {
-              "key": "D",
-              "text": "Satu kegagalan tidak berarti kehilangan kesempatan untuk selamanya."
-            },
-            {
-              "key": "E",
-              "text": "Laras sebaiknya pulang dan mencoba tahun depan."
-            }
-          ],
-          "answer": "D",
-          "explanation": "Ucapan itu menghibur Laras: tertinggal kereta sekali tidak membuatnya kehilangan kesempatan. Masih ada bus malam, dan anak si penjual pun dulu bisa bangkit.",
-          "whyWrong": {
-            "A": "Hanya disebut *dulu juga begitu*, tidak *sering*.",
-            "B": "Berlawanan dengan maksud ucapan.",
-            "C": "Ucapan itu bermakna kiasan, bukan jadwal kereta.",
-            "E": "Penjual justru memberi tahu bus malam agar Laras tetap berangkat."
-          }
-        },
-        {
-          "id": "paket-01-lbi-021",
-          "subtest": "lbi",
-          "topic": "kesesuaian-isi",
-          "difficulty": 1,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-peron",
-          "prompt": "Pernyataan yang sesuai dengan isi cerita adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "Laras tiba di stasiun ketika cuaca cerah."
-            },
-            {
-              "key": "B",
-              "text": "Penjual pecel adalah ibu Laras."
-            },
-            {
-              "key": "C",
-              "text": "Bus malam lewat di depan stasiun pukul sembilan."
-            },
-            {
-              "key": "D",
-              "text": "Laras harus menyerahkan berkas malam itu juga."
-            },
-            {
-              "key": "E",
-              "text": "Laras tertinggal kereta terakhir menuju Jakarta."
-            }
-          ],
-          "answer": "E",
-          "explanation": "Paragraf (1): kereta terakhir ke Jakarta baru saja berangkat dan Laras berdiri di peron. Jadi ia tertinggal kereta.",
-          "whyWrong": {
-            "A": "Hujan belum reda ketika Laras tiba.",
-            "B": "Penjual pecel orang yang baru ditemui Laras.",
-            "C": "Bus lewat di depan pasar pukul sebelas.",
-            "D": "Berkas diserahkan besok pagi."
-          }
-        },
-        {
-          "id": "paket-01-lbi-022",
-          "subtest": "lbi",
-          "topic": "tersurat-tersirat",
-          "difficulty": 3,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-peron",
-          "prompt": "Hal yang tersirat dari paragraf (4) adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "Laras memutuskan untuk melanjutkan perjalanan dengan bus malam."
-            },
-            {
-              "key": "B",
-              "text": "Laras tertidur di peron sampai pagi."
-            },
-            {
-              "key": "C",
-              "text": "Laras memutuskan pulang ke rumah ibunya."
-            },
-            {
-              "key": "D",
-              "text": "Laras kehilangan sebagian berkas pendaftarannya."
-            },
-            {
-              "key": "E",
-              "text": "Jam dinding stasiun menunjukkan pukul sebelas."
-            }
-          ],
-          "answer": "A",
-          "explanation": "Laras melihat masih ada dua jam sebelum bus pukul sebelas, memeriksa berkasnya, dan tersenyum. Semua itu menyiratkan ia akan berangkat dengan bus malam.",
-          "whyWrong": {
-            "B": "Tidak ada petunjuk ke arah itu.",
-            "C": "Ia menghitung waktu dua jam sebelum bus berangkat.",
-            "D": "Ia memeriksa berkas dan tersenyum, tanda berkasnya lengkap.",
-            "E": "Masih ada dua jam sebelum pukul sebelas."
-          }
-        },
-        {
-          "id": "paket-01-lbi-023",
-          "subtest": "lbi",
-          "topic": "strategi-membaca",
-          "difficulty": 1,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-peron",
-          "prompt": "Untuk menemukan dengan cepat pukul berapa bus malam lewat, strategi membaca yang paling tepat adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "membaca kritis untuk menilai argumen penulis"
-            },
-            {
-              "key": "B",
-              "text": "memindai (*scanning*) teks untuk mencari angka atau kata kunci waktu"
-            },
-            {
-              "key": "C",
-              "text": "membaca nyaring agar lebih mudah diingat"
-            },
-            {
-              "key": "D",
-              "text": "membaca sekilas (*skimming*) untuk menangkap gagasan umum"
-            },
-            {
-              "key": "E",
-              "text": "membaca seluruh teks kata demi kata dengan saksama"
-            }
-          ],
-          "answer": "B",
-          "explanation": "Informasi spesifik seperti waktu dicari dengan memindai teks untuk menemukan kata kunci (*jam*, *sebelas*).",
-          "whyWrong": {
-            "A": "Tujuan pencarian ini bukan menilai argumen.",
-            "C": "Tidak mempercepat pencarian informasi.",
-            "D": "Skimming mencari gambaran umum, bukan informasi spesifik.",
-            "E": "Bisa, tetapi tidak cepat."
-          }
-        },
-        {
-          "id": "paket-01-lbi-024",
-          "subtest": "lbi",
-          "topic": "simpulan-inferensi",
-          "difficulty": 2,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-peron",
-          "prompt": "Amanat yang paling sesuai dengan penggalan cerita tersebut adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "Kereta lebih nyaman daripada bus malam."
-            },
-            {
-              "key": "B",
-              "text": "Berhematlah agar dapat membeli tiket."
-            },
-            {
-              "key": "C",
-              "text": "Kegagalan sesaat jangan membuat kita menyerah."
-            },
-            {
-              "key": "D",
-              "text": "Datanglah ke stasiun sebelum hujan turun."
-            },
-            {
-              "key": "E",
-              "text": "Jangan mudah percaya kepada orang asing."
-            }
-          ],
-          "answer": "C",
-          "explanation": "Laras sempat terpukul karena tertinggal kereta, tetapi dengan bantuan penjual pecel ia menemukan jalan lain dan kembali bersemangat.",
-          "whyWrong": {
-            "A": "Cerita tidak membandingkan kenyamanan.",
-            "B": "Tabungan ibu bukan pokok pesan cerita.",
-            "D": "Terlalu harfiah dan bukan pesan utama.",
-            "E": "Penjual pecel justru membantu Laras."
-          }
-        },
-        {
-          "id": "paket-01-lbi-025",
-          "subtest": "lbi",
-          "topic": "tabel-grafik-teks",
-          "difficulty": 1,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-waktu-layar",
-          "prompt": "Kegiatan yang waktunya bertambah paling banyak dari hari sekolah ke akhir pekan adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "semua kegiatan bertambah sama banyak"
-            },
-            {
-              "key": "B",
-              "text": "menonton video"
-            },
-            {
-              "key": "C",
-              "text": "belajar daring"
-            },
-            {
-              "key": "D",
-              "text": "media sosial"
-            },
-            {
-              "key": "E",
-              "text": "gim"
-            }
-          ],
-          "answer": "D",
-          "explanation": "Pertambahan: media sosial 1,5 jam; gim 1 jam; menonton video 1 jam; belajar daring berkurang 1 jam. Terbanyak media sosial.",
-          "whyWrong": {
-            "A": "Pertambahannya berbeda-beda, dan belajar daring justru berkurang.",
-            "B": "Bertambah 1 jam.",
-            "C": "Justru berkurang 1 jam.",
-            "E": "Bertambah 1 jam."
-          }
-        },
-        {
-          "id": "paket-01-lbi-026",
-          "subtest": "lbi",
-          "topic": "tabel-grafik-teks",
-          "difficulty": 2,
-          "type": "short",
-          "stimulusId": "to01-lbi-waktu-layar",
-          "prompt": "Berapa jam selisih total rata-rata waktu layar per hari antara akhir pekan dan hari sekolah?",
-          "answer": 2.5,
-          "explanation": "Hari sekolah: $2{,}5 + 1{,}5 + 1{,}0 + 1{,}5 = 6{,}5$ jam. Akhir pekan: $4{,}0 + 0{,}5 + 2{,}0 + 2{,}5 = 9{,}0$ jam. Selisih $9{,}0 - 6{,}5 = 2{,}5$ jam."
-        },
-        {
-          "id": "paket-01-lbi-027",
-          "subtest": "lbi",
-          "topic": "tabel-grafik-teks",
+          "id": "paket-01-lip-009",
+          "subtest": "lip",
+          "topic": "simpulan-bukti",
           "difficulty": 3,
           "type": "true-false",
-          "stimulusId": "to01-lbi-waktu-layar",
-          "prompt": "Berdasarkan teks, tentukan apakah setiap pernyataan berikut sesuai (Benar) atau tidak sesuai (Salah) dengan isi teks.",
+          "stimulusId": "to01-lip-ikan-asin",
+          "prompt": "Berdasarkan teks, tentukan apakah setiap pernyataan berikut didukung data.",
           "statements": [
             {
-              "text": "Pada hari sekolah, waktu belajar daring sama dengan waktu menonton video.",
+              "text": "Garam 10% tanpa penjemuran membuat ikan bertahan lebih lama daripada tanpa garam.",
               "correct": true
             },
             {
-              "text": "Pada akhir pekan, waktu media sosial lebih dari 40% total waktu layar.",
-              "correct": true
-            },
-            {
-              "text": "Pada akhir pekan, waktu menonton video lebih lama daripada waktu media sosial.",
+              "text": "Penjemuran saja, tanpa garam, membuat ikan bertahan 30 hari.",
               "correct": false
             },
             {
-              "text": "Total waktu layar pada akhir pekan lebih dari 10 jam per hari.",
+              "text": "Ikan asin yang paling awet aman dikonsumsi sebanyak-banyaknya.",
               "correct": false
             }
           ],
-          "explanation": "1. Keduanya 1,5 jam. **Benar**.\n2. $4{,}0 : 9{,}0 \\approx 44\\%$. **Benar**.\n3. Video 2,5 jam, media sosial 4,0 jam. **Salah**.\n4. Totalnya 9 jam. **Salah**."
+          "explanation": "1. 4 hari dibanding 1 hari. Didukung.\n2. Tidak ada perlakuan jemur tanpa garam, jadi tidak didukung.\n3. Guru justru mengingatkan agar tidak dikonsumsi berlebihan. Tidak didukung."
         },
         {
-          "id": "paket-01-lbi-028",
-          "subtest": "lbi",
-          "topic": "membandingkan-teks",
+          "id": "paket-01-lip-010",
+          "subtest": "lip",
+          "topic": "menilai-klaim",
           "difficulty": 2,
           "type": "mcq",
-          "stimulusId": "to01-lbi-pr",
-          "prompt": "Persamaan kedua teks adalah ....",
+          "stimulusId": "to01-lip-ikan-asin",
+          "prompt": "Seorang pedagang berkata, \"Makin banyak garam, ikan pasti makin sehat.\" Bagian teks yang paling tepat untuk menanggapi pernyataan itu adalah ....",
           "options": [
             {
               "key": "A",
-              "text": "Keduanya menyajikan data jam tidur siswa."
+              "text": "data bahwa ikan tanpa garam bertahan 1 hari"
             },
             {
               "key": "B",
-              "text": "Keduanya menyarankan PR dihapus sepenuhnya."
+              "text": "peringatan guru bahwa ikan asin sebaiknya tidak dikonsumsi berlebihan karena kandungan garamnya tinggi"
             },
             {
               "key": "C",
-              "text": "Keduanya membahas manfaat olahraga bagi siswa."
+              "text": "penjelasan tentang osmosis"
             },
             {
               "key": "D",
-              "text": "Keduanya menilai PR sebagai cara terbaik untuk belajar."
+              "text": "data bahwa garam 20% dan penjemuran membuat ikan bertahan 30 hari"
             },
             {
               "key": "E",
-              "text": "Keduanya mengakui bahwa PR yang terlalu banyak dapat membebani siswa."
-            }
-          ],
-          "answer": "E",
-          "explanation": "Teks 1 mengeluhkan PR yang menyita waktu istirahat. Teks 2 menyebut PR sering dianggap beban dan masalahnya pada jumlah. Keduanya sepakat jumlah PR yang berlebihan bermasalah.",
-          "whyWrong": {
-            "A": "Tidak ada data jam tidur.",
-            "B": "Teks 2 tetap mendukung PR yang dirancang baik, dan Teks 1 menyarankan dikurangi, bukan dihapus.",
-            "C": "Olahraga hanya disebut di Teks 1.",
-            "D": "Teks 1 tidak berpendapat demikian."
-          }
-        },
-        {
-          "id": "paket-01-lbi-029",
-          "subtest": "lbi",
-          "topic": "membandingkan-teks",
-          "difficulty": 2,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-pr",
-          "prompt": "Perbedaan sudut pandang kedua teks adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "Teks 1 menyarankan PR dikurangi drastis, sedangkan Teks 2 menyarankan PR dirancang singkat dan terarah."
-            },
-            {
-              "key": "B",
-              "text": "Teks 1 mendukung PR, sedangkan Teks 2 menolaknya."
-            },
-            {
-              "key": "C",
-              "text": "Teks 1 memakai data survei, sedangkan Teks 2 memakai pendapat ahli."
-            },
-            {
-              "key": "D",
-              "text": "Teks 1 membahas ujian, sedangkan Teks 2 membahas olahraga."
-            },
-            {
-              "key": "E",
-              "text": "Teks 1 membahas siswa SD, sedangkan Teks 2 membahas siswa SMA."
-            }
-          ],
-          "answer": "A",
-          "explanation": "Kedua teks sama-sama menyoroti PR, tetapi solusinya berbeda: Teks 1 mengurangi secara drastis, Teks 2 memperbaiki jumlah dan rancangan.",
-          "whyWrong": {
-            "B": "Terbalik dan tidak tepat.",
-            "C": "Keduanya tidak menyajikan survei atau kutipan ahli.",
-            "D": "Terbalik: Teks 2 menyinggung ujian, Teks 1 menyinggung olahraga.",
-            "E": "Teks 2 tidak menyebut jenjang."
-          }
-        },
-        {
-          "id": "paket-01-lbi-030",
-          "subtest": "lbi",
-          "topic": "membandingkan-teks",
-          "difficulty": 3,
-          "type": "mcq",
-          "stimulusId": "to01-lbi-pr",
-          "prompt": "Pernyataan yang kemungkinan besar disetujui oleh penulis kedua teks adalah ....",
-          "options": [
-            {
-              "key": "A",
-              "text": "Latihan mandiri tidak berguna bagi siswa."
-            },
-            {
-              "key": "B",
-              "text": "Waktu siswa di luar sekolah perlu dipertimbangkan dalam merancang PR."
-            },
-            {
-              "key": "C",
-              "text": "PR sebaiknya diberikan setiap hari dalam jumlah banyak."
-            },
-            {
-              "key": "D",
-              "text": "PR harus dihapus sepenuhnya dari sekolah."
-            },
-            {
-              "key": "E",
-              "text": "Belajar hanya efektif dalam bentuk tugas tertulis."
+              "text": "keterangan bahwa nelayan di Indramayu memakai garam"
             }
           ],
           "answer": "B",
-          "explanation": "Teks 1 peduli pada waktu istirahat siswa; Teks 2 meminta PR singkat. Keduanya akan setuju bahwa beban waktu siswa perlu dipertimbangkan.",
+          "explanation": "Pernyataan pedagang mencampur *awet* dengan *sehat*. Teks hanya mengukur keawetan, dan guru mengingatkan bahwa garam tinggi perlu dibatasi.",
           "whyWrong": {
-            "A": "Penulis Teks 2 menyatakan sebaliknya.",
-            "C": "Kedua penulis tidak setuju.",
-            "D": "Penulis Teks 2 tidak setuju.",
-            "E": "Penulis Teks 1 menolak pandangan ini."
+            "A": "Data ini tentang keawetan, bukan kesehatan.",
+            "C": "Osmosis menjelaskan keawetan, bukan kesehatan.",
+            "D": "Data ini juga tentang keawetan.",
+            "E": "Ini keterangan latar."
+          }
+        },
+        {
+          "id": "paket-01-lip-011",
+          "subtest": "lip",
+          "topic": "menafsirkan-data",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "to01-lip-panel-surya",
+          "prompt": "Pada hari cerah, berapa persen penurunan listrik dari panel yang baru dibersihkan ke panel yang tidak dibersihkan selama 2 pekan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "15%"
+            },
+            {
+              "key": "B",
+              "text": "1,8%"
+            },
+            {
+              "key": "C",
+              "text": "18%"
+            },
+            {
+              "key": "D",
+              "text": "85%"
+            },
+            {
+              "key": "E",
+              "text": "30%"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Penurunan = 12,0 − 10,2 = 1,8 kWh. Persentase = 1,8 ÷ 12,0 × 100% = 15%.",
+          "whyWrong": {
+            "B": "1,8 adalah selisih dalam kWh, bukan persen.",
+            "C": "Tidak sesuai perhitungan.",
+            "D": "85% adalah perbandingan 10,2 terhadap 12,0, bukan penurunan.",
+            "E": "30% adalah penurunan setelah 6 pekan."
+          }
+        },
+        {
+          "id": "paket-01-lip-012",
+          "subtest": "lip",
+          "topic": "menjelaskan-fenomena",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "to01-lip-panel-surya",
+          "prompt": "Menurut teks, mengapa panel yang berdebu menghasilkan listrik lebih sedikit?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Debu membuat panel lebih panas sehingga listrik habis."
+            },
+            {
+              "key": "B",
+              "text": "Debu menghalangi sebagian cahaya sampai ke permukaan panel."
+            },
+            {
+              "key": "C",
+              "text": "Debu menyerap listrik yang dihasilkan panel."
+            },
+            {
+              "key": "D",
+              "text": "Debu membuat cuaca menjadi mendung."
+            },
+            {
+              "key": "E",
+              "text": "Debu mengubah warna cahaya matahari menjadi merah."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Paragraf 3: debu yang menempel menghalangi sebagian cahaya. Paragraf 1: makin sedikit cahaya, makin kecil listrik.",
+          "whyWrong": {
+            "A": "Teks tidak membahas panas.",
+            "C": "Debu tidak menyerap listrik.",
+            "D": "Debu di panel tidak mengubah cuaca.",
+            "E": "Tidak ada keterangan seperti itu."
+          }
+        },
+        {
+          "id": "paket-01-lip-013",
+          "subtest": "lip",
+          "topic": "menafsirkan-data",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "to01-lip-panel-surya",
+          "prompt": "Berdasarkan tabel, pernyataan yang benar adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Debu selama 6 pekan menurunkan listrik lebih besar daripada cuaca mendung."
+            },
+            {
+              "key": "B",
+              "text": "Listrik turun dengan besar berbeda pada 2 pekan pertama dan 4 pekan berikutnya."
+            },
+            {
+              "key": "C",
+              "text": "Panel mendung yang bersih menghasilkan lebih banyak daripada panel cerah 6 pekan tak dibersihkan."
+            },
+            {
+              "key": "D",
+              "text": "Panel yang tidak dibersihkan 6 pekan tidak menghasilkan listrik."
+            },
+            {
+              "key": "E",
+              "text": "Cuaca mendung menurunkan listrik lebih besar daripada debu selama 6 pekan."
+            }
+          ],
+          "answer": "E",
+          "explanation": "Debu 6 pekan: 12,0 − 8,4 = 3,6 kWh. Mendung: 12,0 − 5,0 = 7,0 kWh. Jadi mendung menurunkan lebih besar.",
+          "whyWrong": {
+            "A": "Debu 6 pekan: turun 3,6 kWh; mendung: turun 7,0 kWh.",
+            "B": "Keduanya turun 1,8 kWh.",
+            "C": "5,0 kWh lebih kecil daripada 8,4 kWh.",
+            "D": "Masih menghasilkan 8,4 kWh."
+          }
+        },
+        {
+          "id": "paket-01-lip-014",
+          "subtest": "lip",
+          "topic": "simpulan-bukti",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "to01-lip-panel-surya",
+          "prompt": "Simpulan yang paling tepat dari teks adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Panel surya tidak berguna di Kupang karena berdebu."
+            },
+            {
+              "key": "B",
+              "text": "Membersihkan panel membuat hari mendung menghasilkan 12 kWh."
+            },
+            {
+              "key": "C",
+              "text": "Debu adalah satu-satunya faktor yang memengaruhi listrik panel."
+            },
+            {
+              "key": "D",
+              "text": "Membersihkan panel secara rutin dapat mempertahankan listrik yang dihasilkan pada hari cerah."
+            },
+            {
+              "key": "E",
+              "text": "Panel surya harus dibersihkan setiap hari agar berfungsi."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Debu menurunkan listrik (12,0 → 10,2 → 8,4 kWh), dan pembersihan mengembalikannya. Simpulan lain berlebihan atau bertentangan dengan data.",
+          "whyWrong": {
+            "A": "Panel tetap menghasilkan listrik, bahkan yang berdebu.",
+            "B": "Mendung dengan panel bersih hanya 5,0 kWh.",
+            "C": "Cuaca mendung juga berpengaruh besar.",
+            "E": "Teks menyarankan setiap dua pekan dan panel tetap berfungsi walau berdebu."
+          }
+        },
+        {
+          "id": "paket-01-lip-015",
+          "subtest": "lip",
+          "topic": "menerapkan-konteks",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "to01-lip-panel-surya",
+          "prompt": "Jika panel dibersihkan setiap dua pekan, kira-kira berapa listrik tambahan yang diperoleh pada hari cerah dibandingkan dengan panel yang sudah 6 pekan tidak dibersihkan, tepat pada hari panel itu baru dibersihkan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1,8 kWh"
+            },
+            {
+              "key": "B",
+              "text": "7,0 kWh"
+            },
+            {
+              "key": "C",
+              "text": "3,6 kWh"
+            },
+            {
+              "key": "D",
+              "text": "8,4 kWh"
+            },
+            {
+              "key": "E",
+              "text": "12,0 kWh"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Panel baru dibersihkan: 12,0 kWh. Panel 6 pekan: 8,4 kWh. Tambahan = 3,6 kWh.",
+          "whyWrong": {
+            "A": "1,8 kWh adalah selisih panel bersih dan panel 2 pekan.",
+            "B": "7,0 kWh adalah selisih cerah dan mendung.",
+            "D": "8,4 kWh adalah listrik panel 6 pekan.",
+            "E": "12,0 kWh adalah listrik panel bersih, bukan tambahannya."
+          }
+        },
+        {
+          "id": "paket-01-lip-016",
+          "subtest": "lip",
+          "topic": "menafsirkan-data",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "to01-lip-bus",
+          "prompt": "Berdasarkan tabel, berapa pengurangan sepeda motor yang melintas per hari?",
+          "options": [
+            {
+              "key": "A",
+              "text": "3.000"
+            },
+            {
+              "key": "B",
+              "text": "8.000"
+            },
+            {
+              "key": "C",
+              "text": "37.000"
+            },
+            {
+              "key": "D",
+              "text": "5.000"
+            },
+            {
+              "key": "E",
+              "text": "40.000"
+            }
+          ],
+          "answer": "A",
+          "explanation": "40.000 − 37.000 = 3.000 sepeda motor per hari.",
+          "whyWrong": {
+            "B": "8.000 adalah jumlah penumpang bus.",
+            "C": "37.000 adalah jumlah sesudah, bukan pengurangan.",
+            "D": "5 adalah selisih waktu tempuh dalam menit.",
+            "E": "40.000 adalah jumlah sebelum."
+          }
+        },
+        {
+          "id": "paket-01-lip-017",
+          "subtest": "lip",
+          "topic": "menjelaskan-fenomena",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "to01-lip-bus",
+          "prompt": "Menurut teks, mengapa sebagian penumpang beralih dari sepeda motor dan angkot ke bus?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Teks tidak menjelaskan alasan penumpang secara langsung; yang diketahui hanya cara mereka bepergian sebelumnya."
+            },
+            {
+              "key": "B",
+              "text": "Karena bus pasti lebih cepat daripada sepeda motor."
+            },
+            {
+              "key": "C",
+              "text": "Karena angkot di koridor itu dihapus."
+            },
+            {
+              "key": "D",
+              "text": "Karena sepeda motor dilarang di pusat kota."
+            },
+            {
+              "key": "E",
+              "text": "Karena semua penumpang adalah pelajar."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Survei hanya menanyakan cara bepergian sebelumnya (40%, 35%, 25%), bukan alasannya. Kenaikan harga bahan bakar dan tarif murah mungkin berperan, tetapi teks tidak menyatakan alasan penumpang.",
+          "whyWrong": {
+            "B": "Teks tidak membandingkan kecepatan bus dan sepeda motor.",
+            "C": "Teks tidak menyebut angkot dihapus.",
+            "D": "Teks tidak menyebut larangan.",
+            "E": "Teks tidak menyebut semua penumpang pelajar."
+          }
+        },
+        {
+          "id": "paket-01-lip-018",
+          "subtest": "lip",
+          "topic": "simpulan-bukti",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "to01-lip-bus",
+          "prompt": "Simpulan yang paling hati-hati tentang dampak bus adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bus menghilangkan kemacetan di seluruh kota."
+            },
+            {
+              "key": "B",
+              "text": "Setelah bus beroperasi, sepeda motor di koridor sedikit berkurang dan waktu tempuh mobil sedikit membaik, tetapi faktor lain pada tahun itu mungkin ikut berpengaruh."
+            },
+            {
+              "key": "C",
+              "text": "Bus tidak berpengaruh sama sekali."
+            },
+            {
+              "key": "D",
+              "text": "Kenaikan harga bahan bakar adalah satu-satunya penyebab perubahan."
+            },
+            {
+              "key": "E",
+              "text": "Pusat perbelanjaan baru mengurangi jumlah sepeda motor."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Perubahan sejalan dengan beroperasinya bus, tetapi harga bahan bakar dan pusat perbelanjaan baru juga berubah pada tahun yang sama. Simpulan harus menyebut keterbatasan itu.",
+          "whyWrong": {
+            "A": "Data hanya tentang satu koridor dan perbaikannya kecil.",
+            "C": "Ada perubahan yang sejalan dengan beroperasinya bus.",
+            "D": "Tidak ada data yang memisahkan pengaruh harga bahan bakar.",
+            "E": "Pusat perbelanjaan justru mungkin menambah lalu lintas; tidak ada data."
+          }
+        },
+        {
+          "id": "paket-01-lip-019",
+          "subtest": "lip",
+          "topic": "menilai-klaim",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "to01-lip-bus",
+          "prompt": "Data yang paling melemahkan pernyataan anggota DPRD bahwa bus \"telah menyelesaikan masalah kemacetan kota\" adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Penumpang bus mencapai 8.000 orang per hari."
+            },
+            {
+              "key": "B",
+              "text": "Tarif pelajar Rp2.000."
+            },
+            {
+              "key": "C",
+              "text": "Waktu tempuh mobil pada jam sibuk hanya turun dari 55 menjadi 50 menit, dan data hanya mencakup satu koridor."
+            },
+            {
+              "key": "D",
+              "text": "40% penumpang sebelumnya naik sepeda motor."
+            },
+            {
+              "key": "E",
+              "text": "Koridor melewati kampus dan terminal."
+            }
+          ],
+          "answer": "C",
+          "explanation": "\"Menyelesaikan kemacetan kota\" adalah klaim yang sangat kuat. Penurunan 5 menit di satu koridor menunjukkan perbaikan kecil yang terbatas.",
+          "whyWrong": {
+            "A": "Data ini cenderung mendukung manfaat bus.",
+            "B": "Tarif tidak berkaitan dengan kemacetan.",
+            "D": "Data ini cenderung mendukung manfaat bus.",
+            "E": "Ini keterangan rute."
+          }
+        },
+        {
+          "id": "paket-01-lip-020",
+          "subtest": "lip",
+          "topic": "merancang-penyelidikan",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "to01-lip-bus",
+          "prompt": "Untuk memperkirakan pengaruh bus terhadap kemacetan dengan lebih baik, data tambahan yang paling berguna adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "jumlah halte di koridor"
+            },
+            {
+              "key": "B",
+              "text": "pendapat sopir bus tentang kemacetan"
+            },
+            {
+              "key": "C",
+              "text": "waktu tempuh mobil di kota lain lima tahun lalu"
+            },
+            {
+              "key": "D",
+              "text": "perubahan waktu tempuh pada jalan lain yang sejenis di kota itu, yang tidak dilewati bus, pada periode yang sama"
+            },
+            {
+              "key": "E",
+              "text": "warna bus yang digunakan"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Jalan pembanding tanpa bus pada periode yang sama mengalami kenaikan harga bahan bakar yang sama. Jika jalan pembanding tidak membaik, perbaikan di koridor lebih mungkin karena bus.",
+          "whyWrong": {
+            "A": "Jumlah halte tidak memisahkan pengaruh bus dari faktor lain.",
+            "B": "Pendapat bukan pengukuran.",
+            "C": "Tempat dan waktu berbeda.",
+            "E": "Tidak berkaitan dengan kemacetan."
+          }
+        },
+        {
+          "id": "paket-01-lip-021",
+          "subtest": "lip",
+          "topic": "menafsirkan-data",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "to01-lip-kantong",
+          "prompt": "Berdasarkan tabel, kenaikan terbesar persentase pembeli yang membawa tas sendiri terjadi pada ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "2023 ke 2024, sebesar 7 poin persen"
+            },
+            {
+              "key": "B",
+              "text": "2022 ke 2024, sebesar 52 poin persen setiap tahun"
+            },
+            {
+              "key": "C",
+              "text": "2022 ke 2023, sebesar 65 poin persen"
+            },
+            {
+              "key": "D",
+              "text": "2023 ke 2024, sebesar 72 poin persen"
+            },
+            {
+              "key": "E",
+              "text": "2022 ke 2023, sebesar 45 poin persen"
+            }
+          ],
+          "answer": "E",
+          "explanation": "2022 → 2023: 65 − 20 = 45 poin. 2023 → 2024: 72 − 65 = 7 poin. Kenaikan terbesar pada tahun larangan mulai berlaku.",
+          "whyWrong": {
+            "A": "Kenaikan 2023–2024 hanya 7 poin, lebih kecil.",
+            "B": "52 poin adalah kenaikan total dua tahun, bukan per tahun.",
+            "C": "65% adalah nilai 2023, bukan kenaikan.",
+            "D": "72% adalah nilai 2024."
+          }
+        },
+        {
+          "id": "paket-01-lip-022",
+          "subtest": "lip",
+          "topic": "menjelaskan-fenomena",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "to01-lip-kantong",
+          "prompt": "Menurut teks, mengapa penjualan kantong sampah plastik naik setelah larangan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Rumah tangga yang dulu memakai ulang kantong belanja untuk sampah kini harus membeli kantong sampah."
+            },
+            {
+              "key": "B",
+              "text": "Jumlah sampah rumah tangga naik 30%."
+            },
+            {
+              "key": "C",
+              "text": "Toko grosir menurunkan harga kantong sampah."
+            },
+            {
+              "key": "D",
+              "text": "Pasar swalayan mulai menjual kantong sampah gratis."
+            },
+            {
+              "key": "E",
+              "text": "Tas kain tidak dapat dipakai untuk berbelanja."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Paragraf 3: dulu kantong belanja dipakai ulang untuk sampah. Setelah kantong belanja tidak diberikan lagi, warga membeli kantong sampah sebagai gantinya.",
+          "whyWrong": {
+            "B": "Teks tidak menyebut sampah bertambah.",
+            "C": "Teks tidak menyebut harga.",
+            "D": "Tidak ada keterangan seperti itu.",
+            "E": "Tas kain justru disarankan."
+          }
+        },
+        {
+          "id": "paket-01-lip-023",
+          "subtest": "lip",
+          "topic": "simpulan-bukti",
+          "difficulty": 2,
+          "type": "true-false",
+          "stimulusId": "to01-lip-kantong",
+          "prompt": "Tentukan apakah setiap pernyataan berikut didukung teks.",
+          "statements": [
+            {
+              "text": "Lebih dari dua pertiga pembeli yang diamati membawa tas sendiri pada 2024.",
+              "correct": true
+            },
+            {
+              "text": "Larangan kantong plastik menghilangkan seluruh pemakaian plastik di rumah tangga.",
+              "correct": false
+            },
+            {
+              "text": "Sebagian pengurangan kantong belanja diimbangi oleh kenaikan pembelian kantong sampah.",
+              "correct": true
+            }
+          ],
+          "explanation": "1. 72% lebih dari dua pertiga (sekitar 66,7%). Didukung.\n2. Penjualan kantong sampah justru naik. Tidak didukung.\n3. Paragraf 3 dan 4. Didukung."
+        },
+        {
+          "id": "paket-01-lip-024",
+          "subtest": "lip",
+          "topic": "menilai-klaim",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "to01-lip-kantong",
+          "prompt": "Pendapat peneliti di paragraf 4 paling didukung oleh ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "kenaikan persentase pembeli yang membawa tas sendiri"
+            },
+            {
+              "key": "B",
+              "text": "jumlah pasar swalayan yang diamati"
+            },
+            {
+              "key": "C",
+              "text": "larangan mulai berlaku Januari 2023"
+            },
+            {
+              "key": "D",
+              "text": "pembeli dapat membeli tas kain di kasir"
+            },
+            {
+              "key": "E",
+              "text": "kenaikan penjualan kantong sampah plastik setelah kantong belanja tidak lagi diberikan"
+            }
+          ],
+          "answer": "E",
+          "explanation": "Peneliti menyebut pengurangan plastik keseluruhan lebih kecil daripada data tas belanja. Buktinya: sebagian plastik berpindah ke kantong sampah yang dibeli.",
+          "whyWrong": {
+            "A": "Ini mendukung manfaat larangan, tetapi tidak menjelaskan mengapa pengurangannya lebih kecil.",
+            "B": "Ini keterangan metode.",
+            "C": "Ini keterangan waktu.",
+            "D": "Ini tidak menunjukkan pengurangan plastik lebih kecil."
+          }
+        },
+        {
+          "id": "paket-01-lip-025",
+          "subtest": "lip",
+          "topic": "menerapkan-konteks",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "to01-lip-kantong",
+          "prompt": "Kota lain ingin menerapkan larangan serupa dan mengurangi plastik secara keseluruhan. Berdasarkan teks, langkah pendamping yang paling sesuai adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "membagikan kantong plastik gratis di pasar tradisional"
+            },
+            {
+              "key": "B",
+              "text": "mengurangi jumlah pasar swalayan"
+            },
+            {
+              "key": "C",
+              "text": "melarang warga membawa tas sendiri"
+            },
+            {
+              "key": "D",
+              "text": "mendorong pemilahan sampah dan wadah sampah yang dapat dipakai ulang agar warga tidak beralih ke kantong sampah plastik"
+            },
+            {
+              "key": "E",
+              "text": "menghapus larangan setelah satu tahun"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Masalah sampingan larangan adalah beralihnya warga ke kantong sampah plastik. Langkah pendamping yang tepat menyasar cara warga membuang sampah.",
+          "whyWrong": {
+            "A": "Justru menambah plastik.",
+            "B": "Tidak berkaitan dengan kebiasaan membuang sampah.",
+            "C": "Bertentangan dengan tujuan larangan.",
+            "E": "Data menunjukkan kebiasaan membawa tas terus naik; menghapus larangan tidak menjawab masalah kantong sampah."
+          }
+        },
+        {
+          "id": "paket-01-lip-026",
+          "subtest": "lip",
+          "topic": "menafsirkan-data",
+          "difficulty": 1,
+          "type": "mcq",
+          "stimulusId": "to01-lip-kopi",
+          "prompt": "Berapa persen harga kopi petik merah di koperasi lebih tinggi daripada harga di pengepul?",
+          "options": [
+            {
+              "key": "A",
+              "text": "8%"
+            },
+            {
+              "key": "B",
+              "text": "sekitar 28,6%"
+            },
+            {
+              "key": "C",
+              "text": "22,2%"
+            },
+            {
+              "key": "D",
+              "text": "36%"
+            },
+            {
+              "key": "E",
+              "text": "50%"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Selisih = Rp36.000 − Rp28.000 = Rp8.000. Persentase = 8.000 ÷ 28.000 × 100% ≈ 28,6%.",
+          "whyWrong": {
+            "A": "8 adalah selisih dalam ribu rupiah, bukan persen.",
+            "C": "22,2% didapat jika selisih dibagi harga koperasi; seharusnya dibagi harga pengepul.",
+            "D": "36 adalah harga dalam ribu rupiah.",
+            "E": "50% adalah kenaikan hari kerja panen."
+          }
+        },
+        {
+          "id": "paket-01-lip-027",
+          "subtest": "lip",
+          "topic": "menjelaskan-fenomena",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "to01-lip-kopi",
+          "prompt": "Menurut teks, mengapa koperasi dapat membeli kopi dengan harga lebih tinggi?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Koperasi membeli kopi yang tercampur buah muda."
+            },
+            {
+              "key": "B",
+              "text": "Pengepul dilarang membeli kopi di desa itu."
+            },
+            {
+              "key": "C",
+              "text": "Kopi petik merah memiliki rasa lebih baik dan dijual koperasi ke kedai kopi di kota."
+            },
+            {
+              "key": "D",
+              "text": "Panen petik merah lebih cepat."
+            },
+            {
+              "key": "E",
+              "text": "Pemerintah memberi subsidi harga kopi."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Paragraf 1: kopi campuran buah muda rasanya kurang baik. Paragraf 2: koperasi hanya membeli petik merah lalu menjualnya ke kedai kopi. Mutu yang lebih baik memungkinkan harga lebih tinggi.",
+          "whyWrong": {
+            "A": "Koperasi hanya membeli kopi petik merah.",
+            "B": "Tidak ada keterangan larangan.",
+            "D": "Panen petik merah justru lebih lama (15 hari).",
+            "E": "Teks tidak menyebut subsidi."
+          }
+        },
+        {
+          "id": "paket-01-lip-028",
+          "subtest": "lip",
+          "topic": "menilai-klaim",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "to01-lip-kopi",
+          "prompt": "Pernyataan ketua koperasi bahwa petik merah \"selalu lebih menguntungkan bagi setiap petani\" paling dilemahkan oleh ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "harga petik merah Rp36.000 per kg"
+            },
+            {
+              "key": "B",
+              "text": "jumlah anggota naik menjadi 120 petani"
+            },
+            {
+              "key": "C",
+              "text": "koperasi didirikan pada 2021"
+            },
+            {
+              "key": "D",
+              "text": "keterangan bahwa panen petik merah butuh hari kerja lebih banyak dan sebagian petani kekurangan tenaga"
+            },
+            {
+              "key": "E",
+              "text": "kopi dijual ke kedai di kota"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Keuntungan bergantung pada harga dan biaya. Petik merah butuh 15 hari kerja dibanding 10 hari. Bagi petani yang kekurangan tenaga atau harus membayar buruh, keuntungannya bisa berbeda, jadi \"selalu\" dan \"setiap\" terlalu kuat.",
+          "whyWrong": {
+            "A": "Data ini mendukung keuntungan petik merah.",
+            "B": "Data ini tampak mendukung pernyataan ketua.",
+            "C": "Keterangan waktu tidak menilai keuntungan.",
+            "E": "Ini keterangan pemasaran, bukan bantahan."
+          }
+        },
+        {
+          "id": "paket-01-lip-029",
+          "subtest": "lip",
+          "topic": "korelasi-kausalitas",
+          "difficulty": 2,
+          "type": "mcq",
+          "stimulusId": "to01-lip-kopi",
+          "prompt": "Kenaikan jumlah anggota koperasi dari 30 menjadi 120 petani paling tepat ditafsirkan sebagai ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "petunjuk bahwa banyak petani menilai koperasi menarik, tetapi belum bukti bahwa petik merah menguntungkan bagi setiap petani"
+            },
+            {
+              "key": "B",
+              "text": "bukti pasti bahwa semua petani di desa itu menjadi lebih kaya"
+            },
+            {
+              "key": "C",
+              "text": "bukti bahwa pengepul tidak lagi membeli kopi"
+            },
+            {
+              "key": "D",
+              "text": "bukti bahwa harga kopi naik di seluruh Indonesia"
+            },
+            {
+              "key": "E",
+              "text": "tanda bahwa petani tidak suka koperasi"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Bertambahnya anggota menunjukkan minat, tetapi tidak mengukur keuntungan setiap petani. Petani yang bergabung mungkin justru yang punya cukup tenaga.",
+          "whyWrong": {
+            "B": "Jumlah anggota tidak mengukur pendapatan.",
+            "C": "Tidak ada data tentang pengepul.",
+            "D": "Data hanya dari satu desa.",
+            "E": "Kenaikan anggota justru menunjukkan sebaliknya."
+          }
+        },
+        {
+          "id": "paket-01-lip-030",
+          "subtest": "lip",
+          "topic": "menerapkan-konteks",
+          "difficulty": 3,
+          "type": "mcq",
+          "stimulusId": "to01-lip-kopi",
+          "prompt": "Pak Hasan memiliki 1 hektare kebun dan menghasilkan 800 kg biji kopi kering per musim, baik dengan cara campuran maupun petik merah. Jika ia harus membayar buruh panen Rp100.000 per hari kerja, berapa selisih pendapatan bersihnya jika menjual ke koperasi dibandingkan ke pengepul?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Rp6.400.000 lebih besar jika menjual ke koperasi"
+            },
+            {
+              "key": "B",
+              "text": "Rp500.000 lebih besar jika menjual ke pengepul"
+            },
+            {
+              "key": "C",
+              "text": "Rp5.900.000 lebih besar jika menjual ke koperasi"
+            },
+            {
+              "key": "D",
+              "text": "Rp4.900.000 lebih besar jika menjual ke koperasi"
+            },
+            {
+              "key": "E",
+              "text": "Tidak ada selisih"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Pendapatan kotor: koperasi 800 × Rp36.000 = Rp28.800.000; pengepul 800 × Rp28.000 = Rp22.400.000; selisih Rp6.400.000. Biaya buruh: koperasi 15 × Rp100.000 = Rp1.500.000; pengepul 10 × Rp100.000 = Rp1.000.000; selisih Rp500.000. Selisih bersih = Rp6.400.000 − Rp500.000 = Rp5.900.000 untuk koperasi.",
+          "whyWrong": {
+            "A": "Ini selisih pendapatan kotor; biaya 5 hari kerja tambahan belum dikurangi.",
+            "B": "Hanya menghitung biaya tambahan, tanpa selisih harga.",
+            "D": "Mengurangkan biaya 15 hari kerja penuh dari selisih kotor, padahal yang dikurangkan hanya selisih biaya 5 hari.",
+            "E": "Ada selisih harga dan biaya."
           }
         }
       ]

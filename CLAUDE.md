@@ -34,10 +34,12 @@ database. Lihat bagian **Autentikasi** di bawah dan `docs/setup-auth.md`.
 Di akhir setiap fase: jalankan build, validate, dan tes; perbaiki semua error; commit;
 tulis ringkasan; lalu **berhenti dan tunggu konfirmasi pengguna**.
 
-## Format acuan: UTBK-SNBT 2026
+## Format acuan: UTBK-SNBT 2027
 
-Dipakai sampai SNPMB merilis ketentuan 2027 (informasi SNPMB 2027 dijadwalkan 14 Desember 2026;
-komposisi bisa berubah, mis. "literasi ilmu pengetahuan" di posisi literasi bahasa Indonesia).
+Sesuai paparan SNPMB Desember 2026 (keputusan Fathir, 2026-12-21): Literasi dalam Bahasa Indonesia (LBI) **dihapus**
+dan diganti **Literasi Ilmu Pengetahuan** (LIP, ID `lip`, 30 soal). LBE bernama "Literasi Bahasa Inggris". Subtes lain
+tetap. SNPMB belum menyebut waktu per subtes, jadi pembagian waktu 2026 dipakai (LIP 42,5 menit, total 195 menit).
+Nama format untuk tampilan ada di `EXAM_FORMAT` (`subtests.ts`).
 
 **Semua data subtes hanya berasal dari `src/config/subtests.ts`**: ID, nama, kelompok, jumlah soal,
 waktu, kemampuan yang diuji, sub-bagian PU, dan daftar topik. Komponen dan skrip tidak boleh
@@ -144,7 +146,7 @@ dengan folder dan dengan konfigurasi), `summary` opsional.
 Halaman topik selalu berurutan: konsep inti → ≥2 contoh soal dengan pembahasan → trik dan jebakan →
 ringkasan/kartu rumus → latihan topik.
 
-Peta materi LBI: variasikan tema bacaan (sains, sosial, ekonomi, budaya, sastra). Soal PM berbasis
+Peta materi LIP: seimbangkan teks saintek dan soshum, dan variasikan jenis bukti (percobaan, survei, data). Soal PM berbasis
 stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 
 ## Rencana fase
@@ -215,17 +217,20 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - Alat cek bersama ada di `scripts/checks/helpers.ts` (`pickers(subtes)`, `range`, `nCr`, `solve2`, dan lain-lain);
   `pk.ts` dan `pm.ts` memakainya. `nCr`/`nPr` dihitung bertahap supaya tetap bulat untuk n besar.
 
-## Catatan Fase 3 (LBI)
+## Catatan LIP (format 2027, menggantikan LBI)
 
-- 14 topik, 140 soal (130 mcq, 7 benar-salah, 3 multi); kunci mcq tersebar rata A–E (26 per huruf).
-- 10 bacaan orisinal berbahasa Indonesia (4 paragraf bernomor, tema sains, sosial, ekonomi, budaya, sastra, kesehatan,
-  lingkungan, teknologi, sejarah, bahasa) di `content/stimulus/lbi-bacaan.json`; tiap bacaan punya satu soal untuk
-  tiap 9 topik bacaan (pola sama dengan LBE).
-- `tabel-grafik-teks`: 5 teks bertabel (`lbi-tabel.json`), `membandingkan-teks`: 5 pasangan Teks 1/Teks 2
-  (`lbi-banding.json`, termasuk satu pasangan penggalan cerita). Masing-masing 2 soal per stimulus.
-- Soal fundamental (strategi membaca, jenis teks, struktur paragraf) berdiri sendiri dengan teks pendek di soal.
-- Soal fakta/opini hanya memakai kalimat yang jelas statusnya; soal fungsi kata hubung memakai opsi hubungan baku
-  (pertentangan, sebab-akibat, penambahan informasi, pemberian contoh, penyimpulan, urutan waktu, syarat, penegasan).
+- Menurut SNPMB, LIP adalah literasi sains dalam arti luas (IPA dan sosial humaniora); skornya dibagi saintek dan soshum.
+  Rincian bentuk soal belum diumumkan, jadi soal dimodelkan sebagai teks penyelidikan berdata (percobaan, survei, data
+  sosial) dengan pertanyaan cara berpikir ilmiah, bukan hafalan konsep IPA/IPS. Teks berbahasa Indonesia.
+- 9 topik, 90 soal: 3 fundamental mandiri (metode ilmiah, membaca data, korelasi dan kausalitas) dan 6 topik UTBK
+  (menjelaskan fenomena, merancang penyelidikan, menafsirkan data, simpulan, menilai klaim, menerapkan konteks).
+- 10 teks orisinal (5 saintek, 5 soshum, 4 paragraf bernomor, sebagian bertabel) di `content/stimulus/lip-bacaan.json`;
+  tiap teks punya satu soal untuk tiap topik UTBK (pola sama dengan LBE). Kunci mcq tersebar rata A–E.
+- Tryout paket 1: 30 soal LIP (`paket-01-lip-NNN`, 6 teks `to01-lip-*`). Soal berhitung LIP dicek di
+  `scripts/checks/lip.ts` dan `tryout.ts` (tidak wajib, tetapi angka harus konsisten dengan tabel).
+- Konten LBI lama (140 soal latihan, 30 soal tryout, bank asli SNBT 2025 LBI 143 soal) dihapus dari repo; ambil dari
+  riwayat git kalau perlu. Progres lama yang menyebut LBI diabaikan; `settings.focus` membuang ID subtes yang tidak dikenal,
+  dan riwayat tryout lama tetap dinamai lewat `RETIRED_SUBTESTS`/`subtestLabel` di `subtests.ts`.
 
 ## Catatan Fase 3 (PBM)
 
@@ -300,7 +305,7 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 - Teks disalin apa adanya (boleh merapikan ejaan/spasi hasil ekstraksi PDF). Soal yang kuncinya "?", tidak lengkap,
   bergantung gambar yang tidak bisa dibuat ulang sebagai tabel/SVG, atau kuncinya tidak bisa dipastikan tunggal: dibuang.
   Kalau kunci modul berbeda dengan hasil pengecekan, pakai kunci yang terbukti benar dan sebutkan di pembahasan.
-- Bank yang ada: PU 141, PK 156, PM 133, LBE 87, LBI 143, PBM 55, PPU 63 soal. Kunci PK/PM dihitung ulang di
+- Bank yang ada: PU 141, PK 156, PM 133, LBE 87, PBM 55, PPU 63 soal (bank LBI 143 soal dihapus bersama subtes LBI). Kunci PK/PM dihitung ulang di
   `scripts/checks/asli-pk.ts` dan `asli-pm.ts`. Modul hanya punya kunci PU dan pembahasan PK/PM; kunci LBE, LBI, PBM,
   dan PPU ditentukan sendiri, jadi soal yang jawabannya bisa diperdebatkan (judul, informasi utama, sinonim yang
   bersaing, "kalimat tidak logis", pandangan penulis) sengaja dibuang.
@@ -419,9 +424,9 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
 
 - Halaman publik `/informasi` (tab "Informasi" di menu utama) merangkum paparan resmi "Informasi Seleksi Masuk PTN
   Tahun 2027": jalur dan kuota, registrasi akun, SNBP, SNBT, komponen UTBK 2027, tanggal penting, kontak SNPMB.
-- Isinya ada di `src/config/snpmb-2027.ts` (kutipan informasi resmi, bukan konfigurasi latihan). Komposisi UTBK 2027 di
-  sana berbeda dengan `subtests.ts` (Literasi Ilmu Pengetahuan 30 soal menggantikan LBI); halaman menghitung selisihnya
-  sendiri dan memberi catatan bahwa latihan masih format 2026.
+- Isinya ada di `src/config/snpmb-2027.ts` (kutipan informasi resmi, bukan konfigurasi latihan). Halaman membandingkan
+  komposisi resmi dengan `subtests.ts`: kalau sama, catatannya menyebut latihan sudah format 2027; kalau berbeda, selisihnya
+  ditampilkan.
 
 ## Halaman (target)
 

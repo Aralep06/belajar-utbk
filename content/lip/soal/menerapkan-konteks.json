@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lip-menerapkan-konteks-001",
+    "subtest": "lip",
+    "topic": "menerapkan-konteks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-biopori",
+    "prompt": "Pak Darto ingin membuat lubang biopori di halamannya yang sering tergenang. Berdasarkan teks, langkah yang paling tepat agar lubang tetap berfungsi baik dalam jangka panjang adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "membiarkan lubang kosong agar air langsung masuk"
+      },
+      {
+        "key": "B",
+        "text": "mengisi lubang dengan sampah organik dan menambahkannya kembali secara berkala"
+      },
+      {
+        "key": "C",
+        "text": "mengisi lubang dengan pasir halus sampai penuh"
+      },
+      {
+        "key": "D",
+        "text": "menutup lubang dengan semen agar dindingnya kuat"
+      },
+      {
+        "key": "E",
+        "text": "membuat satu lubang besar sebagai pengganti beberapa lubang kecil"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Teks menunjukkan sampah organik memberi makan hewan tanah yang membuat pori. Karena sampah itu dimakan dan berkurang, wajar jika sampah perlu ditambah lagi secara berkala supaya hewan tanah tetap aktif.",
+    "whyWrong": {
+      "A": "Lubang kosong makin lambat karena dindingnya tertutup lumpur halus.",
+      "C": "Teks tidak membahas pasir; yang terbukti membantu adalah sampah organik.",
+      "D": "Lapisan semen justru menghalangi air meresap ke tanah.",
+      "E": "Teks tidak menguji ukuran lubang; manfaatnya berasal dari isi sampah organik."
+    }
+  },
+  {
+    "id": "lip-menerapkan-konteks-002",
+    "subtest": "lip",
+    "topic": "menerapkan-konteks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-kendi",
+    "prompt": "Berdasarkan teks, di tempat mana kendi polos akan mendinginkan air **paling efektif**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "di teras rumah yang teduh, udaranya kering, dan sering dilewati angin"
+      },
+      {
+        "key": "B",
+        "text": "di dapur tertutup yang penuh uap dari panci rebusan"
+      },
+      {
+        "key": "C",
+        "text": "di kamar mandi yang lembap"
+      },
+      {
+        "key": "D",
+        "text": "di dalam lemari tertutup"
+      },
+      {
+        "key": "E",
+        "text": "di dalam kantong plastik yang diikat rapat"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 4: penguapan lebih cepat jika udara kering dan bergerak. Tempat teduh juga mencegah kendi dipanaskan matahari. Pilihan lain lembap, tertutup, atau menghalangi penguapan.",
+    "whyWrong": {
+      "B": "Udara lembap dan diam memperlambat penguapan.",
+      "C": "Kelembapan tinggi memperlambat penguapan.",
+      "D": "Udara diam di lemari memperlambat penguapan.",
+      "E": "Plastik menghalangi penguapan dari dinding kendi."
+    }
+  },
+  {
+    "id": "lip-menerapkan-konteks-003",
+    "subtest": "lip",
+    "topic": "menerapkan-konteks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-sirih",
+    "prompt": "Para mahasiswa ingin mengetahui apakah ekstrak sirih juga menghambat bakteri penyebab jerawat. Rancangan yang paling sesuai dengan cara kerja dalam teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta beberapa teman berjerawat mencuci muka dengan air rebusan sirih selama sehari."
+      },
+      {
+        "key": "B",
+        "text": "Menguji ekstrak sirih 100% pada satu cawan tanpa pembanding."
+      },
+      {
+        "key": "C",
+        "text": "Mengukur zona hambat *S. aureus* sekali lagi."
+      },
+      {
+        "key": "D",
+        "text": "Membandingkan warna daun sirih dari beberapa daerah."
+      },
+      {
+        "key": "E",
+        "text": "Menumbuhkan bakteri penyebab jerawat di cawan, lalu menguji ekstrak berbagai konsentrasi, air suling, dan antibiotik, masing-masing pada tiga cawan."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Cara kerja dalam teks: bakteri ditumbuhkan di cawan, larutan uji ditaruh pada cakram, ada kontrol negatif (air suling), pembanding (antibiotik), beberapa konsentrasi, dan tiga ulangan. Rancangan yang sesuai cukup mengganti bakterinya.",
+    "whyWrong": {
+      "A": "Ini bukan cara kerja dalam teks dan tidak memiliki kontrol.",
+      "B": "Tanpa kontrol dan ulangan, hasilnya sulit ditafsirkan.",
+      "C": "*S. aureus* bukan bakteri yang ingin diteliti.",
+      "D": "Warna daun tidak menjawab pertanyaan tentang daya hambat."
+    }
+  },
+  {
+    "id": "lip-menerapkan-konteks-004",
+    "subtest": "lip",
+    "topic": "menerapkan-konteks",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lip-atap",
+    "prompt": "Pemilik warung di Semarang ingin menurunkan suhu di dalam warungnya yang beratap seng tanpa memasang pendingin ruangan. Saran yang paling sesuai dengan teks, beserta catatannya, adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengecat atap dengan warna hitam agar panas cepat hilang."
+      },
+      {
+        "key": "B",
+        "text": "Mengecat atap putih karena pasti menurunkan suhu tepat 5 °C."
+      },
+      {
+        "key": "C",
+        "text": "Mengecat atap dengan warna putih, sambil menyadari bahwa hasilnya di bangunan sungguhan mungkin berbeda dari model dan atap perlu dijaga tetap bersih."
+      },
+      {
+        "key": "D",
+        "text": "Menutup semua jendela warung pada siang hari."
+      },
+      {
+        "key": "E",
+        "text": "Mengganti atap seng dengan seng baru berwarna abu-abu."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Hasil percobaan mendukung pengecatan putih, tetapi paragraf 4 menyebut dua keterbatasan: model lebih kecil daripada bangunan sungguhan dan debu mengurangi efeknya. Saran yang baik memuat keduanya.",
+    "whyWrong": {
+      "A": "Warna gelap menyerap lebih banyak cahaya sehingga ruangan makin panas.",
+      "B": "Angka 5 °C berasal dari model dan hanya pada pukul 12.00; tidak pasti berlaku di warung.",
+      "D": "Teks tidak membahas jendela sebagai cara menurunkan suhu.",
+      "E": "Seng abu-abu justru memberi suhu paling tinggi dalam percobaan."
+    }
+  },
+  {
+    "id": "lip-menerapkan-konteks-005",
+    "subtest": "lip",
+    "topic": "menerapkan-konteks",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lip-jentik",
+    "prompt": "Puskesmas akan memperluas program ke RW 05 dengan jumlah kader terbatas. Berdasarkan teks, cara memantau hasil yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menghitung jumlah nyamuk yang terbang di jalan RW 05 sekali saja."
+      },
+      {
+        "key": "B",
+        "text": "Hanya mencatat jumlah kasus DBD pada akhir tahun."
+      },
+      {
+        "key": "C",
+        "text": "Menanyakan pendapat warga apakah program berhasil."
+      },
+      {
+        "key": "D",
+        "text": "Mencatat persentase rumah berjentik di RW 05 setiap bulan sejak sebelum program dimulai, lalu membandingkannya dengan bulan-bulan sesudahnya."
+      },
+      {
+        "key": "E",
+        "text": "Membandingkan RW 05 dengan kota lain di musim yang berbeda."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Laporan RW 03 memakai ukuran yang sama setiap bulan (persentase rumah berjentik). Data sebelum dan sesudah program di tempat yang sama memungkinkan perubahan dilihat dengan jelas.",
+    "whyWrong": {
+      "A": "Satu kali hitungan tidak menunjukkan perubahan.",
+      "B": "Kasus dipengaruhi banyak faktor lain; data jentik lebih langsung.",
+      "C": "Pendapat bukan pengukuran.",
+      "E": "Musim berbeda membuat perbandingan tidak adil."
+    }
+  },
+  {
+    "id": "lip-menerapkan-konteks-006",
+    "subtest": "lip",
+    "topic": "menerapkan-konteks",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-pasar",
+    "prompt": "Pengelola pasar tradisional di kecamatan itu ingin menarik lebih banyak pembeli barang kemasan. Berdasarkan alasan responden, langkah yang paling masuk akal adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menampilkan harga barang kemasan dengan jelas dan memperpanjang jam buka sebagian kios"
+      },
+      {
+        "key": "B",
+        "text": "menghapus kegiatan tawar-menawar untuk sayur"
+      },
+      {
+        "key": "C",
+        "text": "menjual sayur yang kurang segar dengan harga lebih mahal"
+      },
+      {
+        "key": "D",
+        "text": "melarang pembeli berutang di warung"
+      },
+      {
+        "key": "E",
+        "text": "menutup pasar lebih awal pada malam hari"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Barang kemasan dibeli di minimarket karena buka hingga malam dan harganya tertera jelas. Meniru keunggulan itu adalah langkah paling masuk akal untuk menarik pembeli barang kemasan.",
+    "whyWrong": {
+      "B": "Tawar-menawar justru alasan pembeli memilih pasar untuk sayur.",
+      "C": "Kesegaran adalah keunggulan pasar; langkah ini merugikan.",
+      "D": "Kebijakan warung bukan wewenang pengelola pasar dan tidak menarik pembeli.",
+      "E": "Jam buka panjang adalah alasan pembeli memilih minimarket."
+    }
+  },
+  {
+    "id": "lip-menerapkan-konteks-007",
+    "subtest": "lip",
+    "topic": "menerapkan-konteks",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-bahasa-ibu",
+    "prompt": "Sebuah keluarga di Purwokerto ingin anaknya tetap fasih berbahasa daerah. Berdasarkan teks, langkah yang paling sesuai adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "melarang anak memakai bahasa Indonesia"
+      },
+      {
+        "key": "B",
+        "text": "menunggu anak belajar sendiri setelah dewasa"
+      },
+      {
+        "key": "C",
+        "text": "hanya memakai bahasa daerah saat berkirim pesan di media sosial"
+      },
+      {
+        "key": "D",
+        "text": "meminta anak menghafal daftar kosakata tanpa memakainya"
+      },
+      {
+        "key": "E",
+        "text": "membiasakan memakai bahasa daerah dalam percakapan sehari-hari di rumah"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 1: bahasa daerah bertahan jika terus diwariskan dari orang tua kepada anak. Paragraf 3 juga menunjukkan hubungan antara kebiasaan di rumah dan pemakaian dengan teman.",
+    "whyWrong": {
+      "A": "Teks tidak menyarankan melarang bahasa lain.",
+      "B": "Teks menekankan pewarisan dari orang tua kepada anak.",
+      "C": "Penggunaan di media sosial paling rendah dan tidak dibahas sebagai cara mewariskan bahasa.",
+      "D": "Bahasa bertahan karena dipakai, bukan sekadar dihafal."
+    }
+  },
+  {
+    "id": "lip-menerapkan-konteks-008",
+    "subtest": "lip",
+    "topic": "menerapkan-konteks",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-merantau",
+    "prompt": "Pengurus desa ingin mengadakan kerja bakti besar yang dihadiri sebanyak mungkin warga. Berdasarkan tabel, waktu yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "April"
+      },
+      {
+        "key": "B",
+        "text": "Februari–Maret"
+      },
+      {
+        "key": "C",
+        "text": "Juli–Agustus"
+      },
+      {
+        "key": "D",
+        "text": "Desember–Januari"
+      },
+      {
+        "key": "E",
+        "text": "September"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Perantau paling sedikit pada April (35 orang), sehingga paling banyak warga berada di desa. Catatan: April juga musim panen, jadi kerja bakti sebaiknya diatur agar tidak bentrok dengan jam kerja di sawah.",
+    "whyWrong": {
+      "B": "Pada periode ini 115 warga berada di kota.",
+      "C": "Pada periode ini perantau paling banyak, 120 orang.",
+      "D": "Jumlah perantau 40 orang, lebih banyak daripada April.",
+      "E": "Jumlah perantau 38 orang, sedikit lebih banyak daripada April."
+    }
+  },
+  {
+    "id": "lip-menerapkan-konteks-009",
+    "subtest": "lip",
+    "topic": "menerapkan-konteks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-uang-saku",
+    "prompt": "Dimas biasa membeli minuman kemasan Rp5.000 setiap hari sekolah (lima hari sepekan). Jika ia membawa air minum dari rumah, berapa yang dapat ia tabung dalam empat pekan, dan apa biaya peluang dari kebiasaan lamanya?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp25.000; biaya peluangnya adalah harga satu minuman"
+      },
+      {
+        "key": "B",
+        "text": "Rp100.000; biaya peluangnya adalah rasa minuman kemasan"
+      },
+      {
+        "key": "C",
+        "text": "Rp140.000; biaya peluangnya adalah jajan di kantin"
+      },
+      {
+        "key": "D",
+        "text": "Rp100.000; biaya peluangnya adalah kesempatan memakai Rp100.000 itu untuk keperluan lain, misalnya ditabung"
+      },
+      {
+        "key": "E",
+        "text": "Rp20.000; biaya peluangnya adalah uang saku harian"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Rp5.000 × 5 hari × 4 pekan = Rp100.000. Menurut paragraf 4, biaya peluang adalah nilai kesempatan yang dilepaskan, yaitu memakai Rp100.000 itu untuk hal lain.",
+    "whyWrong": {
+      "A": "Rp25.000 hanya untuk satu pekan; empat pekan Rp100.000.",
+      "B": "Biaya peluang adalah pilihan lain yang dilepaskan, bukan rasa minuman.",
+      "C": "Rp140.000 menghitung 28 hari, padahal hanya hari sekolah (20 hari).",
+      "E": "Rp20.000 bukan hasil 5 × Rp5.000 × 4 pekan."
+    }
+  },
+  {
+    "id": "lip-menerapkan-konteks-010",
+    "subtest": "lip",
+    "topic": "menerapkan-konteks",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-subak",
+    "prompt": "Dalam satu wilayah subak, seorang petani ingin menanam lebih awal daripada petani lain agar panennya lebih dulu. Berdasarkan teks, akibat yang paling mungkin bagi wilayah itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hasil panen seluruh wilayah pasti meningkat."
+      },
+      {
+        "key": "B",
+        "text": "Masa bera menjadi lebih efektif memutus hama."
+      },
+      {
+        "key": "C",
+        "text": "Luas sawah subak bertambah."
+      },
+      {
+        "key": "D",
+        "text": "Iuran perawatan saluran menjadi lebih ringan."
+      },
+      {
+        "key": "E",
+        "text": "Hama dapat terus berpindah ke padi muda miliknya saat sawah lain bera, sehingga pengendalian hama melemah."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 2: jika petani menanam pada waktu berbeda, selalu ada padi muda dan hama dapat terus berpindah. Satu petani yang menanam lebih awal membuat masa bera bersama tidak utuh.",
+    "whyWrong": {
+      "A": "Teks tidak mendukung peningkatan panen dari tanam tidak serentak.",
+      "B": "Padi muda yang ada saat bera justru menjadi tempat hama bertahan.",
+      "C": "Waktu tanam tidak mengubah luas sawah.",
+      "D": "Iuran tidak dipengaruhi waktu tanam satu petani."
+    }
+  }
+]

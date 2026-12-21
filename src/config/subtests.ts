@@ -3,11 +3,16 @@
  * Komponen, skrip validasi, dan tes membaca dari file ini. Jangan menulis
  * jumlah soal, waktu, atau nama subtes langsung di komponen.
  *
- * Acuan: format UTBK-SNBT 2026. Perbarui file ini saja kalau SNPMB 2027
- * mengubah komposisi subtes.
+ * Acuan: format UTBK-SNBT 2027 (paparan SNPMB Desember 2026): Literasi dalam Bahasa
+ * Indonesia diganti Literasi Ilmu Pengetahuan (30 soal). SNPMB tidak menyebut waktu per
+ * subtes, jadi waktunya mengikuti format 2026 (total tetap 195 menit). Perbarui file ini
+ * saja kalau SNPMB mengubah komposisi subtes.
  */
 
-export const SUBTEST_IDS = ["pu", "ppu", "pbm", "pk", "lbi", "lbe", "pm"] as const;
+export const SUBTEST_IDS = ["pu", "ppu", "pbm", "pk", "lip", "lbe", "pm"] as const;
+
+/** Format ujian yang diikuti latihan dan tryout. */
+export const EXAM_FORMAT = "UTBK-SNBT 2027";
 export type SubtestId = (typeof SUBTEST_IDS)[number];
 
 export type SubtestGroup = "TPS" | "Literasi";
@@ -184,38 +189,33 @@ export const SUBTESTS: readonly SubtestDef[] = [
     ],
   },
   {
-    id: "lbi",
-    name: "Literasi dalam Bahasa Indonesia",
-    shortName: "LBI",
+    id: "lip",
+    name: "Literasi Ilmu Pengetahuan",
+    shortName: "LIP",
     group: "Literasi",
     questions: 30,
     minutes: 42.5,
     questionLanguage: "id",
     skills: [
-      "Memahami isi tersurat dan tersirat",
-      "Menilai simpulan, tujuan, dan sikap penulis",
-      "Menghubungkan teks, tabel, dan grafik",
+      "Menjelaskan fenomena alam dan sosial dengan konsep ilmiah",
+      "Menilai rancangan penyelidikan dan menafsirkan data sebagai bukti",
+      "Menarik simpulan dan menilai klaim berdasarkan bukti",
     ],
     topics: [
-      f("strategi-membaca", "Strategi membaca"),
-      f("jenis-teks", "Jenis teks"),
-      f("struktur-paragraf", "Struktur paragraf"),
-      m("gagasan-utama", "Gagasan utama"),
-      m("tersurat-tersirat", "Informasi tersurat dan tersirat"),
-      m("simpulan-inferensi", "Simpulan dan inferensi"),
-      m("fakta-opini", "Fakta dan opini"),
-      m("tujuan-sikap-penulis", "Tujuan dan sikap penulis"),
-      m("makna-kontekstual", "Makna kata atau istilah dalam konteks"),
-      m("kata-hubung-antarkalimat", "Peran kata hubung antarkalimat"),
-      m("kesesuaian-isi", "Pernyataan sesuai atau tidak sesuai teks"),
-      m("hubungan-antarparagraf", "Hubungan antarparagraf"),
-      m("tabel-grafik-teks", "Tabel atau grafik di dalam teks"),
-      m("membandingkan-teks", "Membandingkan dua teks"),
+      f("metode-ilmiah", "Metode ilmiah: pertanyaan, hipotesis, dan variabel"),
+      f("membaca-data", "Membaca tabel dan grafik ilmiah"),
+      f("korelasi-kausalitas", "Korelasi, sebab-akibat, dan kekuatan bukti"),
+      m("menjelaskan-fenomena", "Menjelaskan fenomena secara ilmiah"),
+      m("merancang-penyelidikan", "Merancang dan mengevaluasi penyelidikan"),
+      m("menafsirkan-data", "Menafsirkan data dan bukti"),
+      m("simpulan-bukti", "Menarik simpulan berdasarkan bukti"),
+      m("menilai-klaim", "Menilai klaim dan argumen"),
+      m("menerapkan-konteks", "Menerapkan informasi pada situasi baru"),
     ],
   },
   {
     id: "lbe",
-    name: "Literasi dalam Bahasa Inggris",
+    name: "Literasi Bahasa Inggris",
     shortName: "LBE",
     group: "Literasi",
     questions: 20,
@@ -267,6 +267,20 @@ export const SUBTESTS: readonly SubtestDef[] = [
     ],
   },
 ];
+
+/**
+ * Subtes yang sudah dihapus dari format, hanya untuk menamai hasil lama (riwayat tryout) yang masih
+ * tersimpan di progres pengguna. Tidak dipakai untuk latihan atau tryout baru.
+ */
+export const RETIRED_SUBTESTS: Readonly<Record<string, { name: string; shortName: string }>> = {
+  lbi: { name: "Literasi dalam Bahasa Indonesia (format 2026)", shortName: "LBI" },
+};
+
+/** Nama subtes untuk tampilan, termasuk subtes lama di riwayat; ID tak dikenal dikembalikan apa adanya. */
+export function subtestLabel(id: string, short = false): string {
+  const s = SUBTESTS.find((x) => x.id === id) ?? RETIRED_SUBTESTS[id];
+  return s ? (short ? s.shortName : s.name) : id;
+}
 
 /** Subtes fokus bawaan (bisa diubah pengguna di Pengaturan). */
 export const DEFAULT_FOCUS_SUBTESTS: readonly SubtestId[] = ["pu", "lbe"];

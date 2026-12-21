@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { SITE_NAME } from "@/config/site";
 import { SOURCES } from "@/config/sources";
-import { SUBTESTS, formatMinutes, totalMinutes, totalQuestions } from "@/config/subtests";
+import { EXAM_FORMAT, SUBTESTS, formatMinutes, totalMinutes, totalQuestions } from "@/config/subtests";
 
 export const metadata = { title: "Tentang" };
 
@@ -19,8 +19,8 @@ export default function Page() {
       </p>
       <h2>Format yang dipakai</h2>
       <p>
-        Komposisi soal mengikuti format UTBK-SNBT 2026: {SUBTESTS.length} subtes, {totalQuestions()} soal,{" "}
-        {formatMinutes(totalMinutes())}. Format ini akan diperbarui setelah SNPMB merilis ketentuan 2027.
+        Komposisi soal mengikuti format {EXAM_FORMAT}: {SUBTESTS.length} subtes, {totalQuestions()} soal,{" "}
+        {formatMinutes(totalMinutes())}. Waktu per subtes belum diumumkan SNPMB, jadi memakai pembagian tahun sebelumnya.
       </p>
       <h2>Tentang soal dan skor</h2>
       <p>

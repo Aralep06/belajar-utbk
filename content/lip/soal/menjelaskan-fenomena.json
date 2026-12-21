@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lip-menjelaskan-fenomena-001",
+    "subtest": "lip",
+    "topic": "menjelaskan-fenomena",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-biopori",
+    "prompt": "Menurut teks, mengapa waktu genangan di petak C makin singkat pada pekan ke-4?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sampah organik di dalam lubang menyerap seluruh air yang dituang."
+      },
+      {
+        "key": "B",
+        "text": "Tanah di petak C sejak awal lebih gembur daripada petak lain."
+      },
+      {
+        "key": "C",
+        "text": "Air yang dituang ke petak C pada pekan ke-4 lebih sedikit."
+      },
+      {
+        "key": "D",
+        "text": "Cacing tanah dan rayap yang memakan sampah organik menggali saluran sehingga tanah di sekitar lubang lebih berpori."
+      },
+      {
+        "key": "E",
+        "text": "Lumpur halus menutup dinding lubang di petak C."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 4 menjelaskan bahwa sampah organik menjadi makanan cacing tanah dan rayap. Hewan itu menggali saluran kecil sehingga tanah di sekitar lubang makin berpori dan air lebih cepat meresap. Itulah sebabnya waktu genangan petak C turun dari 29 menjadi 18 menit.",
+    "whyWrong": {
+      "A": "Teks tidak menyebut sampah menyerap air; penjelasannya adalah pori yang dibuat hewan tanah.",
+      "B": "Paragraf 2 menyebut tanah ketiga petak sejenis, dan pada pekan ke-1 petak B dan C hampir sama.",
+      "C": "Setiap pekan tiap petak diberi 40 liter air.",
+      "E": "Lumpur yang menutup dinding lubang justru memperlambat resapan dan dikaitkan dengan lubang kosong."
+    }
+  },
+  {
+    "id": "lip-menjelaskan-fenomena-002",
+    "subtest": "lip",
+    "topic": "menjelaskan-fenomena",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-kendi",
+    "prompt": "Menurut teks, mengapa air di dalam kendi polos menjadi lebih sejuk?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tanah liat menghasilkan udara dingin dari dalam dindingnya."
+      },
+      {
+        "key": "B",
+        "text": "Kendi memantulkan seluruh panas matahari."
+      },
+      {
+        "key": "C",
+        "text": "Air di dalam kendi menguap dari bagian dalam ke mulut kendi."
+      },
+      {
+        "key": "D",
+        "text": "Air yang merembes ke permukaan luar kendi menguap dan mengambil kalor dari air di dalam kendi."
+      },
+      {
+        "key": "E",
+        "text": "Pori-pori tanah liat mengalirkan udara dingin dari luar ke dalam kendi."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 4: air merembes melalui pori dinding kendi, lalu menguap di permukaan luar. Penguapan memerlukan kalor yang sebagian diambil dari air di dalam kendi sehingga suhunya turun.",
+    "whyWrong": {
+      "A": "Tanah liat tidak menghasilkan udara dingin; yang mendinginkan adalah penguapan.",
+      "B": "Percobaan dilakukan di tempat teduh; teks tidak membahas pantulan cahaya.",
+      "C": "Teks menyebut penguapan di permukaan luar kendi.",
+      "E": "Udara luar bersuhu 30 °C, jadi tidak lebih dingin; yang terjadi adalah penguapan."
+    }
+  },
+  {
+    "id": "lip-menjelaskan-fenomena-003",
+    "subtest": "lip",
+    "topic": "menjelaskan-fenomena",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-sirih",
+    "prompt": "Menurut teks, apa yang ditunjukkan oleh daerah bening di sekitar kertas cakram?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Larutan uji melarutkan media agar."
+      },
+      {
+        "key": "B",
+        "text": "Bakteri tumbuh paling subur di sekitar cakram."
+      },
+      {
+        "key": "C",
+        "text": "Kertas cakram terlalu basah."
+      },
+      {
+        "key": "D",
+        "text": "Bakteri tidak dapat tumbuh di daerah itu karena dihambat oleh larutan uji."
+      },
+      {
+        "key": "E",
+        "text": "Suhu di sekitar cakram lebih dari 37 °C."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 2: jika larutan menghambat bakteri, di sekitar cakram terbentuk daerah bening tanpa bakteri yang disebut zona hambat.",
+    "whyWrong": {
+      "A": "Teks menjelaskan daerah bening sebagai daerah tanpa bakteri, bukan media yang larut.",
+      "B": "Daerah bening justru daerah tanpa bakteri.",
+      "C": "Teks tidak mengaitkan daerah bening dengan kebasahan kertas.",
+      "E": "Seluruh cawan disimpan pada suhu yang sama."
+    }
+  },
+  {
+    "id": "lip-menjelaskan-fenomena-004",
+    "subtest": "lip",
+    "topic": "menjelaskan-fenomena",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-atap",
+    "prompt": "Berdasarkan teks, mengapa ruangan di bawah atap abu-abu lebih panas?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Atap abu-abu menghalangi angin masuk ke ruangan."
+      },
+      {
+        "key": "B",
+        "text": "Cat putih menghasilkan udara dingin."
+      },
+      {
+        "key": "C",
+        "text": "Atap yang lebih gelap menyerap lebih banyak cahaya matahari, menjadi panas, lalu memancarkan panas itu ke ruangan."
+      },
+      {
+        "key": "D",
+        "text": "Model beratap abu-abu diletakkan di tempat yang lebih terik."
+      },
+      {
+        "key": "E",
+        "text": "Seng abu-abu lebih tebal daripada seng yang dicat putih."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 3: permukaan gelap menyerap lebih banyak cahaya dan berubah menjadi panas, lalu seng yang panas memancarkannya ke ruangan. Permukaan terang memantulkan sebagian besar cahaya.",
+    "whyWrong": {
+      "A": "Kedua model memiliki jendela dan ukuran yang sama; teks tidak membahas angin.",
+      "B": "Cat putih memantulkan cahaya, bukan menghasilkan udara dingin.",
+      "D": "Kedua model diletakkan berdampingan.",
+      "E": "Keduanya memakai atap seng yang sama; bedanya hanya warna."
+    }
+  },
+  {
+    "id": "lip-menjelaskan-fenomena-005",
+    "subtest": "lip",
+    "topic": "menjelaskan-fenomena",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-jentik",
+    "prompt": "Mengapa menguras dan menutup wadah air dapat mengurangi jumlah nyamuk *Aedes aegypti*?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nyamuk kehilangan tempat bertelur dan jentik yang ada terbuang sebelum menjadi nyamuk dewasa."
+      },
+      {
+        "key": "B",
+        "text": "Air yang dikuras menjadi racun bagi nyamuk dewasa."
+      },
+      {
+        "key": "C",
+        "text": "Nyamuk dewasa hanya hidup di dalam bak mandi."
+      },
+      {
+        "key": "D",
+        "text": "Wadah yang tertutup membuat nyamuk tidak dapat menggigit."
+      },
+      {
+        "key": "E",
+        "text": "Menguras wadah menurunkan suhu udara di rumah."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Paragraf 1: nyamuk bertelur di air bersih yang tergenang, dan jentik butuh sekitar seminggu untuk menjadi dewasa. Menutup wadah menghilangkan tempat bertelur; menguras setiap pekan membuang jentik sebelum menjadi nyamuk.",
+    "whyWrong": {
+      "B": "Teks tidak menyebut air sebagai racun.",
+      "C": "Teks menyebut nyamuk bertelur di air, bukan hanya hidup di bak mandi.",
+      "D": "Menutup wadah mencegah nyamuk bertelur, bukan mencegah gigitan.",
+      "E": "Tidak ada hubungan suhu dalam teks."
+    }
+  },
+  {
+    "id": "lip-menjelaskan-fenomena-006",
+    "subtest": "lip",
+    "topic": "menjelaskan-fenomena",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-pasar",
+    "prompt": "Menurut teks, mengapa sayur segar lebih banyak dibeli di pasar tradisional?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Minimarket tidak pernah menjual sayur."
+      },
+      {
+        "key": "B",
+        "text": "Pasar tradisional buka hingga malam."
+      },
+      {
+        "key": "C",
+        "text": "Barang di pasar dinilai lebih segar dan harganya bisa ditawar."
+      },
+      {
+        "key": "D",
+        "text": "Pasar tradisional memberi utang sampai akhir bulan."
+      },
+      {
+        "key": "E",
+        "text": "Harga di pasar tertera jelas."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 3: responden memilih pasar karena barangnya segar dan harganya bisa ditawar. Alasan lain milik warung atau minimarket.",
+    "whyWrong": {
+      "A": "Minimarket menjual sayur; 8% responden membelinya di sana.",
+      "B": "Buka hingga malam adalah alasan memilih minimarket.",
+      "D": "Boleh berutang adalah alasan memilih warung.",
+      "E": "Harga tertera adalah alasan memilih minimarket."
+    }
+  },
+  {
+    "id": "lip-menjelaskan-fenomena-007",
+    "subtest": "lip",
+    "topic": "menjelaskan-fenomena",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-bahasa-ibu",
+    "prompt": "Berdasarkan teks, mengapa pergeseran bahasa sering tidak langsung terlihat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelajar tidak pernah memakai bahasa daerah."
+      },
+      {
+        "key": "B",
+        "text": "Bahasa daerah hanya dipakai di media sosial."
+      },
+      {
+        "key": "C",
+        "text": "Angket tidak dapat mengukur penggunaan bahasa."
+      },
+      {
+        "key": "D",
+        "text": "Generasi tua masih fasih memakai bahasa daerah, sehingga bahasanya tetap terdengar di masyarakat."
+      },
+      {
+        "key": "E",
+        "text": "Bahasa daerah berubah menjadi bahasa Indonesia dalam satu tahun."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 4: pergeseran berlangsung perlahan dan tidak langsung terlihat karena generasi tua masih fasih memakainya.",
+    "whyWrong": {
+      "A": "Pelajar masih memakainya, misalnya 78% dengan kakek atau nenek.",
+      "B": "Penggunaan di media sosial justru paling rendah (12%).",
+      "C": "Teks tidak menyatakan hal itu.",
+      "E": "Paragraf 4 menyebut pergeseran berlangsung perlahan."
+    }
+  },
+  {
+    "id": "lip-menjelaskan-fenomena-008",
+    "subtest": "lip",
+    "topic": "menjelaskan-fenomena",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-merantau",
+    "prompt": "Berdasarkan teks, mengapa jumlah warga yang bekerja di kota naik pada periode menunggu panen?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Warga pindah ke kota untuk selamanya setelah menanam padi."
+      },
+      {
+        "key": "B",
+        "text": "Upah di kota turun pada periode menunggu panen."
+      },
+      {
+        "key": "C",
+        "text": "Sawah tidak memerlukan pekerja pada musim panen."
+      },
+      {
+        "key": "D",
+        "text": "Pemerintah desa mewajibkan warga bekerja di kota."
+      },
+      {
+        "key": "E",
+        "text": "Pekerjaan di sawah sedikit pada periode itu, sedangkan kota menawarkan upah harian yang lebih pasti."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 1: pekerjaan di sawah jauh berkurang di antara musim tanam dan panen (faktor pendorong). Paragraf 3: upah harian di kota lebih pasti (faktor penarik). Gabungan keduanya menjelaskan kenaikan pada periode menunggu panen.",
+    "whyWrong": {
+      "A": "Warga kembali pada musim panen dan tanam; perpindahannya sementara.",
+      "B": "Teks menyebut upah harian di kota sebagai faktor penarik, bukan turun.",
+      "C": "Justru musim panen membutuhkan banyak pekerja.",
+      "D": "Tidak ada keterangan seperti itu."
+    }
+  },
+  {
+    "id": "lip-menjelaskan-fenomena-009",
+    "subtest": "lip",
+    "topic": "menjelaskan-fenomena",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lip-uang-saku",
+    "prompt": "Menurut guru dalam teks, bagaimana mencatat pengeluaran dapat membantu siswa menabung?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Catatan menambah jumlah uang saku yang diterima siswa."
+      },
+      {
+        "key": "B",
+        "text": "Catatan membuat harga jajanan di kantin turun."
+      },
+      {
+        "key": "C",
+        "text": "Catatan menggantikan kebutuhan untuk berbelanja."
+      },
+      {
+        "key": "D",
+        "text": "Catatan membuat siswa melihat biaya peluang dari jajan kecil yang dilakukan setiap hari."
+      },
+      {
+        "key": "E",
+        "text": "Catatan mengubah uang saku harian menjadi bulanan."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Paragraf 4: setiap pilihan membelanjakan uang berarti melepaskan pilihan lain (biaya peluang). Menurut guru, mencatat membantu siswa melihat biaya peluang dari jajan kecil setiap hari.",
+    "whyWrong": {
+      "A": "Mencatat tidak mengubah besar uang saku.",
+      "B": "Tidak ada hubungan antara catatan siswa dan harga kantin.",
+      "C": "Siswa tetap berbelanja; catatan membantu menilai pilihan.",
+      "E": "Cara pemberian uang saku ditentukan orang tua, bukan oleh catatan."
+    }
+  },
+  {
+    "id": "lip-menjelaskan-fenomena-010",
+    "subtest": "lip",
+    "topic": "menjelaskan-fenomena",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lip-subak",
+    "prompt": "Mengapa tanam serentak dapat menurunkan jumlah hama wereng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Air irigasi yang dibagi rata meracuni wereng."
+      },
+      {
+        "key": "B",
+        "text": "Upacara di pura membuat wereng pergi."
+      },
+      {
+        "key": "C",
+        "text": "Saat semua sawah bera bersamaan, wereng tidak menemukan tanaman padi untuk dimakan, sehingga populasinya turun."
+      },
+      {
+        "key": "D",
+        "text": "Tanam serentak membuat padi tumbuh lebih tinggi daripada jangkauan wereng."
+      },
+      {
+        "key": "E",
+        "text": "Petani menyemprot pestisida pada waktu yang sama."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Paragraf 2: selama masa bera bersama, hama tidak menemukan tanaman untuk dimakan sehingga jumlahnya turun. Jika waktu tanam berbeda-beda, selalu ada padi muda tempat hama berpindah.",
+    "whyWrong": {
+      "A": "Teks tidak menyebut air sebagai racun bagi wereng.",
+      "B": "Teks menjelaskan mekanisme ekologis, yaitu tidak adanya makanan saat bera.",
+      "D": "Tidak ada keterangan seperti itu.",
+      "E": "Teks tidak membahas pestisida."
+    }
+  }
+]

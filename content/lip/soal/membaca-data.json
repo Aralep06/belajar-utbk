@@ -1,0 +1,367 @@
+[
+  {
+    "id": "lip-membaca-data-001",
+    "subtest": "lip",
+    "topic": "membaca-data",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Data curah hujan di sebuah kota:\n\n| Bulan | Curah hujan (mm) |\n|---|---|\n| Januari | 320 |\n| Februari | 280 |\n| Maret | 250 |\n| April | 160 |\n| Mei | 90 |\n\nBulan dengan curah hujan paling rendah adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Januari"
+      },
+      {
+        "key": "B",
+        "text": "Mei"
+      },
+      {
+        "key": "C",
+        "text": "Februari"
+      },
+      {
+        "key": "D",
+        "text": "Maret"
+      },
+      {
+        "key": "E",
+        "text": "April"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Nilai terkecil di tabel adalah 90 mm pada bulan Mei.",
+    "whyWrong": {
+      "A": "Januari tertinggi (320 mm).",
+      "C": "280 mm, bukan terendah.",
+      "D": "250 mm, bukan terendah.",
+      "E": "160 mm, masih lebih tinggi daripada Mei."
+    }
+  },
+  {
+    "id": "lip-membaca-data-002",
+    "subtest": "lip",
+    "topic": "membaca-data",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Data curah hujan di sebuah kota:\n\n| Bulan | Curah hujan (mm) |\n|---|---|\n| Januari | 320 |\n| Februari | 280 |\n| Maret | 250 |\n| April | 160 |\n| Mei | 90 |\n\nPola yang tampak dari Januari ke Mei adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "curah hujan terus naik"
+      },
+      {
+        "key": "B",
+        "text": "curah hujan tetap"
+      },
+      {
+        "key": "C",
+        "text": "curah hujan terus menurun"
+      },
+      {
+        "key": "D",
+        "text": "curah hujan naik lalu turun"
+      },
+      {
+        "key": "E",
+        "text": "curah hujan turun lalu naik"
+      }
+    ],
+    "answer": "C",
+    "explanation": "320 → 280 → 250 → 160 → 90: setiap bulan lebih kecil daripada bulan sebelumnya.",
+    "whyWrong": {
+      "A": "Angkanya turun dari 320 ke 90.",
+      "B": "Angkanya berubah setiap bulan.",
+      "D": "Tidak ada kenaikan dalam data.",
+      "E": "Tidak ada kenaikan dalam data."
+    }
+  },
+  {
+    "id": "lip-membaca-data-003",
+    "subtest": "lip",
+    "topic": "membaca-data",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Pada grafik garis, sumbu mendatar menunjukkan **waktu (hari)** dan sumbu tegak menunjukkan **tinggi tanaman (cm)**. Garis yang makin curam menunjukkan bahwa ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "tanaman makin pendek"
+      },
+      {
+        "key": "B",
+        "text": "waktu berjalan lebih lambat"
+      },
+      {
+        "key": "C",
+        "text": "tanaman berhenti tumbuh"
+      },
+      {
+        "key": "D",
+        "text": "pengukuran pasti salah"
+      },
+      {
+        "key": "E",
+        "text": "tanaman tumbuh makin cepat pada rentang hari itu"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kecuraman garis menunjukkan laju perubahan: makin curam, makin besar pertambahan tinggi per hari.",
+    "whyWrong": {
+      "A": "Garis yang naik curam menunjukkan pertambahan tinggi, bukan berkurang.",
+      "B": "Waktu pada sumbu mendatar berjalan tetap.",
+      "C": "Garis datar yang menunjukkan berhenti tumbuh.",
+      "D": "Kecuraman menunjukkan laju, bukan kesalahan."
+    }
+  },
+  {
+    "id": "lip-membaca-data-004",
+    "subtest": "lip",
+    "topic": "membaca-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Jumlah pengunjung perpustakaan daerah: 2023 sebanyak 12.000 orang dan 2024 sebanyak 15.000 orang. Persentase kenaikannya adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "25%"
+      },
+      {
+        "key": "B",
+        "text": "20%"
+      },
+      {
+        "key": "C",
+        "text": "3%"
+      },
+      {
+        "key": "D",
+        "text": "30%"
+      },
+      {
+        "key": "E",
+        "text": "80%"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kenaikan = 15.000 − 12.000 = 3.000. Persentase kenaikan = 3.000 ÷ 12.000 × 100% = 25%.",
+    "whyWrong": {
+      "B": "20% didapat jika membagi 3.000 dengan 15.000; seharusnya dengan nilai awal 12.000.",
+      "C": "3 adalah selisih dalam ribuan, bukan persen.",
+      "D": "Tidak sesuai perhitungan.",
+      "E": "12.000 ÷ 15.000 = 80% adalah perbandingan, bukan kenaikan."
+    }
+  },
+  {
+    "id": "lip-membaca-data-005",
+    "subtest": "lip",
+    "topic": "membaca-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Tinggi tanaman jagung (cm) setelah tiga pekan:\n\n| Kelompok | Ulangan 1 | Ulangan 2 | Ulangan 3 |\n|---|---|---|---|\n| Dengan pupuk | 42 | 45 | 48 |\n| Tanpa pupuk | 35 | 38 | 32 |\n\nSelisih rata-rata tinggi tanaman dengan pupuk dan tanpa pupuk adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "7 cm"
+      },
+      {
+        "key": "B",
+        "text": "16 cm"
+      },
+      {
+        "key": "C",
+        "text": "35 cm"
+      },
+      {
+        "key": "D",
+        "text": "45 cm"
+      },
+      {
+        "key": "E",
+        "text": "10 cm"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Rata-rata dengan pupuk = (42 + 45 + 48) ÷ 3 = 45 cm. Tanpa pupuk = (35 + 38 + 32) ÷ 3 = 35 cm. Selisih = 10 cm.",
+    "whyWrong": {
+      "A": "7 cm adalah selisih ulangan 1 saja (42 − 35).",
+      "B": "16 cm adalah selisih ulangan 3 saja (48 − 32).",
+      "C": "35 cm adalah rata-rata kelompok tanpa pupuk.",
+      "D": "45 cm adalah rata-rata kelompok dengan pupuk."
+    }
+  },
+  {
+    "id": "lip-membaca-data-006",
+    "subtest": "lip",
+    "topic": "membaca-data",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "Tinggi tanaman jagung (cm) setelah tiga pekan:\n\n| Kelompok | Ulangan 1 | Ulangan 2 | Ulangan 3 |\n|---|---|---|---|\n| Dengan pupuk | 42 | 45 | 48 |\n| Tanpa pupuk | 35 | 38 | 32 |\n\nTentukan benar atau salah setiap pernyataan.",
+    "statements": [
+      {
+        "text": "Setiap tanaman dengan pupuk lebih tinggi daripada setiap tanaman tanpa pupuk.",
+        "correct": true
+      },
+      {
+        "text": "Hasil ulangan kelompok tanpa pupuk lebih bervariasi daripada kelompok dengan pupuk.",
+        "correct": false
+      },
+      {
+        "text": "Tanaman tertinggi berasal dari kelompok tanpa pupuk.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. Terendah dengan pupuk 42 cm, tertinggi tanpa pupuk 38 cm. Benar.\n2. Rentang dengan pupuk 48 − 42 = 6; tanpa pupuk 38 − 32 = 6. Sama, jadi salah.\n3. Tertinggi 48 cm dari kelompok dengan pupuk. Salah."
+  },
+  {
+    "id": "lip-membaca-data-007",
+    "subtest": "lip",
+    "topic": "membaca-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Data siswa yang bersepeda ke sekolah:\n\n| Kelas | Jumlah siswa | Siswa yang bersepeda |\n|---|---|---|\n| X-1 | 36 | 9 |\n| X-2 | 30 | 9 |\n| X-3 | 32 | 8 |\n\nKelas dengan **persentase** siswa bersepeda tertinggi adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "X-1"
+      },
+      {
+        "key": "B",
+        "text": "X-3"
+      },
+      {
+        "key": "C",
+        "text": "X-2"
+      },
+      {
+        "key": "D",
+        "text": "X-1 dan X-2 sama"
+      },
+      {
+        "key": "E",
+        "text": "Ketiganya sama"
+      }
+    ],
+    "answer": "C",
+    "explanation": "X-1: 25%, X-2: 9 ÷ 30 = 30%, X-3: 25%. Jumlah siswa bersepeda X-1 dan X-2 sama (9), tetapi kelasnya berbeda ukuran.",
+    "whyWrong": {
+      "A": "X-1: 9 ÷ 36 = 25%.",
+      "B": "X-3: 8 ÷ 32 = 25%.",
+      "D": "X-1 25%, X-2 30%.",
+      "E": "X-2 30%, dua lainnya 25%."
+    }
+  },
+  {
+    "id": "lip-membaca-data-008",
+    "subtest": "lip",
+    "topic": "membaca-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Diagram lingkaran menunjukkan sumber sampah sekolah: plastik 40%, kertas 35%, sisa makanan 20%, lainnya 5%. Jika jumlah sampah sepekan 60 kg, berat sampah kertas adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "24 kg"
+      },
+      {
+        "key": "B",
+        "text": "12 kg"
+      },
+      {
+        "key": "C",
+        "text": "35 kg"
+      },
+      {
+        "key": "D",
+        "text": "21 kg"
+      },
+      {
+        "key": "E",
+        "text": "3 kg"
+      }
+    ],
+    "answer": "D",
+    "explanation": "35% × 60 kg = 0,35 × 60 = 21 kg.",
+    "whyWrong": {
+      "A": "24 kg adalah 40% (plastik).",
+      "B": "12 kg adalah 20% (sisa makanan).",
+      "C": "35 adalah persentasenya.",
+      "E": "3 kg adalah 5% (lainnya)."
+    }
+  },
+  {
+    "id": "lip-membaca-data-009",
+    "subtest": "lip",
+    "topic": "membaca-data",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Data sebuah kota:\n\n| Tahun | Penduduk kota (ribu jiwa) | Luas taman kota (hektare) |\n|---|---|---|\n| 2015 | 400 | 20 |\n| 2025 | 500 | 22 |\n\nPernyataan yang tepat tentang luas taman per penduduk adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Luas taman per penduduk bertambah karena taman bertambah 2 hektare."
+      },
+      {
+        "key": "B",
+        "text": "Luas taman per penduduk berkurang walaupun luas taman bertambah."
+      },
+      {
+        "key": "C",
+        "text": "Luas taman per penduduk tetap."
+      },
+      {
+        "key": "D",
+        "text": "Luas taman per penduduk naik dua kali lipat."
+      },
+      {
+        "key": "E",
+        "text": "Data tidak cukup untuk menghitung luas taman per penduduk."
+      }
+    ],
+    "answer": "B",
+    "explanation": "2015: 20 ÷ 400 = 0,050 ha per seribu jiwa. 2025: 22 ÷ 500 = 0,044 ha per seribu jiwa. Taman bertambah, tetapi penduduk bertambah lebih cepat.",
+    "whyWrong": {
+      "A": "Penduduk naik 25%, taman hanya naik 10%.",
+      "C": "20/400 = 0,05; 22/500 = 0,044 hektare per seribu jiwa; berubah.",
+      "D": "Justru turun.",
+      "E": "Kedua data tersedia untuk dihitung."
+    }
+  },
+  {
+    "id": "lip-membaca-data-010",
+    "subtest": "lip",
+    "topic": "membaca-data",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Sebuah grafik batang menunjukkan penjualan es teh sebuah kantin: Senin 40 gelas, Selasa 42, Rabu 45. Sumbu tegaknya dimulai dari 38, bukan dari 0, sehingga batang Rabu tampak hampir empat kali batang Senin. Penafsiran yang tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Penjualan Rabu hampir empat kali penjualan Senin."
+      },
+      {
+        "key": "B",
+        "text": "Penjualan Rabu hanya sekitar 12,5% lebih banyak daripada Senin; grafik membesar-besarkan perbedaan."
+      },
+      {
+        "key": "C",
+        "text": "Penjualan turun dari Senin ke Rabu."
+      },
+      {
+        "key": "D",
+        "text": "Grafik tidak dapat dibaca sama sekali."
+      },
+      {
+        "key": "E",
+        "text": "Penjualan Selasa sama dengan Rabu."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kenaikan dari 40 ke 45 adalah 5 ÷ 40 = 12,5%. Sumbu yang tidak dimulai dari nol membuat perbedaan kecil terlihat besar.",
+    "whyWrong": {
+      "A": "Itu kesan visual dari sumbu yang tidak dimulai dari nol; 45 ÷ 40 = 1,125.",
+      "C": "Penjualan naik dari 40 ke 45.",
+      "D": "Angkanya tetap dapat dibaca.",
+      "E": "42 tidak sama dengan 45."
+    }
+  }
+]

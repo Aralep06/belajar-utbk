@@ -1,0 +1,382 @@
+[
+  {
+    "id": "lip-korelasi-kausalitas-001",
+    "subtest": "lip",
+    "topic": "korelasi-kausalitas",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Data menunjukkan bahwa pada hari-hari penjualan es krim tinggi, jumlah orang yang tenggelam di pantai juga tinggi. Penjelasan yang paling masuk akal adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Makan es krim menyebabkan orang tenggelam."
+      },
+      {
+        "key": "B",
+        "text": "Orang tenggelam menyebabkan penjualan es krim naik."
+      },
+      {
+        "key": "C",
+        "text": "Es krim membuat air laut lebih dingin."
+      },
+      {
+        "key": "D",
+        "text": "Data itu pasti salah."
+      },
+      {
+        "key": "E",
+        "text": "Cuaca panas membuat lebih banyak orang membeli es krim dan berenang di pantai."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Dua hal yang naik bersamaan belum tentu sebab-akibat. Cuaca panas (variabel pengganggu) memengaruhi keduanya.",
+    "whyWrong": {
+      "A": "Hubungan ini lebih mungkin dijelaskan faktor ketiga, yaitu cuaca panas.",
+      "B": "Tidak masuk akal sebagai sebab.",
+      "C": "Tidak ada dasar ilmiah.",
+      "D": "Hubungan semacam itu memang bisa muncul karena faktor ketiga."
+    }
+  },
+  {
+    "id": "lip-korelasi-kausalitas-002",
+    "subtest": "lip",
+    "topic": "korelasi-kausalitas",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Pernyataan yang menunjukkan **korelasi**, bukan sebab-akibat yang sudah terbukti, adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Siswa yang lebih sering sarapan cenderung memiliki nilai lebih tinggi."
+      },
+      {
+        "key": "B",
+        "text": "Air mendidih pada suhu 100 °C di permukaan laut."
+      },
+      {
+        "key": "C",
+        "text": "Jika kertas dibakar, kertas menjadi abu."
+      },
+      {
+        "key": "D",
+        "text": "Benda jatuh ke bawah karena gaya gravitasi."
+      },
+      {
+        "key": "E",
+        "text": "Es mencair jika dipanaskan."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kata \"cenderung\" menandai hubungan dari data. Bisa saja ada faktor lain, misalnya kebiasaan keluarga, yang memengaruhi sarapan dan nilai.",
+    "whyWrong": {
+      "B": "Ini fakta fisika yang terukur, bukan hubungan dua kecenderungan.",
+      "C": "Ini sebab-akibat langsung yang dapat diamati.",
+      "D": "Ini penjelasan sebab yang sudah mapan.",
+      "E": "Ini sebab-akibat langsung."
+    }
+  },
+  {
+    "id": "lip-korelasi-kausalitas-003",
+    "subtest": "lip",
+    "topic": "korelasi-kausalitas",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Sebuah iklan menyatakan, \"Bu Rina minum jamu X dan tidak pernah sakit selama setahun. Jadi jamu X mencegah penyakit.\" Kelemahan utama bukti itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bu Rina terlalu tua."
+      },
+      {
+        "key": "B",
+        "text": "Jamu X dijual di toko."
+      },
+      {
+        "key": "C",
+        "text": "Setahun terlalu lama."
+      },
+      {
+        "key": "D",
+        "text": "Bukti hanya berasal dari satu orang dan tidak ada pembanding."
+      },
+      {
+        "key": "E",
+        "text": "Iklan memakai nama orang."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pengalaman satu orang (anekdot) tidak cukup. Bu Rina mungkin memang jarang sakit. Perlu banyak orang dan kelompok pembanding yang tidak minum jamu X.",
+    "whyWrong": {
+      "A": "Usia bukan kelemahan utama bukti.",
+      "B": "Tempat penjualan tidak relevan dengan kekuatan bukti.",
+      "C": "Lamanya waktu bukan masalah utama.",
+      "E": "Nama bukan masalahnya; masalahnya bukti satu orang tanpa pembanding."
+    }
+  },
+  {
+    "id": "lip-korelasi-kausalitas-004",
+    "subtest": "lip",
+    "topic": "korelasi-kausalitas",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Sebuah survei menemukan bahwa anak yang memiliki banyak buku di rumah cenderung lebih lancar membaca. Faktor yang paling mungkin menjadi **variabel pengganggu** adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "warna sampul buku"
+      },
+      {
+        "key": "B",
+        "text": "jumlah halaman survei"
+      },
+      {
+        "key": "C",
+        "text": "perhatian dan kebiasaan membaca orang tua"
+      },
+      {
+        "key": "D",
+        "text": "kelancaran membaca anak"
+      },
+      {
+        "key": "E",
+        "text": "jumlah buku di rumah"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Variabel pengganggu memengaruhi kedua variabel. Orang tua yang suka membaca cenderung membeli banyak buku sekaligus mengajak anak membaca.",
+    "whyWrong": {
+      "A": "Warna sampul tidak mungkin memengaruhi kedua hal itu.",
+      "B": "Tidak berkaitan dengan kelancaran membaca anak.",
+      "D": "Itu hasil yang diukur, bukan pengganggu.",
+      "E": "Itu salah satu variabel yang dihubungkan, bukan pengganggu."
+    }
+  },
+  {
+    "id": "lip-korelasi-kausalitas-005",
+    "subtest": "lip",
+    "topic": "korelasi-kausalitas",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Untuk membuktikan bahwa program les membuat nilai matematika naik, rancangan yang paling kuat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "membandingkan nilai siswa yang memilih ikut les dengan yang tidak"
+      },
+      {
+        "key": "B",
+        "text": "menanyakan pendapat siswa yang ikut les"
+      },
+      {
+        "key": "C",
+        "text": "melihat nilai satu siswa sebelum dan sesudah les"
+      },
+      {
+        "key": "D",
+        "text": "membagi siswa secara acak ke kelompok les dan tanpa les, lalu membandingkan kenaikan nilainya"
+      },
+      {
+        "key": "E",
+        "text": "mengumpulkan testimoni guru les"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pembagian acak membuat kedua kelompok setara dalam hal lain, sehingga perbedaan kenaikan nilai dapat dikaitkan dengan les.",
+    "whyWrong": {
+      "A": "Siswa yang memilih ikut les bisa berbeda motivasinya.",
+      "B": "Pendapat bukan ukuran nilai.",
+      "C": "Satu siswa tidak cukup dan tanpa pembanding.",
+      "E": "Testimoni bukan bukti terukur."
+    }
+  },
+  {
+    "id": "lip-korelasi-kausalitas-006",
+    "subtest": "lip",
+    "topic": "korelasi-kausalitas",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Sebuah kota menambah lampu jalan pada bulan Juni. Pada bulan Juli, laporan pencurian turun. Simpulan yang paling hati-hati adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lampu jalan pasti menghentikan semua pencurian."
+      },
+      {
+        "key": "B",
+        "text": "Pencurian turun karena bulan Juli."
+      },
+      {
+        "key": "C",
+        "text": "Lampu jalan tidak berpengaruh."
+      },
+      {
+        "key": "D",
+        "text": "Pencuri pindah ke kota lain karena lampu."
+      },
+      {
+        "key": "E",
+        "text": "Penambahan lampu mungkin berperan, tetapi perlu data lebih lama dan pembanding dari wilayah tanpa lampu baru."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Penurunan sesudah perubahan belum tentu karena perubahan itu. Data lebih lama dan wilayah pembanding membantu menyingkirkan penjelasan lain.",
+    "whyWrong": {
+      "A": "Satu bulan data tidak cukup untuk kepastian.",
+      "B": "Tidak ada dasar bahwa bulan Juli sendiri menurunkan pencurian.",
+      "C": "Data tidak membuktikan tidak ada pengaruh.",
+      "D": "Tidak ada data tentang kota lain."
+    }
+  },
+  {
+    "id": "lip-korelasi-kausalitas-007",
+    "subtest": "lip",
+    "topic": "korelasi-kausalitas",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Dua survei tentang waktu belajar siswa memberi hasil berbeda. Survei A melibatkan 30 siswa dari satu kelas unggulan, survei B melibatkan 1.200 siswa dari 20 sekolah yang dipilih acak. Survei yang lebih tepat untuk menggambarkan siswa di provinsi itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "survei A, karena siswanya lebih rajin"
+      },
+      {
+        "key": "B",
+        "text": "survei B, karena sampelnya lebih besar dan lebih mewakili"
+      },
+      {
+        "key": "C",
+        "text": "survei A, karena lebih cepat dilakukan"
+      },
+      {
+        "key": "D",
+        "text": "keduanya sama baiknya"
+      },
+      {
+        "key": "E",
+        "text": "tidak ada yang dapat dipakai"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Sampel yang besar dan dipilih acak dari banyak sekolah lebih mewakili populasi daripada satu kelas khusus.",
+    "whyWrong": {
+      "A": "Kelas unggulan tidak mewakili seluruh siswa.",
+      "C": "Kecepatan tidak membuat sampel lebih mewakili.",
+      "D": "Sampel A kecil dan tidak mewakili.",
+      "E": "Survei B cukup baik untuk tujuan itu."
+    }
+  },
+  {
+    "id": "lip-korelasi-kausalitas-008",
+    "subtest": "lip",
+    "topic": "korelasi-kausalitas",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "Penelitian menemukan bahwa kota dengan lebih banyak rumah sakit memiliki lebih banyak kematian per tahun. Penjelasan yang paling masuk akal adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kota yang penduduknya banyak cenderung memiliki lebih banyak rumah sakit dan lebih banyak kematian."
+      },
+      {
+        "key": "B",
+        "text": "Rumah sakit menyebabkan kematian."
+      },
+      {
+        "key": "C",
+        "text": "Kematian menyebabkan rumah sakit dibangun di kota kecil."
+      },
+      {
+        "key": "D",
+        "text": "Data ini membuktikan rumah sakit berbahaya."
+      },
+      {
+        "key": "E",
+        "text": "Jumlah rumah sakit tidak berkaitan dengan penduduk."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Jumlah penduduk adalah variabel pengganggu. Perbandingan yang adil memakai angka per jumlah penduduk.",
+    "whyWrong": {
+      "B": "Ini mengabaikan faktor jumlah penduduk.",
+      "C": "Tidak sesuai dengan data.",
+      "D": "Hubungan tidak membuktikan sebab.",
+      "E": "Kota besar justru biasanya memiliki lebih banyak rumah sakit."
+    }
+  },
+  {
+    "id": "lip-korelasi-kausalitas-009",
+    "subtest": "lip",
+    "topic": "korelasi-kausalitas",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Seorang peneliti menemukan bahwa daerah dengan lebih banyak sekolah memiliki tingkat kejahatan lebih tinggi. Langkah analisis yang paling tepat sebelum menarik simpulan adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "langsung menutup sebagian sekolah"
+      },
+      {
+        "key": "B",
+        "text": "menyimpulkan bahwa sekolah menyebabkan kejahatan"
+      },
+      {
+        "key": "C",
+        "text": "membandingkan angka kejahatan per 1.000 penduduk dan memperhitungkan faktor seperti kepadatan penduduk"
+      },
+      {
+        "key": "D",
+        "text": "mengabaikan data karena tidak masuk akal"
+      },
+      {
+        "key": "E",
+        "text": "menghitung jumlah sekolah sekali lagi"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Daerah padat penduduk cenderung memiliki banyak sekolah dan banyak kejadian kejahatan. Memakai angka per penduduk dan memperhitungkan kepadatan membantu menyingkirkan pengganggu.",
+    "whyWrong": {
+      "A": "Ini kebijakan yang tidak didasarkan pada bukti sebab-akibat.",
+      "B": "Hubungan belum tentu sebab-akibat.",
+      "D": "Data tetap dapat dianalisis dengan benar.",
+      "E": "Menghitung ulang tidak mengatasi masalah pengganggu."
+    }
+  },
+  {
+    "id": "lip-korelasi-kausalitas-010",
+    "subtest": "lip",
+    "topic": "korelasi-kausalitas",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "Penelitian A melibatkan 50 relawan yang memilih sendiri apakah minum teh hijau setiap hari. Penelitian B membagi 2.000 orang secara acak ke kelompok teh hijau dan air putih selama dua tahun. Hasil A menunjukkan peminum teh lebih jarang sakit, sedangkan B tidak menemukan perbedaan. Sikap yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lebih mempercayai penelitian A karena hasilnya positif."
+      },
+      {
+        "key": "B",
+        "text": "Menganggap keduanya sama kuat sehingga tidak ada simpulan."
+      },
+      {
+        "key": "C",
+        "text": "Menyimpulkan teh hijau berbahaya."
+      },
+      {
+        "key": "D",
+        "text": "Menggabungkan hanya data peminum teh dari kedua penelitian."
+      },
+      {
+        "key": "E",
+        "text": "Lebih mempercayai penelitian B karena rancangannya acak, sampelnya besar, dan waktunya lebih lama."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Pada penelitian A, peminum teh mungkin berbeda dalam gaya hidup. Penelitian B dengan pembagian acak, sampel besar, dan waktu panjang memberi bukti yang lebih kuat.",
+    "whyWrong": {
+      "A": "Hasil positif tidak otomatis lebih benar.",
+      "B": "Rancangan B jauh lebih kuat.",
+      "C": "Tidak ada data yang menunjukkan bahaya.",
+      "D": "Membuang kelompok pembanding merusak analisis."
+    }
+  }
+]

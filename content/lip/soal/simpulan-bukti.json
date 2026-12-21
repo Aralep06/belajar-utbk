@@ -1,0 +1,381 @@
+[
+  {
+    "id": "lip-simpulan-bukti-001",
+    "subtest": "lip",
+    "topic": "simpulan-bukti",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lip-biopori",
+    "prompt": "Simpulan yang paling didukung oleh data dan penjelasan dalam teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Di halaman sekolah itu, lubang yang diisi sampah organik mempertahankan bahkan meningkatkan kemampuannya meresapkan air, sedangkan lubang kosong makin kurang efektif."
+      },
+      {
+        "key": "B",
+        "text": "Lubang biopori pasti menghilangkan banjir di seluruh Kota Bogor."
+      },
+      {
+        "key": "C",
+        "text": "Jenis sampah organik tidak memengaruhi kecepatan resapan."
+      },
+      {
+        "key": "D",
+        "text": "Lubang kosong sama baiknya dengan lubang berisi sampah organik dalam jangka panjang."
+      },
+      {
+        "key": "E",
+        "text": "Tanpa lubang, air tidak dapat meresap sama sekali ke dalam tanah."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Data petak B memburuk (30 → 36) dan petak C membaik (29 → 18). Penjelasan paragraf 4 (lumpur menutup lubang kosong, hewan tanah membuat pori di lubang berisi sampah) mendukung pola itu. Simpulan harus sebatas tempat dan waktu percobaan; klaim tentang seluruh kota terlalu luas.",
+    "whyWrong": {
+      "B": "Percobaan hanya pada tiga petak di satu halaman; tidak ada data tentang banjir kota.",
+      "C": "Percobaan tidak membandingkan jenis sampah organik.",
+      "D": "Pada pekan ke-4 lubang kosong 36 menit, jauh lebih lambat daripada 18 menit.",
+      "E": "Genangan petak A tetap hilang dalam 47–48 menit, jadi air tetap meresap."
+    }
+  },
+  {
+    "id": "lip-simpulan-bukti-002",
+    "subtest": "lip",
+    "topic": "simpulan-bukti",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-kendi",
+    "prompt": "Simpulan yang paling tepat berdasarkan percobaan Rina adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kendi tanah liat polos mendinginkan air, dan efeknya lebih besar di tempat yang kering dan berangin."
+      },
+      {
+        "key": "B",
+        "text": "Semua wadah tanah liat selalu mendinginkan air."
+      },
+      {
+        "key": "C",
+        "text": "Botol kaca membuat air lebih hangat daripada suhu awal."
+      },
+      {
+        "key": "D",
+        "text": "Kelembapan udara tidak berpengaruh pada suhu air kendi."
+      },
+      {
+        "key": "E",
+        "text": "Air kendi lebih sehat diminum daripada air botol kaca."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kendi polos lebih sejuk daripada wadah lain di kedua tempat, dan penurunannya lebih besar di beranda berangin (6 °C) daripada di gudang lembap (2 °C). Simpulan lain terlalu luas, bertentangan dengan data, atau di luar yang diukur.",
+    "whyWrong": {
+      "B": "Kendi tanah liat yang dicat tidak mendinginkan air.",
+      "C": "Air dalam botol kaca turun sedikit menjadi 29,5 °C, bukan naik.",
+      "D": "Kendi polos 24 °C di tempat kering dan 28 °C di tempat lembap; kelembapan berpengaruh.",
+      "E": "Percobaan hanya mengukur suhu, bukan kesehatan."
+    }
+  },
+  {
+    "id": "lip-simpulan-bukti-003",
+    "subtest": "lip",
+    "topic": "simpulan-bukti",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-sirih",
+    "prompt": "Simpulan berikut yang paling sesuai dengan hasil dan keterangan para mahasiswa adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ekstrak daun sirih dapat menggantikan antibiotik untuk mengobati infeksi kulit."
+      },
+      {
+        "key": "B",
+        "text": "Ekstrak daun sirih membunuh semua jenis bakteri."
+      },
+      {
+        "key": "C",
+        "text": "Ekstrak daun sirih menghambat *S. aureus* di cawan petri, tetapi khasiatnya pada luka manusia masih perlu diuji."
+      },
+      {
+        "key": "D",
+        "text": "Rebusan daun sirih terbukti menyembuhkan luka dalam sehari."
+      },
+      {
+        "key": "E",
+        "text": "Ekstrak daun sirih tidak memiliki daya antibakteri."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Data menunjukkan ada daya hambat di cawan petri. Paragraf 4 mengingatkan bahwa uji di cawan belum menunjukkan efek di tubuh manusia. Simpulan yang tepat harus memuat keduanya.",
+    "whyWrong": {
+      "A": "Daya hambatnya lebih lemah daripada antibiotik dan belum diuji pada manusia.",
+      "B": "Hanya satu jenis bakteri yang diuji.",
+      "D": "Tidak ada pengujian pada luka atau rebusan.",
+      "E": "Ekstrak menghasilkan zona hambat 6–11 mm."
+    }
+  },
+  {
+    "id": "lip-simpulan-bukti-004",
+    "subtest": "lip",
+    "topic": "simpulan-bukti",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-atap",
+    "prompt": "Simpulan yang paling tepat dari data percobaan adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Atap putih membuat ruangan lebih dingin daripada udara luar."
+      },
+      {
+        "key": "B",
+        "text": "Atap putih menurunkan suhu rumah sungguhan sebesar 5 °C."
+      },
+      {
+        "key": "C",
+        "text": "Warna atap tidak memengaruhi suhu ruangan."
+      },
+      {
+        "key": "D",
+        "text": "Pada hari cerah, mengecat atap seng model menjadi putih membuat suhu ruangannya mendekati suhu udara luar."
+      },
+      {
+        "key": "E",
+        "text": "Debu membuat atap putih lebih efektif."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Ruang beratap putih 31, 33, 33 °C, hampir sama dengan udara luar 30, 32, 32 °C, sedangkan atap abu-abu jauh lebih panas. Simpulan harus memperhatikan keterbatasan: data berasal dari model, bukan rumah sungguhan.",
+    "whyWrong": {
+      "A": "Suhu ruangan atap putih (31–33 °C) sedikit di atas atau sama dengan udara luar, tidak lebih dingin.",
+      "B": "Percobaan memakai model kecil; besar penurunan di rumah sungguhan belum diketahui.",
+      "C": "Data menunjukkan selisih 3–5 °C.",
+      "E": "Debu justru mengecilkan selisih suhu."
+    }
+  },
+  {
+    "id": "lip-simpulan-bukti-005",
+    "subtest": "lip",
+    "topic": "simpulan-bukti",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-jentik",
+    "prompt": "Simpulan yang paling tepat berdasarkan teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Program pemeriksaan jentik menghapus DBD sepenuhnya dari RW 03."
+      },
+      {
+        "key": "B",
+        "text": "Musim hujan tidak memengaruhi jumlah jentik."
+      },
+      {
+        "key": "C",
+        "text": "Warga RW 05 tidak memiliki bak mandi."
+      },
+      {
+        "key": "D",
+        "text": "Penurunan kasus DBD hanya disebabkan oleh program jentik."
+      },
+      {
+        "key": "E",
+        "text": "Program pemeriksaan jentik kemungkinan besar ikut menurunkan jumlah rumah berjentik di RW 03."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Kedua RW mulai dari angka yang mirip; RW 03 turun tajam setelah program, RW 05 tidak. Ini bukti yang cukup kuat, tetapi kata \"kemungkinan besar\" dan \"ikut\" tepat karena ada faktor lain yang disebut di paragraf 4.",
+    "whyWrong": {
+      "A": "Masih ada 3 kasus DBD di RW 03.",
+      "B": "Teks tidak menguji pengaruh musim; RW 05 tetap tinggi pada musim hujan.",
+      "C": "Tidak ada data seperti itu.",
+      "D": "Kepala puskesmas menyebut faktor lain juga berpengaruh."
+    }
+  },
+  {
+    "id": "lip-simpulan-bukti-006",
+    "subtest": "lip",
+    "topic": "simpulan-bukti",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-pasar",
+    "prompt": "Simpulan yang paling sesuai dengan data survei adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pasar tradisional di seluruh Indonesia tidak terancam oleh minimarket."
+      },
+      {
+        "key": "B",
+        "text": "Minimarket menguasai sebagian besar belanja rumah tangga."
+      },
+      {
+        "key": "C",
+        "text": "Warung tidak lagi dipilih oleh rumah tangga."
+      },
+      {
+        "key": "D",
+        "text": "Rumah tangga membelanjakan uang paling banyak di pasar tradisional."
+      },
+      {
+        "key": "E",
+        "text": "Di kecamatan itu, minimarket lebih banyak dipilih untuk barang kemasan, sedangkan pasar tradisional tetap unggul untuk bahan segar."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Data: sayur 62% dan ikan/daging 70% di pasar; sabun dan mi instan 55% di minimarket. Simpulan harus terbatas pada kecamatan itu dan pada frekuensi, bukan jumlah uang.",
+    "whyWrong": {
+      "A": "Survei hanya di satu kecamatan.",
+      "B": "Minimarket hanya unggul untuk sabun dan mi instan; survei tidak mengukur jumlah uang.",
+      "C": "Warung dipilih 25–30% responden.",
+      "D": "Survei tidak menanyakan jumlah rupiah."
+    }
+  },
+  {
+    "id": "lip-simpulan-bukti-007",
+    "subtest": "lip",
+    "topic": "simpulan-bukti",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-bahasa-ibu",
+    "prompt": "Simpulan yang paling didukung oleh teks adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bahasa Jawa dialek Banyumasan akan punah dalam sepuluh tahun."
+      },
+      {
+        "key": "B",
+        "text": "Ada tanda-tanda pergeseran bahasa di kalangan pelajar yang disurvei, karena penggunaan bahasa daerah menurun dari generasi tua ke generasi sebaya."
+      },
+      {
+        "key": "C",
+        "text": "Semua pelajar di Purwokerto tidak bisa berbahasa daerah."
+      },
+      {
+        "key": "D",
+        "text": "Media sosial adalah satu-satunya penyebab pergeseran bahasa."
+      },
+      {
+        "key": "E",
+        "text": "Pelajar yang memakai bahasa daerah lebih pintar daripada yang tidak."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Data paragraf 2 menunjukkan penurunan penggunaan dari kakek/nenek ke teman sebaya, sesuai dengan definisi pergeseran bahasa di paragraf 4. Simpulan tetap harus sebatas pelajar yang disurvei.",
+    "whyWrong": {
+      "A": "Teks tidak memuat data untuk meramalkan kepunahan.",
+      "C": "Banyak pelajar masih memakainya.",
+      "D": "Teks tidak menguji penyebab, apalagi penyebab tunggal.",
+      "E": "Tidak ada data tentang kepintaran."
+    }
+  },
+  {
+    "id": "lip-simpulan-bukti-008",
+    "subtest": "lip",
+    "topic": "simpulan-bukti",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "lip-merantau",
+    "prompt": "Tentukan apakah setiap simpulan berikut didukung oleh teks.",
+    "statements": [
+      {
+        "text": "Jumlah perantau di kota paling sedikit pada periode panen.",
+        "correct": true
+      },
+      {
+        "text": "Perantau dari desa itu tidak pernah kembali ke desa.",
+        "correct": false
+      },
+      {
+        "text": "Pola perantauan di desa itu mengikuti jadwal kegiatan pertanian.",
+        "correct": true
+      },
+      {
+        "text": "Uang kiriman perantau merugikan ekonomi keluarga di desa.",
+        "correct": false
+      }
+    ],
+    "explanation": "1. April 35 dan September 38 orang adalah angka terendah. Didukung.\n2. Jumlah perantau turun lagi pada musim panen dan tanam, jadi mereka pulang. Tidak didukung.\n3. Naik saat menunggu panen, turun saat tanam dan panen. Didukung.\n4. Kepala desa menyebut uang kiriman membantu membeli pupuk dan membayar sekolah. Tidak didukung."
+  },
+  {
+    "id": "lip-simpulan-bukti-009",
+    "subtest": "lip",
+    "topic": "simpulan-bukti",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-uang-saku",
+    "prompt": "Simpulan yang paling hati-hati dan sesuai dengan data adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat pengeluaran pasti melipatgandakan tabungan siswa."
+      },
+      {
+        "key": "B",
+        "text": "Uang saku harian membuat siswa tidak bisa menabung."
+      },
+      {
+        "key": "C",
+        "text": "Siswa yang tidak mencatat pengeluaran lebih boros di semua sekolah."
+      },
+      {
+        "key": "D",
+        "text": "Cara menerima uang saku tidak berkaitan dengan kebiasaan mencatat."
+      },
+      {
+        "key": "E",
+        "text": "Siswa yang mencatat pengeluaran cenderung menabung lebih banyak, tetapi perbedaan cara menerima uang saku mungkin ikut berperan."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Rata-rata tabungan 22% berbanding 9% menunjukkan hubungan. Namun, kelompok yang mencatat juga lebih banyak menerima uang saku mingguan/bulanan (75% berbanding 20%), jadi faktor itu bisa ikut menjelaskan perbedaan.",
+    "whyWrong": {
+      "A": "Data hanya menunjukkan hubungan, dan ada perbedaan lain antarkelompok.",
+      "B": "Data tidak menunjukkan tabungan nol pada kelompok mana pun.",
+      "C": "Data hanya dari satu sekolah.",
+      "D": "Tabel menunjukkan 75% berbanding 20%, jadi berkaitan."
+    }
+  },
+  {
+    "id": "lip-simpulan-bukti-010",
+    "subtest": "lip",
+    "topic": "simpulan-bukti",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lip-subak",
+    "prompt": "Berdasarkan seluruh teks, simpulan yang paling tepat tentang dampak berkurangnya sawah pada subak adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Subak akan bubar pada tahun 2030."
+      },
+      {
+        "key": "B",
+        "text": "Berkurangnya sawah membuat hama wereng hilang."
+      },
+      {
+        "key": "C",
+        "text": "Pariwisata adalah satu-satunya penyebab berkurangnya anggota subak."
+      },
+      {
+        "key": "D",
+        "text": "Iuran perawatan saluran air sudah turun karena anggotanya sedikit."
+      },
+      {
+        "key": "E",
+        "text": "Berkurangnya sawah dan anggota dapat membuat beban merawat saluran air bagi tiap petani yang tersisa makin berat."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Paragraf 3 menunjukkan sawah dan anggota berkurang. Paragraf 4 menjelaskan kekhawatiran bahwa iuran perawatan ditanggung makin sedikit petani. Gabungan keduanya mendukung simpulan bahwa beban per petani makin berat.",
+    "whyWrong": {
+      "A": "Teks tidak memuat ramalan semacam itu.",
+      "B": "Teks tidak mengaitkan luas sawah dengan hama.",
+      "C": "Teks hanya menyebut sebagian besar sawah berubah menjadi vila, rumah, dan toko; penyebab berkurangnya anggota tidak dirinci.",
+      "D": "Pengurus khawatir iuran ditanggung makin sedikit petani, bukan turun."
+    }
+  }
+]
