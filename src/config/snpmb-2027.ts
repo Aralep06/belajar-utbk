@@ -9,6 +9,9 @@ export const SNPMB_INFO_SOURCE = "Paparan Informasi Seleksi Masuk Perguruan Ting
 /** Tanggal ringkasan ini terakhir dicocokkan dengan sumbernya (YYYY-MM-DD). */
 export const SNPMB_INFO_UPDATED = "2026-12-21";
 
+/** Hari pertama pelaksanaan UTBK 2027 (resmi). Dipakai hitung mundur di Beranda dan rencana belajar. */
+export const UTBK_START_DATE = "2027-04-20";
+
 export type DateRow = { label: string; date: string; isNew?: boolean };
 
 export const PRINCIPLES = ["Fleksibel", "Adil", "Efisien", "Larangan berkonflik", "Transparan", "Akuntabel"];

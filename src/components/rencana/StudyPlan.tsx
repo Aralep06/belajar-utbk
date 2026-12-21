@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { SUBTESTS, SUBTEST_IDS } from "@/config/subtests";
 import { buildPlan, type PlanTopic, type PlanTopicInput } from "@/lib/plan";
-import { effectiveUtbkDate, localDate, type Progress } from "@/lib/progress/model";
+import { localDate, type Progress } from "@/lib/progress/model";
+import { UTBK_START_DATE } from "@/config/snpmb-2027";
 import { topicStats, type QuestionRef } from "@/lib/progress/stats";
 import { useHydrated, useProgress } from "@/lib/progress/store";
 
@@ -57,9 +58,8 @@ export function StudyPlan({ questions }: { questions: QuestionRef[] }) {
   if (!hydrated) return <div className="h-96 animate-pulse rounded-2xl bg-surface-2" aria-label="Menyusun rencana" />;
 
   const today = localDate(new Date());
-  const utbk = effectiveUtbkDate(progress.settings);
   const topics = planTopics(progress, questions);
-  const weeks = buildPlan({ today, utbkDate: utbk.date, subtests: SUBTEST_IDS, focus: progress.settings.focus, topics });
+  const weeks = buildPlan({ today, utbkDate: UTBK_START_DATE, subtests: SUBTEST_IDS, focus: progress.settings.focus, topics });
   const weak = new Set(topics.filter((t) => t.weak).map((t) => `${t.subtest}/${t.slug}`));
   const focusNames = SUBTESTS.filter((s) => progress.settings.focus.includes(s.id)).map((s) => s.shortName);
   const done = topics.filter((t) => t.percent >= 100).length;
@@ -71,8 +71,7 @@ export function StudyPlan({ questions }: { questions: QuestionRef[] }) {
         <div className="mr-auto max-w-3xl space-y-2">
           <h1 className="text-3xl font-bold">Rencana belajar</h1>
           <p className="text-lg">
-            Dari hari ini sampai UTBK {fmt(utbk.date, true)}
-            {utbk.isEstimate && <span className="text-muted"> (perkiraan)</span>}: {weeks.length} minggu. Subtes fokus:{" "}
+            Dari hari ini sampai UTBK {fmt(UTBK_START_DATE, true)}: {weeks.length} minggu. Subtes fokus:{" "}
             {focusNames.length ? focusNames.join(", ") : "belum dipilih"}.
           </p>
           <p className="text-sm text-muted">
@@ -83,7 +82,7 @@ export function StudyPlan({ questions }: { questions: QuestionRef[] }) {
         </div>
         <div className="no-print flex gap-2">
           <Link href="/pengaturan" className="rounded-lg border border-line px-4 py-2 font-semibold">
-            Ubah tanggal dan fokus
+            Ubah subtes fokus
           </Link>
           <button type="button" onClick={() => window.print()} className="rounded-lg bg-brand px-4 py-2 font-semibold text-brand-ink">
             Cetak / simpan PDF
@@ -108,7 +107,7 @@ export function StudyPlan({ questions }: { questions: QuestionRef[] }) {
 
       {weeks.length === 0 ? (
         <p className="rounded-xl border border-dashed border-line p-5 text-muted">
-          Tanggal UTBK sudah lewat. Atur tanggal baru di <Link href="/pengaturan" className="underline">pengaturan</Link>.
+          UTBK 2027 sudah dimulai. Lihat jadwal lengkapnya di <Link href="/informasi" className="underline">Informasi</Link>.
         </p>
       ) : (
         <ol className="space-y-3">

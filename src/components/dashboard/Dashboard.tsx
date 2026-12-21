@@ -3,7 +3,8 @@
 import Link from "next/link";
 import type { SubtestId } from "@/config/subtests";
 import { ProgressBar } from "@/components/ProgressBar";
-import { computeStreak, daysUntil, effectiveUtbkDate } from "@/lib/progress/model";
+import { computeStreak, daysUntil } from "@/lib/progress/model";
+import { UTBK_START_DATE } from "@/config/snpmb-2027";
 import { subtestStats, weakestTopics, type QuestionRef } from "@/lib/progress/stats";
 import { useHydrated, useProgress } from "@/lib/progress/store";
 import { summarize } from "@/lib/exam/score";
@@ -34,8 +35,7 @@ export function Dashboard({ subtests, questions }: { subtests: DashSubtest[]; qu
   const hydrated = useHydrated();
   const now = new Date();
   const { settings } = progress;
-  const utbk = effectiveUtbkDate(settings);
-  const days = daysUntil(utbk.date, now);
+  const days = daysUntil(UTBK_START_DATE, now);
   const streak = computeStreak(progress.activeDays, now);
 
   const focus = new Set(settings.focus);
@@ -55,16 +55,10 @@ export function Dashboard({ subtests, questions }: { subtests: DashSubtest[]; qu
           <p className="text-5xl font-bold tabular-nums text-brand">{days >= 0 ? days : 0}</p>
           <p className="mt-1">hari lagi</p>
           <p className="mt-3 text-sm text-muted">
-            {formatDate(utbk.date)}
-            {utbk.isEstimate && (
-              <>
-                {" "}
-                <span className="rounded bg-accent-soft px-1.5 py-0.5 font-semibold text-ink">perkiraan</span>
-              </>
-            )}
+            Mulai {formatDate(UTBK_START_DATE)}
           </p>
-          <Link href="/pengaturan" className="mt-2 inline-block text-sm text-brand underline underline-offset-4">
-            Atur tanggal
+          <Link href="/informasi" className="mt-2 inline-block text-sm text-brand underline underline-offset-4">
+            Jadwal lengkap
           </Link>
         </Card>
         <Card title="Streak harian">
