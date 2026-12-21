@@ -431,6 +431,17 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
   file itu. Isian tanggal UTBK di Pengaturan dihapus (permintaan Fathir); field `settings.utbkDate` tetap ada di skema
   progres dan sinkronisasi hanya supaya data lama tetap valid, dan tidak dibaca lagi.
 
+## Data PTN dan target (2026-12-21)
+
+- Pilihan PTN dan prodi di Pengaturan > Target memakai `src/data/ptn-snpmb.json` (146 PTN; SNBT dan SNBP 2026), dibuat dari
+  Excel Fathir dengan `python3 scripts/import-ptn.py <file.xlsx> src/data/ptn-snpmb.json`. Jangan diubah manual. Tahun, sumber
+  (SNPMB, diolah analitica.id), dan singkatan PTN untuk pencarian ada di `src/config/ptn.ts`.
+- Fungsi murni di `src/lib/ptn/model.ts` (dites di `tests/ptn.test.ts`), klien memuat `/data/ptn` dan `/data/ptn/<kode>` (statis)
+  lewat `useTarget`. Komponen di `src/components/ptn/`.
+- Target tersimpan sebagai teks di `settings.targetPtn` (nama) dan `targetProdi` ("Nama (Jenjang)"), jadi skema progres dan
+  sinkronisasi tidak berubah dan isian bebas yang lama tetap tampil.
+- **Target skor selalu isian pengguna** (keputusan Fathir): jangan diisi atau disarankan dari data prodi.
+
 ## Halaman (target)
 
 `/`, `/subtes/[id]`, `/subtes/[id]/[topik]`, `/subtes/[id]/diagnostik`, `/latihan/[id]`,

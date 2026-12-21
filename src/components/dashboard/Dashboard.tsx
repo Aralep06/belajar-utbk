@@ -3,6 +3,7 @@
 import Link from "next/link";
 import type { SubtestId } from "@/config/subtests";
 import { ProgressBar } from "@/components/ProgressBar";
+import { TargetSummary } from "@/components/ptn/TargetSummary";
 import { computeStreak, daysUntil } from "@/lib/progress/model";
 import { UTBK_START_DATE } from "@/config/snpmb-2027";
 import { subtestStats, weakestTopics, type QuestionRef } from "@/lib/progress/stats";
@@ -70,26 +71,11 @@ export function Dashboard({ subtests, questions }: { subtests: DashSubtest[]; qu
         </Card>
         <Card title="Target">
           {hasTarget ? (
-            <dl className="space-y-1">
-              {settings.targetPtn && (
-                <div>
-                  <dt className="sr-only">PTN</dt>
-                  <dd className="text-lg font-bold">{settings.targetPtn}</dd>
-                </div>
-              )}
-              {settings.targetProdi && (
-                <div>
-                  <dt className="sr-only">Program studi</dt>
-                  <dd>{settings.targetProdi}</dd>
-                </div>
-              )}
-              {settings.targetScore !== null && (
-                <div className="text-sm text-muted">
-                  <dt className="inline">Target skor: </dt>
-                  <dd className="inline font-semibold text-ink">{settings.targetScore}</dd>
-                </div>
-              )}
-            </dl>
+            <TargetSummary
+              targetPtn={settings.targetPtn}
+              targetProdi={settings.targetProdi}
+              targetScore={settings.targetScore}
+            />
           ) : (
             <p className="text-muted">Belum ada target PTN, prodi, atau skor.</p>
           )}
