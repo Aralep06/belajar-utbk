@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { DEFAULT_UTBK_DATE } from "@/config/site";
 import { SUBTESTS, type SubtestId } from "@/config/subtests";
 import {
   THEMES,
@@ -75,28 +74,6 @@ export function SettingsForm() {
           {message.text}
         </p>
       )}
-
-      <Section title="Tanggal UTBK" desc="Jadwal UTBK 2027 belum resmi. Kalau dikosongkan, dipakai perkiraan.">
-        <div className="flex flex-wrap items-center gap-3">
-          <label htmlFor="utbk-date" className="sr-only">
-            Tanggal UTBK
-          </label>
-          <input
-            id="utbk-date"
-            type="date"
-            value={s.utbkDate ?? ""}
-            onChange={(e) => save({ utbkDate: e.target.value || null })}
-            className={`${field} w-auto`}
-          />
-          {s.utbkDate ? (
-            <button type="button" onClick={() => save({ utbkDate: null })} className="text-sm text-brand underline underline-offset-4">
-              Kembali ke perkiraan
-            </button>
-          ) : (
-            <span className="text-sm text-muted">Sekarang memakai perkiraan {DEFAULT_UTBK_DATE.split("-").reverse().join("/")}.</span>
-          )}
-        </div>
-      </Section>
 
       <Section title="Subtes fokus" desc="Subtes fokus tampil paling atas dan diprioritaskan di rencana belajar.">
         <fieldset>

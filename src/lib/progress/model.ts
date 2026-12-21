@@ -4,7 +4,6 @@
  */
 import { z } from "zod";
 import { DEFAULT_FOCUS_SUBTESTS, SUBTEST_IDS } from "@/config/subtests";
-import { DEFAULT_UTBK_DATE } from "@/config/site";
 import type { GradeResult } from "@/lib/grading";
 
 /**
@@ -90,7 +89,7 @@ export const THEMES = ["system", "light", "dark"] as const;
 export type Theme = (typeof THEMES)[number];
 
 export const settingsSchema = z.object({
-  /** null = belum diisi, pakai perkiraan */
+  /** Tidak dipakai lagi sejak jadwal UTBK 2027 resmi (tanggal dari UTBK_START_DATE); disimpan agar data lama tetap valid. */
   utbkDate: isoDate.nullable(),
   /** subtes yang sudah tidak ada (mis. "lbi" sebelum format 2027) dibuang, bukan membuat pengaturan gagal dibaca */
   focus: z.preprocess(
@@ -235,10 +234,6 @@ export function computeStreak(activeDays: string[], now: Date): number {
     day = addDays(day, -1);
   }
   return n;
-}
-
-export function effectiveUtbkDate(s: Settings): { date: string; isEstimate: boolean } {
-  return s.utbkDate ? { date: s.utbkDate, isEstimate: false } : { date: DEFAULT_UTBK_DATE, isEstimate: true };
 }
 
 /** Selisih hari kalender dari hari ini (lokal) ke tanggal target. */

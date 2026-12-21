@@ -52,7 +52,7 @@ PU: 30 soal / 30 menit dalam tiga sub-bagian berurutan induktif, deduktif, kuant
 ## Struktur folder
 
 ```
-src/config/site.ts          nama web, tanggal UTBK perkiraan (20 April 2027, berlabel "perkiraan")
+src/config/site.ts          nama web, URL production, kontak, tanggal versi legal
 src/config/subtests.ts      satu-satunya sumber data subtes dan topik
 src/lib/schema.ts           skema Zod: Question, Stimulus, Tryout, frontmatter MDX
 src/lib/grading.ts          penilaian keempat tipe soal + parser isian angka
@@ -427,6 +427,9 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
 - Isinya ada di `src/config/snpmb-2027.ts` (kutipan informasi resmi, bukan konfigurasi latihan). Halaman membandingkan
   komposisi resmi dengan `subtests.ts`: kalau sama, catatannya menyebut latihan sudah format 2027; kalau berbeda, selisihnya
   ditampilkan.
+- Hitung mundur Beranda dan rencana belajar memakai `UTBK_START_DATE` (20 April 2027, hari pertama UTBK resmi) dari
+  file itu. Isian tanggal UTBK di Pengaturan dihapus (permintaan Fathir); field `settings.utbkDate` tetap ada di skema
+  progres dan sinkronisasi hanya supaya data lama tetap valid, dan tidak dibaca lagi.
 
 ## Halaman (target)
 
