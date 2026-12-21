@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SITE_NAME } from "@/config/site";
+import { PTN_DATA_YEAR, PTN_SOURCE } from "@/config/ptn";
 import { SOURCES } from "@/config/sources";
 import { EXAM_FORMAT, SUBTESTS, formatMinutes, totalMinutes, totalQuestions } from "@/config/subtests";
 
@@ -39,6 +40,12 @@ export default function Page() {
           </li>
         ))}
       </ul>
+      <h2>Data PTN dan program studi</h2>
+      <p>
+        Kuota dan peminat di pilihan target berasal dari data {PTN_SOURCE.origin} {PTN_DATA_YEAR} yang diolah{" "}
+        <a href={PTN_SOURCE.url}>{PTN_SOURCE.author}</a>. Angkanya bisa berubah, jadi cek lagi di situs SNPMB sebelum
+        mendaftar. Target skor kamu isi sendiri; web ini tidak menghitung skor aman per prodi.
+      </p>
       <p>Web ini nonkomersial: tidak dijual, tidak berbayar, dan tidak memasang iklan.</p>
       <h2>Data kamu</h2>
       <p>

@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import { SUBTESTS, type SubtestId } from "@/config/subtests";
+import { TargetFields } from "@/components/ptn/TargetFields";
 import {
   THEMES,
   defaultProgress,
@@ -95,15 +96,8 @@ export function SettingsForm() {
       </Section>
 
       <Section title="Target">
+        <TargetFields targetPtn={s.targetPtn} targetProdi={s.targetProdi} onChange={save} />
         <div className="grid gap-3 sm:grid-cols-2">
-          <label className="space-y-1">
-            <span className="text-sm font-semibold">PTN tujuan</span>
-            <input className={field} value={s.targetPtn} maxLength={120} onChange={(e) => save({ targetPtn: e.target.value })} />
-          </label>
-          <label className="space-y-1">
-            <span className="text-sm font-semibold">Program studi</span>
-            <input className={field} value={s.targetProdi} maxLength={120} onChange={(e) => save({ targetProdi: e.target.value })} />
-          </label>
           <label className="space-y-1">
             <span className="text-sm font-semibold">Target skor</span>
             <input
