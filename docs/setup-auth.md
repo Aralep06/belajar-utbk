@@ -118,15 +118,39 @@ membutuhkan tabel baru.
 ## 5. Environment Variables Vercel dan deploy
 
 1. Buka [vercel.com](https://vercel.com) → proyek `belajar-utbk-vtrn28` → **Settings → Environment Variables**.
-2. Tambahkan kelima variabel untuk environment **Production** (dan **Preview** kalau perlu):
+2. Tambahkan kelima variabel untuk environment **Production**:
    - `BETTER_AUTH_SECRET`: rahasia baru khusus production (langkah 2). Centang **Sensitive**.
-   - `BETTER_AUTH_URL`: `https://belajar-utbk-vtrn28.vercel.app` (atau domain sendiri).
-   - `DATABASE_URL`: connection string Neon branch production (pooled).
-   - `GOOGLE_CLIENT_ID` dan `GOOGLE_CLIENT_SECRET` (centang **Sensitive** untuk secret).
-3. Jalankan `npm run db:migrate` ke database production (langkah 4).
-4. Push ke `main` (Vercel deploy otomatis) atau klik **Redeploy** di tab **Deployments**. Variabel baru
-   hanya terbaca oleh deploy yang dibuat setelah variabel disimpan.
-5. Cek: buka `/api/auth/ok` (harus menjawab `{"ok":true}`), lalu coba daftar dan masuk.
+   - `BETTER_AUTH_URL`: `https://belajar-utbk-vtrn28.vercel.app` (tanpa garis miring di akhir).
+   - `DATABASE_URL`: connection string Neon branch production (pooled, ada `-pooler` di host).
+   - `GOOGLE_CLIENT_ID` dan `GOOGLE_CLIENT_SECRET` (centang **Sensitive** untuk secret). Boleh menyusul;
+     tanpa keduanya tombol Google tidak tampil.
+3. Jalankan migrasi ke database production dari komputer sendiri (langkah 4):
+   `DATABASE_URL="postgresql://…pooler…/neondb?sslmode=require" npm run db:migrate`.
+4. Buka tab **Deployments**, pilih deploy production teratas, klik **⋯ → Redeploy**. Variabel baru hanya
+   terbaca oleh deploy yang dibuat setelah variabel disimpan. Push berikutnya ke `main` juga otomatis memakainya.
+5. Cek cepat setelah deploy selesai:
+   - `https://belajar-utbk-vtrn28.vercel.app/api/auth/ok` menjawab `{"ok":true}`.
+   - Membuka `/` tanpa masuk mengalihkan ke `/masuk?next=…`; `/tentang` terbuka tanpa masuk.
+   - Daftar akun baru di `/daftar`, lalu jalankan checklist lengkap di [uji-manual.md](uji-manual.md).
+
+### Deploy preview (pull request)
+
+Setiap pull request mendapat alamat preview `belajar-utbk-vtrn28-git-<branch>-aralep.vercel.app`. Alamat itu
+tidak ada di `trustedOrigins` dan di redirect URI Google, jadi **daftar/masuk sengaja tidak dipakai di preview**.
+Jangan isi variabel auth untuk environment **Preview** (terutama jangan pakai database production di sana).
+Preview tetap bisa dicek lewat mode tamu. Fitur akun dicoba di komputer sendiri (`npm run dev`) dan di production.
+
+### Kalau ada masalah
+
+| Gejala | Penyebab dan solusi |
+|---|---|
+| `/api/auth/ok` error 500, log Vercel: "You are using the default secret" | `BETTER_AUTH_SECRET` belum diisi untuk Production, atau belum redeploy setelah diisi. |
+| Halaman belajar tetap jalan (mode tamu) tapi daftar/masuk gagal "Terjadi kesalahan. Coba lagi sebentar lagi." | Variabel auth atau database belum lengkap. Cek **Logs** di Vercel untuk baris `[auth]`. |
+| Daftar gagal, log: `relation "user" does not exist` | Migrasi belum dijalankan ke database production (langkah 3). |
+| Masuk ditolak `INVALID_ORIGIN` / 403 | Alamat yang dibuka tidak sama dengan `PRODUCTION_URL` (`src/config/site.ts`) atau `BETTER_AUTH_URL`. |
+| Google: `redirect_uri_mismatch` | Redirect URI di Google Console tidak sama persis dengan `BETTER_AUTH_URL` + `/api/auth/callback/google`. |
+| Google: "akses diblokir"/hanya kamu yang bisa masuk | Aplikasi OAuth masih berstatus Testing; tambahkan test user atau **Publish app** (langkah 3.4). |
+| Terlalu banyak percobaan (429) | Rate limit: 5 kali masuk / 3 kali daftar per menit per IP. Tunggu satu menit. |
 
 Kalau memakai domain sendiri, ganti `BETTER_AUTH_URL`, tambahkan domain itu di `PRODUCTION_URL`
 (`src/config/site.ts`, dipakai sebagai trustedOrigins), dan tambahkan origin + redirect URI-nya di Google.

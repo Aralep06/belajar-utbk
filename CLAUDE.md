@@ -68,6 +68,7 @@ src/auth/                   semua kode autentikasi (Better Auth)
 src/db/                     koneksi Drizzle + skema database
 drizzle/                    file migrasi SQL
 docs/setup-auth.md          panduan Neon, rahasia, Google OAuth, migrasi, Vercel
+docs/uji-manual.md          checklist uji manual autentikasi (jalankan setelah deploy)
 ```
 
 ## Skema data
@@ -385,6 +386,18 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
     State disimpan di `belajar-utbk:sinkron:<uid>`. `flushSync()` dipanggil `SignOutButton` sebelum keluar; kalau gagal
     (offline), dialog memperingatkan bahwa progres yang belum terkirim akan hilang. `useSyncStatus` +
     `SyncStatusText` menampilkan status di Pengaturan dan Akun.
+
+- **Fase F (uji dan deploy):**
+  - Aturan akses halaman dipisah ke `src/auth/access.ts` (`accessLevel`, `canAccess`, fungsi murni) dan dipakai
+    middleware. Tes: `tests/auth-access.test.ts` (aturan + pola matcher dibaca dari `src/middleware.ts`),
+    `tests/auth-guest.test.ts` (cookie tamu, pemindahan data v1 dengan localStorage tiruan, pemisahan per mode),
+    `tests/auth-redirect.test.ts`, `tests/progress-v2.test.ts` (penggabungan), `tests/sync.test.ts`.
+  - `server.ts` memasang penangan pada `auth.$context`: tanpa itu, konfigurasi yang belum lengkap di production
+    (mis. `BETTER_AUTH_SECRET` kosong) menjadi unhandledRejection yang menjatuhkan middleware di Vercel
+    (`MIDDLEWARE_INVOCATION_FAILED`, semua halaman 500). Sekarang halaman publik dan mode tamu tetap jalan, endpoint
+    auth gagal dengan log `[auth] …`.
+  - Deploy preview tidak memakai auth (origin preview tidak di `trustedOrigins`); variabel auth hanya untuk Production.
+  - Checklist uji manual di `docs/uji-manual.md`; panduan deploy dan tabel masalah umum di `docs/setup-auth.md` langkah 5.
 
 ## Halaman (target)
 

@@ -3,19 +3,14 @@ import { NextResponse, type NextRequest } from "next/server";
 import { auth } from "@/auth/server";
 import { GUEST_COOKIE, isGuestValue } from "@/auth/guest";
 import { signInHref } from "@/auth/redirect";
+import { canAccess } from "@/auth/access";
 
 /**
  * Lapisan pertama perlindungan halaman (Next 15.5, runtime nodejs supaya bisa memanggil auth.api.getSession).
- * - Publik: /masuk, /daftar, /tentang, /api/*, data statis, dan aset (lihat matcher).
- * - Halaman belajar: pengguna yang masuk atau tamu (cookie mode tamu); selain itu ke /masuk?next=<path>.
- * - Khusus akun: /akun (cookie tamu tidak cukup).
+ * Aturannya di src/auth/access.ts; /api/*, data statis, dan aset dikecualikan lewat matcher.
+ * Kalau ditolak, pengunjung diarahkan ke /masuk?next=<path>.
  * Halaman dan API akun tetap memeriksa sesi sendiri; middleware ini bukan satu-satunya pengaman.
  */
-const PUBLIC = ["/masuk", "/daftar", "/tentang"];
-const ACCOUNT_ONLY = ["/akun"];
-
-const matches = (pathname: string, list: string[]) => list.some((p) => pathname === p || pathname.startsWith(p + "/"));
-
 async function hasSession(request: NextRequest): Promise<boolean> {
   // Tanpa cookie sesi sama sekali, tidak perlu bertanya ke server auth.
   if (!getSessionCookie(request)) return false;
@@ -25,11 +20,11 @@ async function hasSession(request: NextRequest): Promise<boolean> {
 
 export async function middleware(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
-  if (matches(pathname, PUBLIC)) return NextResponse.next();
-
-  const accountOnly = matches(pathname, ACCOUNT_ONLY);
-  if (!accountOnly && isGuestValue(request.cookies.get(GUEST_COOKIE)?.value)) return NextResponse.next();
-  if (await hasSession(request)) return NextResponse.next();
+  const allowed = await canAccess(pathname, {
+    guest: isGuestValue(request.cookies.get(GUEST_COOKIE)?.value),
+    hasSession: () => hasSession(request),
+  });
+  if (allowed) return NextResponse.next();
 
   return NextResponse.redirect(new URL(signInHref(pathname + search), request.url));
 }
