@@ -8,6 +8,7 @@ const MAIN_NAV = [
   { href: "/", label: "Beranda" },
   { href: "/tryout", label: "Tryout" },
   { href: "/soal-snbt", label: "Soal SNBT" },
+  { href: "/informasi", label: "Informasi" },
   { href: "/rencana", label: "Rencana" },
   { href: "/bank-kesalahan", label: "Bank kesalahan" },
   { href: "/bookmark", label: "Bookmark" },
@@ -25,10 +26,10 @@ export function SiteHeader() {
           <span aria-hidden className="grid size-8 place-items-center rounded-lg bg-brand font-serif text-lg text-brand-ink">
             B
           </span>
-          <span className="text-lg">{SITE_NAME}</span>
+          <span className="whitespace-nowrap text-lg">{SITE_NAME}</span>
         </Link>
-        <nav aria-label="Menu utama" className="ml-auto hidden md:block">
-          <ul className="flex gap-1 text-sm">
+        <nav aria-label="Menu utama" className="ml-auto hidden lg:block">
+          <ul className="flex gap-0.5 text-sm">
             {MAIN_NAV.map((n) => (
               <li key={n.href}>
                 <NavLink href={n.href} exact={n.href === "/"}>
@@ -38,7 +39,7 @@ export function SiteHeader() {
             ))}
           </ul>
         </nav>
-        <details className="relative ml-auto md:hidden">
+        <details className="relative ml-auto lg:hidden">
           <summary className="cursor-pointer list-none rounded-lg border border-line px-3 py-1.5 text-sm font-semibold">
             Menu
           </summary>

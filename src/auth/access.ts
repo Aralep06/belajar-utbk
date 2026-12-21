@@ -1,11 +1,11 @@
 /**
  * Aturan akses halaman (fungsi murni, dipakai middleware dan dites di tests/auth-access.test.ts).
- * - publik: /masuk, /daftar, /tentang, /privasi, /ketentuan (API dan aset sudah dikecualikan oleh matcher middleware)
+ * - publik: /masuk, /daftar, /tentang, /privasi, /ketentuan, /informasi (API dan aset sudah dikecualikan oleh matcher middleware)
  * - belajar: pengguna yang masuk atau tamu
  * - akun: hanya pengguna yang masuk (cookie tamu tidak cukup)
  * Ini lapisan pertama saja: halaman dan API akun tetap memeriksa sesi sendiri.
  */
-export const PUBLIC_PATHS = ["/masuk", "/daftar", "/tentang", "/privasi", "/ketentuan"] as const;
+export const PUBLIC_PATHS = ["/masuk", "/daftar", "/tentang", "/privasi", "/ketentuan", "/informasi"] as const;
 export const ACCOUNT_PATHS = ["/akun"] as const;
 
 export type AccessLevel = "public" | "learn" | "account";
