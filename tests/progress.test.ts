@@ -1,3 +1,4 @@
+import { SNBT, UTBK_START_DATE } from "@/config/snpmb-2027";
 import { describe, expect, it } from "vitest";
 import {
   MAX_TRYOUT_HISTORY,
@@ -6,7 +7,6 @@ import {
   computeStreak,
   daysUntil,
   defaultProgress,
-  effectiveUtbkDate,
   exportProgress,
   importProgress,
   normalizeStored,
@@ -50,11 +50,12 @@ describe("model progres", () => {
     expect(computeStreak([], at(2026, 12, 4))).toBe(0);
   });
 
-  it("memakai tanggal UTBK perkiraan sampai pengguna mengisi tanggal", () => {
-    const p = defaultProgress();
-    expect(effectiveUtbkDate(p.settings)).toEqual({ date: "2027-04-20", isEstimate: true });
-    const q = updateSettings(p, { utbkDate: "2027-04-25" });
-    expect(effectiveUtbkDate(q.settings)).toEqual({ date: "2027-04-25", isEstimate: false });
+  it("hitung mundur memakai tanggal mulai UTBK resmi yang sama dengan halaman Informasi", () => {
+    const [y, m, d] = UTBK_START_DATE.split("-").map(Number);
+    const months = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
+    const held = SNBT.dates.find((r) => r.label === "Pelaksanaan UTBK");
+    expect(held?.date.startsWith(`${d}`)).toBe(true);
+    expect(held?.date).toContain(`${months[m - 1]} ${y}`);
     expect(daysUntil("2027-04-20", at(2026, 12, 7, 23))).toBe(134);
     expect(daysUntil("2026-12-07", at(2026, 12, 7))).toBe(0);
   });
