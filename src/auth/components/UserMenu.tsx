@@ -50,7 +50,7 @@ export function UserMenu() {
     <details className="relative">
       <summary
         className="flex cursor-pointer list-none items-center gap-2 rounded-lg px-1 py-1 text-sm font-semibold"
-        aria-label={`Akun: ${name}`}
+        aria-label={`${name}, menu akun`}
       >
         <span aria-hidden className="grid size-8 place-items-center rounded-full bg-brand-soft text-brand">
           {initial}

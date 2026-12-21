@@ -26,6 +26,11 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
         <h1 className="text-3xl font-bold">Masuk</h1>
         <p className="text-muted">Masuk supaya progres belajarmu di {SITE_NAME} tersimpan di akun.</p>
       </div>
+      {sp.akun === "dihapus" && (
+        <p role="status" className="rounded-lg bg-ok-soft p-3 font-semibold text-ok">
+          Akunmu dan seluruh progresnya sudah dihapus dari server.
+        </p>
+      )}
       {oauthError && (
         <p role="alert" className="rounded-lg bg-bad-soft p-3 font-semibold text-bad">
           {oauthError}
@@ -40,6 +45,17 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
       <SignInForm next={next} />
       <OrDivider />
       <GuestButton next={next} />
+      <p className="text-center text-sm text-muted">
+        Dengan masuk, termasuk membuat akun baru lewat Google, kamu menyetujui{" "}
+        <Link href="/ketentuan" className="underline underline-offset-4">
+          Ketentuan Layanan
+        </Link>{" "}
+        dan{" "}
+        <Link href="/privasi" className="underline underline-offset-4">
+          Kebijakan Privasi
+        </Link>
+        . Belum 18 tahun? Minta izin orang tua atau wali sebelum membuat akun.
+      </p>
       <p className="text-center text-sm">
         Belum punya akun?{" "}
         <Link href={daftar} className="font-semibold text-brand underline underline-offset-4">

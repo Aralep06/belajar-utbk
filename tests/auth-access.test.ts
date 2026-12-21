@@ -8,6 +8,8 @@ describe("aturan akses halaman", () => {
     ["/masuk", "public"],
     ["/daftar", "public"],
     ["/tentang", "public"],
+    ["/privasi", "public"],
+    ["/ketentuan", "public"],
     ["/akun", "account"],
     ["/akun/apa-saja", "account"],
     ["/", "learn"],

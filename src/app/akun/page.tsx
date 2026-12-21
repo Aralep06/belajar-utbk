@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { headers } from "next/headers";
+import { DeleteAccountButton } from "@/auth/components/DeleteAccountButton";
 import { LinkGoogleButton } from "@/auth/components/LinkGoogleButton";
 import { SignOutButton } from "@/auth/components/SignOutButton";
 import { SyncStatusText } from "@/auth/components/SyncStatusText";
@@ -82,6 +84,19 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
         <p className="text-sm text-muted">Keluar dari akun di perangkat ini. Sesi di server langsung dicabut.</p>
         <div className="flex flex-wrap items-center gap-3">
           <SignOutButton className="rounded-lg border-2 border-bad px-4 py-2 font-semibold text-bad disabled:opacity-60" />
+        </div>
+      </section>
+      <section className="space-y-3 rounded-2xl border border-line bg-surface p-5">
+        <h2 className="text-lg font-bold">Hapus akun</h2>
+        <p className="text-sm text-muted">
+          Menghapus akun, tautan Google, dan seluruh progres di server secara permanen.{" "}
+          {hasPassword
+            ? "Kamu akan diminta memasukkan password."
+            : "Demi keamanan, kalau sudah lebih dari sehari sejak terakhir masuk, keluar lalu masuk lagi dulu."}{" "}
+          Lihat <Link href="/privasi" className="underline">Kebijakan Privasi</Link>.
+        </p>
+        <div className="flex flex-wrap items-center gap-3">
+          <DeleteAccountButton userId={user.id} hasPassword={hasPassword} />
         </div>
       </section>
     </div>
