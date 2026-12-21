@@ -4,12 +4,13 @@ import {
   SUBTEST_IDS,
   formatMinutes,
   secondsPerQuestion,
+  subtestLabel,
   totalMinutes,
   totalQuestions,
 } from "@/config/subtests";
 
 describe("konfigurasi subtes", () => {
-  it("memuat 7 subtes UTBK 2026 dengan total 160 soal dan 195 menit", () => {
+  it("memuat 7 subtes UTBK 2027 dengan total 160 soal dan 195 menit", () => {
     expect(SUBTESTS.map((s) => s.id)).toEqual([...SUBTEST_IDS]);
     expect(totalQuestions()).toBe(160);
     expect(totalMinutes()).toBe(195);
@@ -39,9 +40,28 @@ describe("konfigurasi subtes", () => {
   });
 
   it("menghitung detik per soal dari konfigurasi", () => {
-    const lbi = SUBTESTS.find((s) => s.id === "lbi")!;
-    expect(secondsPerQuestion(lbi)).toBe(85);
+    const lip = SUBTESTS.find((s) => s.id === "lip")!;
+    expect(secondsPerQuestion(lip)).toBe(85);
     expect(secondsPerQuestion(SUBTESTS[0])).toBe(60);
     expect(formatMinutes(42.5)).toBe("42,5 menit");
+  });
+});
+
+describe("format UTBK 2027", () => {
+  it("Literasi Ilmu Pengetahuan menggantikan Literasi dalam Bahasa Indonesia", () => {
+    const ids = SUBTESTS.map((s) => s.id);
+    expect(ids).toContain("lip");
+    expect(ids).not.toContain("lbi");
+    const lip = SUBTESTS.find((s) => s.id === "lip")!;
+    expect(lip.name).toBe("Literasi Ilmu Pengetahuan");
+    expect(lip.questions).toBe(30);
+    expect(lip.group).toBe("Literasi");
+  });
+
+  it("hasil lama yang memuat LBI tetap diberi nama yang terbaca", () => {
+    expect(subtestLabel("lbi")).toBe("Literasi dalam Bahasa Indonesia (format 2026)");
+    expect(subtestLabel("lbi", true)).toBe("LBI");
+    expect(subtestLabel("lip", true)).toBe("LIP");
+    expect(subtestLabel("xx")).toBe("xx");
   });
 });

@@ -91,7 +91,11 @@ export type Theme = (typeof THEMES)[number];
 export const settingsSchema = z.object({
   /** Tidak dipakai lagi sejak jadwal UTBK 2027 resmi (tanggal dari UTBK_START_DATE); disimpan agar data lama tetap valid. */
   utbkDate: isoDate.nullable(),
-  focus: z.array(z.enum(SUBTEST_IDS)),
+  /** subtes yang sudah tidak ada (mis. "lbi" sebelum format 2027) dibuang, bukan membuat pengaturan gagal dibaca */
+  focus: z.preprocess(
+    (v) => (Array.isArray(v) ? v.filter((x) => (SUBTEST_IDS as readonly unknown[]).includes(x)) : v),
+    z.array(z.enum(SUBTEST_IDS)),
+  ),
   targetPtn: z.string().max(120),
   targetProdi: z.string().max(120),
   targetScore: z.number().min(0).max(1000).nullable(),

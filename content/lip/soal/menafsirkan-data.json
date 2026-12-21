@@ -1,0 +1,370 @@
+[
+  {
+    "id": "lip-menafsirkan-data-001",
+    "subtest": "lip",
+    "topic": "menafsirkan-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-biopori",
+    "prompt": "Berdasarkan tabel, pernyataan yang benar adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pada pekan ke-1, petak C jauh lebih cepat kering daripada petak B."
+      },
+      {
+        "key": "B",
+        "text": "Dari pekan ke-1 ke pekan ke-4, waktu genangan petak B bertambah, sedangkan waktu genangan petak C berkurang."
+      },
+      {
+        "key": "C",
+        "text": "Waktu genangan ketiga petak berkurang dari pekan ke-1 ke pekan ke-4."
+      },
+      {
+        "key": "D",
+        "text": "Pada pekan ke-4, petak B lebih cepat kering daripada petak C."
+      },
+      {
+        "key": "E",
+        "text": "Petak A selalu kering dalam waktu kurang dari 45 menit."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Petak B: 30 → 36 menit (bertambah). Petak C: 29 → 18 menit (berkurang). Petak A hampir tetap (48 → 47). Jadi lubang kosong makin lambat meresapkan air, sedangkan lubang berisi sampah makin cepat.",
+    "whyWrong": {
+      "A": "Pekan ke-1 selisihnya hanya 1 menit (30 dan 29).",
+      "C": "Petak B justru bertambah dari 30 menjadi 36 menit.",
+      "D": "Pekan ke-4 petak B 36 menit, petak C 18 menit; petak C lebih cepat.",
+      "E": "Petak A butuh 48 dan 47 menit."
+    }
+  },
+  {
+    "id": "lip-menafsirkan-data-002",
+    "subtest": "lip",
+    "topic": "menafsirkan-data",
+    "difficulty": 2,
+    "type": "true-false",
+    "stimulusId": "lip-kendi",
+    "prompt": "Berdasarkan tabel, tentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "Di beranda berangin, air dalam kendi polos turun 6 °C dari suhu awal.",
+        "correct": true
+      },
+      {
+        "text": "Di gudang lembap, kendi polos tetap menghasilkan air yang paling sejuk di antara ketiga wadah.",
+        "correct": true
+      },
+      {
+        "text": "Botol kaca mendinginkan air lebih baik di gudang lembap daripada di beranda berangin.",
+        "correct": false
+      },
+      {
+        "text": "Kendi dicat kedap air dan botol kaca menunjukkan hasil yang sama di kedua tempat.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. 30 − 24 = 6 °C. Benar.\n2. Di gudang: kendi polos 28,0 °C, dua wadah lain 29,5 °C. Benar.\n3. Botol kaca 29,5 °C di kedua tempat, jadi tidak lebih baik. Salah.\n4. Keduanya 29,5 °C di beranda dan di gudang. Benar."
+  },
+  {
+    "id": "lip-menafsirkan-data-003",
+    "subtest": "lip",
+    "topic": "menafsirkan-data",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lip-sirih",
+    "prompt": "Berdasarkan tabel, pernyataan yang tepat tentang hubungan konsentrasi ekstrak dan zona hambat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Zona hambat naik dengan besar yang sama setiap konsentrasi dinaikkan."
+      },
+      {
+        "key": "B",
+        "text": "Ekstrak 100% sama kuatnya dengan antibiotik pembanding."
+      },
+      {
+        "key": "C",
+        "text": "Konsentrasi ekstrak tidak berpengaruh pada zona hambat."
+      },
+      {
+        "key": "D",
+        "text": "Zona hambat ekstrak 50% dua kali zona hambat ekstrak 25%."
+      },
+      {
+        "key": "E",
+        "text": "Makin tinggi konsentrasi ekstrak, makin lebar zona hambat, tetapi kenaikannya makin kecil."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Dari 25% ke 50% zona hambat naik 3 mm, dari 50% ke 100% hanya naik 2 mm meskipun konsentrasinya bertambah dua kali lipat. Jadi zona hambat bertambah, tetapi kenaikannya makin kecil.",
+    "whyWrong": {
+      "A": "Kenaikannya 6 mm (0→25%), 3 mm (25→50%), lalu 2 mm (50→100%); tidak sama.",
+      "B": "Ekstrak 100% 11 mm, antibiotik 18 mm.",
+      "C": "Zona hambat naik dari 6 ke 9 ke 11 mm.",
+      "D": "9 mm bukan dua kali 6 mm (dua kalinya 12 mm)."
+    }
+  },
+  {
+    "id": "lip-menafsirkan-data-004",
+    "subtest": "lip",
+    "topic": "menafsirkan-data",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lip-atap",
+    "prompt": "Pada pukul berapa selisih suhu antara ruangan beratap abu-abu dan ruangan beratap putih paling besar, dan berapa selisihnya?",
+    "options": [
+      {
+        "key": "A",
+        "text": "pukul 10.00, selisih 3 °C"
+      },
+      {
+        "key": "B",
+        "text": "pukul 14.00, selisih 4 °C"
+      },
+      {
+        "key": "C",
+        "text": "pukul 12.00, selisih 6 °C"
+      },
+      {
+        "key": "D",
+        "text": "pukul 12.00, selisih 5 °C"
+      },
+      {
+        "key": "E",
+        "text": "pukul 14.00, selisih 5 °C"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Selisih tiap jam: 10.00 → 34 − 31 = 3 °C; 12.00 → 38 − 33 = 5 °C; 14.00 → 37 − 33 = 4 °C. Yang terbesar pukul 12.00, yaitu 5 °C.",
+    "whyWrong": {
+      "A": "Selisih pukul 10.00 memang 3 °C, tetapi bukan yang paling besar.",
+      "B": "Selisih pukul 14.00 adalah 4 °C, masih lebih kecil daripada pukul 12.00.",
+      "C": "6 °C adalah selisih atap abu-abu dengan udara luar, bukan dengan atap putih.",
+      "E": "Pukul 14.00 selisihnya 37 − 33 = 4 °C."
+    }
+  },
+  {
+    "id": "lip-menafsirkan-data-005",
+    "subtest": "lip",
+    "topic": "menafsirkan-data",
+    "difficulty": 1,
+    "type": "true-false",
+    "stimulusId": "lip-jentik",
+    "prompt": "Berdasarkan tabel dan paragraf 3, tentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "Pada bulan Januari, persentase rumah berjentik di kedua RW hampir sama.",
+        "correct": true
+      },
+      {
+        "text": "Persentase rumah berjentik di RW 03 turun setiap bulan dari Januari sampai April.",
+        "correct": true
+      },
+      {
+        "text": "Persentase rumah berjentik di RW 05 turun setiap bulan.",
+        "correct": false
+      },
+      {
+        "text": "Jumlah kasus DBD di RW 05 tiga kali jumlah kasus di RW 03.",
+        "correct": true
+      }
+    ],
+    "explanation": "1. Januari 30% dan 28%. Benar.\n2. RW 03: 30 → 18 → 10 → 8. Benar.\n3. RW 05: 28 → 30 → 33 → 31, naik dulu lalu sedikit turun. Salah.\n4. 9 = 3 × 3. Benar."
+  },
+  {
+    "id": "lip-menafsirkan-data-006",
+    "subtest": "lip",
+    "topic": "menafsirkan-data",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-pasar",
+    "prompt": "Berdasarkan tabel, jika ada 200 rumah tangga, berapa rumah tangga yang paling sering membeli ikan dan daging di warung?",
+    "options": [
+      {
+        "key": "A",
+        "text": "25 rumah tangga"
+      },
+      {
+        "key": "B",
+        "text": "50 rumah tangga"
+      },
+      {
+        "key": "C",
+        "text": "10 rumah tangga"
+      },
+      {
+        "key": "D",
+        "text": "60 rumah tangga"
+      },
+      {
+        "key": "E",
+        "text": "140 rumah tangga"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Ikan dan daging di warung: 25% × 200 = 50 rumah tangga.",
+    "whyWrong": {
+      "A": "25 adalah persentasenya, bukan jumlah rumah tangga.",
+      "C": "10 rumah tangga adalah 5% (minimarket).",
+      "D": "60 rumah tangga adalah 30%, angka warung untuk sayur atau sabun.",
+      "E": "140 rumah tangga adalah 70% (pasar tradisional)."
+    }
+  },
+  {
+    "id": "lip-menafsirkan-data-007",
+    "subtest": "lip",
+    "topic": "menafsirkan-data",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-bahasa-ibu",
+    "prompt": "Pola yang paling tepat menggambarkan data pada paragraf 2 adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pelajar paling sering memakai bahasa daerah dengan teman sebaya."
+      },
+      {
+        "key": "B",
+        "text": "Penggunaan bahasa daerah sama untuk semua lawan bicara."
+      },
+      {
+        "key": "C",
+        "text": "Makin muda atau makin sebaya lawan bicaranya, makin jarang pelajar memakai bahasa daerah."
+      },
+      {
+        "key": "D",
+        "text": "Lebih dari separuh pelajar memakai bahasa daerah di media sosial."
+      },
+      {
+        "key": "E",
+        "text": "Pelajar lebih sering memakai bahasa daerah dengan orang tua daripada dengan kakek atau nenek."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Urutan data: kakek/nenek 78%, orang tua 52%, teman sebaya 35%, media sosial 12%. Makin dekat ke generasi pelajar itu sendiri, makin jarang bahasa daerah dipakai.",
+    "whyWrong": {
+      "A": "Dengan teman sebaya hanya 35%; tertinggi dengan kakek atau nenek.",
+      "B": "Angkanya berbeda jauh, dari 78% sampai 12%.",
+      "D": "Di media sosial hanya 12%.",
+      "E": "52% dengan orang tua lebih kecil daripada 78% dengan kakek atau nenek."
+    }
+  },
+  {
+    "id": "lip-menafsirkan-data-008",
+    "subtest": "lip",
+    "topic": "menafsirkan-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-merantau",
+    "prompt": "Berdasarkan tabel, berapa selisih antara jumlah perantau tertinggi dan terendah?",
+    "options": [
+      {
+        "key": "A",
+        "text": "80 orang"
+      },
+      {
+        "key": "B",
+        "text": "75 orang"
+      },
+      {
+        "key": "C",
+        "text": "85 orang"
+      },
+      {
+        "key": "D",
+        "text": "82 orang"
+      },
+      {
+        "key": "E",
+        "text": "120 orang"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Tertinggi: Juli–Agustus, 120 orang. Terendah: April, 35 orang. Selisih 120 − 35 = 85 orang.",
+    "whyWrong": {
+      "A": "120 − 40 = 80 memakai angka Desember–Januari, padahal yang terendah April (35 orang).",
+      "B": "Tidak sesuai perhitungan selisih data tertinggi dan terendah.",
+      "D": "120 − 38 = 82 memakai angka September, padahal yang terendah April (35 orang).",
+      "E": "120 adalah nilai tertinggi, bukan selisih."
+    }
+  },
+  {
+    "id": "lip-menafsirkan-data-009",
+    "subtest": "lip",
+    "topic": "menafsirkan-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-uang-saku",
+    "prompt": "Berdasarkan tabel, berapa persen siswa yang **tidak mencatat** pengeluaran menerima uang saku mingguan atau bulanan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "36%"
+      },
+      {
+        "key": "B",
+        "text": "75%"
+      },
+      {
+        "key": "C",
+        "text": "20%"
+      },
+      {
+        "key": "D",
+        "text": "15%"
+      },
+      {
+        "key": "E",
+        "text": "9%"
+      }
+    ],
+    "answer": "C",
+    "explanation": "36 dari 180 siswa: 36 ÷ 180 = 0,2 = 20%.",
+    "whyWrong": {
+      "A": "36 adalah jumlah siswa, bukan persentase.",
+      "B": "75% adalah persentase pada kelompok yang mencatat (45 dari 60).",
+      "D": "15% adalah 36 dari 240 seluruh siswa, bukan dari kelompok tidak mencatat.",
+      "E": "9% adalah rata-rata bagian uang saku yang ditabung."
+    }
+  },
+  {
+    "id": "lip-menafsirkan-data-010",
+    "subtest": "lip",
+    "topic": "menafsirkan-data",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-subak",
+    "prompt": "Berdasarkan tabel, pernyataan yang benar adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Luas sawah berkurang 34 hektare dari 2005 ke 2025, dan penurunan pada 2015–2025 lebih besar daripada 2005–2015."
+      },
+      {
+        "key": "B",
+        "text": "Luas sawah berkurang 34 hektare, dan penurunan 2005–2015 lebih besar."
+      },
+      {
+        "key": "C",
+        "text": "Jumlah anggota bertambah dari 2005 ke 2025."
+      },
+      {
+        "key": "D",
+        "text": "Luas sawah berkurang 24 hektare dari 2005 ke 2025."
+      },
+      {
+        "key": "E",
+        "text": "Luas sawah dan jumlah anggota berkurang dengan persentase yang sama."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Luas: 120 − 86 = 34 ha. Per dekade: 120 − 104 = 16 ha; 104 − 86 = 18 ha. Jadi penurunan dekade kedua lebih besar.",
+    "whyWrong": {
+      "B": "2005–2015 berkurang 16 ha, 2015–2025 berkurang 18 ha.",
+      "C": "Jumlah anggota turun dari 210 ke 160.",
+      "D": "120 − 86 = 34 hektare.",
+      "E": "Sawah turun sekitar 28%, anggota sekitar 24%."
+    }
+  }
+]

@@ -6,7 +6,7 @@ import { RichText } from "@/components/RichText";
 import { Explanation } from "@/components/soal/Explanation";
 import { QuestionInput, emptyResponse } from "@/components/soal/QuestionInput";
 import { BookmarkButton } from "@/components/soal/TopicPractice";
-import { SUBTESTS, getTopic, isSubtestId } from "@/config/subtests";
+import { SUBTESTS, getTopic, isSubtestId, subtestLabel } from "@/config/subtests";
 import { ESTIMATE_LABEL, formatDuration, summarize, summarizeBy, type QuestionOutcome, type Summary } from "@/lib/exam/score";
 import type { Response } from "@/lib/grading";
 import type { Question, Stimulus } from "@/lib/schema";
@@ -21,7 +21,7 @@ interface Props {
   bySubtest?: boolean;
 }
 
-const subtestName = (id: string) => SUBTESTS.find((s) => s.id === id)?.name ?? id;
+const subtestName = (id: string) => subtestLabel(id);
 const topicTitle = (subtest: string, slug: string) => (isSubtestId(subtest) ? getTopic(subtest, slug)?.title : undefined) ?? slug;
 
 export function SummaryCards({ summary }: { summary: Summary }) {
@@ -129,8 +129,9 @@ export function ExamResults({ outcomes, questions, stimuli, responses, doubtful,
   const perSubtest = useMemo(() => summarizeBy(outcomes, (o) => o.subtest), [outcomes]);
   const perTopic = useMemo(() => {
     const rank = (o: QuestionOutcome) => {
-      const si = SUBTESTS.findIndex((s) => s.id === o.subtest);
-      const ti = SUBTESTS[si]?.topics.findIndex((t) => t.slug === o.topic) ?? 0;
+      const found = SUBTESTS.findIndex((s) => s.id === o.subtest);
+      const si = found < 0 ? SUBTESTS.length : found; // subtes lama di riwayat ditaruh paling akhir
+      const ti = SUBTESTS[found]?.topics.findIndex((t) => t.slug === o.topic) ?? 0;
       return si * 100 + ti;
     };
     const sorted = [...outcomes].sort((a, b) => rank(a) - rank(b));
@@ -162,7 +163,7 @@ export function ExamResults({ outcomes, questions, stimuli, responses, doubtful,
       <Table caption="Per topik">
         {perTopic.map(({ key, summary: s }) => {
           const [sub, slug] = key.split("/");
-          const label = bySubtest ? `${SUBTESTS.find((x) => x.id === sub)?.shortName ?? sub}: ${topicTitle(sub, slug)}` : topicTitle(sub, slug);
+          const label = bySubtest ? `${subtestLabel(sub, true)}: ${topicTitle(sub, slug)}` : topicTitle(sub, slug);
           return <Row key={key} label={label} s={s} href={`/subtes/${sub}/${slug}`} />;
         })}
       </Table>

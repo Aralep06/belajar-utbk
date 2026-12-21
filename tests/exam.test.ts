@@ -154,7 +154,7 @@ describe("penyusunan soal", () => {
 
   it("durasi latihan mengikuti rasio waktu asli", () => {
     expect(practiceDurationMs("pu", 30)).toBe(30 * 60_000);
-    expect(practiceDurationMs("lbi", 10)).toBe(850_000);
+    expect(practiceDurationMs("lip", 10)).toBe(850_000);
   });
 
   it("diagnostik berisi 10 soal dari topik berbeda bila topiknya cukup", () => {

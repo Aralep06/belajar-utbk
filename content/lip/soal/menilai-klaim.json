@@ -1,0 +1,392 @@
+[
+  {
+    "id": "lip-menilai-klaim-001",
+    "subtest": "lip",
+    "topic": "menilai-klaim",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-biopori",
+    "prompt": "Seorang siswa berkata, \"Cukup buat lubang saja, tidak perlu diisi sampah.\" Data mana yang paling tepat untuk membantah pernyataan itu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pada pekan ke-1, petak B butuh 30 menit dan petak C 29 menit."
+      },
+      {
+        "key": "B",
+        "text": "Petak A butuh 48 menit pada pekan ke-1."
+      },
+      {
+        "key": "C",
+        "text": "Pada pekan ke-4, petak B butuh 36 menit, sedangkan petak C hanya 18 menit."
+      },
+      {
+        "key": "D",
+        "text": "Lubang berdiameter sekitar 10 cm dan sedalam 100 cm."
+      },
+      {
+        "key": "E",
+        "text": "Klub sains akan mengulang percobaan pada musim kemarau."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Untuk membantah klaim bahwa isi lubang tidak penting, perlu bukti bahwa lubang berisi sampah bekerja lebih baik daripada lubang kosong. Data pekan ke-4 (36 menit dibanding 18 menit) menunjukkan hal itu.",
+    "whyWrong": {
+      "A": "Data pekan ke-1 justru menunjukkan keduanya hampir sama, jadi tidak membantah.",
+      "B": "Data petak A hanya membandingkan dengan petak tanpa lubang, bukan dengan lubang berisi sampah.",
+      "D": "Ukuran lubang bukan bukti tentang perlu tidaknya sampah.",
+      "E": "Rencana ini bukan data hasil percobaan."
+    }
+  },
+  {
+    "id": "lip-menilai-klaim-002",
+    "subtest": "lip",
+    "topic": "menilai-klaim",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-kendi",
+    "prompt": "Seorang teman Rina berkata, \"Air kendi sejuk karena tanah liat adalah bahan yang dingin.\" Bukti dari percobaan yang paling melemahkan pendapat itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kendi polos di beranda mencapai suhu 24 °C."
+      },
+      {
+        "key": "B",
+        "text": "Suhu udara di beranda dan gudang sama-sama 30 °C."
+      },
+      {
+        "key": "C",
+        "text": "Ketiga wadah bervolume sama."
+      },
+      {
+        "key": "D",
+        "text": "Kelembapan gudang sekitar 85%."
+      },
+      {
+        "key": "E",
+        "text": "Kendi tanah liat yang dicat kedap air tidak lebih sejuk daripada botol kaca."
+      }
+    ],
+    "answer": "E",
+    "explanation": "Jika tanah liat sendiri yang membuat air sejuk, kendi yang dicat juga akan mendinginkan air. Kenyataannya kendi bercat sama dengan botol kaca (29,5 °C). Jadi penyebabnya adalah penguapan melalui pori, bukan bahan yang \"dingin\".",
+    "whyWrong": {
+      "A": "Data ini justru tampak mendukung pendapat teman Rina.",
+      "B": "Ini kondisi percobaan, tidak menguji peran bahan tanah liat.",
+      "C": "Ini variabel kontrol, bukan bukti tentang penyebab pendinginan.",
+      "D": "Kelembapan saja tidak menunjukkan apakah bahan tanah liat penyebabnya."
+    }
+  },
+  {
+    "id": "lip-menilai-klaim-003",
+    "subtest": "lip",
+    "topic": "menilai-klaim",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-sirih",
+    "prompt": "Sebuah iklan menyatakan, \"Sabun daun sirih kami terbukti lebih ampuh daripada antibiotik!\" Berdasarkan teks, penilaian yang tepat terhadap klaim itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Klaim tidak didukung karena dalam uji ini ekstrak sirih menghasilkan zona hambat lebih kecil daripada antibiotik pembanding."
+      },
+      {
+        "key": "B",
+        "text": "Klaim didukung karena ekstrak sirih 100% menghasilkan zona hambat 11 mm."
+      },
+      {
+        "key": "C",
+        "text": "Klaim didukung karena air suling tidak menghasilkan zona hambat."
+      },
+      {
+        "key": "D",
+        "text": "Klaim tidak dapat dinilai karena teks tidak memuat data apa pun."
+      },
+      {
+        "key": "E",
+        "text": "Klaim didukung karena daun sirih sudah lama dipakai masyarakat."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Klaim \"lebih ampuh daripada antibiotik\" bertentangan dengan data: 11 mm berbanding 18 mm. Selain itu, sabun berbeda dengan ekstrak yang diuji.",
+    "whyWrong": {
+      "B": "11 mm lebih kecil daripada 18 mm milik antibiotik.",
+      "C": "Hasil air suling tidak membandingkan sirih dengan antibiotik.",
+      "D": "Teks memuat tabel hasil pengujian.",
+      "E": "Kebiasaan lama bukan bukti bahwa sirih lebih ampuh daripada antibiotik."
+    }
+  },
+  {
+    "id": "lip-menilai-klaim-004",
+    "subtest": "lip",
+    "topic": "menilai-klaim",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-atap",
+    "prompt": "Catatan pada hari kelima paling mendukung pernyataan ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Atap putih tidak berguna sama sekali di kota berdebu."
+      },
+      {
+        "key": "B",
+        "text": "Agar tetap efektif, atap putih perlu dibersihkan secara berkala."
+      },
+      {
+        "key": "C",
+        "text": "Model kayu terlalu kecil untuk mewakili rumah sungguhan."
+      },
+      {
+        "key": "D",
+        "text": "Atap abu-abu menjadi lebih dingin pada hari kelima."
+      },
+      {
+        "key": "E",
+        "text": "Debu memantulkan cahaya lebih baik daripada cat putih."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pada hari kelima atap putih tertutup debu dan selisih suhunya mengecil. Artinya debu mengurangi kemampuan atap memantulkan cahaya, sehingga atap perlu dibersihkan agar tetap efektif.",
+    "whyWrong": {
+      "A": "Selisih suhu hanya sedikit mengecil, tidak hilang.",
+      "C": "Ini keterbatasan pertama, bukan isi catatan hari kelima.",
+      "D": "Catatan menyebut atap putih yang tertutup debu, bukan atap abu-abu yang berubah.",
+      "E": "Jika demikian, selisih suhu akan membesar, bukan mengecil."
+    }
+  },
+  {
+    "id": "lip-menilai-klaim-005",
+    "subtest": "lip",
+    "topic": "menilai-klaim",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-jentik",
+    "prompt": "Seorang warga berkata, \"Program jentik tidak berguna karena di RW 03 masih ada kasus DBD.\" Penilaian yang paling tepat terhadap pendapat itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pendapat itu lemah, karena program bertujuan mengurangi, bukan menghilangkan, dan kasus di RW 03 lebih sedikit daripada di RW 05."
+      },
+      {
+        "key": "B",
+        "text": "Pendapat itu kuat, karena program yang berguna pasti membuat kasus menjadi nol."
+      },
+      {
+        "key": "C",
+        "text": "Pendapat itu kuat, karena persentase rumah berjentik di RW 03 masih 8%."
+      },
+      {
+        "key": "D",
+        "text": "Pendapat itu tidak dapat dinilai karena teks tidak memuat data kasus DBD."
+      },
+      {
+        "key": "E",
+        "text": "Pendapat itu benar, karena nyamuk dapat terbang ke RW lain."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Menilai program dengan syarat \"harus nol\" terlalu berat. Data menunjukkan rumah berjentik turun dari 30% ke 8% dan kasus di RW 03 (3) lebih sedikit daripada RW 05 (9).",
+    "whyWrong": {
+      "B": "Program dapat berguna walaupun tidak menghilangkan kasus sepenuhnya.",
+      "C": "Angka 8% jauh lebih rendah daripada 30% di awal dan 31% di RW 05.",
+      "D": "Paragraf 3 memuat data kasus.",
+      "E": "Nyamuk yang berpindah menjelaskan mengapa kasus belum nol, bukan membuktikan program tidak berguna."
+    }
+  },
+  {
+    "id": "lip-menilai-klaim-006",
+    "subtest": "lip",
+    "topic": "menilai-klaim",
+    "difficulty": 2,
+    "type": "mcq",
+    "stimulusId": "lip-pasar",
+    "prompt": "Seorang pejabat berkata, \"Minimarket sudah mematikan pasar tradisional di kecamatan ini.\" Data yang paling melemahkan pernyataan itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Minimarket dipilih karena buka hingga malam."
+      },
+      {
+        "key": "B",
+        "text": "55% rumah tangga paling sering membeli sabun dan mi instan di minimarket."
+      },
+      {
+        "key": "C",
+        "text": "Sebagian besar rumah tangga masih paling sering membeli sayur segar serta ikan dan daging di pasar tradisional."
+      },
+      {
+        "key": "D",
+        "text": "Survei dilakukan terhadap 200 rumah tangga."
+      },
+      {
+        "key": "E",
+        "text": "Minimarket sering memberi potongan harga untuk barang kemasan."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Jika pasar sudah \"mati\", rumah tangga tidak lagi berbelanja di sana. Kenyataannya 62% (sayur) dan 70% (ikan/daging) masih paling sering membeli di pasar tradisional.",
+    "whyWrong": {
+      "A": "Ini alasan memilih minimarket, tidak melemahkan klaim.",
+      "B": "Data ini cenderung mendukung kekhawatiran, bukan melemahkannya.",
+      "D": "Jumlah responden bukan bukti tentang keadaan pasar.",
+      "E": "Ini alasan memilih minimarket, tidak melemahkan klaim."
+    }
+  },
+  {
+    "id": "lip-menilai-klaim-007",
+    "subtest": "lip",
+    "topic": "menilai-klaim",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lip-bahasa-ibu",
+    "prompt": "Pernyataan \"Bahasa daerah bertahan jika orang tua terus memakainya kepada anak\" paling diperkuat oleh data ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "61% pelajar dari keluarga yang selalu berbahasa daerah memakai bahasa daerah dengan teman, dibanding 18% dari keluarga yang jarang memakainya."
+      },
+      {
+        "key": "B",
+        "text": "78% pelajar memakai bahasa daerah dengan kakek atau nenek."
+      },
+      {
+        "key": "C",
+        "text": "12% pelajar memakai bahasa daerah di media sosial."
+      },
+      {
+        "key": "D",
+        "text": "Angket disebarkan kepada 300 pelajar SMA."
+      },
+      {
+        "key": "E",
+        "text": "Pergeseran bahasa berlangsung perlahan."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pernyataan itu menyangkut peran orang tua dalam mewariskan bahasa. Data perbandingan 61% dan 18% paling langsung berkaitan, walaupun masih berupa hubungan.",
+    "whyWrong": {
+      "B": "Data ini tidak membandingkan peran orang tua.",
+      "C": "Data ini tidak berkaitan dengan kebiasaan orang tua.",
+      "D": "Ini keterangan metode, bukan bukti.",
+      "E": "Ini keterangan umum, bukan data tentang peran orang tua."
+    }
+  },
+  {
+    "id": "lip-menilai-klaim-008",
+    "subtest": "lip",
+    "topic": "menilai-klaim",
+    "difficulty": 3,
+    "type": "mcq",
+    "stimulusId": "lip-merantau",
+    "prompt": "Seorang warga berpendapat, \"Merantau hanya membawa keuntungan bagi desa.\" Bagian teks yang paling tepat untuk menunjukkan bahwa pendapat itu terlalu sepihak adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "uang kiriman perantau membantu membeli pupuk"
+      },
+      {
+        "key": "B",
+        "text": "upah harian di kota lebih pasti"
+      },
+      {
+        "key": "C",
+        "text": "sawah ditanami dua kali setahun"
+      },
+      {
+        "key": "D",
+        "text": "kekhawatiran kepala desa bahwa gotong royong makin sepi saat banyak warga berada di kota"
+      },
+      {
+        "key": "E",
+        "text": "definisi migrasi sirkuler"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pendapat \"hanya membawa keuntungan\" dibantah dengan menunjukkan dampak lain. Paragraf 4 menyebut kekhawatiran berkurangnya gotong royong.",
+    "whyWrong": {
+      "A": "Ini justru mendukung sisi keuntungan.",
+      "B": "Ini faktor penarik, bukan kerugian bagi desa.",
+      "C": "Ini keterangan latar, tidak menyangkut untung-rugi merantau.",
+      "E": "Definisi tidak menunjukkan dampak negatif."
+    }
+  },
+  {
+    "id": "lip-menilai-klaim-009",
+    "subtest": "lip",
+    "topic": "menilai-klaim",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-uang-saku",
+    "prompt": "Seorang siswa berkata, \"Data guru membuktikan bahwa mencatat pengeluaran menyebabkan kita menabung lebih banyak.\" Penilaian yang paling tepat adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Klaim tepat, karena selisih tabungan kedua kelompok besar."
+      },
+      {
+        "key": "B",
+        "text": "Klaim terlalu kuat, karena data angket hanya menunjukkan hubungan dan kedua kelompok berbeda dalam cara menerima uang saku."
+      },
+      {
+        "key": "C",
+        "text": "Klaim tepat, karena jumlah responden 240 siswa."
+      },
+      {
+        "key": "D",
+        "text": "Klaim salah, karena siswa yang mencatat menabung lebih sedikit."
+      },
+      {
+        "key": "E",
+        "text": "Klaim tidak dapat dinilai, karena teks tidak menyebut jumlah siswa."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Angket hanya mengamati, tidak memberi perlakuan. Perbedaan cara menerima uang saku adalah penjelasan lain yang mungkin, sehingga kata \"membuktikan\" dan \"menyebabkan\" terlalu kuat.",
+    "whyWrong": {
+      "A": "Selisih besar tetap tidak membuktikan sebab-akibat.",
+      "C": "Jumlah responden yang banyak tidak mengubah hubungan menjadi sebab-akibat.",
+      "D": "Siswa yang mencatat justru menabung lebih banyak (22%).",
+      "E": "Teks menyebut 60 dan 180 siswa."
+    }
+  },
+  {
+    "id": "lip-menilai-klaim-010",
+    "subtest": "lip",
+    "topic": "menilai-klaim",
+    "difficulty": 1,
+    "type": "mcq",
+    "stimulusId": "lip-subak",
+    "prompt": "Pengurus subak mengusulkan keringanan pajak bagi pemilik sawah yang tetap menanam padi. Alasan dari teks yang paling mendukung usulan itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "Subak mengambil keputusan melalui rapat anggota."
+      },
+      {
+        "key": "B",
+        "text": "Setiap tahap kegiatan disertai upacara di pura."
+      },
+      {
+        "key": "C",
+        "text": "Sebagian besar sawah yang hilang berubah menjadi bangunan, sehingga perlu dorongan agar pemilik tetap mempertahankan sawahnya."
+      },
+      {
+        "key": "D",
+        "text": "Tanam serentak menurunkan hama wereng."
+      },
+      {
+        "key": "E",
+        "text": "Air dialirkan dari satu bendungan."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Usulan keringanan pajak bertujuan menahan alih fungsi lahan. Alasan yang paling relevan adalah fakta bahwa sawah yang hilang berubah menjadi vila, rumah, dan toko.",
+    "whyWrong": {
+      "A": "Cara mengambil keputusan tidak menjelaskan perlunya keringanan pajak.",
+      "B": "Upacara tidak berkaitan dengan pajak.",
+      "D": "Ini manfaat subak, tetapi tidak langsung berkaitan dengan alih fungsi lahan dan pajak.",
+      "E": "Keterangan ini tidak mendukung usulan pajak."
+    }
+  }
+]

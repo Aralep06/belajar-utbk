@@ -215,7 +215,7 @@ export const SNBT = {
     "Peserta yang memilih program studi olahraga dan seni harus mengunggah tugas portofolio.",
     "Portofolio yang pernah diunggah saat pendaftaran SNBP 2027 boleh dipakai lagi.",
   ],
-  /** Komposisi UTBK 2027 sesuai paparan resmi. Belum dipakai latihan; lihat `subtests.ts`. */
+  /** Komposisi UTBK 2027 sesuai paparan resmi (hanya untuk tampilan); latihan dan tryout memakai `subtests.ts`. */
   utbk: {
     duration: "195 menit",
     groups: [
