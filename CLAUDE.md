@@ -366,7 +366,7 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
     (di layout: ganti mode saat masuk/keluar, hapus cookie tamu setelah masuk, munculkan `MergeProgressDialog`),
     `MergeProgressDialog` (Gabungkan → gabung lokal ke kunci akun lalu hapus data tamu; Jangan → tidak ditanya lagi
     selama isi data tamu sama). Keluar akun menghapus data mode akun dari perangkat.
-  - Middleware melindungi semua halaman kecuali /masuk, /daftar, /tentang, /privasi, /ketentuan, `/api`, `/data`, dan aset. Halaman belajar:
+  - Middleware melindungi semua halaman kecuali /masuk, /daftar, /tentang, /privasi, /ketentuan, /informasi, `/api`, `/data`, dan aset. Halaman belajar:
     sesi atau cookie tamu; /akun: hanya sesi. Tanpa cookie sesi, middleware tidak memanggil server auth.
 - **Fase E (sinkronisasi):**
   - Fungsi murni di `src/lib/progress/sync-model.ts` (dites di `tests/sync.test.ts` dengan server tiruan dua perangkat):
@@ -415,11 +415,19 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
   untuk akun Google saja); tabel progres ikut terhapus lewat cascade; data akun di perangkat dihapus lalu ke
   `/masuk?akun=dihapus`.
 
+## Informasi SNPMB 2027 (2026-12-21)
+
+- Halaman publik `/informasi` (tab "Informasi" di menu utama) merangkum paparan resmi "Informasi Seleksi Masuk PTN
+  Tahun 2027": jalur dan kuota, registrasi akun, SNBP, SNBT, komponen UTBK 2027, tanggal penting, kontak SNPMB.
+- Isinya ada di `src/config/snpmb-2027.ts` (kutipan informasi resmi, bukan konfigurasi latihan). Komposisi UTBK 2027 di
+  sana berbeda dengan `subtests.ts` (Literasi Ilmu Pengetahuan 30 soal menggantikan LBI); halaman menghitung selisihnya
+  sendiri dan memberi catatan bahwa latihan masih format 2026.
+
 ## Halaman (target)
 
 `/`, `/subtes/[id]`, `/subtes/[id]/[topik]`, `/subtes/[id]/diagnostik`, `/latihan/[id]`,
 `/tryout`, `/tryout/[paket]`, `/tryout/[paket]/hasil`, `/rencana`, `/bank-kesalahan`,
-`/bookmark`, `/pengaturan`, `/tentang`, `/privasi`, `/ketentuan`, `/soal-snbt`, `/soal-snbt/[set]`, `/masuk`, `/daftar`, `/akun`.
+`/bookmark`, `/pengaturan`, `/tentang`, `/privasi`, `/ketentuan`, `/informasi`, `/soal-snbt`, `/soal-snbt/[set]`, `/masuk`, `/daftar`, `/akun`.
 
 ## Desain
 
