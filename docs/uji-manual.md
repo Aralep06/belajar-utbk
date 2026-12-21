@@ -85,3 +85,15 @@ Siapkan: satu email yang belum pernah didaftarkan (akun A), dan satu akun Google
 - [ ] Buka `/api/progres` di jendela incognito. Jawaban 401, bukan data.
 - [ ] Buka `/akun` setelah keluar, lalu lihat **Network → Headers**: `Cache-Control` berisi `no-store`.
 - [ ] Repo tidak berisi `.env.local` (`git status` bersih, `.env.example` tanpa nilai).
+
+## 11. Privasi dan hapus akun
+
+- [ ] Footer setiap halaman menautkan Tentang, Kebijakan Privasi, dan Ketentuan Layanan; ketiganya bisa dibuka tanpa
+      masuk (jendela incognito).
+- [ ] Di `/daftar`, klik **Daftar** atau **Daftar dengan Google** tanpa mencentang persetujuan. Muncul pesan dan fokus
+      pindah ke kotak centang; tidak ada akun yang dibuat.
+- [ ] Akun email: `/akun` → **Hapus akun** → password salah memberi "Password salah."; password benar mengarah ke
+      `/masuk` dengan pesan akun sudah dihapus. Masuk lagi dengan email itu gagal.
+- [ ] Akun Google saja: masuk dengan Google lalu langsung **Hapus akun**. Akun terhapus tanpa diminta password.
+- [ ] Di Neon (SQL Editor): `select ip_address, user_agent from session` berisi kosong untuk sesi baru, dan
+      `select access_token, refresh_token, id_token from account where provider_id = 'google'` kosong.

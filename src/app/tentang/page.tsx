@@ -45,7 +45,9 @@ export default function Page() {
         Kamu bisa belajar sebagai tamu atau dengan akun. Sebagai tamu, progres hanya tersimpan di browser yang kamu
         pakai. Dengan akun, progres juga disimpan di server supaya bisa dibuka di perangkat lain. Akun hanya menyimpan
         nama, email, dan progres belajar; password disimpan dalam bentuk hash, dan tidak ada data yang dijual atau
-        dibagikan. Menu Pengaturan juga bisa mengekspor cadangan progres.
+        dibagikan. Menu Pengaturan juga bisa mengekspor cadangan progres,
+        dan akun bisa dihapus kapan saja dari halaman Akun. Rinciannya ada di{" "}
+        <Link href="/privasi">Kebijakan Privasi</Link> dan <Link href="/ketentuan">Ketentuan Layanan</Link>.
       </p>
     </div>
   );

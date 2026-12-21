@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { SignUpForm } from "@/auth/components/SignUpForm";
-import { GoogleButton } from "@/auth/components/GoogleButton";
+import { SignUpChoices } from "@/auth/components/SignUpChoices";
 import { GuestButton } from "@/auth/components/GuestButton";
 import { OrDivider } from "@/auth/components/OrDivider";
 import { oauthErrorMessage } from "@/auth/oauth-errors";
@@ -30,13 +29,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
           {oauthError}
         </p>
       )}
-      {googleEnabled && (
-        <>
-          <GoogleButton next={next} errorPage="/daftar" label="Daftar dengan Google" />
-          <OrDivider />
-        </>
-      )}
-      <SignUpForm next={next} />
+      <SignUpChoices next={next} googleEnabled={googleEnabled} />
       <OrDivider />
       <GuestButton next={next} />
       <p className="text-center text-sm">

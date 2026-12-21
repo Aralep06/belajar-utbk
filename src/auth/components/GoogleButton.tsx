@@ -23,14 +23,17 @@ type Props = {
   /** Halaman tempat pesan galat ditampilkan, mis. "/masuk" atau "/daftar". */
   errorPage: "/masuk" | "/daftar";
   label?: string;
+  /** Dipanggil sebelum membuka Google; false = batal (mis. persetujuan daftar belum dicentang). */
+  beforeStart?: () => boolean;
 };
 
-export function GoogleButton({ next, errorPage, label = "Masuk dengan Google" }: Props) {
+export function GoogleButton({ next, errorPage, label = "Masuk dengan Google", beforeStart }: Props) {
   const [pending, setPending] = useState(false);
   const [failed, setFailed] = useState(false);
   const errorCallbackURL = next === "/" ? errorPage : `${errorPage}?next=${encodeURIComponent(next)}`;
 
   async function onClick() {
+    if (beforeStart && !beforeStart()) return;
     setPending(true);
     setFailed(false);
     // Better Auth mengurus seluruh alur OAuth (state, PKCE, callback); browser dialihkan ke Google.

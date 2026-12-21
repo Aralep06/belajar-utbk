@@ -8,7 +8,7 @@ import { FormAlert } from "./FormAlert";
 import { FormField } from "./FormField";
 import { primaryButton } from "./styles";
 
-export function SignUpForm({ next }: { next: string }) {
+export function SignUpForm({ next, beforeSubmit }: { next: string; beforeSubmit?: () => boolean }) {
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [alert, setAlert] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
@@ -29,6 +29,7 @@ export function SignUpForm({ next }: { next: string }) {
     }
     setErrors({});
     setAlert(null);
+    if (beforeSubmit && !beforeSubmit()) return;
     setPending(true);
     const { name, email, password } = parsed.data;
     let retryAfter: number | undefined;

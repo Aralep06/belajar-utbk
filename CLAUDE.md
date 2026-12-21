@@ -366,7 +366,7 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
     (di layout: ganti mode saat masuk/keluar, hapus cookie tamu setelah masuk, munculkan `MergeProgressDialog`),
     `MergeProgressDialog` (Gabungkan → gabung lokal ke kunci akun lalu hapus data tamu; Jangan → tidak ditanya lagi
     selama isi data tamu sama). Keluar akun menghapus data mode akun dari perangkat.
-  - Middleware melindungi semua halaman kecuali /masuk, /daftar, /tentang, `/api`, `/data`, dan aset. Halaman belajar:
+  - Middleware melindungi semua halaman kecuali /masuk, /daftar, /tentang, /privasi, /ketentuan, `/api`, `/data`, dan aset. Halaman belajar:
     sesi atau cookie tamu; /akun: hanya sesi. Tanpa cookie sesi, middleware tidak memanggil server auth.
 - **Fase E (sinkronisasi):**
   - Fungsi murni di `src/lib/progress/sync-model.ts` (dites di `tests/sync.test.ts` dengan server tiruan dua perangkat):
@@ -399,11 +399,27 @@ E sinkronisasi → F tes dan deploy. Tiap fase: build, lint, tes, validate, comm
   - Deploy preview tidak memakai auth (origin preview tidak di `trustedOrigins`); variabel auth hanya untuk Production.
   - Checklist uji manual di `docs/uji-manual.md`; panduan deploy dan tabel masalah umum di `docs/setup-auth.md` langkah 5.
 
+## Legal dan privasi (2026-12-21)
+
+- `/privasi` (Kebijakan Privasi + daftar cookie) dan `/ketentuan` (Ketentuan Layanan), publik, ditautkan di footer.
+  Kontak pengelola dari `CONTACT_EMAIL` dan tanggal versi dari `LEGAL_UPDATED` di `src/config/site.ts`
+  (`CONTACT_EMAIL` kosong = kalimat kontak tidak tampil). Perbarui kedua halaman dan `LEGAL_UPDATED` setiap kali
+  data yang disimpan, cookie, atau layanan pihak ketiga berubah.
+- Tidak ada banner cookie karena hanya ada cookie yang diperlukan (sesi Better Auth, `belajar_mode`), tanpa analitik
+  atau iklan. Kalau nanti menambah analitik/iklan/pelacak pihak ketiga, banner persetujuan wajib dibuat dulu.
+- Daftar: `SignUpChoices` berisi satu kotak persetujuan (Ketentuan, Privasi, usia 18+ atau izin orang tua/wali), tidak
+  dicentang otomatis, menahan tombol Google dan formulir email. /masuk menampilkan pemberitahuan yang sama.
+- Data minimal di `server.ts`: sesi disimpan tanpa IP dan user agent (`databaseHooks.session`), token OAuth Google
+  tidak disimpan (`databaseHooks.account`), foto profil Google tidak disimpan (`mapProfileToUser`).
+- Hapus akun: `user.deleteUser.enabled`; `DeleteAccountButton` di /akun (password untuk akun berpassword, sesi segar
+  untuk akun Google saja); tabel progres ikut terhapus lewat cascade; data akun di perangkat dihapus lalu ke
+  `/masuk?akun=dihapus`.
+
 ## Halaman (target)
 
 `/`, `/subtes/[id]`, `/subtes/[id]/[topik]`, `/subtes/[id]/diagnostik`, `/latihan/[id]`,
 `/tryout`, `/tryout/[paket]`, `/tryout/[paket]/hasil`, `/rencana`, `/bank-kesalahan`,
-`/bookmark`, `/pengaturan`, `/tentang`, `/soal-snbt`, `/soal-snbt/[set]`, `/masuk`, `/daftar`, `/akun`.
+`/bookmark`, `/pengaturan`, `/tentang`, `/privasi`, `/ketentuan`, `/soal-snbt`, `/soal-snbt/[set]`, `/masuk`, `/daftar`, `/akun`.
 
 ## Desain
 

@@ -44,7 +44,18 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           {children}
         </main>
         <footer className="site-chrome no-print border-t border-line py-6 text-center text-sm text-muted">
-          {SITE_NAME} bukan situs resmi SNPMB. <Link href="/tentang" className="underline">Tentang web ini</Link>
+          <p>{SITE_NAME} bukan situs resmi SNPMB.</p>
+          <nav aria-label="Informasi situs" className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-1">
+            <Link href="/tentang" className="underline">
+              Tentang
+            </Link>
+            <Link href="/privasi" className="underline">
+              Kebijakan Privasi
+            </Link>
+            <Link href="/ketentuan" className="underline">
+              Ketentuan Layanan
+            </Link>
+          </nav>
         </footer>
       </body>
     </html>

@@ -10,6 +10,14 @@ import { PASSWORD_MAX, PASSWORD_MIN, signInSchema, signUpBodySchema } from "./sc
 
 const DAY = 60 * 60 * 24;
 
+const NO_OAUTH_TOKENS = {
+  accessToken: null,
+  refreshToken: null,
+  idToken: null,
+  accessTokenExpiresAt: null,
+  refreshTokenExpiresAt: null,
+};
+
 const googleClientId = process.env.GOOGLE_CLIENT_ID;
 const googleClientSecret = process.env.GOOGLE_CLIENT_SECRET;
 
@@ -35,9 +43,33 @@ export const auth = betterAuth({
             clientId: googleClientId,
             clientSecret: googleClientSecret,
             prompt: "select_account",
+            // Data minimal: foto profil Google tidak dipakai, jadi tidak disimpan.
+            mapProfileToUser: () => ({ image: undefined }),
           },
         }
       : {},
+  user: {
+    // Hapus akun dari halaman Akun: butuh password (akun berpassword) atau sesi segar (akun Google saja).
+    // Baris session, account, dan semua tabel progres ikut terhapus (onDelete: cascade).
+    deleteUser: { enabled: true },
+  },
+  databaseHooks: {
+    // Data minimal: alamat IP dan user agent tidak disimpan di sesi (rate limit punya tabel sendiri).
+    session: {
+      create: { before: async (session) => ({ data: { ...session, ipAddress: null, userAgent: null } }) },
+    },
+    // Token Google (access/refresh/id) tidak dipakai setelah masuk, jadi tidak disimpan.
+    account: {
+      create: { before: async (account) => ({ data: { ...account, ...NO_OAUTH_TOKENS } }) },
+      update: {
+        before: async (account) => ({
+          data: "accessToken" in account || "refreshToken" in account || "idToken" in account
+            ? { ...account, ...NO_OAUTH_TOKENS }
+            : account,
+        }),
+      },
+    },
+  },
   account: {
     accountLinking: {
       enabled: true,
