@@ -243,7 +243,10 @@ stimulus: satu konteks untuk 2–4 soal, campuran mcq, benar-salah, dan isian.
 
 ## Catatan Fase 3 (PPU)
 
-- 10 topik, 100 soal (98 mcq, 2 multi); kunci mcq tersebar rata A–E.
+- 10 topik, 110 soal (106 mcq, 3 multi, 1 benar-salah); kunci mcq tersebar rata A–E.
+- Bahasa buatan ("bahasa panda") berisi 20 soal. Nomor 011–020 bertema dramok fiktif *Galon Terakhir* (permintaan Fathir,
+  2026-12-23): ambil humor absurd dan melodramanya saja, tanpa konten seksual, ejekan orientasi seksual atau ras, dan tokoh
+  nyata. Keunikan jawabannya dicek di `scripts/checks/ppu.ts` (semua urutan dan arti kata yang cocok dengan data dicoba).
 - 5 teks pendek (koperasi sekolah, pemutihan karang, ronda malam, drone di sawah, bersepeda ke sekolah) (`content/stimulus/ppu-teks.json`); tiap teks punya satu soal untuk
   makna kata, relasi makna, kata hubung, dan frasa. Sisanya soal mandiri, termasuk seluruh soal fundamental,
   analogi kata, dan bahasa buatan.

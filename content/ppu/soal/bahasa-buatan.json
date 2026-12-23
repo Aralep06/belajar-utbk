@@ -378,5 +378,372 @@
       "C": "*Ta-* adalah awalan, bukan kata terpisah di akhir.",
       "D": "Kata ganti diletakkan di depan."
     }
+  },
+  {
+    "id": "ppu-bahasa-buatan-011",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "Dramok (drama jomok) fiktif *Galon Terakhir* episode 1. Bimo baru pindah ke kos, lalu bertemu Togar yang memanggul galon dalam gerak lambat. Demi menjaga rahasia, isi buku hariannya ditulis dalam bahasa buatan:\n\n- *zuma keplo* berarti *abang ganteng*\n- *zuma wirat* berarti *abang galau*\n- *tolu wirat* berarti *satpam galau*\n\nTerjemahan *satpam ganteng* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "keplo tolu"
+      },
+      {
+        "key": "B",
+        "text": "tolu wirat"
+      },
+      {
+        "key": "C",
+        "text": "zuma keplo"
+      },
+      {
+        "key": "D",
+        "text": "tolu keplo"
+      },
+      {
+        "key": "E",
+        "text": "zuma tolu"
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Zuma* muncul di frasa 1 dan 2 yang sama-sama memuat *abang*, jadi *zuma* = abang dan *keplo* = ganteng. *Wirat* muncul di frasa 2 dan 3, jadi *wirat* = galau dan *tolu* = satpam. Kata benda di depan, kata sifat di belakang: *satpam ganteng* = **tolu keplo**.",
+    "whyWrong": {
+      "A": "Urutannya terbalik; dalam data, kata benda di depan.",
+      "B": "*Wirat* berarti galau, jadi ini *satpam galau*.",
+      "C": "*Zuma* berarti abang, jadi ini *abang ganteng*.",
+      "E": "Memuat *abang* dan *satpam*, tanpa kata *ganteng*."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-012",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "*Galon Terakhir* episode 2. Hujan turun, lampu kos padam, dan Togar mengirim pesan misterius dalam bahasa buatan. Dari pesan sebelumnya, Bimo tahu bahwa:\n\n- *faro dusi* berarti *menatap galon*\n- *faro meku* berarti *menatap lele*\n- *hilo meku* berarti *memeluk lele*\n\nPesan malam itu hanya berbunyi *hilo dusi*. Artinya adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "menatap galon"
+      },
+      {
+        "key": "B",
+        "text": "memeluk galon"
+      },
+      {
+        "key": "C",
+        "text": "memeluk lele"
+      },
+      {
+        "key": "D",
+        "text": "menatap lele"
+      },
+      {
+        "key": "E",
+        "text": "mengangkat galon"
+      }
+    ],
+    "answer": "B",
+    "explanation": "*Faro* muncul di frasa 1 dan 2, jadi *faro* = menatap dan *dusi* = galon. *Meku* muncul di frasa 2 dan 3, jadi *meku* = lele dan *hilo* = memeluk. Kata kerja di depan, objek di belakang: *hilo dusi* = **memeluk galon**.",
+    "whyWrong": {
+      "A": "*Menatap* adalah *faro*, bukan *hilo*.",
+      "C": "*Lele* adalah *meku*, bukan *dusi*.",
+      "D": "Ini arti *faro meku*.",
+      "E": "*Mengangkat* tidak ada dalam data; *hilo* berarti memeluk."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-013",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 1,
+    "type": "mcq",
+    "prompt": "*Galon Terakhir* episode 3. Togar lupa membalas pesan selama empat menit, lalu Bimo menyatakan perasaannya dalam bahasa buatan:\n\n- *sopi* berarti *rindu*\n- *sosopi* berarti *sangat rindu*\n- *gimu* berarti *ngambek*\n- *gigimu* berarti *sangat ngambek*\n\nJika *kelat* berarti *cemburu*, terjemahan *sangat cemburu* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "sokelat"
+      },
+      {
+        "key": "B",
+        "text": "kelatkelat"
+      },
+      {
+        "key": "C",
+        "text": "kelatke"
+      },
+      {
+        "key": "D",
+        "text": "gikelat"
+      },
+      {
+        "key": "E",
+        "text": "kekelat"
+      }
+    ],
+    "answer": "E",
+    "explanation": "Bandingkan *sopi* → *sosopi* dan *gimu* → *gigimu*: makna *sangat* dibentuk dengan mengulang suku kata pertama di depan kata. Suku kata pertama *kelat* adalah *ke*, jadi *sangat cemburu* = **kekelat**.",
+    "whyWrong": {
+      "A": "*So-* hanya cocok untuk *sopi* karena merupakan suku kata pertamanya sendiri.",
+      "B": "Yang diulang hanya suku kata pertama, bukan seluruh kata.",
+      "C": "Suku kata ulangan diletakkan di depan, bukan di belakang.",
+      "D": "*Gi-* berasal dari suku kata pertama *gimu*, bukan *kelat*."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-014",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "*Galon Terakhir* episode 4. Galon kesayangan kos bocor dan semua orang bereaksi berlebihan. Narator melaporkannya dalam bahasa buatan:\n\n- *tarok velu nisa* berarti *juragan memeluk galon*\n- *tarok velu mopa* berarti *juragan menangisi galon*\n- *hedi velu mopa* berarti *satpam menangisi galon*\n- *hedi sumi nisa* berarti *satpam memeluk lele*\n\nTerjemahan *juragan menangisi lele* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "tarok sumi mopa"
+      },
+      {
+        "key": "B",
+        "text": "tarok mopa sumi"
+      },
+      {
+        "key": "C",
+        "text": "hedi sumi mopa"
+      },
+      {
+        "key": "D",
+        "text": "tarok sumi nisa"
+      },
+      {
+        "key": "E",
+        "text": "sumi tarok mopa"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kalimat 1 dan 2 hanya berbeda pada kata kerja: *nisa* = memeluk, *mopa* = menangisi. Kalimat 2 dan 3 hanya berbeda pada pelaku: *tarok* = juragan, *hedi* = satpam. Jadi, *velu* = galon dan *sumi* = lele. Urutannya pelaku–objek–kata kerja: **tarok sumi mopa**.",
+    "whyWrong": {
+      "B": "Kata kerja harus di akhir kalimat.",
+      "C": "*Hedi* berarti satpam, bukan juragan.",
+      "D": "*Nisa* berarti memeluk, bukan menangisi.",
+      "E": "Artinya *lele menangisi juragan* karena pelaku berada di depan."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-015",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "*Galon Terakhir* episode 5 penuh adegan kejar-kejaran di lorong kos dalam gerak lambat. Perhatikan data bahasa buatan berikut.\n\n| Bahasa Indonesia | Bahasa buatan |\n|---|---|\n| Juragan mengejar satpam | keno pilu bara |\n| Satpam mengejar juragan | keno bara pilu |\n| Juragan merindukan kucing | soga pilu remi |\n| Kucing dirindukan juragan | remi sogata pilu |\n\nTerjemahan *satpam dikejar juragan* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "pilu kenota bara"
+      },
+      {
+        "key": "B",
+        "text": "keno pilu bara"
+      },
+      {
+        "key": "C",
+        "text": "bara kenota pilu"
+      },
+      {
+        "key": "D",
+        "text": "bara sogata pilu"
+      },
+      {
+        "key": "E",
+        "text": "kenota bara pilu"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Keno* tetap di depan pada kalimat 1 dan 2, jadi *keno* = mengejar. *Pilu* muncul di kalimat 1 dan 3 sebagai pelaku yang sama, jadi *pilu* = juragan dan *bara* = satpam. Kalimat aktif berpola kata kerja–pelaku–objek. Dari kalimat 4, pola pasif adalah penderita–kata kerja + *-ta*–pelaku. Jadi, *satpam dikejar juragan* = **bara kenota pilu**.",
+    "whyWrong": {
+      "A": "Artinya *juragan dikejar satpam* karena penderita di depan.",
+      "B": "Ini kalimat aktif *juragan mengejar satpam*.",
+      "D": "*Sogata* berarti dirindukan, bukan dikejar.",
+      "E": "Pada kalimat pasif, penderita berada di depan kata kerja."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-016",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 2,
+    "type": "true-false",
+    "prompt": "*Galon Terakhir* episode 6. Bimo dan Togar berdebat soal siapa yang seharusnya minta maaf karena menghabiskan mi instan. Dalam bahasa buatan mereka:\n\n- *yuno paro dimel* berarti *abang sudah menangis*\n- *yuno keti dimel* berarti *abang belum menangis*\n- *mako paro dimel* berarti *kamu sudah menangis*\n- *mako keti rolas* berarti *kamu belum minta maaf*\n\nTentukan benar atau salah setiap pernyataan berikut.",
+    "statements": [
+      {
+        "text": "*Mako paro rolas* berarti *kamu sudah minta maaf*.",
+        "correct": true
+      },
+      {
+        "text": "*Mako keti dimel* berarti *kamu belum minta maaf*.",
+        "correct": false
+      },
+      {
+        "text": "*Yuno keti rolas* berarti *abang belum minta maaf*.",
+        "correct": true
+      }
+    ],
+    "explanation": "Data 1 dan 2 hanya berbeda pada *paro* (sudah) dan *keti* (belum). Data 1 dan 3 hanya berbeda pada *yuno* (abang) dan *mako* (kamu), jadi *dimel* = menangis. Dari data 4, *rolas* = minta maaf. Urutannya pelaku–keterangan–kegiatan.\n\n1. *Mako paro rolas* = kamu + sudah + minta maaf → **benar**.\n2. *Mako keti dimel* = kamu + belum + menangis, bukan minta maaf → **salah**.\n3. *Yuno keti rolas* = abang + belum + minta maaf → **benar**."
+  },
+  {
+    "id": "ppu-bahasa-buatan-017",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "*Galon Terakhir* episode 7. Rapat warga kos berubah menjadi lomba menatap jendela sambil diiringi lagu sedih. Notulennya ditulis dalam bahasa buatan:\n\n- *sibor* berarti *kucing*\n- *kasibori* berarti *kucing-kucing*\n- *vota sibor* berarti *kucing dramatis*\n- *vota penuk* berarti *satpam dramatis*\n\nTerjemahan *satpam-satpam dramatis* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "kapenuki vota"
+      },
+      {
+        "key": "B",
+        "text": "vota kapenuki"
+      },
+      {
+        "key": "C",
+        "text": "kavotai penuk"
+      },
+      {
+        "key": "D",
+        "text": "vota kapenuk"
+      },
+      {
+        "key": "E",
+        "text": "vota kasibori"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Dari *sibor* → *kasibori*, bentuk jamak memakai *ka-* di depan dan *-i* di belakang kata benda sekaligus. *Vota* muncul di data 3 dan 4, jadi *vota* = dramatis dan *penuk* = satpam. Kata sifat berada di depan kata benda. Jadi, *satpam-satpam dramatis* = **vota kapenuki**.",
+    "whyWrong": {
+      "A": "Kata sifat harus di depan kata benda.",
+      "C": "Penanda jamak dipasang pada kata benda, bukan kata sifat.",
+      "D": "Penanda jamaknya belum lengkap; akhiran *-i* tidak ada.",
+      "E": "Artinya *kucing-kucing dramatis*."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-018",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 2,
+    "type": "mcq",
+    "prompt": "*Galon Terakhir* episode 8. Sebelah sandal hilang, dan semua penghuni kos saling melirik penuh arti. Barang bukti dicatat dalam bahasa buatan:\n\n- *wulo drepa* berarti *sandal satpam*\n- *wulo niska* berarti *kunci satpam*\n- *tormi drepa* berarti *sandal juragan*\n\nPlot twist: pelakunya adalah *satpam juragan* (satpam milik juragan). Terjemahan frasa itu adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "wulo tormi"
+      },
+      {
+        "key": "B",
+        "text": "tormi drepa"
+      },
+      {
+        "key": "C",
+        "text": "tormi niska"
+      },
+      {
+        "key": "D",
+        "text": "tormi wulo"
+      },
+      {
+        "key": "E",
+        "text": "drepa tormi"
+      }
+    ],
+    "answer": "D",
+    "explanation": "*Wulo* muncul di frasa 1 dan 2, jadi *wulo* = satpam. *Drepa* muncul di frasa 1 dan 3, jadi *drepa* = sandal dan *tormi* = juragan. Pemilik diletakkan di depan, sedangkan yang dimiliki di belakang. Pada *satpam juragan*, pemiliknya juragan, jadi terjemahannya **tormi wulo**.",
+    "whyWrong": {
+      "A": "Artinya *juragan (milik) satpam* karena pemilik diletakkan di depan.",
+      "B": "Artinya *sandal juragan*.",
+      "C": "Artinya *kunci juragan*.",
+      "E": "*Drepa* berarti sandal, dan urutannya menjadikan sandal sebagai pemilik."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-019",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 3,
+    "type": "mcq",
+    "prompt": "*Galon Terakhir* episode 9. Juragan akhirnya mengaku bahwa ia menunggu Togar di depan depot galon sejak subuh. Perhatikan data bahasa buatan berikut.\n\n| Bahasa Indonesia | Bahasa buatan |\n|---|---|\n| Abang menunggu juragan | lirana devo tugal |\n| Juragan menampar meja | pusak lirana higor |\n| Abang ditunggu juragan | lirana tupigal devo |\n\nTerjemahan *meja ditampar abang* adalah ....",
+    "options": [
+      {
+        "key": "A",
+        "text": "pusak hipigor devo"
+      },
+      {
+        "key": "B",
+        "text": "pusak devo higor"
+      },
+      {
+        "key": "C",
+        "text": "devo hipigor pusak"
+      },
+      {
+        "key": "D",
+        "text": "devo tupigal pusak"
+      },
+      {
+        "key": "E",
+        "text": "lirana hipigor pusak"
+      }
+    ],
+    "answer": "C",
+    "explanation": "*Lirana* muncul di semua kalimat, jadi *lirana* = juragan. Pada kalimat 2 juragan adalah pelaku dan berada di posisi kedua; pada kalimat 1 juragan adalah objek dan berada di posisi pertama. Jadi, pola aktifnya objek–pelaku–kata kerja, sehingga *devo* = abang, *tugal* = menunggu, *pusak* = meja, dan *higor* = menampar.\n\nPada kalimat 3 polanya pelaku–kata kerja–penderita, dan kata kerjanya mendapat sisipan *-pi-* setelah suku kata pertama: *tugal* → *tu**pi**gal*. Jadi, *menampar* (*higor*) menjadi *hipigor* (ditampar), dan *meja ditampar abang* = **devo hipigor pusak**.",
+    "whyWrong": {
+      "A": "Pada kalimat pasif, pelaku di depan; susunan ini berarti *abang ditampar meja*.",
+      "B": "Ini kalimat aktif *abang menampar meja*.",
+      "D": "*Tupigal* berarti ditunggu, bukan ditampar.",
+      "E": "*Lirana* berarti juragan, bukan abang."
+    }
+  },
+  {
+    "id": "ppu-bahasa-buatan-020",
+    "subtest": "ppu",
+    "topic": "bahasa-buatan",
+    "difficulty": 3,
+    "type": "multi",
+    "prompt": "*Galon Terakhir* episode pamungkas. Semua konflik dibuka sekaligus, termasuk utang galon tiga bulan. Dalam bahasa buatan:\n\n- *pimat golu sendar* berarti *satpam memaafkan mantan*\n- *rapimat golu sendar* berarti *satpam sudah memaafkan mantan*\n- *zukene sendar golu* berarti *mantan tidak melupakan satpam*\n- *razuke luri golu* berarti *mantan sudah melupakan utang*\n\nPasangan kalimat dan arti yang benar adalah .... (Jawaban benar lebih dari satu.)",
+    "options": [
+      {
+        "key": "A",
+        "text": "*pimatne luri golu* = mantan tidak memaafkan utang"
+      },
+      {
+        "key": "B",
+        "text": "*razuke golu sendar* = satpam sudah melupakan mantan"
+      },
+      {
+        "key": "C",
+        "text": "*zuke luri sendar* = utang melupakan satpam"
+      },
+      {
+        "key": "D",
+        "text": "*rapimat sendar golu* = mantan tidak memaafkan satpam"
+      },
+      {
+        "key": "E",
+        "text": "*zukene golu sendar* = satpam tidak melupakan mantan"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "E"
+    ],
+    "explanation": "*Golu* muncul di semua kalimat, jadi *golu* = mantan. Pada kalimat 3 dan 4 mantan adalah pelaku dan berada di akhir, jadi polanya kata kerja–objek–pelaku. Dengan demikian, *pimat* = memaafkan, *zuke* = melupakan, *sendar* = satpam, dan *luri* = utang. Awalan *ra-* berarti *sudah*, sedangkan akhiran *-ne* berarti *tidak*.\n\n- A: *pimat* + *-ne*, objek utang, pelaku mantan → benar.\n- B: *ra-* + *zuke*, objek mantan, pelaku satpam → benar.\n- C: objek utang, pelaku satpam → seharusnya *satpam melupakan utang*.\n- D: *ra-* berarti sudah → seharusnya *mantan sudah memaafkan satpam*.\n- E: *zuke* + *-ne*, objek mantan, pelaku satpam → benar.\n\nJawaban: **A, B, dan E**.",
+    "whyWrong": {
+      "C": "Pelaku berada di akhir, jadi artinya *satpam melupakan utang*.",
+      "D": "*Ra-* berarti sudah, jadi artinya *mantan sudah memaafkan satpam*."
+    }
   }
 ]
